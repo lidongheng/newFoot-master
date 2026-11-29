@@ -4,6 +4,7 @@ module.exports = {
   leagueSerial: '37',
   season: '2026-2027',
   teamSerial: '51',
-  teamChineseName: '谢菲尔德联队',
+  teamChineseName: '谢菲尔德联',
   teamEnglishName: 'Sheffield United',
+  teamAliases: ['谢菲尔德联队'],
 };

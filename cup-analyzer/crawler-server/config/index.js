@@ -193,6 +193,25 @@ const cups = {
       cupScheduleData: path.resolve(__dirname, '../../epl/data/s36.js'),
     },
   },
+  saudiProLeague: {
+    // 球探 2026-2027 沙特联页面引用子联赛 1079；本地统一使用 s292.js。
+    fileId: 's292_1079',
+    type: 'league',
+    cupSerial: '292',
+    cupName: 'saudiProLeague',
+    chineseName: '沙特联',
+    crossYear: true,
+    subLeagueId: '1079',
+    timeDistriData: true,
+    season: '2026-2027',
+    paths: {
+      cupAnalyzer: path.resolve(__dirname, '../../saudiProLeague'),
+      squadFinal: path.resolve(__dirname, '../../saudiProLeague/squad-final'),
+      playerCenter: path.resolve(__dirname, '../output/player_center'),
+      basicData: path.resolve(__dirname, '../../saudiProLeague/basicData'),
+      cupScheduleData: path.resolve(__dirname, '../../saudiProLeague/data/s292.js'),
+    },
+  },
   eflChampionship: {
     fileId: 's37_87',
     type: 'league',
@@ -495,6 +514,8 @@ const config = {
   lineupMatchByName: Boolean(active.lineupMatchByName),
   /** 联赛赛程爬虫用 SubLeague 页作 Referer（如墨西联） */
   useSubLeagueReferer: Boolean(active.useSubLeagueReferer),
+  /** 部分联赛的入球时间数据位于 timeDistri 目录。 */
+  timeDistriData: active.timeDistriData === true,
 
   /** 序号 → 各模块 data/ 下赛程 JS，供 resolveScheduleData */
   schedulePathBySerial,

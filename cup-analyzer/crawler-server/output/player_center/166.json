@@ -58,44 +58,6 @@
     ]
   },
   {
-    "person_id": "50251859",
-    "name": "格拉巴拉",
-    "nation": "波兰",
-    "staff": "GK",
-    "attr": "GK",
-    "attrDes": "GK",
-    "qiutanPosition": "守门员",
-    "position": [
-      "GK"
-    ],
-    "stats": 83,
-    "ability": 83,
-    "age": 27,
-    "number": 1,
-    "height": 195,
-    "weight": 93,
-    "socialStatus": "1200",
-    "currentClub": "尤文图斯",
-    "recentTransfers": [
-      {
-        "season": "2026-2027",
-        "date": "2027-06-30",
-        "from": "尤文图斯",
-        "to": "沃尔夫斯堡",
-        "fee": "",
-        "type": "租借回归"
-      },
-      {
-        "season": "2026-2027",
-        "date": "2026-08-25",
-        "from": "沃尔夫斯堡",
-        "to": "尤文图斯",
-        "fee": "70万欧",
-        "type": "租借"
-      }
-    ]
-  },
-  {
     "person_id": "50062598",
     "name": "内托",
     "nation": "巴西",
@@ -130,6 +92,44 @@
         "to": "自由球员",
         "fee": "",
         "type": ""
+      }
+    ]
+  },
+  {
+    "person_id": "50251859",
+    "name": "格拉巴拉",
+    "nation": "波兰",
+    "staff": "GK",
+    "attr": "GK",
+    "attrDes": "GK",
+    "qiutanPosition": "守门员",
+    "position": [
+      "GK"
+    ],
+    "stats": 83,
+    "ability": 83,
+    "age": 27,
+    "number": 1,
+    "height": 195,
+    "weight": 93,
+    "socialStatus": "1200",
+    "currentClub": "尤文图斯",
+    "recentTransfers": [
+      {
+        "season": "2026-2027",
+        "date": "2027-06-30",
+        "from": "尤文图斯",
+        "to": "沃尔夫斯堡",
+        "fee": "",
+        "type": "租借回归"
+      },
+      {
+        "season": "2026-2027",
+        "date": "2026-08-25",
+        "from": "沃尔夫斯堡",
+        "to": "尤文图斯",
+        "fee": "70万欧",
+        "type": "租借"
       }
     ]
   },
@@ -214,6 +214,31 @@
     ]
   },
   {
+    "person_id": "50517852",
+    "name": "安德烈亚-坎比亚索",
+    "nation": "意大利",
+    "staff": "DF",
+    "attr": "DF",
+    "attrDes": "DF",
+    "qiutanPosition": "左中场",
+    "position": [
+      "LM"
+    ],
+    "stats": 82,
+    "ability": 82,
+    "caps": 8,
+    "lineups": 2,
+    "goals": 0,
+    "assists": 1,
+    "age": 26,
+    "number": 20,
+    "height": 182,
+    "weight": 77,
+    "socialStatus": "1500",
+    "currentClub": "尤文图斯",
+    "recentTransfers": []
+  },
+  {
     "person_id": "50570005",
     "name": "费代里科-加蒂",
     "nation": "意大利",
@@ -260,31 +285,6 @@
     "height": 186,
     "weight": 79,
     "socialStatus": "700",
-    "currentClub": "尤文图斯",
-    "recentTransfers": []
-  },
-  {
-    "person_id": "50517852",
-    "name": "安德烈亚-坎比亚索",
-    "nation": "意大利",
-    "staff": "DF",
-    "attr": "DF",
-    "attrDes": "DF",
-    "qiutanPosition": "左中场",
-    "position": [
-      "LM"
-    ],
-    "stats": 82,
-    "ability": 82,
-    "caps": 8,
-    "lineups": 2,
-    "goals": 0,
-    "assists": 1,
-    "age": 26,
-    "number": 20,
-    "height": 182,
-    "weight": 77,
-    "socialStatus": "1500",
     "currentClub": "尤文图斯",
     "recentTransfers": []
   },
@@ -450,9 +450,9 @@
     "staff": "MF",
     "attr": "MF",
     "attrDes": "MF",
-    "qiutanPosition": "中前卫",
+    "qiutanPosition": "右边锋",
     "position": [
-      "CM"
+      "RW"
     ],
     "stats": 80,
     "ability": 80,
@@ -542,9 +542,9 @@
     "staff": "MF",
     "attr": "MF",
     "attrDes": "MF",
-    "qiutanPosition": "后腰",
+    "qiutanPosition": "中前卫",
     "position": [
-      "CDM"
+      "CM"
     ],
     "stats": 85,
     "ability": 85,
@@ -633,6 +633,31 @@
     ]
   },
   {
+    "person_id": "50469315",
+    "name": "弗朗西斯科-孔塞桑",
+    "nation": "葡萄牙",
+    "staff": "FW",
+    "attr": "FW",
+    "attrDes": "FW",
+    "qiutanPosition": "右中场",
+    "position": [
+      "RM"
+    ],
+    "stats": 83,
+    "ability": 83,
+    "caps": 7,
+    "lineups": 6,
+    "goals": 1,
+    "assists": 1,
+    "age": 23,
+    "number": 7,
+    "height": 170,
+    "weight": 61,
+    "socialStatus": "3000",
+    "currentClub": "尤文图斯",
+    "recentTransfers": []
+  },
+  {
     "person_id": "50406900",
     "name": "热格罗瓦",
     "nation": "科索沃",
@@ -700,65 +725,15 @@
     ]
   },
   {
-    "person_id": "50265740",
-    "name": "尼古拉斯-冈萨雷斯",
-    "nation": "阿根廷",
-    "staff": "FW",
-    "attr": "FW",
-    "attrDes": "FW",
-    "qiutanPosition": "左中场",
-    "position": [
-      "LM"
-    ],
-    "stats": 81,
-    "ability": 81,
-    "caps": 6,
-    "lineups": 5,
-    "goals": 1,
-    "assists": 0,
-    "age": 28,
-    "number": 31,
-    "height": 180,
-    "weight": 72,
-    "socialStatus": "2200",
-    "currentClub": "尤文图斯",
-    "recentTransfers": []
-  },
-  {
-    "person_id": "50469315",
-    "name": "弗朗西斯科-孔塞桑",
-    "nation": "葡萄牙",
-    "staff": "FW",
-    "attr": "FW",
-    "attrDes": "FW",
-    "qiutanPosition": "右中场",
-    "position": [
-      "RM"
-    ],
-    "stats": 83,
-    "ability": 83,
-    "caps": 7,
-    "lineups": 6,
-    "goals": 1,
-    "assists": 1,
-    "age": 23,
-    "number": 7,
-    "height": 170,
-    "weight": 61,
-    "socialStatus": "3000",
-    "currentClub": "尤文图斯",
-    "recentTransfers": []
-  },
-  {
     "person_id": "50169511",
     "name": "博加",
     "nation": "科特迪瓦",
     "staff": "FW",
     "attr": "FW",
     "attrDes": "FW",
-    "qiutanPosition": "前腰",
+    "qiutanPosition": "左边锋",
     "position": [
-      "CAM"
+      "LW"
     ],
     "stats": 78,
     "ability": 78,
@@ -782,6 +757,31 @@
         "type": "转会"
       }
     ]
+  },
+  {
+    "person_id": "50265740",
+    "name": "尼古拉斯-冈萨雷斯",
+    "nation": "阿根廷",
+    "staff": "FW",
+    "attr": "FW",
+    "attrDes": "FW",
+    "qiutanPosition": "左中场",
+    "position": [
+      "LM"
+    ],
+    "stats": 81,
+    "ability": 81,
+    "caps": 6,
+    "lineups": 5,
+    "goals": 1,
+    "assists": 0,
+    "age": 28,
+    "number": 31,
+    "height": 180,
+    "weight": 72,
+    "socialStatus": "2200",
+    "currentClub": "尤文图斯",
+    "recentTransfers": []
   },
   {
     "person_id": "50952052",

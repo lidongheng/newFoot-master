@@ -1,0 +1,252 @@
+{
+  "matchId": 3003943,
+  "homeName": "富勒姆",
+  "awayName": "纽卡斯尔联",
+  "events": [
+    {
+      "time": "33'",
+      "kind": "AWAY",
+      "process": "Regular"
+    },
+    {
+      "time": "",
+      "kind": "OTHER",
+      "process": "HalfTime",
+      "type": "matchProcess",
+      "score": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "time": "61'",
+      "kind": "AWAY",
+      "process": "Regular",
+      "type": "substitution",
+      "playerOn": {
+        "id": 233016,
+        "name": "米利"
+      },
+      "playerOff": {
+        "id": 218402,
+        "name": "尼科.冈萨雷斯"
+      }
+    },
+    {
+      "time": "61'",
+      "kind": "AWAY",
+      "process": "Regular",
+      "type": "substitution",
+      "playerOn": {
+        "id": 155055,
+        "name": "威洛克"
+      },
+      "playerOff": {
+        "id": 137777,
+        "name": "维萨"
+      }
+    },
+    {
+      "time": "66'",
+      "kind": "HOME",
+      "process": "Regular",
+      "type": "substitution",
+      "playerOn": {
+        "id": 200429,
+        "name": "穆尼兹"
+      },
+      "playerOff": {
+        "id": 240163,
+        "name": "贡萨洛"
+      }
+    },
+    {
+      "time": "72'",
+      "kind": "HOME",
+      "process": "Regular",
+      "type": "substitution",
+      "playerOn": {
+        "id": 235135,
+        "name": "帕拉西奥斯"
+      },
+      "playerOff": {
+        "id": 242992,
+        "name": "J·金"
+      }
+    },
+    {
+      "time": "74'",
+      "kind": "AWAY",
+      "process": "Regular",
+      "type": "substitution",
+      "playerOn": {
+        "id": 165475,
+        "name": "M·费尔南德斯"
+      },
+      "playerOff": {
+        "id": 276837,
+        "name": "斯图尔"
+      }
+    },
+    {
+      "time": "77'",
+      "kind": "HOME",
+      "process": "Regular",
+      "type": "substitution",
+      "playerOn": {
+        "id": 120810,
+        "name": "泰迪"
+      },
+      "playerOff": {
+        "id": 129424,
+        "name": "卡斯塔内"
+      }
+    },
+    {
+      "time": "77'",
+      "kind": "HOME",
+      "process": "Regular",
+      "type": "substitution",
+      "playerOn": {
+        "id": 145403,
+        "name": "塞塞尼翁"
+      },
+      "playerOff": {
+        "id": 220958,
+        "name": "鲍伯"
+      }
+    },
+    {
+      "time": "80'",
+      "kind": "AWAY",
+      "process": "Regular",
+      "type": "goal",
+      "player": {
+        "id": 119051,
+        "name": "墨菲"
+      },
+      "assist": {
+        "id": 0,
+        "name": ""
+      },
+      "score": {
+        "home": 0,
+        "away": 1
+      }
+    },
+    {
+      "time": "83'",
+      "kind": "HOME",
+      "process": "Regular",
+      "type": "goal",
+      "player": {
+        "id": 200429,
+        "name": "穆尼兹"
+      },
+      "assist": {
+        "id": 0,
+        "name": ""
+      },
+      "score": {
+        "home": 1,
+        "away": 1
+      }
+    },
+    {
+      "time": "85'",
+      "kind": "AWAY",
+      "process": "Regular",
+      "type": "substitution",
+      "playerOn": {
+        "id": 92660,
+        "name": "舍尔"
+      },
+      "playerOff": {
+        "id": 184529,
+        "name": "M·佳夫"
+      }
+    },
+    {
+      "time": "85'",
+      "kind": "AWAY",
+      "process": "Regular",
+      "type": "substitution",
+      "playerOn": {
+        "id": 208741,
+        "name": "伊兰加"
+      },
+      "playerOff": {
+        "id": 213273,
+        "name": "威廉·奥苏拉"
+      }
+    },
+    {
+      "time": "90'",
+      "kind": "AWAY",
+      "process": "Regular",
+      "type": "yellowCard",
+      "player": {
+        "id": 92660,
+        "name": "舍尔"
+      }
+    },
+    {
+      "time": "90+1'",
+      "kind": "AWAY",
+      "process": "Regular",
+      "type": "yellowCard",
+      "player": {
+        "id": 178250,
+        "name": "德迪奇"
+      }
+    },
+    {
+      "time": "",
+      "kind": "OTHER",
+      "process": "FullTime",
+      "type": "matchProcess",
+      "score": {
+        "home": 1,
+        "away": 1
+      }
+    }
+  ],
+  "cornerEvents": {
+    "homeId": 29,
+    "guestId": 28,
+    "home": 3,
+    "homeHalf": 2,
+    "guest": 4,
+    "guestHalf": 4,
+    "detail": [
+      {
+        "min": "4",
+        "ifHome": true
+      },
+      {
+        "min": "6",
+        "ifHome": false
+      },
+      {
+        "min": "14",
+        "ifHome": true
+      },
+      {
+        "min": "18",
+        "ifHome": false
+      },
+      {
+        "min": "30",
+        "ifHome": false
+      },
+      {
+        "min": "33",
+        "ifHome": false
+      },
+      {
+        "min": "77",
+        "ifHome": true
+      }
+    ]
+  }
+}

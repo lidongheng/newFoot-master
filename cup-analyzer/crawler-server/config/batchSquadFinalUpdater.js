@@ -7,187 +7,169 @@ const { spawn } = require('child_process');
 const commandDelayMs = 500;
 
 // 按数组顺序逐队更新，未填写的其他属性沿用 squadTarget.js。
-// 中国时区 2026-11-28 至 2026-11-29 日职联第17轮比赛球队。
+// 中国时区 2026-11-28 至 2026-11-30 荷甲第14轮比赛球队。
 const targets = [
   {
-    leagueSerial: '25',
-    leagueSlug: 'jLeague',
+    leagueSerial: '16',
+    leagueSlug: 'eredivisie',
     season: '2026-2027',
-    teamSerial: '3163', // 京都不死鸟（主队）vs 大阪樱花
-    matchTime: '2026-11-28 13:00:00',
-    roundSerial: '17',
-    teamChineseName: '京都不死鸟',
+    teamSerial: '236', // 格罗宁根（主队）vs 威廉二世
+    matchTime: '2026-11-28 03:00:00',
+    roundSerial: '14',
+    teamChineseName: '格罗宁根',
   },
   {
-    leagueSerial: '25',
-    leagueSlug: 'jLeague',
+    leagueSerial: '16',
+    leagueSlug: 'eredivisie',
     season: '2026-2027',
-    teamSerial: '193', // 大阪樱花（客队）vs 京都不死鸟
-    matchTime: '2026-11-28 13:00:00',
-    roundSerial: '17',
-    teamChineseName: '大阪樱花',
+    teamSerial: '225', // 威廉二世（客队）vs 格罗宁根
+    matchTime: '2026-11-28 03:00:00',
+    roundSerial: '14',
+    teamChineseName: '威廉二世',
   },
   {
-    leagueSerial: '25',
-    leagueSlug: 'jLeague',
+    leagueSerial: '16',
+    leagueSlug: 'eredivisie',
     season: '2026-2027',
-    teamSerial: '204', // 清水鼓动（主队）vs 浦和红钻
-    matchTime: '2026-11-28 13:00:00',
-    roundSerial: '17',
-    teamChineseName: '清水鼓动',
+    teamSerial: '270', // SBV精英（主队）vs 特尔斯达
+    matchTime: '2026-11-28 23:30:00',
+    roundSerial: '14',
+    teamChineseName: 'SBV精英',
   },
   {
-    leagueSerial: '25',
-    leagueSlug: 'jLeague',
+    leagueSerial: '16',
+    leagueSlug: 'eredivisie',
     season: '2026-2027',
-    teamSerial: '188', // 浦和红钻（客队）vs 清水鼓动
-    matchTime: '2026-11-28 13:00:00',
-    roundSerial: '17',
-    teamChineseName: '浦和红钻',
+    teamSerial: '279', // 特尔斯达（客队）vs SBV精英
+    matchTime: '2026-11-28 23:30:00',
+    roundSerial: '14',
+    teamChineseName: '特尔斯达',
   },
   {
-    leagueSerial: '25',
-    leagueSlug: 'jLeague',
+    leagueSerial: '16',
+    leagueSlug: 'eredivisie',
     season: '2026-2027',
-    teamSerial: '203', // 神户胜利船（主队）vs 千叶市原
-    matchTime: '2026-11-28 14:00:00',
-    roundSerial: '17',
-    teamChineseName: '神户胜利船',
+    teamSerial: '254', // 埃因霍温（主队）vs 前进之鹰
+    matchTime: '2026-11-29 01:45:00',
+    roundSerial: '14',
+    teamChineseName: '埃因霍温',
   },
   {
-    leagueSerial: '25',
-    leagueSlug: 'jLeague',
+    leagueSerial: '16',
+    leagueSlug: 'eredivisie',
     season: '2026-2027',
-    teamSerial: '199', // 千叶市原（客队）vs 神户胜利船
-    matchTime: '2026-11-28 14:00:00',
-    roundSerial: '17',
-    teamChineseName: '千叶市原',
+    teamSerial: '280', // 前进之鹰（客队）vs 埃因霍温
+    matchTime: '2026-11-29 01:45:00',
+    roundSerial: '14',
+    teamChineseName: '前进之鹰',
   },
   {
-    leagueSerial: '25',
-    leagueSlug: 'jLeague',
+    leagueSerial: '16',
+    leagueSlug: 'eredivisie',
     season: '2026-2027',
-    teamSerial: '190', // 鹿岛鹿角（主队）vs 冈山绿雉
-    matchTime: '2026-11-28 14:00:00',
-    roundSerial: '17',
-    teamChineseName: '鹿岛鹿角',
+    teamSerial: '288', // 坎布尔（主队）vs 鹿特丹斯巴达
+    matchTime: '2026-11-29 04:00:00',
+    roundSerial: '14',
+    teamChineseName: '坎布尔',
   },
   {
-    leagueSerial: '25',
-    leagueSlug: 'jLeague',
+    leagueSerial: '16',
+    leagueSlug: 'eredivisie',
     season: '2026-2027',
-    teamSerial: '9024', // 冈山绿雉（客队）vs 鹿岛鹿角
-    matchTime: '2026-11-28 14:00:00',
-    roundSerial: '17',
-    teamChineseName: '冈山绿雉',
+    teamSerial: '273', // 鹿特丹斯巴达（客队）vs 坎布尔
+    matchTime: '2026-11-29 04:00:00',
+    roundSerial: '14',
+    teamChineseName: '鹿特丹斯巴达',
   },
   {
-    leagueSerial: '25',
-    leagueSlug: 'jLeague',
+    leagueSerial: '16',
+    leagueSlug: 'eredivisie',
     season: '2026-2027',
-    teamSerial: '209', // 柏太阳神（主队）vs 广岛三箭
-    matchTime: '2026-11-28 15:00:00',
-    roundSerial: '17',
-    teamChineseName: '柏太阳神',
+    teamSerial: '256', // 海牙（主队）vs 乌德勒支
+    matchTime: '2026-11-29 19:15:00',
+    roundSerial: '14',
+    teamChineseName: '海牙',
   },
   {
-    leagueSerial: '25',
-    leagueSlug: 'jLeague',
+    leagueSerial: '16',
+    leagueSlug: 'eredivisie',
     season: '2026-2027',
-    teamSerial: '206', // 广岛三箭（客队）vs 柏太阳神
-    matchTime: '2026-11-28 15:00:00',
-    roundSerial: '17',
-    teamChineseName: '广岛三箭',
+    teamSerial: '237', // 乌德勒支（客队）vs 海牙
+    matchTime: '2026-11-29 19:15:00',
+    roundSerial: '14',
+    teamChineseName: '乌德勒支',
   },
   {
-    leagueSerial: '25',
-    leagueSlug: 'jLeague',
+    leagueSerial: '16',
+    leagueSlug: 'eredivisie',
     season: '2026-2027',
-    teamSerial: '196', // 横滨水手（主队）vs FC东京
-    matchTime: '2026-11-29 13:00:00',
-    roundSerial: '17',
-    teamChineseName: '横滨水手',
+    teamSerial: '252', // 费耶诺德（主队）vs 阿贾克斯
+    matchTime: '2026-11-29 21:30:00',
+    roundSerial: '14',
+    teamChineseName: '费耶诺德',
   },
   {
-    leagueSerial: '25',
-    leagueSlug: 'jLeague',
+    leagueSerial: '16',
+    leagueSlug: 'eredivisie',
     season: '2026-2027',
-    teamSerial: '201', // FC东京（客队）vs 横滨水手
-    matchTime: '2026-11-29 13:00:00',
-    roundSerial: '17',
-    teamChineseName: 'FC东京',
+    teamSerial: '253', // 阿贾克斯（客队）vs 费耶诺德
+    matchTime: '2026-11-29 21:30:00',
+    roundSerial: '14',
+    teamChineseName: '阿贾克斯',
   },
   {
-    leagueSerial: '25',
-    leagueSlug: 'jLeague',
+    leagueSerial: '16',
+    leagueSlug: 'eredivisie',
     season: '2026-2027',
-    teamSerial: '3194', // 水户蜀葵（主队）vs 长崎成功丸
-    matchTime: '2026-11-29 13:00:00',
-    roundSerial: '17',
-    teamChineseName: '水户蜀葵',
+    teamSerial: '274', // 福图纳锡塔德（主队）vs 海伦芬
+    matchTime: '2026-11-29 21:30:00',
+    roundSerial: '14',
+    teamChineseName: '福图纳锡塔德',
   },
   {
-    leagueSerial: '25',
-    leagueSlug: 'jLeague',
+    leagueSerial: '16',
+    leagueSlug: 'eredivisie',
     season: '2026-2027',
-    teamSerial: '10031', // 长崎成功丸（客队）vs 水户蜀葵
-    matchTime: '2026-11-29 13:00:00',
-    roundSerial: '17',
-    teamChineseName: '长崎成功丸',
+    teamSerial: '235', // 海伦芬（客队）vs 福图纳锡塔德
+    matchTime: '2026-11-29 21:30:00',
+    roundSerial: '14',
+    teamChineseName: '海伦芬',
   },
   {
-    leagueSerial: '25',
-    leagueSlug: 'jLeague',
+    leagueSerial: '16',
+    leagueSlug: 'eredivisie',
     season: '2026-2027',
-    teamSerial: '181', // 名古屋鲸八（主队）vs 福冈黄蜂
-    matchTime: '2026-11-29 14:00:00',
-    roundSerial: '17',
-    teamChineseName: '名古屋鲸八',
+    teamSerial: '414', // 兹沃勒（主队）vs 阿尔克马尔
+    matchTime: '2026-11-29 23:45:00',
+    roundSerial: '14',
+    teamChineseName: '兹沃勒',
   },
   {
-    leagueSerial: '25',
-    leagueSlug: 'jLeague',
+    leagueSerial: '16',
+    leagueSlug: 'eredivisie',
     season: '2026-2027',
-    teamSerial: '1547', // 福冈黄蜂（客队）vs 名古屋鲸八
-    matchTime: '2026-11-29 14:00:00',
-    roundSerial: '17',
-    teamChineseName: '福冈黄蜂',
+    teamSerial: '234', // 阿尔克马尔（客队）vs 兹沃勒
+    matchTime: '2026-11-29 23:45:00',
+    roundSerial: '14',
+    teamChineseName: '阿尔克马尔',
   },
   {
-    leagueSerial: '25',
-    leagueSlug: 'jLeague',
+    leagueSerial: '16',
+    leagueSlug: 'eredivisie',
     season: '2026-2027',
-    teamSerial: '1989', // 川崎前锋（主队）vs 大阪钢巴
-    matchTime: '2026-11-29 14:00:00',
-    roundSerial: '17',
-    teamChineseName: '川崎前锋',
+    teamSerial: '239', // 奈梅亨（主队）vs 特温特
+    matchTime: '2026-11-30 03:00:00',
+    roundSerial: '14',
+    teamChineseName: '奈梅亨',
   },
   {
-    leagueSerial: '25',
-    leagueSlug: 'jLeague',
+    leagueSerial: '16',
+    leagueSlug: 'eredivisie',
     season: '2026-2027',
-    teamSerial: '207', // 大阪钢巴（客队）vs 川崎前锋
-    matchTime: '2026-11-29 14:00:00',
-    roundSerial: '17',
-    teamChineseName: '大阪钢巴',
-  },
-  {
-    leagueSerial: '25',
-    leagueSlug: 'jLeague',
-    season: '2026-2027',
-    teamSerial: '10035', // 町田泽维亚（主队）vs 东京绿茵
-    matchTime: '2026-11-29 15:00:00',
-    roundSerial: '17',
-    teamChineseName: '町田泽维亚',
-  },
-  {
-    leagueSerial: '25',
-    leagueSlug: 'jLeague',
-    season: '2026-2027',
-    teamSerial: '200', // 东京绿茵（客队）vs 町田泽维亚
-    matchTime: '2026-11-29 15:00:00',
-    roundSerial: '17',
-    teamChineseName: '东京绿茵',
+    teamSerial: '250', // 特温特（客队）vs 奈梅亨
+    matchTime: '2026-11-30 03:00:00',
+    roundSerial: '14',
+    teamChineseName: '特温特',
   },
 ];
 

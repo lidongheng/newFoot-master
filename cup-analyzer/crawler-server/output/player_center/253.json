@@ -121,7 +121,7 @@
     "lineups": 6,
     "goals": 0,
     "assists": 1,
-    "age": 26,
+    "age": 27,
     "number": 5,
     "height": 176,
     "weight": 65,
@@ -253,9 +253,9 @@
     "staff": "DF",
     "attr": "DF",
     "attrDes": "DF",
-    "qiutanPosition": "右后卫",
+    "qiutanPosition": "左后卫",
     "position": [
-      "RB"
+      "LB"
     ],
     "stats": 72,
     "ability": 72,
@@ -380,9 +380,9 @@
     "staff": "DF",
     "attr": "DF",
     "attrDes": "DF",
-    "qiutanPosition": "左中场",
+    "qiutanPosition": "左后卫",
     "position": [
-      "LM"
+      "LB"
     ],
     "stats": 64,
     "ability": 64,
@@ -447,9 +447,9 @@
     "staff": "MF",
     "attr": "MF",
     "attrDes": "MF",
-    "qiutanPosition": "中前卫",
+    "qiutanPosition": "前腰",
     "position": [
-      "CM"
+      "CAM"
     ],
     "stats": 85,
     "ability": 85,
@@ -481,9 +481,9 @@
     "staff": "MF",
     "attr": "MF",
     "attrDes": "MF",
-    "qiutanPosition": "前腰",
+    "qiutanPosition": "中前卫",
     "position": [
-      "CAM"
+      "CM"
     ],
     "stats": 79,
     "ability": 79,
@@ -521,31 +521,6 @@
     "height": 183,
     "weight": 72,
     "socialStatus": "1500",
-    "currentClub": "阿贾克斯",
-    "recentTransfers": []
-  },
-  {
-    "person_id": "51027615",
-    "name": "阿卜杜拉-瓦扎内",
-    "nation": "摩洛哥",
-    "staff": "MF",
-    "attr": "MF",
-    "attrDes": "MF",
-    "qiutanPosition": "左中场",
-    "position": [
-      "LM"
-    ],
-    "stats": 69,
-    "ability": 69,
-    "caps": 12,
-    "lineups": 4,
-    "goals": 2,
-    "assists": 1,
-    "age": 17,
-    "number": 68,
-    "height": 184,
-    "weight": 75,
-    "socialStatus": "800",
     "currentClub": "阿贾克斯",
     "recentTransfers": []
   },
@@ -707,31 +682,6 @@
     ]
   },
   {
-    "person_id": "50202194",
-    "name": "多尔贝格",
-    "nation": "丹麦",
-    "staff": "FW",
-    "attr": "FW",
-    "attrDes": "FW",
-    "qiutanPosition": "中锋",
-    "position": [
-      "ST"
-    ],
-    "stats": 79,
-    "ability": 79,
-    "caps": 6,
-    "lineups": 4,
-    "goals": 2,
-    "assists": 3,
-    "age": 29,
-    "number": 9,
-    "height": 187,
-    "weight": 78,
-    "socialStatus": "700",
-    "currentClub": "阿贾克斯",
-    "recentTransfers": []
-  },
-  {
     "person_id": "50563090",
     "name": "马科斯-莱昂纳多",
     "nation": "巴西",
@@ -766,15 +716,49 @@
     ]
   },
   {
+    "person_id": "51027615",
+    "name": "阿卜杜拉-瓦扎内",
+    "nation": "摩洛哥",
+    "staff": "FW",
+    "attr": "FW",
+    "attrDes": "FW",
+    "qiutanPosition": "左中场",
+    "position": [
+      "LM"
+    ],
+    "stats": 69,
+    "ability": 69,
+    "caps": 12,
+    "lineups": 4,
+    "goals": 2,
+    "assists": 1,
+    "age": 17,
+    "number": 68,
+    "height": 184,
+    "weight": 75,
+    "socialStatus": "800",
+    "currentClub": "阿贾克斯",
+    "recentTransfers": [
+      {
+        "season": "2026-2027",
+        "date": "2026-07-01",
+        "from": "阿贾克斯二队",
+        "to": "阿贾克斯",
+        "fee": "",
+        "type": ""
+      }
+    ]
+  },
+  {
     "person_id": "50087886",
     "name": "博古伊斯",
     "nation": "荷兰",
     "staff": "FW",
     "attr": "FW",
     "attrDes": "FW",
-    "qiutanPosition": "中前卫",
+    "qiutanPosition": "前腰",
     "position": [
-      "CM"
+      "CAM"
     ],
     "stats": 79,
     "ability": 79,
@@ -791,15 +775,40 @@
     "recentTransfers": []
   },
   {
+    "person_id": "50202194",
+    "name": "多尔贝格",
+    "nation": "丹麦",
+    "staff": "FW",
+    "attr": "FW",
+    "attrDes": "FW",
+    "qiutanPosition": "中锋",
+    "position": [
+      "ST"
+    ],
+    "stats": 79,
+    "ability": 79,
+    "caps": 6,
+    "lineups": 4,
+    "goals": 2,
+    "assists": 3,
+    "age": 29,
+    "number": 9,
+    "height": 187,
+    "weight": 78,
+    "socialStatus": "700",
+    "currentClub": "阿贾克斯",
+    "recentTransfers": []
+  },
+  {
     "person_id": "50444047",
     "name": "爱德华森",
     "nation": "挪威",
     "staff": "FW",
     "attr": "FW",
     "attrDes": "FW",
-    "qiutanPosition": "右中场",
+    "qiutanPosition": "左中场",
     "position": [
-      "RM"
+      "LM"
     ],
     "stats": 73,
     "ability": 73,

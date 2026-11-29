@@ -148,6 +148,11 @@ class TeamScheduleProcessor extends BaseCrawler {
     const mappings = readJSON(targetPath);
     const mapping = Object.values(mappings.team || {}).find((team) => String(team.qiutanSerial) === String(squadTarget.teamSerial));
     if (!mapping) throw new Error(`球队映射中找不到球探球队 ID ${squadTarget.teamSerial}`);
+    const TeamProfileGenerator = require('./teamProfileGenerator');
+    const profiles = new TeamProfileGenerator();
+    const schedule = profiles.parseScheduleData();
+    const teamInfo = this.buildTeamMap(schedule.arrTeam)[squadTarget.teamSerial];
+    if (!teamInfo) throw new Error(`赛程缺少球队 ${squadTarget.teamSerial}`);
     const dqdTeamId = Object.keys(mappings.team).find((id) => mappings.team[id] === mapping);
     const anchorTime = beijingTimeValue(squadTarget.matchTime);
     if (anchorTime === null) throw new Error(`matchTime 必须是有效的北京时间，格式为 YYYY-MM-DD HH:mm:ss：${squadTarget.matchTime}`);
@@ -180,15 +185,16 @@ class TeamScheduleProcessor extends BaseCrawler {
     const upcoming = teamMatches.filter((match) => isUpcoming(match.raw) && match.startTime !== null && match.startTime > anchorTime && match.startTime <= upcomingEndTime)
       .sort((a, b) => a.startTime - b.startTime);
 
-    const base = path.join(config.paths.cupAnalyzer, 'squad', `${mapping.qiutanName}.md`);
+    // 与 leagueSquadProcessor、squadFinalInitializer 统一使用赛程中的球队名称。
+    const base = path.join(config.paths.cupAnalyzer, 'squad', `${teamInfo.chineseName}.md`);
     if (!fileExists(base)) throw new Error(`初选名单不存在: ${base}，请先运行 leagueSquadProcessor`);
     const futureSchedule = futureScheduleData(squadTarget.teamSerial, dqdTeamId, squadTarget.matchTime, upcoming, fmtTime, recent, anchor);
-    const section = makeSection(anchor.startTime, recent, upcoming, mapping.qiutanName, futureSchedule);
+    const section = makeSection(anchor.startTime, recent, upcoming, teamInfo.chineseName, futureSchedule);
     this.updateScheduleSection(base, section);
     this.log(`已写入赛程区块: ${base}`);
 
     const finalRoot = config.paths.squadFinal;
-    const finalName = `${mapping.qiutanName}.md`;
+    const finalName = `${teamInfo.chineseName}.md`;
     const flatFinalPath = path.join(finalRoot, finalName);
     let finalCandidates = [];
     if (fileExists(flatFinalPath)) {
@@ -204,12 +210,7 @@ class TeamScheduleProcessor extends BaseCrawler {
       this.updateScheduleSection(finalCandidates[0], section);
       this.log(`已同步赛程区块至最终名单: ${finalCandidates[0]}`);
     }
-    const TeamProfileGenerator = require('./teamProfileGenerator');
-    const profiles = new TeamProfileGenerator();
-    const schedule = profiles.parseScheduleData();
-    const team = profiles.buildTeamMap(schedule.arrTeam)[squadTarget.teamSerial];
-    if (!team) throw new Error(`赛程缺少球队 ${squadTarget.teamSerial}`);
-    const profilePath = profiles.getTeamProfilePath(team, schedule);
+    const profilePath = profiles.getTeamProfilePath(teamInfo, schedule);
     if (fileExists(profilePath)) {
       this.updateScheduleSection(profilePath, section);
       this.log(`已同步赛程区块至球队画像: ${profilePath}`);

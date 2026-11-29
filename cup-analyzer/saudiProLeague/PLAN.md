@@ -1,0 +1,3 @@
+# 沙特联目录规划
+
+与epl保持相同一级目录。data保存真实赛程、盘路、入球时间与双源映射；squad、squad-final、teamProfile供大名单及画像流水线使用；teamAgent保存各队配置与逐场比赛数据；leagueRanking保存分析CLI产物；report、news、postMatchSummary、description、basicData按实际采集或分析结果建立赛季内容。

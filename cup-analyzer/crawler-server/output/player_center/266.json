@@ -99,31 +99,6 @@
     "recentTransfers": []
   },
   {
-    "person_id": "50486687",
-    "name": "亚历山德罗-里贝罗",
-    "nation": "巴西",
-    "staff": "DF",
-    "attr": "DF",
-    "attrDes": "DF",
-    "qiutanPosition": "中后卫",
-    "position": [
-      "CB"
-    ],
-    "stats": 79,
-    "ability": 79,
-    "caps": 10,
-    "lineups": 10,
-    "goals": 0,
-    "assists": 0,
-    "age": 27,
-    "number": 4,
-    "height": 191,
-    "weight": 92,
-    "socialStatus": "1500",
-    "currentClub": "里尔",
-    "recentTransfers": []
-  },
-  {
     "person_id": "50534550",
     "name": "恩戈伊",
     "nation": "比利时",
@@ -145,6 +120,31 @@
     "height": 183,
     "weight": 74,
     "socialStatus": "2500",
+    "currentClub": "里尔",
+    "recentTransfers": []
+  },
+  {
+    "person_id": "50486687",
+    "name": "亚历山德罗-里贝罗",
+    "nation": "巴西",
+    "staff": "DF",
+    "attr": "DF",
+    "attrDes": "DF",
+    "qiutanPosition": "中后卫",
+    "position": [
+      "CB"
+    ],
+    "stats": 79,
+    "ability": 79,
+    "caps": 10,
+    "lineups": 10,
+    "goals": 0,
+    "assists": 0,
+    "age": 27,
+    "number": 4,
+    "height": 191,
+    "weight": 92,
+    "socialStatus": "1500",
     "currentClub": "里尔",
     "recentTransfers": []
   },
@@ -214,9 +214,9 @@
     "staff": "DF",
     "attr": "DF",
     "attrDes": "DF",
-    "qiutanPosition": "左后卫",
+    "qiutanPosition": "左中场",
     "position": [
-      "LB"
+      "LM"
     ],
     "stats": 72,
     "ability": 72,
@@ -328,9 +328,9 @@
     "staff": "MF",
     "attr": "MF",
     "attrDes": "MF",
-    "qiutanPosition": "中前卫",
+    "qiutanPosition": "前腰",
     "position": [
-      "CM"
+      "CAM"
     ],
     "stats": 80,
     "ability": 80,
@@ -353,9 +353,9 @@
     "staff": "MF",
     "attr": "MF",
     "attrDes": "MF",
-    "qiutanPosition": "中前卫",
+    "qiutanPosition": "前腰",
     "position": [
-      "CM"
+      "CAM"
     ],
     "stats": 75,
     "ability": 75,
@@ -456,6 +456,40 @@
     "recentTransfers": []
   },
   {
+    "person_id": "50448022",
+    "name": "上田绮世",
+    "nation": "日本",
+    "staff": "FW",
+    "attr": "FW",
+    "attrDes": "FW",
+    "qiutanPosition": "中锋",
+    "position": [
+      "ST"
+    ],
+    "stats": 78,
+    "ability": 78,
+    "caps": 5,
+    "lineups": 2,
+    "goals": 2,
+    "assists": 0,
+    "age": 28,
+    "number": 18,
+    "height": 183,
+    "weight": 76,
+    "socialStatus": "2000",
+    "currentClub": "里尔",
+    "recentTransfers": [
+      {
+        "season": "2026-2027",
+        "date": "2026-08-31",
+        "from": "费耶诺德",
+        "to": "里尔",
+        "fee": "1500万欧",
+        "type": "转会"
+      }
+    ]
+  },
+  {
     "person_id": "50042797",
     "name": "吉鲁",
     "nation": "法国",
@@ -504,40 +538,6 @@
     "socialStatus": "400",
     "currentClub": "里尔",
     "recentTransfers": []
-  },
-  {
-    "person_id": "50448022",
-    "name": "上田绮世",
-    "nation": "日本",
-    "staff": "FW",
-    "attr": "FW",
-    "attrDes": "FW",
-    "qiutanPosition": "中锋",
-    "position": [
-      "ST"
-    ],
-    "stats": 78,
-    "ability": 78,
-    "caps": 5,
-    "lineups": 2,
-    "goals": 2,
-    "assists": 0,
-    "age": 28,
-    "number": 18,
-    "height": 183,
-    "weight": 76,
-    "socialStatus": "2000",
-    "currentClub": "里尔",
-    "recentTransfers": [
-      {
-        "season": "2026-2027",
-        "date": "2026-08-31",
-        "from": "费耶诺德",
-        "to": "里尔",
-        "fee": "1500万欧",
-        "type": "转会"
-      }
-    ]
   },
   {
     "person_id": "50475069",
@@ -638,9 +638,9 @@
     "staff": "FW",
     "attr": "FW",
     "attrDes": "FW",
-    "qiutanPosition": "右中场",
+    "qiutanPosition": "左中场",
     "position": [
-      "RM"
+      "LM"
     ],
     "stats": 76,
     "ability": 76,
@@ -718,9 +718,9 @@
     "staff": "FW",
     "attr": "FW",
     "attrDes": "FW",
-    "qiutanPosition": "左中场",
+    "qiutanPosition": "右中场",
     "position": [
-      "LM"
+      "RM"
     ],
     "stats": 70,
     "ability": 70,

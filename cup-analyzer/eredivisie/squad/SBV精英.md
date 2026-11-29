@@ -2,7 +2,7 @@
 
 > 球队ID: 270 | 数据来源: titan007 + clubMatchAnalyzer
 > 赛季: 2026-2027 | 截至第 14 轮
-> 分析时间: 2026-11-25T14:38:18.725Z
+> 分析时间: 2026-11-28T11:10:21.489Z
 
 - **主教练**: 登-乌利
 - **阵型**: 4-3-3
@@ -26,7 +26,7 @@
 | 2 | 埃里克-莫雷拉 | SBV精英 | 20 | 184cm | RB | 80 | 61 | 德国 | 26-27 诺丁汉森林->SBV精英 |
 | 12 | 凯西-博斯 | SBV精英 | 22 | 186cm | LB | 40 | 65 | 澳大利亚 | 26-27 美因茨->SBV精英 |
 | 24 | 吉列尔诺-卡罗 | SBV精英 | 20 | 188cm | CB | 7 | 60 | 荷兰 | 26-27 SBV精英U21->SBV精英 |
-| 25 | 马龙-范德韦特林 | SBV精英 | 18 | 183cm | RB | 17.5 | 61 | 牙买加 | 26-27 FC埃因霍温->SBV精英 |
+| 25 | 马龙-范德韦特林 | SBV精英 | 19 | 183cm | RB | 17.5 | 61 | 牙买加 | 26-27 FC埃因霍温->SBV精英 |
 
 ## 中场（7人）
 
@@ -38,7 +38,7 @@
 | 6 | 丹尼尔-范维亚宁 | SBV精英 | 23 | 188cm | LDM | 60 | 66 | 荷兰 | 26-27 多德雷赫特->SBV精英 |
 | 22 | 奥斯曼-图拉伊 | SBV精英 | 18 | 173cm | LM | 60 | 62 | 德国 | 26-27 勒沃库森U19->SBV精英 |
 | 18 | 祖尔茨巴赫尔 | SBV精英 | 21 | 191cm | CDM | 100 | 64 | 奥地利 | 26-27 萨尔茨堡红牛->SBV精英 |
-| 23 | 亚库布-菲内 | SBV精英 | 23 | 206cm | CM | 50 | 67 | 瑞典 | 26-27 松兹瓦尔->SBV精英 |
+| 23 | 亚库布-菲内 | SBV精英 | 23 | 206cm | CAM | 50 | 67 | 瑞典 | 26-27 松兹瓦尔->SBV精英 |
 
 ## 前锋（7人）
 
@@ -64,15 +64,158 @@
 11月8日 04:00 荷甲 第12轮 SBV精英vs前进之鹰 500小时前
 11月22日 01:45 荷甲 第13轮 费耶诺德vsSBV精英 166小时前
 
-### 未来 3 场比赛
+### 未来 30 天内的比赛
 12月2日 03:00 荷兰杯 第二轮 威廉二世vsSBV精英 76小时
 12月6日 23:45 荷甲 第15轮 ADO海牙vsSBV精英 192小时
 12月13日 04:00 荷甲 第16轮 兹沃勒vsSBV精英 341小时
+12月21日 00:00 荷甲 第17轮 SBV精英vs阿尔克马尔 529小时
+<!-- TEAM_SCHEDULE_DATA
+{
+  "teamId": "270",
+  "source": "dongqiudi",
+  "sourceTeamId": "50001312",
+  "anchorTime": "2026-11-28 23:30:00",
+  "timezone": "Asia/Shanghai",
+  "windowDays": 30,
+  "recentMatches": [
+    {
+      "matchId": "54475669",
+      "competitionId": "1",
+      "competitionName": "荷甲",
+      "gameweek": "11",
+      "matchTitle": "荷甲 第11轮",
+      "homeTeamId": "50001312",
+      "homeTeamName": "SBV精英",
+      "awayTeamId": "50001302",
+      "awayTeamName": "特温特",
+      "opponentId": "50001302",
+      "opponentName": "特温特",
+      "venue": "home",
+      "startTime": "2026-11-01 21:30:00",
+      "status": "Played"
+    },
+    {
+      "matchId": "54475674",
+      "competitionId": "1",
+      "competitionName": "荷甲",
+      "gameweek": "12",
+      "matchTitle": "荷甲 第12轮",
+      "homeTeamId": "50001312",
+      "homeTeamName": "SBV精英",
+      "awayTeamId": "50001320",
+      "awayTeamName": "前进之鹰",
+      "opponentId": "50001320",
+      "opponentName": "前进之鹰",
+      "venue": "home",
+      "startTime": "2026-11-08 04:00:00",
+      "status": "Played"
+    },
+    {
+      "matchId": "54475682",
+      "competitionId": "1",
+      "competitionName": "荷甲",
+      "gameweek": "13",
+      "matchTitle": "荷甲 第13轮",
+      "homeTeamId": "50001298",
+      "homeTeamName": "费耶诺德",
+      "awayTeamId": "50001312",
+      "awayTeamName": "SBV精英",
+      "opponentId": "50001298",
+      "opponentName": "费耶诺德",
+      "venue": "away",
+      "startTime": "2026-11-22 01:45:00",
+      "status": "Played"
+    }
+  ],
+  "currentMatch": {
+    "matchId": "54475692",
+    "competitionId": "1",
+    "competitionName": "荷甲",
+    "gameweek": "14",
+    "matchTitle": "荷甲 第14轮",
+    "homeTeamId": "50001312",
+    "homeTeamName": "SBV精英",
+    "awayTeamId": "50001323",
+    "awayTeamName": "特尔斯达",
+    "opponentId": "50001323",
+    "opponentName": "特尔斯达",
+    "venue": "home",
+    "startTime": "2026-11-28 23:30:00",
+    "status": "Fixture"
+  },
+  "matches": [
+    {
+      "matchId": "54643151",
+      "competitionId": "91",
+      "competitionName": "荷兰杯",
+      "gameweek": "",
+      "matchTitle": "荷兰杯 第二轮",
+      "homeTeamId": "50001301",
+      "homeTeamName": "威廉二世",
+      "awayTeamId": "50001312",
+      "awayTeamName": "SBV精英",
+      "opponentId": "50001301",
+      "opponentName": "威廉二世",
+      "venue": "away",
+      "startTime": "2026-12-02 03:00:00",
+      "status": "Fixture"
+    },
+    {
+      "matchId": "54475701",
+      "competitionId": "1",
+      "competitionName": "荷甲",
+      "gameweek": "15",
+      "matchTitle": "荷甲 第15轮",
+      "homeTeamId": "50001294",
+      "homeTeamName": "ADO海牙",
+      "awayTeamId": "50001312",
+      "awayTeamName": "SBV精英",
+      "opponentId": "50001294",
+      "opponentName": "ADO海牙",
+      "venue": "away",
+      "startTime": "2026-12-06 23:45:00",
+      "status": "Fixture"
+    },
+    {
+      "matchId": "54475716",
+      "competitionId": "1",
+      "competitionName": "荷甲",
+      "gameweek": "16",
+      "matchTitle": "荷甲 第16轮",
+      "homeTeamId": "50001309",
+      "homeTeamName": "兹沃勒",
+      "awayTeamId": "50001312",
+      "awayTeamName": "SBV精英",
+      "opponentId": "50001309",
+      "opponentName": "兹沃勒",
+      "venue": "away",
+      "startTime": "2026-12-13 04:00:00",
+      "status": "Fixture"
+    },
+    {
+      "matchId": "54475718",
+      "competitionId": "1",
+      "competitionName": "荷甲",
+      "gameweek": "17",
+      "matchTitle": "荷甲 第17轮",
+      "homeTeamId": "50001312",
+      "homeTeamName": "SBV精英",
+      "awayTeamId": "50001296",
+      "awayTeamName": "阿尔克马尔",
+      "opponentId": "50001296",
+      "opponentName": "阿尔克马尔",
+      "venue": "home",
+      "startTime": "2026-12-21 00:00:00",
+      "status": "Fixture"
+    }
+  ]
+}
+-->
 <!-- TEAM_SCHEDULE_END -->
 
 ## 统计摘要
 
 - **总人数**: 25
-- **平均年龄**: 22.7岁
+- **平均年龄**: 22.8岁
 - **平均身高**: 183.9cm
 - **位置分布**: 门将3 / 后卫8 / 中场7 / 前锋7

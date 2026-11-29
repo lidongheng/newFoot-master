@@ -7,6 +7,37 @@
   "marketValueUnit": "万",
   "players": [
     {
+      "number": 1,
+      "name": "马克斯-魏斯",
+      "currentClub": "伯恩利",
+      "age": 22,
+      "height": 190,
+      "position": "GK",
+      "nationality": "德国",
+      "marketValue": 400,
+      "ability": "70",
+      "transferSummary": "-",
+      "positionGroup": "GK",
+      "caps": 9,
+      "lineups": 9,
+      "goals": 0,
+      "assists": 0,
+      "sourceColumns": {
+        "球衣号": "1",
+        "姓名": "马克斯-魏斯",
+        "俱乐部": "伯恩利",
+        "年龄": "22",
+        "身高": "190cm",
+        "位置": "GK",
+        "身价(万)": "400",
+        "能力": "70",
+        "国籍": "德国",
+        "转会记录": "-"
+      },
+      "appearances": 9,
+      "starts": 9
+    },
+    {
       "number": 37,
       "name": "库代尔",
       "currentClub": "伯恩利",
@@ -33,37 +64,6 @@
         "能力": "75",
         "国籍": "法国",
         "转会记录": "26-27 布雷斯特->伯恩利"
-      },
-      "appearances": 8,
-      "starts": 8
-    },
-    {
-      "number": 1,
-      "name": "马克斯-魏斯",
-      "currentClub": "伯恩利",
-      "age": 22,
-      "height": 190,
-      "position": "GK",
-      "nationality": "德国",
-      "marketValue": 400,
-      "ability": "70",
-      "transferSummary": "-",
-      "positionGroup": "GK",
-      "caps": 8,
-      "lineups": 8,
-      "goals": 0,
-      "assists": 0,
-      "sourceColumns": {
-        "球衣号": "1",
-        "姓名": "马克斯-魏斯",
-        "俱乐部": "伯恩利",
-        "年龄": "22",
-        "身高": "190cm",
-        "位置": "GK",
-        "身价(万)": "400",
-        "能力": "70",
-        "国籍": "德国",
-        "转会记录": "-"
       },
       "appearances": 8,
       "starts": 8
@@ -111,8 +111,8 @@
       "ability": "78",
       "transferSummary": "-",
       "positionGroup": "DF",
-      "caps": 14,
-      "lineups": 14,
+      "caps": 15,
+      "lineups": 15,
       "goals": 0,
       "assists": 1,
       "sourceColumns": {
@@ -127,8 +127,8 @@
         "国籍": "英格兰",
         "转会记录": "-"
       },
-      "appearances": 14,
-      "starts": 14
+      "appearances": 15,
+      "starts": 15
     },
     {
       "number": 44,
@@ -142,8 +142,8 @@
       "ability": "77",
       "transferSummary": "26-27 布莱顿->伯恩利",
       "positionGroup": "DF",
-      "caps": 11,
-      "lineups": 11,
+      "caps": 12,
+      "lineups": 12,
       "goals": 0,
       "assists": 3,
       "sourceColumns": {
@@ -158,8 +158,8 @@
         "国籍": "巴西",
         "转会记录": "26-27 布莱顿->伯恩利"
       },
-      "appearances": 11,
-      "starts": 11
+      "appearances": 12,
+      "starts": 12
     },
     {
       "number": 23,
@@ -193,37 +193,6 @@
       "starts": 8
     },
     {
-      "number": 18,
-      "name": "埃克达尔",
-      "currentClub": "伯恩利",
-      "age": 28,
-      "height": 188,
-      "position": "CB",
-      "nationality": "瑞典",
-      "marketValue": 500,
-      "ability": "73",
-      "transferSummary": "-",
-      "positionGroup": "DF",
-      "caps": 10,
-      "lineups": 7,
-      "goals": 0,
-      "assists": 0,
-      "sourceColumns": {
-        "球衣号": "18",
-        "姓名": "埃克达尔",
-        "俱乐部": "伯恩利",
-        "年龄": "28",
-        "身高": "188cm",
-        "位置": "CB",
-        "身价(万)": "500",
-        "能力": "73",
-        "国籍": "瑞典",
-        "转会记录": "-"
-      },
-      "appearances": 10,
-      "starts": 7
-    },
-    {
       "number": 22,
       "name": "松内",
       "currentClub": "伯恩利",
@@ -252,6 +221,37 @@
         "转会记录": "-"
       },
       "appearances": 12,
+      "starts": 7
+    },
+    {
+      "number": 18,
+      "name": "埃克达尔",
+      "currentClub": "伯恩利",
+      "age": 28,
+      "height": 188,
+      "position": "CB",
+      "nationality": "瑞典",
+      "marketValue": 500,
+      "ability": "73",
+      "transferSummary": "-",
+      "positionGroup": "DF",
+      "caps": 10,
+      "lineups": 7,
+      "goals": 0,
+      "assists": 0,
+      "sourceColumns": {
+        "球衣号": "18",
+        "姓名": "埃克达尔",
+        "俱乐部": "伯恩利",
+        "年龄": "28",
+        "身高": "188cm",
+        "位置": "CB",
+        "身价(万)": "500",
+        "能力": "73",
+        "国籍": "瑞典",
+        "转会记录": "-"
+      },
+      "appearances": 10,
       "starts": 7
     },
     {
@@ -444,14 +444,14 @@
       "currentClub": "伯恩利",
       "age": 25,
       "height": 168,
-      "position": "LM",
+      "position": "RM",
       "nationality": "比利时",
       "marketValue": 800,
       "ability": "77",
       "transferSummary": "26-27 利兹联->伯恩利",
       "positionGroup": "MF",
-      "caps": 15,
-      "lineups": 13,
+      "caps": 16,
+      "lineups": 14,
       "goals": 7,
       "assists": 1,
       "sourceColumns": {
@@ -460,14 +460,14 @@
         "俱乐部": "伯恩利",
         "年龄": "25",
         "身高": "168cm",
-        "位置": "LM",
+        "位置": "RM",
         "身价(万)": "800",
         "能力": "77",
         "国籍": "比利时",
         "转会记录": "26-27 利兹联->伯恩利"
       },
-      "appearances": 15,
-      "starts": 13
+      "appearances": 16,
+      "starts": 14
     },
     {
       "number": 3,
@@ -481,8 +481,8 @@
       "ability": "72",
       "transferSummary": "26-27 曼城->伯恩利",
       "positionGroup": "MF",
-      "caps": 13,
-      "lineups": 12,
+      "caps": 14,
+      "lineups": 13,
       "goals": 0,
       "assists": 1,
       "sourceColumns": {
@@ -497,8 +497,8 @@
         "国籍": "英格兰",
         "转会记录": "26-27 曼城->伯恩利"
       },
-      "appearances": 13,
-      "starts": 12
+      "appearances": 14,
+      "starts": 13
     },
     {
       "number": 5,
@@ -512,8 +512,8 @@
       "ability": "77",
       "transferSummary": "26-27 凯尔特人->伯恩利",
       "positionGroup": "MF",
-      "caps": 12,
-      "lineups": 10,
+      "caps": 13,
+      "lineups": 11,
       "goals": 1,
       "assists": 2,
       "sourceColumns": {
@@ -528,8 +528,8 @@
         "国籍": "日本",
         "转会记录": "26-27 凯尔特人->伯恩利"
       },
-      "appearances": 12,
-      "starts": 10
+      "appearances": 13,
+      "starts": 11
     },
     {
       "number": 7,
@@ -574,8 +574,8 @@
       "ability": "71",
       "transferSummary": "-",
       "positionGroup": "MF",
-      "caps": 11,
-      "lineups": 6,
+      "caps": 12,
+      "lineups": 7,
       "goals": 1,
       "assists": 0,
       "sourceColumns": {
@@ -590,8 +590,8 @@
         "国籍": "英格兰",
         "转会记录": "-"
       },
-      "appearances": 11,
-      "starts": 6
+      "appearances": 12,
+      "starts": 7
     },
     {
       "number": 10,
@@ -605,7 +605,7 @@
       "ability": "76",
       "transferSummary": "-",
       "positionGroup": "MF",
-      "caps": 12,
+      "caps": 13,
       "lineups": 6,
       "goals": 2,
       "assists": 0,
@@ -621,7 +621,7 @@
         "国籍": "塞浦路斯",
         "转会记录": "-"
       },
-      "appearances": 12,
+      "appearances": 13,
       "starts": 6
     },
     {
@@ -636,7 +636,7 @@
       "ability": "72",
       "transferSummary": "26-27 里尔->伯恩利",
       "positionGroup": "MF",
-      "caps": 10,
+      "caps": 11,
       "lineups": 5,
       "goals": 1,
       "assists": 0,
@@ -652,7 +652,7 @@
         "国籍": "法国",
         "转会记录": "26-27 里尔->伯恩利"
       },
-      "appearances": 10,
+      "appearances": 11,
       "starts": 5
     },
     {
@@ -687,6 +687,37 @@
       "starts": 4
     },
     {
+      "number": 34,
+      "name": "巴内尔",
+      "currentClub": "伯恩利",
+      "age": 22,
+      "height": 172,
+      "position": "LM",
+      "nationality": "荷兰",
+      "marketValue": 100,
+      "ability": "67",
+      "transferSummary": "26-27 伯恩利U21->伯恩利",
+      "positionGroup": "MF",
+      "caps": 5,
+      "lineups": 3,
+      "goals": 2,
+      "assists": 1,
+      "sourceColumns": {
+        "球衣号": "34",
+        "姓名": "巴内尔",
+        "俱乐部": "伯恩利",
+        "年龄": "22",
+        "身高": "172cm",
+        "位置": "LM",
+        "身价(万)": "100",
+        "能力": "67",
+        "国籍": "荷兰",
+        "转会记录": "26-27 伯恩利U21->伯恩利"
+      },
+      "appearances": 5,
+      "starts": 3
+    },
+    {
       "number": 12,
       "name": "萨特帕耶夫",
       "currentClub": "伯恩利",
@@ -718,34 +749,34 @@
       "starts": 3
     },
     {
-      "number": 34,
-      "name": "巴内尔",
+      "number": 24,
+      "name": "库伦",
       "currentClub": "伯恩利",
-      "age": 22,
-      "height": 172,
-      "position": "LM",
-      "nationality": "荷兰",
-      "marketValue": 100,
-      "ability": "67",
-      "transferSummary": "26-27 伯恩利U21->伯恩利",
+      "age": 30,
+      "height": 175,
+      "position": "CDM",
+      "nationality": "爱尔兰",
+      "marketValue": 300,
+      "ability": "77",
+      "transferSummary": "-",
       "positionGroup": "MF",
-      "caps": 4,
+      "caps": 5,
       "lineups": 2,
-      "goals": 1,
-      "assists": 1,
+      "goals": 0,
+      "assists": 0,
       "sourceColumns": {
-        "球衣号": "34",
-        "姓名": "巴内尔",
+        "球衣号": "24",
+        "姓名": "库伦",
         "俱乐部": "伯恩利",
-        "年龄": "22",
-        "身高": "172cm",
-        "位置": "LM",
-        "身价(万)": "100",
-        "能力": "67",
-        "国籍": "荷兰",
-        "转会记录": "26-27 伯恩利U21->伯恩利"
+        "年龄": "30",
+        "身高": "175cm",
+        "位置": "CDM",
+        "身价(万)": "300",
+        "能力": "77",
+        "国籍": "爱尔兰",
+        "转会记录": "-"
       },
-      "appearances": 4,
+      "appearances": 5,
       "starts": 2
     },
     {
@@ -778,37 +809,6 @@
       },
       "appearances": 2,
       "starts": 0
-    },
-    {
-      "number": 24,
-      "name": "库伦",
-      "currentClub": "伯恩利",
-      "age": 30,
-      "height": 175,
-      "position": "CDM",
-      "nationality": "爱尔兰",
-      "marketValue": 300,
-      "ability": "77",
-      "transferSummary": "-",
-      "positionGroup": "MF",
-      "caps": 4,
-      "lineups": 1,
-      "goals": 0,
-      "assists": 0,
-      "sourceColumns": {
-        "球衣号": "24",
-        "姓名": "库伦",
-        "俱乐部": "伯恩利",
-        "年龄": "30",
-        "身高": "175cm",
-        "位置": "CDM",
-        "身价(万)": "300",
-        "能力": "77",
-        "国籍": "爱尔兰",
-        "转会记录": "-"
-      },
-      "appearances": 4,
-      "starts": 1
     },
     {
       "number": null,
@@ -845,7 +845,7 @@
       "currentClub": "伯恩利",
       "age": 20,
       "height": 167,
-      "position": "CM",
+      "position": "CAM",
       "nationality": "西班牙",
       "marketValue": 200,
       "ability": "64",
@@ -861,11 +861,42 @@
         "俱乐部": "伯恩利",
         "年龄": "20",
         "身高": "167cm",
-        "位置": "CM",
+        "位置": "CAM",
         "身价(万)": "200",
         "能力": "64",
         "国籍": "西班牙",
         "转会记录": "26-27 西班牙人B队->伯恩利"
+      },
+      "appearances": 0,
+      "starts": 0
+    },
+    {
+      "number": 48,
+      "name": "阿杰伊",
+      "currentClub": "伯恩利",
+      "age": 21,
+      "height": 172,
+      "position": "RM",
+      "nationality": "比利时",
+      "marketValue": 60,
+      "ability": "64",
+      "transferSummary": "-",
+      "positionGroup": "MF",
+      "caps": 0,
+      "lineups": 0,
+      "goals": 0,
+      "assists": 0,
+      "sourceColumns": {
+        "球衣号": "48",
+        "姓名": "阿杰伊",
+        "俱乐部": "伯恩利",
+        "年龄": "21",
+        "身高": "172cm",
+        "位置": "RM",
+        "身价(万)": "60",
+        "能力": "64",
+        "国籍": "比利时",
+        "转会记录": "-"
       },
       "appearances": 0,
       "starts": 0
@@ -882,8 +913,8 @@
       "ability": "77",
       "transferSummary": "-",
       "positionGroup": "FW",
-      "caps": 11,
-      "lineups": 6,
+      "caps": 12,
+      "lineups": 7,
       "goals": 3,
       "assists": 1,
       "sourceColumns": {
@@ -898,8 +929,8 @@
         "国籍": "瑞士",
         "转会记录": "-"
       },
-      "appearances": 11,
-      "starts": 6
+      "appearances": 12,
+      "starts": 7
     },
     {
       "number": 17,
@@ -913,7 +944,7 @@
       "ability": "73",
       "transferSummary": "-",
       "positionGroup": "FW",
-      "caps": 10,
+      "caps": 11,
       "lineups": 5,
       "goals": 2,
       "assists": 0,
@@ -929,7 +960,7 @@
         "国籍": "贝宁",
         "转会记录": "-"
       },
-      "appearances": 10,
+      "appearances": 11,
       "starts": 5
     },
     {
@@ -944,7 +975,7 @@
       "ability": "78",
       "transferSummary": "26-27 自由球员->伯恩利",
       "positionGroup": "FW",
-      "caps": 8,
+      "caps": 9,
       "lineups": 4,
       "goals": 1,
       "assists": 1,
@@ -960,7 +991,7 @@
         "国籍": "英格兰",
         "转会记录": "26-27 自由球员->伯恩利"
       },
-      "appearances": 8,
+      "appearances": 9,
       "starts": 4
     },
     {
@@ -995,35 +1026,6 @@
       "starts": 2
     },
     {
-      "number": 45,
-      "name": "奥巴费米",
-      "currentClub": "伯恩利",
-      "age": 26,
-      "height": 169,
-      "position": "ST",
-      "nationality": "爱尔兰",
-      "marketValue": 60,
-      "ability": "67",
-      "transferSummary": "-",
-      "positionGroup": "FW",
-      "sourceColumns": {
-        "球衣号": "45",
-        "姓名": "奥巴费米",
-        "俱乐部": "伯恩利",
-        "年龄": "26",
-        "身高": "169cm",
-        "位置": "ST",
-        "身价(万)": "60",
-        "能力": "67",
-        "国籍": "爱尔兰",
-        "转会记录": "-"
-      },
-      "appearances": null,
-      "starts": null,
-      "goals": null,
-      "assists": null
-    },
-    {
       "number": 35,
       "name": "阿什利-巴恩斯",
       "currentClub": "伯恩利",
@@ -1051,8 +1053,193 @@
       "starts": null,
       "goals": null,
       "assists": null
+    },
+    {
+      "number": 45,
+      "name": "奥巴费米",
+      "currentClub": "伯恩利",
+      "age": 26,
+      "height": 169,
+      "position": "ST",
+      "nationality": "爱尔兰",
+      "marketValue": 60,
+      "ability": "67",
+      "transferSummary": "-",
+      "positionGroup": "FW",
+      "sourceColumns": {
+        "球衣号": "45",
+        "姓名": "奥巴费米",
+        "俱乐部": "伯恩利",
+        "年龄": "26",
+        "身高": "169cm",
+        "位置": "ST",
+        "身价(万)": "60",
+        "能力": "67",
+        "国籍": "爱尔兰",
+        "转会记录": "-"
+      },
+      "appearances": null,
+      "starts": null,
+      "goals": null,
+      "assists": null
     }
   ],
+  "futureSchedule": {
+    "teamId": "46",
+    "source": "dongqiudi",
+    "sourceTeamId": "50000551",
+    "anchorTime": "2026-11-28 23:00:00",
+    "timezone": "Asia/Shanghai",
+    "windowDays": 30,
+    "recentMatches": [
+      {
+        "matchId": "54490385",
+        "competitionId": "59",
+        "competitionName": "英冠",
+        "gameweek": "15",
+        "matchTitle": "英冠 第15轮",
+        "homeTeamId": "50000544",
+        "homeTeamName": "卡迪夫城",
+        "awayTeamId": "50000551",
+        "awayTeamName": "伯恩利",
+        "opponentId": "50000544",
+        "opponentName": "卡迪夫城",
+        "venue": "away",
+        "startTime": "2026-11-07 23:00:00",
+        "status": "Played"
+      },
+      {
+        "matchId": "54490388",
+        "competitionId": "59",
+        "competitionName": "英冠",
+        "gameweek": "16",
+        "matchTitle": "英冠 第16轮",
+        "homeTeamId": "50000551",
+        "homeTeamName": "伯恩利",
+        "awayTeamId": "50000525",
+        "awayTeamName": "布莱克本流浪者",
+        "opponentId": "50000525",
+        "opponentName": "布莱克本流浪者",
+        "venue": "home",
+        "startTime": "2026-11-22 20:00:00",
+        "status": "Played"
+      },
+      {
+        "matchId": "54490408",
+        "competitionId": "59",
+        "competitionName": "英冠",
+        "gameweek": "17",
+        "matchTitle": "英冠 第17轮",
+        "homeTeamId": "50000551",
+        "homeTeamName": "伯恩利",
+        "awayTeamId": "50000522",
+        "awayTeamName": "伯明翰",
+        "opponentId": "50000522",
+        "opponentName": "伯明翰",
+        "venue": "home",
+        "startTime": "2026-11-26 03:45:00",
+        "status": "Played"
+      }
+    ],
+    "currentMatch": {
+      "matchId": "54490415",
+      "competitionId": "59",
+      "competitionName": "英冠",
+      "gameweek": "18",
+      "matchTitle": "英冠 第18轮",
+      "homeTeamId": "50000542",
+      "homeTeamName": "米尔沃尔",
+      "awayTeamId": "50000551",
+      "awayTeamName": "伯恩利",
+      "opponentId": "50000542",
+      "opponentName": "米尔沃尔",
+      "venue": "away",
+      "startTime": "2026-11-28 23:00:00",
+      "status": "Fixture"
+    },
+    "matches": [
+      {
+        "matchId": "54490424",
+        "competitionId": "59",
+        "competitionName": "英冠",
+        "gameweek": "19",
+        "matchTitle": "英冠 第19轮",
+        "homeTeamId": "50000551",
+        "homeTeamName": "伯恩利",
+        "awayTeamId": "50000546",
+        "awayTeamName": "普雷斯顿",
+        "opponentId": "50000546",
+        "opponentName": "普雷斯顿",
+        "venue": "home",
+        "startTime": "2026-12-06 20:00:00",
+        "status": "Fixture"
+      },
+      {
+        "matchId": "54490446",
+        "competitionId": "59",
+        "competitionName": "英冠",
+        "gameweek": "20",
+        "matchTitle": "英冠 第20轮",
+        "homeTeamId": "50000523",
+        "homeTeamName": "南安普顿",
+        "awayTeamId": "50000551",
+        "awayTeamName": "伯恩利",
+        "opponentId": "50000523",
+        "opponentName": "南安普顿",
+        "venue": "away",
+        "startTime": "2026-12-10 04:00:00",
+        "status": "Fixture"
+      },
+      {
+        "matchId": "54490452",
+        "competitionId": "59",
+        "competitionName": "英冠",
+        "gameweek": "21",
+        "matchTitle": "英冠 第21轮",
+        "homeTeamId": "50000540",
+        "homeTeamName": "谢菲尔德联",
+        "awayTeamId": "50000551",
+        "awayTeamName": "伯恩利",
+        "opponentId": "50000540",
+        "opponentName": "谢菲尔德联",
+        "venue": "away",
+        "startTime": "2026-12-12 23:00:00",
+        "status": "Fixture"
+      },
+      {
+        "matchId": "54490460",
+        "competitionId": "59",
+        "competitionName": "英冠",
+        "gameweek": "22",
+        "matchTitle": "英冠 第22轮",
+        "homeTeamId": "50000551",
+        "homeTeamName": "伯恩利",
+        "awayTeamId": "50000543",
+        "awayTeamName": "斯托克城",
+        "opponentId": "50000543",
+        "opponentName": "斯托克城",
+        "venue": "home",
+        "startTime": "2026-12-19 23:00:00",
+        "status": "Fixture"
+      },
+      {
+        "matchId": "54490472",
+        "competitionId": "59",
+        "competitionName": "英冠",
+        "gameweek": "23",
+        "matchTitle": "英冠 第23轮",
+        "homeTeamId": "50000519",
+        "homeTeamName": "博尔顿流浪者",
+        "awayTeamId": "50000551",
+        "awayTeamName": "伯恩利",
+        "opponentId": "50000519",
+        "opponentName": "博尔顿流浪者",
+        "venue": "away",
+        "startTime": "2026-12-26 23:00:00",
+        "status": "Fixture"
+      }
+    ]
+  },
   "sourceFiles": {
     "squad": "C:\\www\\newFoot-master\\cup-analyzer\\eflChampionship\\squad-final\\伯恩利.md",
     "rawPlayers": "C:\\www\\newFoot-master\\cup-analyzer\\crawler-server\\output\\player_center\\46.json",

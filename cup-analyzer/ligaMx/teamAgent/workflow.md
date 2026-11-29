@@ -95,7 +95,7 @@ node bin/cli.js build --league ligaMx --season 2025-2026 --metrics shots,shotsOn
 node bin/xgStory.js --league ligaMx --season 2025-2026
 ```
 
-直接引用上述 JSON，以总积分榜名次排序，生成八列：名次、球队、场均xG排名、场均射门排名、实际进球-xG排名、场均xG、场均射门、实际进球-xG。三个指标排名直接引用各自 JSON 的“排名”字段，不重新计算排名或指标，统计范围及有效场次沿用源榜单；源值为 null 显示“缺失”，不补零。文件、必要字段缺失或球队无法完整关联时，在写入前报错。
+直接引用上述 JSON，以总积分榜名次排序，生成十二列：名次、球队、场均xG排名、场均射门排名、实际进球-xG排名、总亚盘排名、总大小盘排名、场均xG、场均射门、实际进球-xG、总亚盘赢盘率（%）、大球率（%）。两个总盘排名位于排名列最右侧，两个比率位于整表最右侧。总亚盘排名、总亚盘赢盘率分别读取 `data/l{leagueSerial}.js` 的 `TotalPanLu` 二维数组第二维下标 0、10；总大小盘排名、大球率分别读取 `data/bs{leagueSerial}.js` 的 `TotalBs` 第二维下标 0、6。leagueSerial 使用本赛事配置的序号；通过第二维下标 1 的球队ID与 averageXg JSON 的“球队ID”关联，不使用数组行号或模糊名称匹配，不重新计算排名或比率。比率直接沿用源百分数值，不再乘100。四列沿用源文件的总盘统计范围，不随轮次、日期或阶段筛选重算；杯赛总盘可能包含资格赛，不代表仅正赛范围。原有三个指标排名直接引用各自 JSON 的“排名”字段，统计范围及有效场次沿用源榜单；JSON源值为 null 显示“缺失”，不补零。盘口文件缺失、内容不是有效JS、赛事或赛季不匹配、字段无效或球队无法关联时，在覆盖报告前报错，不填兜底值。
 
 结果与本 workflow 同级，重复执行覆盖这两个文件：
 
@@ -108,7 +108,7 @@ node bin/xgStory.js --league ligaMx --season 2025-2026
 node bin/teamStrength.js --league ligaMx --season 2025-2026
 ```
 
-读取 `standings/standings.json`、`homeStandings/homeStandings.json`，按总积分榜名次排列，在一张表中列出：球队、积分排名、胜场排名、主场胜场排名、积分、胜场、主场胜场。积分排名直接沿用总积分榜；胜场数据直接引用各自 JSON 的“胜”字段，按数量降序生成胜场排名，同值并列（如 1、1、3），不把主场积分名次当作主场胜场排名。不传范围时须先准备这两项 JSON；传入范围时自动调用现有 build 更新这两项 JSON。
+读取 teams 下的 `standings/standings.json`、`homeStandings/homeStandings.json`、`totalMarketValue/totalMarketValue.json`，按总积分榜名次排列，在一张表中列出：球队、积分排名、胜场排名、主场胜场排名、球队总身价排名、积分、胜场、主场胜场、球队总身价（万）。球队总身价排名位于排名列最右侧，球队总身价位于整表最右侧，分别直接引用 totalMarketValue JSON 已排好的“排名”和“总身价（万）”字段，不重新计算。积分排名直接沿用总积分榜；胜场数据直接引用各自 JSON 的“胜”字段，按数量降序生成胜场排名，同值并列（如 1、1、3），不把主场积分名次当作主场胜场排名。身价源值为 null 时显示“缺失”，不补零；文件、必要字段缺失或球队无法完整关联时，在写入前报错。不传范围时须先准备这三项 JSON；传入范围时自动调用现有 build 更新这三项 JSON。
 
 结果同样与本 workflow 同级：
 

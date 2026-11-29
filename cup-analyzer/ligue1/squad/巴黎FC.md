@@ -2,7 +2,7 @@
 
 > 球队ID: 1796 | 数据来源: titan007 + clubMatchAnalyzer
 > 赛季: 2026-2027 | 截至第 12 轮
-> 分析时间: 2026-11-25T14:18:58.071Z
+> 分析时间: 2026-11-28T07:51:10.134Z
 
 - **主教练**: 罗塞尼尔
 - **阵型**: 4-2-3-1
@@ -55,6 +55,129 @@
 ## 推荐首发（4-2-3-1）
 
 1-特拉普/14-特劳雷，42-D.科波拉，31-谢尔吉，17-阿达玛·卡马拉/33-梅劳，7-帕吉斯/15-科莱索，10-科巴尔，27-西蒙/9-拉辛.斯拉约克
+
+<!-- TEAM_SCHEDULE_START -->
+## 近期与未来赛程
+
+### 最近 3 场已完赛
+11月2日 00:15 法甲 第9轮 巴黎FCvs摩纳哥 628小时前
+11月8日 02:00 法甲 第10轮 欧塞尔vs巴黎FC 482小时前
+11月22日 22:00 法甲 第11轮 巴黎FCvs昂热 126小时前
+
+### 未来 30 天内的比赛
+12月6日 03:45 法甲 第13轮 巴黎FCvs勒芒 192小时
+12月13日 00:15 法甲 第14轮 巴黎圣日耳曼vs巴黎FC 357小时
+<!-- TEAM_SCHEDULE_DATA
+{
+  "teamId": "1796",
+  "source": "dongqiudi",
+  "sourceTeamId": "50002258",
+  "anchorTime": "2026-11-28 03:45:00",
+  "timezone": "Asia/Shanghai",
+  "windowDays": 30,
+  "recentMatches": [
+    {
+      "matchId": "54473925",
+      "competitionId": "12",
+      "competitionName": "法甲",
+      "gameweek": "9",
+      "matchTitle": "法甲 第9轮",
+      "homeTeamId": "50002258",
+      "homeTeamName": "巴黎FC",
+      "awayTeamId": "50000730",
+      "awayTeamName": "摩纳哥",
+      "opponentId": "50000730",
+      "opponentName": "摩纳哥",
+      "venue": "home",
+      "startTime": "2026-11-02 00:15:00",
+      "status": "Played"
+    },
+    {
+      "matchId": "54473929",
+      "competitionId": "12",
+      "competitionName": "法甲",
+      "gameweek": "10",
+      "matchTitle": "法甲 第10轮",
+      "homeTeamId": "50000733",
+      "homeTeamName": "欧塞尔",
+      "awayTeamId": "50002258",
+      "awayTeamName": "巴黎FC",
+      "opponentId": "50000733",
+      "opponentName": "欧塞尔",
+      "venue": "away",
+      "startTime": "2026-11-08 02:00:00",
+      "status": "Played"
+    },
+    {
+      "matchId": "54473943",
+      "competitionId": "12",
+      "competitionName": "法甲",
+      "gameweek": "11",
+      "matchTitle": "法甲 第11轮",
+      "homeTeamId": "50002258",
+      "homeTeamName": "巴黎FC",
+      "awayTeamId": "50000763",
+      "awayTeamName": "昂热",
+      "opponentId": "50000763",
+      "opponentName": "昂热",
+      "venue": "home",
+      "startTime": "2026-11-22 22:00:00",
+      "status": "Played"
+    }
+  ],
+  "currentMatch": {
+    "matchId": "54473948",
+    "competitionId": "12",
+    "competitionName": "法甲",
+    "gameweek": "12",
+    "matchTitle": "法甲 第12轮",
+    "homeTeamId": "50000767",
+    "homeTeamName": "布雷斯特",
+    "awayTeamId": "50002258",
+    "awayTeamName": "巴黎FC",
+    "opponentId": "50000767",
+    "opponentName": "布雷斯特",
+    "venue": "away",
+    "startTime": "2026-11-28 03:45:00",
+    "status": "Played"
+  },
+  "matches": [
+    {
+      "matchId": "54473959",
+      "competitionId": "12",
+      "competitionName": "法甲",
+      "gameweek": "13",
+      "matchTitle": "法甲 第13轮",
+      "homeTeamId": "50002258",
+      "homeTeamName": "巴黎FC",
+      "awayTeamId": "50000750",
+      "awayTeamName": "勒芒",
+      "opponentId": "50000750",
+      "opponentName": "勒芒",
+      "venue": "home",
+      "startTime": "2026-12-06 03:45:00",
+      "status": "Fixture"
+    },
+    {
+      "matchId": "54473970",
+      "competitionId": "12",
+      "competitionName": "法甲",
+      "gameweek": "14",
+      "matchTitle": "法甲 第14轮",
+      "homeTeamId": "50000731",
+      "homeTeamName": "巴黎圣日耳曼",
+      "awayTeamId": "50002258",
+      "awayTeamName": "巴黎FC",
+      "opponentId": "50000731",
+      "opponentName": "巴黎圣日耳曼",
+      "venue": "away",
+      "startTime": "2026-12-13 00:15:00",
+      "status": "Fixture"
+    }
+  ]
+}
+-->
+<!-- TEAM_SCHEDULE_END -->
 
 ## 统计摘要
 

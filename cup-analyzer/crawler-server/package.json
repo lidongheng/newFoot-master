@@ -26,6 +26,7 @@
     "crawl:schedule:europa": "cross-env CUP_ANALYZER_CUP=europaLeague node crawlers/scheduleCrawler.js",
     "crawl:schedule:conference": "cross-env CUP_ANALYZER_CUP=uefaConferenceLeague node crawlers/scheduleCrawler.js",
     "crawl:schedule:epl": "cross-env CUP_ANALYZER_CUP=epl node crawlers/scheduleCrawler.js",
+    "crawl:schedule:saudi": "cross-env CUP_ANALYZER_CUP=saudiProLeague node crawlers/scheduleCrawler.js",
     "crawl:schedule:europeanNationalLeague": "cross-env CUP_ANALYZER_CUP=europeanNationalLeague node crawlers/scheduleCrawler.js",
     "crawl:schedule:InternationalFriendship": "cross-env CUP_ANALYZER_CUP=InternationalFriendship node crawlers/scheduleCrawler.js",
     "crawl:schedule:eflChampionship": "cross-env CUP_ANALYZER_CUP=eflChampionship node crawlers/scheduleCrawler.js",

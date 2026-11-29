@@ -106,9 +106,9 @@
     "staff": "DF",
     "attr": "DF",
     "attrDes": "DF",
-    "qiutanPosition": "右中场",
+    "qiutanPosition": "左中场",
     "position": [
-      "RM"
+      "LM"
     ],
     "stats": 85,
     "ability": 85,
@@ -140,9 +140,9 @@
     "staff": "DF",
     "attr": "DF",
     "attrDes": "DF",
-    "qiutanPosition": "左后卫",
+    "qiutanPosition": "右后卫",
     "position": [
-      "LB"
+      "RB"
     ],
     "stats": 73,
     "ability": 73,
@@ -174,9 +174,9 @@
     "staff": "DF",
     "attr": "DF",
     "attrDes": "DF",
-    "qiutanPosition": "右后卫",
+    "qiutanPosition": "中后卫",
     "position": [
-      "RB"
+      "CB"
     ],
     "stats": 85,
     "ability": 85,
@@ -324,9 +324,9 @@
     "staff": "MF",
     "attr": "MF",
     "attrDes": "MF",
-    "qiutanPosition": "前腰",
+    "qiutanPosition": "中前卫",
     "position": [
-      "CAM"
+      "CM"
     ],
     "stats": 85,
     "ability": 85,
@@ -349,9 +349,9 @@
     "staff": "MF",
     "attr": "MF",
     "attrDes": "MF",
-    "qiutanPosition": "中前卫",
+    "qiutanPosition": "前腰",
     "position": [
-      "CM"
+      "CAM"
     ],
     "stats": 89,
     "ability": 89,
@@ -483,9 +483,9 @@
     "staff": "MF",
     "attr": "MF",
     "attrDes": "MF",
-    "qiutanPosition": "后腰",
+    "qiutanPosition": "中前卫",
     "position": [
-      "CDM"
+      "CM"
     ],
     "stats": 84,
     "ability": 84,
@@ -542,9 +542,9 @@
     "staff": "FW",
     "attr": "FW",
     "attrDes": "FW",
-    "qiutanPosition": "左中场",
+    "qiutanPosition": "右中场",
     "position": [
-      "LM"
+      "RM"
     ],
     "stats": 89,
     "ability": 89,
@@ -584,6 +584,40 @@
     "socialStatus": "22000",
     "currentClub": "巴塞罗那",
     "recentTransfers": []
+  },
+  {
+    "person_id": "50432978",
+    "name": "安东尼-戈登",
+    "nation": "英格兰",
+    "staff": "FW",
+    "attr": "FW",
+    "attrDes": "FW",
+    "qiutanPosition": "左边锋",
+    "position": [
+      "LW"
+    ],
+    "stats": 82,
+    "ability": 82,
+    "caps": 12,
+    "lineups": 8,
+    "goals": 2,
+    "assists": 4,
+    "age": 25,
+    "number": 17,
+    "height": 183,
+    "weight": 72,
+    "socialStatus": "8000",
+    "currentClub": "巴塞罗那",
+    "recentTransfers": [
+      {
+        "season": "2026-2027",
+        "date": "2026-07-01",
+        "from": "纽卡斯尔联",
+        "to": "巴塞罗那",
+        "fee": "8000万欧",
+        "type": "转会"
+      }
+    ]
   },
   {
     "person_id": "50450486",
@@ -649,40 +683,6 @@
         "from": "阿森纳",
         "to": "巴塞罗那",
         "fee": "1000万欧",
-        "type": "转会"
-      }
-    ]
-  },
-  {
-    "person_id": "50432978",
-    "name": "安东尼-戈登",
-    "nation": "英格兰",
-    "staff": "FW",
-    "attr": "FW",
-    "attrDes": "FW",
-    "qiutanPosition": "左边锋",
-    "position": [
-      "LW"
-    ],
-    "stats": 82,
-    "ability": 82,
-    "caps": 12,
-    "lineups": 8,
-    "goals": 2,
-    "assists": 4,
-    "age": 25,
-    "number": 17,
-    "height": 183,
-    "weight": 72,
-    "socialStatus": "8000",
-    "currentClub": "巴塞罗那",
-    "recentTransfers": [
-      {
-        "season": "2026-2027",
-        "date": "2026-07-01",
-        "from": "纽卡斯尔联",
-        "to": "巴塞罗那",
-        "fee": "8000万欧",
         "type": "转会"
       }
     ]

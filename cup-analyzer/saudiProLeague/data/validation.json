@@ -1,0 +1,30 @@
+{
+  "date": "2026-11-28",
+  "season": "2026-2027",
+  "teams": 18,
+  "fixtures": 306,
+  "completedMatches": 111,
+  "verifiedTeamMatchCopies": 222,
+  "matchJsonFiles": 1332,
+  "profiles": 18,
+  "metricDirectories": 99,
+  "rankings": {
+    "directory": "C:\\www\\newFoot-master\\cup-analyzer\\saudiProLeague\\leagueRanking\\26-27",
+    "scope": "all-matches",
+    "availableMatches": 111,
+    "expectedMatches": 111,
+    "teamRecords": 222,
+    "playerRecords": 3422,
+    "issues": 115,
+    "missingDataCount": 280,
+    "reminder": "请补充 teams/README.md 末尾列出的数据后重新生成"
+  },
+  "tests": {
+    "teamAgentPassed": 13
+  },
+  "limitations": [
+    "自动生成的伤停与终选名单尚未人工审核",
+    "当前冠军与降级赔率缺少可靠来源",
+    "上游事件序列冲突与画像球员场次缺失按原有严格口径标记，不补默认值"
+  ]
+}

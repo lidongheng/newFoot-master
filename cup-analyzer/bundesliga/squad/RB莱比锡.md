@@ -2,7 +2,7 @@
 
 > 球队ID: 13201 | 数据来源: titan007 + clubMatchAnalyzer
 > 赛季: 2026-2027 | 截至第 11 轮
-> 分析时间: 2026-11-25T14:01:56.344Z
+> 分析时间: 2026-11-28T05:39:31.232Z
 
 - **主教练**: 德米凯利斯
 - **阵型**: 4-2-3-1
@@ -44,7 +44,7 @@
 | 14 | 鲍姆加特纳 | RB莱比锡 | 27 | 180cm | CAM | 4000 | 84 | 奥地利 | - |
 | 8 | 阿桑-韦德拉奥果 | RB莱比锡 | 20 | 191cm | LDM | 2200 | 80 | 德国 | - |
 | 37 | 本诺-卡尔特弗莱特 | RB莱比锡 | 18 | 189cm | CDM | - | 61 | 德国 | - |
-| 47 | 格贝尔 | RB莱比锡 | 19 | 176cm | CM | 35 | 64 | 德国 | 26-27 RB莱比锡U19->RB莱比锡 |
+| 47 | 格贝尔 | RB莱比锡 | 19 | 176cm | RM | 35 | 64 | 德国 | 26-27 RB莱比锡U19->RB莱比锡 |
 
 ## 前锋（5人）
 
@@ -68,10 +68,170 @@
 11月21日 22:30 德甲 第10轮 柏林联合vsRB莱比锡 192小时前
 11月25日 04:00 欧冠 联赛阶段 RB莱比锡vs朗斯 115小时前
 
-### 未来 3 场比赛
+### 未来 30 天内的比赛
 12月3日 01:00 德国杯 1/8决赛 勒沃库森vsRB莱比锡 75小时
 12月5日 22:30 德甲 第12轮 RB莱比锡vs美因茨 144小时
 12月9日 04:00 欧冠 联赛阶段 曼联vsRB莱比锡 222小时
+12月12日 22:30 德甲 第13轮 科隆vsRB莱比锡 312小时
+12月20日 01:30 德甲 第14轮 RB莱比锡vs多特蒙德 483小时
+<!-- TEAM_SCHEDULE_DATA
+{
+  "teamId": "13201",
+  "source": "dongqiudi",
+  "sourceTeamId": "50008568",
+  "anchorTime": "2026-11-29 22:30:00",
+  "timezone": "Asia/Shanghai",
+  "windowDays": 30,
+  "recentMatches": [
+    {
+      "matchId": "54647059",
+      "competitionId": "643",
+      "competitionName": "友谊赛",
+      "gameweek": "",
+      "matchTitle": "友谊赛",
+      "homeTeamId": "50008568",
+      "homeTeamName": "RB莱比锡",
+      "awayTeamId": "50000429",
+      "awayTeamName": "博莱斯拉夫",
+      "opponentId": "50000429",
+      "opponentName": "博莱斯拉夫",
+      "venue": "home",
+      "startTime": "2026-11-12 18:00:00",
+      "status": "Played"
+    },
+    {
+      "matchId": "54494614",
+      "competitionId": "5",
+      "competitionName": "德甲",
+      "gameweek": "10",
+      "matchTitle": "德甲 第10轮",
+      "homeTeamId": "50000860",
+      "homeTeamName": "柏林联合",
+      "awayTeamId": "50008568",
+      "awayTeamName": "RB莱比锡",
+      "opponentId": "50000860",
+      "opponentName": "柏林联合",
+      "venue": "away",
+      "startTime": "2026-11-21 22:30:00",
+      "status": "Played"
+    },
+    {
+      "matchId": "54577356",
+      "competitionId": "6",
+      "competitionName": "欧冠",
+      "gameweek": "5",
+      "matchTitle": "欧冠 联赛阶段",
+      "homeTeamId": "50008568",
+      "homeTeamName": "RB莱比锡",
+      "awayTeamId": "50000737",
+      "awayTeamName": "朗斯",
+      "opponentId": "50000737",
+      "opponentName": "朗斯",
+      "venue": "home",
+      "startTime": "2026-11-25 04:00:00",
+      "status": "Played"
+    }
+  ],
+  "currentMatch": {
+    "matchId": "54494632",
+    "competitionId": "5",
+    "competitionName": "德甲",
+    "gameweek": "11",
+    "matchTitle": "德甲 第11轮",
+    "homeTeamId": "50000813",
+    "homeTeamName": "弗赖堡",
+    "awayTeamId": "50008568",
+    "awayTeamName": "RB莱比锡",
+    "opponentId": "50000813",
+    "opponentName": "弗赖堡",
+    "venue": "away",
+    "startTime": "2026-11-29 22:30:00",
+    "status": "Fixture"
+  },
+  "matches": [
+    {
+      "matchId": "54641559",
+      "competitionId": "92",
+      "competitionName": "德国杯",
+      "gameweek": "",
+      "matchTitle": "德国杯 1/8决赛",
+      "homeTeamId": "50000806",
+      "homeTeamName": "勒沃库森",
+      "awayTeamId": "50008568",
+      "awayTeamName": "RB莱比锡",
+      "opponentId": "50000806",
+      "opponentName": "勒沃库森",
+      "venue": "away",
+      "startTime": "2026-12-03 01:00:00",
+      "status": "Fixture"
+    },
+    {
+      "matchId": "54494657",
+      "competitionId": "5",
+      "competitionName": "德甲",
+      "gameweek": "12",
+      "matchTitle": "德甲 第12轮",
+      "homeTeamId": "50008568",
+      "homeTeamName": "RB莱比锡",
+      "awayTeamId": "50000820",
+      "awayTeamName": "美因茨",
+      "opponentId": "50000820",
+      "opponentName": "美因茨",
+      "venue": "home",
+      "startTime": "2026-12-05 22:30:00",
+      "status": "Fixture"
+    },
+    {
+      "matchId": "54577339",
+      "competitionId": "6",
+      "competitionName": "欧冠",
+      "gameweek": "6",
+      "matchTitle": "欧冠 联赛阶段",
+      "homeTeamId": "50000515",
+      "homeTeamName": "曼联",
+      "awayTeamId": "50008568",
+      "awayTeamName": "RB莱比锡",
+      "opponentId": "50000515",
+      "opponentName": "曼联",
+      "venue": "away",
+      "startTime": "2026-12-09 04:00:00",
+      "status": "Fixture"
+    },
+    {
+      "matchId": "54494465",
+      "competitionId": "5",
+      "competitionName": "德甲",
+      "gameweek": "13",
+      "matchTitle": "德甲 第13轮",
+      "homeTeamId": "50000823",
+      "homeTeamName": "科隆",
+      "awayTeamId": "50008568",
+      "awayTeamName": "RB莱比锡",
+      "opponentId": "50000823",
+      "opponentName": "科隆",
+      "venue": "away",
+      "startTime": "2026-12-12 22:30:00",
+      "status": "Fixture"
+    },
+    {
+      "matchId": "54494494",
+      "competitionId": "5",
+      "competitionName": "德甲",
+      "gameweek": "14",
+      "matchTitle": "德甲 第14轮",
+      "homeTeamId": "50008568",
+      "homeTeamName": "RB莱比锡",
+      "awayTeamId": "50000807",
+      "awayTeamName": "多特蒙德",
+      "opponentId": "50000807",
+      "opponentName": "多特蒙德",
+      "venue": "home",
+      "startTime": "2026-12-20 01:30:00",
+      "status": "Fixture"
+    }
+  ]
+}
+-->
 <!-- TEAM_SCHEDULE_END -->
 
 ## 统计摘要
