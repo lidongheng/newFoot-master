@@ -116,7 +116,7 @@ function parseMonthlyDateTime(value, year) {
   return timestamp;
 }
 
-function monthlyScheduleParagraph(teamName, report, league, season) {
+function monthlyScheduleParagraph(teamName, report, league, season, aliases = []) {
   const prefix = `${teamName} · ${league} · ${season}；来源：`;
   if (!report || !report.source || !report.source.description.startsWith(prefix)) throw new Error('第六步未来一个月赛程报告球队、联赛或赛季不匹配。');
   if (!Array.isArray(report.columns) || !Array.isArray(report.rows) || !report.columns.includes('类型') || !report.columns.includes('日期时间') || !report.columns.includes('赛事') || !report.columns.includes('对阵') || !report.columns.includes('间隔')) {
@@ -160,7 +160,9 @@ function monthlyScheduleParagraph(teamName, report, league, season) {
       throw new Error('第六步未来赛程缺少赛事或对阵信息。');
     }
     const sides = row['对阵'].split('vs');
-    if (sides.length !== 2 || !sides[0].trim() || !sides[1].trim() || (sides[0] !== teamName && sides[1] !== teamName)) {
+    // 来源站译名仅接受球队配置中已明确登记的别名，不模糊匹配或改写源对阵。
+    const ownNames = [teamName, ...aliases];
+    if (sides.length !== 2 || !sides[0].trim() || !sides[1].trim() || sides.filter((name) => ownNames.includes(name)).length !== 1) {
       throw new Error('第六步未来赛程对阵与球队不匹配。');
     }
     if (typeof row['间隔'] !== 'string' || !/^\d+(?:\.\d+)?小时$/.test(row['间隔']) || Number.parseFloat(row['间隔']) <= 0) {
@@ -206,17 +208,19 @@ function keyPlayers(rows, profile, markdown) {
     const id = row['球员ID'];
     const rawNumber = row['球衣号'];
     if (typeof id !== 'string' || !/^[1-9]\d*$/.test(id)) throw new Error('关键球员ID无效。');
-    if (!['string', 'number'].includes(typeof rawNumber) || !/^\d+$/.test(String(rawNumber))) throw new Error(`球员${id}缺少有效球衣号。`);
-    const number = String(Number(rawNumber));
-    if (numbers.has(number) && numbers.get(number) !== id) throw new Error(`多个关键球员使用相同球衣号：${number}`);
-    numbers.set(number, id);
     if (typeof row['关键指标'] !== 'string' || !row['关键指标']) throw new Error(`球员${id}缺少关键指标。`);
     const metrics = row['关键指标'].split('；').map((item) => {
       const match = item.match(/^(.+)：([\d.]+)$/);
       if (!match || !metricLabels.has(match[1]) || !Number.isFinite(Number(match[2]))) throw new Error(`球员${id}的关键指标无法识别：${item}`);
-      return metricLabels.get(match[1]);
-    });
+      return { label: metricLabels.get(match[1]), value: Number(match[2]) };
+    }).filter((metric) => metric.value > 0).map((metric) => metric.label);
     if (!['首发', '不首发'].includes(row['首发情况'])) throw new Error(`球员${id}的首发情况无效。`);
+    // 旧第三步报告可能把全队0值并列全取；仅正数贡献需要关联号码和画像。
+    if (!metrics.length) continue;
+    if (!['string', 'number'].includes(typeof rawNumber) || !/^\d+$/.test(String(rawNumber))) throw new Error(`球员${id}缺少有效球衣号。`);
+    const number = String(Number(rawNumber));
+    if (numbers.has(number) && numbers.get(number) !== id) throw new Error(`多个关键球员使用相同球衣号：${number}`);
+    numbers.set(number, id);
     if (selected.has(id)) {
       const previous = selected.get(id);
       if (previous.number !== number || previous.metricsText !== row['关键指标'] || previous.statuses.has(row['首发情况'])) throw new Error(`球员${id}的首发两行数据冲突。`);
@@ -225,6 +229,7 @@ function keyPlayers(rows, profile, markdown) {
       selected.set(id, { number, metrics, metricsText: row['关键指标'], statuses: new Set([row['首发情况']]) });
     }
   }
+  if (!selected.size) throw new Error('关键球员报告没有正数关键指标。');
   return [...selected.values()].map((player) => {
     if (player.statuses.size !== 2) throw new Error(`球衣号${player.number}缺少首发或不首发行。`);
     const matches = profile.players.filter((item) => item.number !== null && item.number !== undefined && String(item.number) === player.number);
@@ -242,7 +247,7 @@ function buildOverview(team, season, xg, strength, keys, profile, profileMarkdow
   const second = `球队战力方面，球队积${numberField(strength, '积分', true)}分排名第${rank(strength, '积分排名')}，胜场数${numberField(strength, '胜场', true, 0)}场，排名第${rank(strength, '胜场排名')}，主场胜场数${numberField(strength, '主场胜场', true, 0)}场，排名第${rank(strength, '主场胜场排名')}，球队总身价${numberField(strength, '球队总身价（万）', false, 0)}万，排名第${rank(strength, '球队总身价排名')}`;
   const third = '关键球员：\n' + keyPlayers(keys, profile, profileMarkdown).join('\n');
   const odds = [oddsLine('争冠赔率', winnerOdds, team.name), oddsLine('降级赔率', relegationOdds, team.name)].join('\n');
-  return [first, second, odds, scheduleParagraph(team.name, schedule), third, monthlyScheduleParagraph(team.name, monthlySchedule, league, season)];
+  return [first, second, odds, scheduleParagraph(team.name, schedule), third, monthlyScheduleParagraph(team.name, monthlySchedule, league, season, team.aliases)];
 }
 
 function renderOverview(paragraphs) {

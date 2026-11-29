@@ -15,7 +15,7 @@ function inputsFixture() {
   }));
 }
 
-test('各项最高值并列全取，同一球员合并八项指标；真实零也参与并列', () => {
+test('正数最高值并列全取并合并指标，最高值为0的指标不选人', () => {
   const inputs = inputsFixture();
   const selected = selectKeyPlayers(inputs, ['10'], new Map()).get('10');
   assert.equal(selected.players.size, 2);
@@ -28,7 +28,11 @@ test('各项最高值并列全取，同一球员合并八项指标；真实零�
     const field = Object.keys(rows[0]).at(-1);
     for (const row of rows) row[field] = 0;
   }
-  assert.equal(selectKeyPlayers(inputs, ['10'], new Map()).get('10').players.size, 2);
+  assert.equal(selectKeyPlayers(inputs, ['10'], new Map()).get('10').players.size, 0);
+  inputs.goals[0][metricsFor('players', ['goals'])[0].label] = 2;
+  const positive = selectKeyPlayers(inputs, ['10'], new Map()).get('10');
+  assert.equal(positive.players.size, 1);
+  assert.deepEqual(positive.players.get('1').metrics, ['进球（Goal＋Penalty，不含乌龙）：2']);
 });
 
 test('跨队合计不冒充本队值，拆分后重新选择各队第一；缺失不补零', () => {

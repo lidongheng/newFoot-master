@@ -73,6 +73,16 @@ test('零值、负进球差值及小数身价直接展示，不套用兜底', ()
   assert.match(build(f)[1], /总身价150\.25万/);
 });
 
+test('旧关键球员报告中的纯0指标不关联号码，混合指标只输出正数项', () => {
+  const f = fixture();
+  for (const row of f.keys) row['关键指标'] += '；封堵：0';
+  f.keys.push(...['首发', '不首发'].map((status) => ({ '球员ID': '999', '球衣号': '-', '关键指标': '封堵：0', '首发情况': status })));
+  f.keys.push(...['首发', '不首发'].map((status) => ({ '球员ID': '888', '球衣号': 13, '关键指标': '封堵：0', '首发情况': status })));
+  assert.equal(build(f)[4], expected[4]);
+  f.keys = f.keys.filter((row) => row['球员ID'] === '999');
+  assert.throws(() => build(f), /没有正数关键指标/);
+});
+
 test('未来一个月赛程沿用第六步顺序、间隔和时区，排除已完赛并跨年计算星期', () => {
   const f = fixture();
   assert.equal(monthlyScheduleParagraph(f.team.name, f.monthlySchedule, 'epl', '2026-2027'), expected[5]);
@@ -100,6 +110,17 @@ test('未来一个月赛程沿用第六步顺序、间隔和时区，排除已�
     mutate(invalid);
     assert.throws(() => monthlyScheduleParagraph(f.team.name, invalid, 'epl', '2026-2027'));
   }
+});
+
+test('月赛程只接受配置中的来源译名，保留源对阵并拒绝错队和自己对阵自己', () => {
+  const f = fixture();
+  f.monthlySchedule.rows = f.monthlySchedule.rows.map((row) => ({ ...row, '对阵': row['对阵'].replace('布莱顿', '布赖顿') }));
+  assert.throws(() => monthlyScheduleParagraph(f.team.name, f.monthlySchedule, 'epl', '2026-2027'), /球队不匹配/);
+  const result = monthlyScheduleParagraph(f.team.name, f.monthlySchedule, 'epl', '2026-2027', ['布赖顿']);
+  assert.ok(result.includes('布赖顿vs纽卡斯尔联'));
+  assert.ok(result.includes('阿森纳vs布赖顿'));
+  f.monthlySchedule.rows[1]['对阵'] = '布莱顿vs布赖顿';
+  assert.throws(() => monthlyScheduleParagraph(f.team.name, f.monthlySchedule, 'epl', '2026-2027', ['布赖顿']), /球队不匹配/);
 });
 
 test('缺项、号码冲突、无效指标及赛季或球队冲突时拒绝生成', () => {

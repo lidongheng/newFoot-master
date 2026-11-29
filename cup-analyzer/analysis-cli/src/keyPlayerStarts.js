@@ -40,6 +40,8 @@ function selectKeyPlayers(inputs, teamIds, splitRankings) {
         continue;
       }
       const maximum = Math.max(...candidates.map((item) => item.value));
+      // 全队该项均为0时没有正数贡献，不据此把全体球员选作关键球员。
+      if (maximum === 0) continue;
       for (const candidate of candidates.filter((item) => item.value === maximum)) {
         if (!result.players.has(candidate.id)) result.players.set(candidate.id, { id: candidate.id, name: candidate.name, metrics: [] });
         result.players.get(candidate.id).metrics.push(`${metric.label}：${candidate.value}`);

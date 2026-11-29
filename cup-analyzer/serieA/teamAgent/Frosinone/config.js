@@ -5,5 +5,6 @@ module.exports = {
   season: '2026-2027',
   teamSerial: '1359',
   teamChineseName: '弗洛西诺尼',
+  teamAliases: ['弗罗西诺内'],
   teamEnglishName: 'Frosinone',
 };

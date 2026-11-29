@@ -55,7 +55,7 @@ function main(args) {
     const rows = buildComparison(team.id, players, games);
     let scope = scopeLabel;
     if (options.scope === 'all-matches') scope = '统计范围：本赛季本地赛程全部已完赛比赛';
-    const description = `${team.name} · ${context.league} · ${context.season}；${scope}。关键球员取同范围 players 榜 ${metricIds.join('、')} 的本队最高值，跨队球员按本队期间拆分；并列全取，同一球员合并指标。进球沿用 Goal＋Penalty、不含乌龙的榜单口径；headersWon 为争顶成功次数。球队比分取赛程，首发取比赛 lineup.json 的11人名单；不首发包含替补及未出场。球衣号按球员ID取逐场统计或首发、替补名单中的号码，缺失或冲突显示“-”。共${games.length}场，首发可判定${games.filter((game) => !game.issue).length}场，未知${games.filter((game) => game.issue).length}场。`;
+    const description = `${team.name} · ${context.league} · ${context.season}；${scope}。关键球员取同范围 players 榜 ${metricIds.join('、')} 的本队正数最高值，最高值为0的指标不选人，跨队球员按本队期间拆分；正数最高值并列全取，同一球员合并指标。进球沿用 Goal＋Penalty、不含乌龙的榜单口径；headersWon 为争顶成功次数。球队比分取赛程，首发取比赛 lineup.json 的11人名单；不首发包含替补及未出场。球衣号按球员ID取逐场统计或首发、替补名单中的号码，缺失或冲突显示“-”。共${games.length}场，首发可判定${games.filter((game) => !game.issue).length}场，未知${games.filter((game) => game.issue).length}场。`;
     let note = '胜3分、平1分、负0分；场次为0表示该组没有可统计比赛。两组样本量可能不同，表格只描述比赛结果，不推断因果。';
     if (!games.length) note += '统计范围内无已完赛比赛，未选取关键球员。';
     if (issues.length) note += '数据缺口：' + issues.join('；') + '。';
