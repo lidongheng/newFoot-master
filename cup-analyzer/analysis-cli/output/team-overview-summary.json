@@ -1,0 +1,437 @@
+{
+  "league": "epl",
+  "season": "2026-2027",
+  "scope": "沿用现有报告；画像文案与关键指标可能来自不同统计范围，均不重算。",
+  "sources": [
+    {
+      "file": "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamAgent\\xG告诉我们的故事.html",
+      "description": "英超（epl） · 2026-2027；数据来源：leagueRanking/26-27/teams 下的 standings、averageXg、averageShots、goalsMinusXg JSON。指标直接引用源值；统计范围及有效场次以源榜单为准。总亚盘排名、总亚盘赢盘率（%）直接读取 data/l36.js 的 TotalPanLu 下标 0、10；总大小盘排名、大球率（%）直接读取 data/bs36.js 的 TotalBs 下标 0、6，通过下标 1 的球队ID关联。四列沿用本地源文件的总盘统计范围，不随轮次、日期或阶段筛选重算；杯赛源总盘可能包含资格赛，不代表仅正赛范围。"
+    },
+    {
+      "file": "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamAgent\\球队战力.html",
+      "description": "英超（epl） · 2026-2027；数据来源：leagueRanking/26-27/teams 下的 standings、homeStandings、totalMarketValue JSON。指标直接引用源值；统计范围及有效场次以源榜单为准。积分排名沿用总积分榜；胜场、主场胜场按数量降序排名，同值并列（1、1、3）。球队总身价排名及总身价（万）直接引用 totalMarketValue JSON，源值为 null 时显示缺失。"
+    }
+  ],
+  "results": [
+    {
+      "team": "阿森纳",
+      "teamId": "19",
+      "status": "generated",
+      "files": [
+        "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamAgent\\Arsenal\\球队概览.md",
+        "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamAgent\\Arsenal\\球队概览.html"
+      ],
+      "sources": [
+        {
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamAgent\\Arsenal\\关键球员不首发时球队的表现.html",
+          "description": "阿森纳 · epl · 2026-2027；统计范围：本赛季本地赛程全部已完赛比赛。关键球员取同范围 players 榜 goals、assists、tackles、clearances、successfulPasses、headersWon、interceptions、shotsBlocked 的本队最高值，跨队球员按本队期间拆分；并列全取，同一球员合并指标。进球沿用 Goal＋Penalty、不含乌龙的榜单口径；headersWon 为争顶成功次数。球队比分取赛程，首发取比赛 lineup.json 的11人名单；不首发包含替补及未出场。球衣号按球员ID取逐场统计或首发、替补名单中的号码，缺失或冲突显示“-”。共11场，首发可判定11场，未知0场。胜3分、平1分、负0分；场次为0表示该组没有可统计比赛。两组样本量可能不同，表格只描述比赛结果，不推断因果。"
+        },
+        {
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamProfile\\Arsenal\\Arsenal.json"
+        },
+        {
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamProfile\\Arsenal\\阿森纳.md"
+        }
+      ]
+    },
+    {
+      "team": "阿斯顿维拉",
+      "teamId": "20",
+      "status": "generated",
+      "files": [
+        "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamAgent\\Aston_Villa\\球队概览.md",
+        "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamAgent\\Aston_Villa\\球队概览.html"
+      ],
+      "sources": [
+        {
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamAgent\\Aston_Villa\\关键球员不首发时球队的表现.html",
+          "description": "阿斯顿维拉 · epl · 2026-2027；统计范围：本赛季本地赛程全部已完赛比赛。关键球员取同范围 players 榜 goals、assists、tackles、clearances、successfulPasses、headersWon、interceptions、shotsBlocked 的本队最高值，跨队球员按本队期间拆分；并列全取，同一球员合并指标。进球沿用 Goal＋Penalty、不含乌龙的榜单口径；headersWon 为争顶成功次数。球队比分取赛程，首发取比赛 lineup.json 的11人名单；不首发包含替补及未出场。球衣号按球员ID取逐场统计或首发、替补名单中的号码，缺失或冲突显示“-”。共11场，首发可判定11场，未知0场。胜3分、平1分、负0分；场次为0表示该组没有可统计比赛。两组样本量可能不同，表格只描述比赛结果，不推断因果。"
+        },
+        {
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamProfile\\Aston_Villa\\Aston_Villa.json"
+        },
+        {
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamProfile\\Aston_Villa\\阿斯顿维拉.md"
+        }
+      ]
+    },
+    {
+      "team": "切尔西",
+      "teamId": "24",
+      "status": "generated",
+      "files": [
+        "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamAgent\\Chelsea\\球队概览.md",
+        "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamAgent\\Chelsea\\球队概览.html"
+      ],
+      "sources": [
+        {
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamAgent\\Chelsea\\关键球员不首发时球队的表现.html",
+          "description": "切尔西 · epl · 2026-2027；统计范围：本赛季本地赛程全部已完赛比赛。关键球员取同范围 players 榜 goals、assists、tackles、clearances、successfulPasses、headersWon、interceptions、shotsBlocked 的本队最高值，跨队球员按本队期间拆分；并列全取，同一球员合并指标。进球沿用 Goal＋Penalty、不含乌龙的榜单口径；headersWon 为争顶成功次数。球队比分取赛程，首发取比赛 lineup.json 的11人名单；不首发包含替补及未出场。球衣号按球员ID取逐场统计或首发、替补名单中的号码，缺失或冲突显示“-”。共11场，首发可判定11场，未知0场。胜3分、平1分、负0分；场次为0表示该组没有可统计比赛。两组样本量可能不同，表格只描述比赛结果，不推断因果。"
+        },
+        {
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamProfile\\Chelsea\\Chelsea.json"
+        },
+        {
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamProfile\\Chelsea\\切尔西.md"
+        }
+      ]
+    },
+    {
+      "team": "利物浦",
+      "teamId": "25",
+      "status": "generated",
+      "files": [
+        "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamAgent\\Liverpool\\球队概览.md",
+        "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamAgent\\Liverpool\\球队概览.html"
+      ],
+      "sources": [
+        {
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamAgent\\Liverpool\\关键球员不首发时球队的表现.html",
+          "description": "利物浦 · epl · 2026-2027；统计范围：本赛季本地赛程全部已完赛比赛。关键球员取同范围 players 榜 goals、assists、tackles、clearances、successfulPasses、headersWon、interceptions、shotsBlocked 的本队最高值，跨队球员按本队期间拆分；并列全取，同一球员合并指标。进球沿用 Goal＋Penalty、不含乌龙的榜单口径；headersWon 为争顶成功次数。球队比分取赛程，首发取比赛 lineup.json 的11人名单；不首发包含替补及未出场。球衣号按球员ID取逐场统计或首发、替补名单中的号码，缺失或冲突显示“-”。共11场，首发可判定11场，未知0场。胜3分、平1分、负0分；场次为0表示该组没有可统计比赛。两组样本量可能不同，表格只描述比赛结果，不推断因果。"
+        },
+        {
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamProfile\\Liverpool\\Liverpool.json"
+        },
+        {
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamProfile\\Liverpool\\利物浦.md"
+        }
+      ]
+    },
+    {
+      "team": "曼彻斯特城",
+      "teamId": "26",
+      "status": "generated",
+      "files": [
+        "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamAgent\\Manchester_City\\球队概览.md",
+        "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamAgent\\Manchester_City\\球队概览.html"
+      ],
+      "sources": [
+        {
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamAgent\\Manchester_City\\关键球员不首发时球队的表现.html",
+          "description": "曼彻斯特城 · epl · 2026-2027；统计范围：本赛季本地赛程全部已完赛比赛。关键球员取同范围 players 榜 goals、assists、tackles、clearances、successfulPasses、headersWon、interceptions、shotsBlocked 的本队最高值，跨队球员按本队期间拆分；并列全取，同一球员合并指标。进球沿用 Goal＋Penalty、不含乌龙的榜单口径；headersWon 为争顶成功次数。球队比分取赛程，首发取比赛 lineup.json 的11人名单；不首发包含替补及未出场。球衣号按球员ID取逐场统计或首发、替补名单中的号码，缺失或冲突显示“-”。共11场，首发可判定11场，未知0场。胜3分、平1分、负0分；场次为0表示该组没有可统计比赛。两组样本量可能不同，表格只描述比赛结果，不推断因果。"
+        },
+        {
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamProfile\\Manchester_City\\Manchester_City.json"
+        },
+        {
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamProfile\\Manchester_City\\曼彻斯特城.md"
+        }
+      ]
+    },
+    {
+      "team": "曼彻斯特联",
+      "teamId": "27",
+      "status": "generated",
+      "files": [
+        "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamAgent\\Manchester_United\\球队概览.md",
+        "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamAgent\\Manchester_United\\球队概览.html"
+      ],
+      "sources": [
+        {
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamAgent\\Manchester_United\\关键球员不首发时球队的表现.html",
+          "description": "曼彻斯特联 · epl · 2026-2027；统计范围：本赛季本地赛程全部已完赛比赛。关键球员取同范围 players 榜 goals、assists、tackles、clearances、successfulPasses、headersWon、interceptions、shotsBlocked 的本队最高值，跨队球员按本队期间拆分；并列全取，同一球员合并指标。进球沿用 Goal＋Penalty、不含乌龙的榜单口径；headersWon 为争顶成功次数。球队比分取赛程，首发取比赛 lineup.json 的11人名单；不首发包含替补及未出场。球衣号按球员ID取逐场统计或首发、替补名单中的号码，缺失或冲突显示“-”。共11场，首发可判定11场，未知0场。胜3分、平1分、负0分；场次为0表示该组没有可统计比赛。两组样本量可能不同，表格只描述比赛结果，不推断因果。"
+        },
+        {
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamProfile\\Manchester_United\\Manchester_United.json"
+        },
+        {
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamProfile\\Manchester_United\\曼彻斯特联.md"
+        }
+      ]
+    },
+    {
+      "team": "纽卡斯尔联",
+      "teamId": "28",
+      "status": "generated",
+      "files": [
+        "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamAgent\\Newcastle_United\\球队概览.md",
+        "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamAgent\\Newcastle_United\\球队概览.html"
+      ],
+      "sources": [
+        {
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamAgent\\Newcastle_United\\关键球员不首发时球队的表现.html",
+          "description": "纽卡斯尔联 · epl · 2026-2027；统计范围：本赛季本地赛程全部已完赛比赛。关键球员取同范围 players 榜 goals、assists、tackles、clearances、successfulPasses、headersWon、interceptions、shotsBlocked 的本队最高值，跨队球员按本队期间拆分；并列全取，同一球员合并指标。进球沿用 Goal＋Penalty、不含乌龙的榜单口径；headersWon 为争顶成功次数。球队比分取赛程，首发取比赛 lineup.json 的11人名单；不首发包含替补及未出场。球衣号按球员ID取逐场统计或首发、替补名单中的号码，缺失或冲突显示“-”。共11场，首发可判定11场，未知0场。胜3分、平1分、负0分；场次为0表示该组没有可统计比赛。两组样本量可能不同，表格只描述比赛结果，不推断因果。"
+        },
+        {
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamProfile\\Newcastle_United\\Newcastle_United.json"
+        },
+        {
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamProfile\\Newcastle_United\\纽卡斯尔联.md"
+        }
+      ]
+    },
+    {
+      "team": "富勒姆",
+      "teamId": "29",
+      "status": "generated",
+      "files": [
+        "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamAgent\\Fulham\\球队概览.md",
+        "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamAgent\\Fulham\\球队概览.html"
+      ],
+      "sources": [
+        {
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamAgent\\Fulham\\关键球员不首发时球队的表现.html",
+          "description": "富勒姆 · epl · 2026-2027；统计范围：本赛季本地赛程全部已完赛比赛。关键球员取同范围 players 榜 goals、assists、tackles、clearances、successfulPasses、headersWon、interceptions、shotsBlocked 的本队最高值，跨队球员按本队期间拆分；并列全取，同一球员合并指标。进球沿用 Goal＋Penalty、不含乌龙的榜单口径；headersWon 为争顶成功次数。球队比分取赛程，首发取比赛 lineup.json 的11人名单；不首发包含替补及未出场。球衣号按球员ID取逐场统计或首发、替补名单中的号码，缺失或冲突显示“-”。共11场，首发可判定11场，未知0场。胜3分、平1分、负0分；场次为0表示该组没有可统计比赛。两组样本量可能不同，表格只描述比赛结果，不推断因果。"
+        },
+        {
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamProfile\\Fulham\\Fulham.json"
+        },
+        {
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamProfile\\Fulham\\富勒姆.md"
+        }
+      ]
+    },
+    {
+      "team": "埃弗顿",
+      "teamId": "31",
+      "status": "generated",
+      "files": [
+        "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamAgent\\Everton\\球队概览.md",
+        "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamAgent\\Everton\\球队概览.html"
+      ],
+      "sources": [
+        {
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamAgent\\Everton\\关键球员不首发时球队的表现.html",
+          "description": "埃弗顿 · epl · 2026-2027；统计范围：本赛季本地赛程全部已完赛比赛。关键球员取同范围 players 榜 goals、assists、tackles、clearances、successfulPasses、headersWon、interceptions、shotsBlocked 的本队最高值，跨队球员按本队期间拆分；并列全取，同一球员合并指标。进球沿用 Goal＋Penalty、不含乌龙的榜单口径；headersWon 为争顶成功次数。球队比分取赛程，首发取比赛 lineup.json 的11人名单；不首发包含替补及未出场。球衣号按球员ID取逐场统计或首发、替补名单中的号码，缺失或冲突显示“-”。共11场，首发可判定11场，未知0场。胜3分、平1分、负0分；场次为0表示该组没有可统计比赛。两组样本量可能不同，表格只描述比赛结果，不推断因果。"
+        },
+        {
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamProfile\\Everton\\Everton.json"
+        },
+        {
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamProfile\\Everton\\埃弗顿.md"
+        }
+      ]
+    },
+    {
+      "team": "托特纳姆热刺",
+      "teamId": "33",
+      "status": "generated",
+      "files": [
+        "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamAgent\\Tottenham_Hotspur\\球队概览.md",
+        "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamAgent\\Tottenham_Hotspur\\球队概览.html"
+      ],
+      "sources": [
+        {
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamAgent\\Tottenham_Hotspur\\关键球员不首发时球队的表现.html",
+          "description": "托特纳姆热刺 · epl · 2026-2027；统计范围：本赛季本地赛程全部已完赛比赛。关键球员取同范围 players 榜 goals、assists、tackles、clearances、successfulPasses、headersWon、interceptions、shotsBlocked 的本队最高值，跨队球员按本队期间拆分；并列全取，同一球员合并指标。进球沿用 Goal＋Penalty、不含乌龙的榜单口径；headersWon 为争顶成功次数。球队比分取赛程，首发取比赛 lineup.json 的11人名单；不首发包含替补及未出场。球衣号按球员ID取逐场统计或首发、替补名单中的号码，缺失或冲突显示“-”。共11场，首发可判定11场，未知0场。胜3分、平1分、负0分；场次为0表示该组没有可统计比赛。两组样本量可能不同，表格只描述比赛结果，不推断因果。"
+        },
+        {
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamProfile\\Tottenham_Hotspur\\Tottenham_Hotspur.json"
+        },
+        {
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamProfile\\Tottenham_Hotspur\\托特纳姆热刺.md"
+        }
+      ]
+    },
+    {
+      "team": "水晶宫",
+      "teamId": "35",
+      "status": "generated",
+      "files": [
+        "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamAgent\\Crystal_Palace\\球队概览.md",
+        "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamAgent\\Crystal_Palace\\球队概览.html"
+      ],
+      "sources": [
+        {
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamAgent\\Crystal_Palace\\关键球员不首发时球队的表现.html",
+          "description": "水晶宫 · epl · 2026-2027；统计范围：本赛季本地赛程全部已完赛比赛。关键球员取同范围 players 榜 goals、assists、tackles、clearances、successfulPasses、headersWon、interceptions、shotsBlocked 的本队最高值，跨队球员按本队期间拆分；并列全取，同一球员合并指标。进球沿用 Goal＋Penalty、不含乌龙的榜单口径；headersWon 为争顶成功次数。球队比分取赛程，首发取比赛 lineup.json 的11人名单；不首发包含替补及未出场。球衣号按球员ID取逐场统计或首发、替补名单中的号码，缺失或冲突显示“-”。共11场，首发可判定11场，未知0场。胜3分、平1分、负0分；场次为0表示该组没有可统计比赛。两组样本量可能不同，表格只描述比赛结果，不推断因果。"
+        },
+        {
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamProfile\\Crystal_Palace\\Crystal_Palace.json"
+        },
+        {
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamProfile\\Crystal_Palace\\水晶宫.md"
+        }
+      ]
+    },
+    {
+      "team": "诺丁汉森林",
+      "teamId": "49",
+      "status": "generated",
+      "files": [
+        "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamAgent\\Nottingham_Forest\\球队概览.md",
+        "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamAgent\\Nottingham_Forest\\球队概览.html"
+      ],
+      "sources": [
+        {
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamAgent\\Nottingham_Forest\\关键球员不首发时球队的表现.html",
+          "description": "诺丁汉森林 · epl · 2026-2027；统计范围：本赛季本地赛程全部已完赛比赛。关键球员取同范围 players 榜 goals、assists、tackles、clearances、successfulPasses、headersWon、interceptions、shotsBlocked 的本队最高值，跨队球员按本队期间拆分；并列全取，同一球员合并指标。进球沿用 Goal＋Penalty、不含乌龙的榜单口径；headersWon 为争顶成功次数。球队比分取赛程，首发取比赛 lineup.json 的11人名单；不首发包含替补及未出场。球衣号按球员ID取逐场统计或首发、替补名单中的号码，缺失或冲突显示“-”。共11场，首发可判定11场，未知0场。胜3分、平1分、负0分；场次为0表示该组没有可统计比赛。两组样本量可能不同，表格只描述比赛结果，不推断因果。"
+        },
+        {
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamProfile\\Nottingham_Forest\\Nottingham_Forest.json"
+        },
+        {
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamProfile\\Nottingham_Forest\\诺丁汉森林.md"
+        }
+      ]
+    },
+    {
+      "team": "利兹联",
+      "teamId": "56",
+      "status": "generated",
+      "files": [
+        "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamAgent\\Leeds_United\\球队概览.md",
+        "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamAgent\\Leeds_United\\球队概览.html"
+      ],
+      "sources": [
+        {
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamAgent\\Leeds_United\\关键球员不首发时球队的表现.html",
+          "description": "利兹联 · epl · 2026-2027；统计范围：本赛季本地赛程全部已完赛比赛。关键球员取同范围 players 榜 goals、assists、tackles、clearances、successfulPasses、headersWon、interceptions、shotsBlocked 的本队最高值，跨队球员按本队期间拆分；并列全取，同一球员合并指标。进球沿用 Goal＋Penalty、不含乌龙的榜单口径；headersWon 为争顶成功次数。球队比分取赛程，首发取比赛 lineup.json 的11人名单；不首发包含替补及未出场。球衣号按球员ID取逐场统计或首发、替补名单中的号码，缺失或冲突显示“-”。共11场，首发可判定11场，未知0场。胜3分、平1分、负0分；场次为0表示该组没有可统计比赛。两组样本量可能不同，表格只描述比赛结果，不推断因果。数据缺口：抢断：伊莉亚·格鲁夫（178234）缺少本队有效数据，未参与最高值选择；解围次数：伊莉亚·格鲁夫（178234）缺少本队有效数据，未参与最高值选择；传球成功次数：伊莉亚·格鲁夫（178234）缺少本队有效数据，未参与最高值选择；争顶成功：伊莉亚·格鲁夫（178234）缺少本队有效数据，未参与最高值选择；拦截：伊莉亚·格鲁夫（178234）缺少本队有效数据，未参与最高值选择；封堵：伊莉亚·格鲁夫（178234）缺少本队有效数据，未参与最高值选择。"
+        },
+        {
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamProfile\\Leeds_United\\Leeds_United.json"
+        },
+        {
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamProfile\\Leeds_United\\利兹联.md"
+        }
+      ]
+    },
+    {
+      "team": "考文垂",
+      "teamId": "57",
+      "status": "generated",
+      "files": [
+        "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamAgent\\Coventry_City\\球队概览.md",
+        "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamAgent\\Coventry_City\\球队概览.html"
+      ],
+      "sources": [
+        {
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamAgent\\Coventry_City\\关键球员不首发时球队的表现.html",
+          "description": "考文垂 · epl · 2026-2027；统计范围：本赛季本地赛程全部已完赛比赛。关键球员取同范围 players 榜 goals、assists、tackles、clearances、successfulPasses、headersWon、interceptions、shotsBlocked 的本队最高值，跨队球员按本队期间拆分；并列全取，同一球员合并指标。进球沿用 Goal＋Penalty、不含乌龙的榜单口径；headersWon 为争顶成功次数。球队比分取赛程，首发取比赛 lineup.json 的11人名单；不首发包含替补及未出场。球衣号按球员ID取逐场统计或首发、替补名单中的号码，缺失或冲突显示“-”。共11场，首发可判定11场，未知0场。胜3分、平1分、负0分；场次为0表示该组没有可统计比赛。两组样本量可能不同，表格只描述比赛结果，不推断因果。"
+        },
+        {
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamProfile\\Coventry_City\\Coventry_City.json"
+        },
+        {
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamProfile\\Coventry_City\\考文垂.md"
+        }
+      ]
+    },
+    {
+      "team": "布莱顿",
+      "teamId": "60",
+      "status": "generated",
+      "files": [
+        "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamAgent\\Brighton_Hove_Albion\\球队概览.md",
+        "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamAgent\\Brighton_Hove_Albion\\球队概览.html"
+      ],
+      "sources": [
+        {
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamAgent\\Brighton_Hove_Albion\\关键球员不首发时球队的表现.html",
+          "description": "布莱顿 · epl · 2026-2027；统计范围：本赛季本地赛程全部已完赛比赛。关键球员取同范围 players 榜 goals、assists、tackles、clearances、successfulPasses、headersWon、interceptions、shotsBlocked 的本队最高值，跨队球员按本队期间拆分；并列全取，同一球员合并指标。进球沿用 Goal＋Penalty、不含乌龙的榜单口径；headersWon 为争顶成功次数。球队比分取赛程，首发取比赛 lineup.json 的11人名单；不首发包含替补及未出场。球衣号按球员ID取逐场统计或首发、替补名单中的号码，缺失或冲突显示“-”。共11场，首发可判定11场，未知0场。胜3分、平1分、负0分；场次为0表示该组没有可统计比赛。两组样本量可能不同，表格只描述比赛结果，不推断因果。"
+        },
+        {
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamProfile\\Brighton_Hove_Albion\\Brighton_Hove_Albion.json"
+        },
+        {
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamProfile\\Brighton_Hove_Albion\\布莱顿.md"
+        }
+      ]
+    },
+    {
+      "team": "桑德兰",
+      "teamId": "65",
+      "status": "generated",
+      "files": [
+        "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamAgent\\Sunderland_A.F.C\\球队概览.md",
+        "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamAgent\\Sunderland_A.F.C\\球队概览.html"
+      ],
+      "sources": [
+        {
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamAgent\\Sunderland_A.F.C\\关键球员不首发时球队的表现.html",
+          "description": "桑德兰 · epl · 2026-2027；统计范围：本赛季本地赛程全部已完赛比赛。关键球员取同范围 players 榜 goals、assists、tackles、clearances、successfulPasses、headersWon、interceptions、shotsBlocked 的本队最高值，跨队球员按本队期间拆分；并列全取，同一球员合并指标。进球沿用 Goal＋Penalty、不含乌龙的榜单口径；headersWon 为争顶成功次数。球队比分取赛程，首发取比赛 lineup.json 的11人名单；不首发包含替补及未出场。球衣号按球员ID取逐场统计或首发、替补名单中的号码，缺失或冲突显示“-”。共11场，首发可判定11场，未知0场。胜3分、平1分、负0分；场次为0表示该组没有可统计比赛。两组样本量可能不同，表格只描述比赛结果，不推断因果。"
+        },
+        {
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamProfile\\Sunderland_A.F.C\\Sunderland_A.F.C.json"
+        },
+        {
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamProfile\\Sunderland_A.F.C\\桑德兰.md"
+        }
+      ]
+    },
+    {
+      "team": "伊普斯维奇",
+      "teamId": "68",
+      "status": "generated",
+      "files": [
+        "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamAgent\\Ipswich_Town\\球队概览.md",
+        "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamAgent\\Ipswich_Town\\球队概览.html"
+      ],
+      "sources": [
+        {
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamAgent\\Ipswich_Town\\关键球员不首发时球队的表现.html",
+          "description": "伊普斯维奇 · epl · 2026-2027；统计范围：本赛季本地赛程全部已完赛比赛。关键球员取同范围 players 榜 goals、assists、tackles、clearances、successfulPasses、headersWon、interceptions、shotsBlocked 的本队最高值，跨队球员按本队期间拆分；并列全取，同一球员合并指标。进球沿用 Goal＋Penalty、不含乌龙的榜单口径；headersWon 为争顶成功次数。球队比分取赛程，首发取比赛 lineup.json 的11人名单；不首发包含替补及未出场。球衣号按球员ID取逐场统计或首发、替补名单中的号码，缺失或冲突显示“-”。共11场，首发可判定11场，未知0场。胜3分、平1分、负0分；场次为0表示该组没有可统计比赛。两组样本量可能不同，表格只描述比赛结果，不推断因果。"
+        },
+        {
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamProfile\\Ipswich_Town\\Ipswich_Town.json"
+        },
+        {
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamProfile\\Ipswich_Town\\伊普斯维奇.md"
+        }
+      ]
+    },
+    {
+      "team": "伯恩茅斯",
+      "teamId": "348",
+      "status": "generated",
+      "files": [
+        "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamAgent\\AFC_Bournemouth\\球队概览.md",
+        "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamAgent\\AFC_Bournemouth\\球队概览.html"
+      ],
+      "sources": [
+        {
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamAgent\\AFC_Bournemouth\\关键球员不首发时球队的表现.html",
+          "description": "伯恩茅斯 · epl · 2026-2027；统计范围：本赛季本地赛程全部已完赛比赛。关键球员取同范围 players 榜 goals、assists、tackles、clearances、successfulPasses、headersWon、interceptions、shotsBlocked 的本队最高值，跨队球员按本队期间拆分；并列全取，同一球员合并指标。进球沿用 Goal＋Penalty、不含乌龙的榜单口径；headersWon 为争顶成功次数。球队比分取赛程，首发取比赛 lineup.json 的11人名单；不首发包含替补及未出场。球衣号按球员ID取逐场统计或首发、替补名单中的号码，缺失或冲突显示“-”。共11场，首发可判定11场，未知0场。胜3分、平1分、负0分；场次为0表示该组没有可统计比赛。两组样本量可能不同，表格只描述比赛结果，不推断因果。"
+        },
+        {
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamProfile\\AFC_Bournemouth\\AFC_Bournemouth.json"
+        },
+        {
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamProfile\\AFC_Bournemouth\\伯恩茅斯.md"
+        }
+      ]
+    },
+    {
+      "team": "布伦特福德",
+      "teamId": "365",
+      "status": "generated",
+      "files": [
+        "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamAgent\\Brentford\\球队概览.md",
+        "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamAgent\\Brentford\\球队概览.html"
+      ],
+      "sources": [
+        {
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamAgent\\Brentford\\关键球员不首发时球队的表现.html",
+          "description": "布伦特福德 · epl · 2026-2027；统计范围：本赛季本地赛程全部已完赛比赛。关键球员取同范围 players 榜 goals、assists、tackles、clearances、successfulPasses、headersWon、interceptions、shotsBlocked 的本队最高值，跨队球员按本队期间拆分；并列全取，同一球员合并指标。进球沿用 Goal＋Penalty、不含乌龙的榜单口径；headersWon 为争顶成功次数。球队比分取赛程，首发取比赛 lineup.json 的11人名单；不首发包含替补及未出场。球衣号按球员ID取逐场统计或首发、替补名单中的号码，缺失或冲突显示“-”。共11场，首发可判定11场，未知0场。胜3分、平1分、负0分；场次为0表示该组没有可统计比赛。两组样本量可能不同，表格只描述比赛结果，不推断因果。"
+        },
+        {
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamProfile\\Brentford\\Brentford.json"
+        },
+        {
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamProfile\\Brentford\\布伦特福德.md"
+        }
+      ]
+    },
+    {
+      "team": "赫尔城",
+      "teamId": "384",
+      "status": "generated",
+      "files": [
+        "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamAgent\\Hull_City\\球队概览.md",
+        "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamAgent\\Hull_City\\球队概览.html"
+      ],
+      "sources": [
+        {
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamAgent\\Hull_City\\关键球员不首发时球队的表现.html",
+          "description": "赫尔城 · epl · 2026-2027；统计范围：本赛季本地赛程全部已完赛比赛。关键球员取同范围 players 榜 goals、assists、tackles、clearances、successfulPasses、headersWon、interceptions、shotsBlocked 的本队最高值，跨队球员按本队期间拆分；并列全取，同一球员合并指标。进球沿用 Goal＋Penalty、不含乌龙的榜单口径；headersWon 为争顶成功次数。球队比分取赛程，首发取比赛 lineup.json 的11人名单；不首发包含替补及未出场。球衣号按球员ID取逐场统计或首发、替补名单中的号码，缺失或冲突显示“-”。共11场，首发可判定11场，未知0场。胜3分、平1分、负0分；场次为0表示该组没有可统计比赛。两组样本量可能不同，表格只描述比赛结果，不推断因果。"
+        },
+        {
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamProfile\\Hull_City\\Hull_City.json"
+        },
+        {
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamProfile\\Hull_City\\赫尔城.md"
+        }
+      ]
+    }
+  ]
+}
