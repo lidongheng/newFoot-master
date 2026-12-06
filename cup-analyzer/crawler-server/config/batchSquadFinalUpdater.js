@@ -7,169 +7,187 @@ const { spawn } = require('child_process');
 const commandDelayMs = 500;
 
 // 按数组顺序逐队更新，未填写的其他属性沿用 squadTarget.js。
-// 中国时区 2026-11-28 至 2026-11-30 荷甲第14轮比赛球队。
+// 中国时区 2026-12-05 至 2026-12-07 英超第14轮比赛球队。
 const targets = [
   {
-    leagueSerial: '16',
-    leagueSlug: 'eredivisie',
+    leagueSerial: '36',
+    leagueSlug: 'epl',
     season: '2026-2027',
-    teamSerial: '236', // 格罗宁根（主队）vs 威廉二世
-    matchTime: '2026-11-28 03:00:00',
+    teamSerial: '24', // 切尔西（主队）vs 利物浦
+    matchTime: '2026-12-05 20:30:00',
     roundSerial: '14',
-    teamChineseName: '格罗宁根',
+    teamChineseName: '切尔西',
   },
   {
-    leagueSerial: '16',
-    leagueSlug: 'eredivisie',
+    leagueSerial: '36',
+    leagueSlug: 'epl',
     season: '2026-2027',
-    teamSerial: '225', // 威廉二世（客队）vs 格罗宁根
-    matchTime: '2026-11-28 03:00:00',
+    teamSerial: '25', // 利物浦（客队）vs 切尔西
+    matchTime: '2026-12-05 20:30:00',
     roundSerial: '14',
-    teamChineseName: '威廉二世',
+    teamChineseName: '利物浦',
   },
   {
-    leagueSerial: '16',
-    leagueSlug: 'eredivisie',
+    leagueSerial: '36',
+    leagueSlug: 'epl',
     season: '2026-2027',
-    teamSerial: '270', // SBV精英（主队）vs 特尔斯达
-    matchTime: '2026-11-28 23:30:00',
+    teamSerial: '56', // 利兹联（主队）vs 伊普斯维奇
+    matchTime: '2026-12-05 23:00:00',
     roundSerial: '14',
-    teamChineseName: 'SBV精英',
+    teamChineseName: '利兹联',
   },
   {
-    leagueSerial: '16',
-    leagueSlug: 'eredivisie',
+    leagueSerial: '36',
+    leagueSlug: 'epl',
     season: '2026-2027',
-    teamSerial: '279', // 特尔斯达（客队）vs SBV精英
-    matchTime: '2026-11-28 23:30:00',
+    teamSerial: '68', // 伊普斯维奇（客队）vs 利兹联
+    matchTime: '2026-12-05 23:00:00',
     roundSerial: '14',
-    teamChineseName: '特尔斯达',
+    teamChineseName: '伊普斯维奇',
   },
   {
-    leagueSerial: '16',
-    leagueSlug: 'eredivisie',
+    leagueSerial: '36',
+    leagueSlug: 'epl',
     season: '2026-2027',
-    teamSerial: '254', // 埃因霍温（主队）vs 前进之鹰
-    matchTime: '2026-11-29 01:45:00',
+    teamSerial: '27', // 曼彻斯特联（主队）vs 考文垂
+    matchTime: '2026-12-05 23:00:00',
     roundSerial: '14',
-    teamChineseName: '埃因霍温',
+    teamChineseName: '曼彻斯特联',
   },
   {
-    leagueSerial: '16',
-    leagueSlug: 'eredivisie',
+    leagueSerial: '36',
+    leagueSlug: 'epl',
     season: '2026-2027',
-    teamSerial: '280', // 前进之鹰（客队）vs 埃因霍温
-    matchTime: '2026-11-29 01:45:00',
+    teamSerial: '57', // 考文垂（客队）vs 曼彻斯特联
+    matchTime: '2026-12-05 23:00:00',
     roundSerial: '14',
-    teamChineseName: '前进之鹰',
+    teamChineseName: '考文垂',
   },
   {
-    leagueSerial: '16',
-    leagueSlug: 'eredivisie',
+    leagueSerial: '36',
+    leagueSlug: 'epl',
     season: '2026-2027',
-    teamSerial: '288', // 坎布尔（主队）vs 鹿特丹斯巴达
-    matchTime: '2026-11-29 04:00:00',
+    teamSerial: '348', // 伯恩茅斯（主队）vs 赫尔城
+    matchTime: '2026-12-05 23:00:00',
     roundSerial: '14',
-    teamChineseName: '坎布尔',
+    teamChineseName: '伯恩茅斯',
   },
   {
-    leagueSerial: '16',
-    leagueSlug: 'eredivisie',
+    leagueSerial: '36',
+    leagueSlug: 'epl',
     season: '2026-2027',
-    teamSerial: '273', // 鹿特丹斯巴达（客队）vs 坎布尔
-    matchTime: '2026-11-29 04:00:00',
+    teamSerial: '384', // 赫尔城（客队）vs 伯恩茅斯
+    matchTime: '2026-12-05 23:00:00',
     roundSerial: '14',
-    teamChineseName: '鹿特丹斯巴达',
+    teamChineseName: '赫尔城',
   },
   {
-    leagueSerial: '16',
-    leagueSlug: 'eredivisie',
+    leagueSerial: '36',
+    leagueSlug: 'epl',
     season: '2026-2027',
-    teamSerial: '256', // 海牙（主队）vs 乌德勒支
-    matchTime: '2026-11-29 19:15:00',
+    teamSerial: '20', // 阿斯顿维拉（主队）vs 水晶宫
+    matchTime: '2026-12-05 23:00:00',
     roundSerial: '14',
-    teamChineseName: '海牙',
+    teamChineseName: '阿斯顿维拉',
   },
   {
-    leagueSerial: '16',
-    leagueSlug: 'eredivisie',
+    leagueSerial: '36',
+    leagueSlug: 'epl',
     season: '2026-2027',
-    teamSerial: '237', // 乌德勒支（客队）vs 海牙
-    matchTime: '2026-11-29 19:15:00',
+    teamSerial: '35', // 水晶宫（客队）vs 阿斯顿维拉
+    matchTime: '2026-12-05 23:00:00',
     roundSerial: '14',
-    teamChineseName: '乌德勒支',
+    teamChineseName: '水晶宫',
   },
   {
-    leagueSerial: '16',
-    leagueSlug: 'eredivisie',
+    leagueSerial: '36',
+    leagueSlug: 'epl',
     season: '2026-2027',
-    teamSerial: '252', // 费耶诺德（主队）vs 阿贾克斯
-    matchTime: '2026-11-29 21:30:00',
+    teamSerial: '49', // 诺丁汉森林（主队）vs 布莱顿
+    matchTime: '2026-12-06 01:30:00',
     roundSerial: '14',
-    teamChineseName: '费耶诺德',
+    teamChineseName: '诺丁汉森林',
   },
   {
-    leagueSerial: '16',
-    leagueSlug: 'eredivisie',
+    leagueSerial: '36',
+    leagueSlug: 'epl',
     season: '2026-2027',
-    teamSerial: '253', // 阿贾克斯（客队）vs 费耶诺德
-    matchTime: '2026-11-29 21:30:00',
+    teamSerial: '60', // 布莱顿（客队）vs 诺丁汉森林
+    matchTime: '2026-12-06 01:30:00',
     roundSerial: '14',
-    teamChineseName: '阿贾克斯',
+    teamChineseName: '布莱顿',
   },
   {
-    leagueSerial: '16',
-    leagueSlug: 'eredivisie',
+    leagueSerial: '36',
+    leagueSlug: 'epl',
     season: '2026-2027',
-    teamSerial: '274', // 福图纳锡塔德（主队）vs 海伦芬
-    matchTime: '2026-11-29 21:30:00',
+    teamSerial: '365', // 布伦特福德（主队）vs 曼彻斯特城
+    matchTime: '2026-12-06 04:00:00',
     roundSerial: '14',
-    teamChineseName: '福图纳锡塔德',
+    teamChineseName: '布伦特福德',
   },
   {
-    leagueSerial: '16',
-    leagueSlug: 'eredivisie',
+    leagueSerial: '36',
+    leagueSlug: 'epl',
     season: '2026-2027',
-    teamSerial: '235', // 海伦芬（客队）vs 福图纳锡塔德
-    matchTime: '2026-11-29 21:30:00',
+    teamSerial: '26', // 曼彻斯特城（客队）vs 布伦特福德
+    matchTime: '2026-12-06 04:00:00',
     roundSerial: '14',
-    teamChineseName: '海伦芬',
+    teamChineseName: '曼彻斯特城',
   },
   {
-    leagueSerial: '16',
-    leagueSlug: 'eredivisie',
+    leagueSerial: '36',
+    leagueSlug: 'epl',
     season: '2026-2027',
-    teamSerial: '414', // 兹沃勒（主队）vs 阿尔克马尔
-    matchTime: '2026-11-29 23:45:00',
+    teamSerial: '28', // 纽卡斯尔联（主队）vs 桑德兰
+    matchTime: '2026-12-06 22:00:00',
     roundSerial: '14',
-    teamChineseName: '兹沃勒',
+    teamChineseName: '纽卡斯尔联',
   },
   {
-    leagueSerial: '16',
-    leagueSlug: 'eredivisie',
+    leagueSerial: '36',
+    leagueSlug: 'epl',
     season: '2026-2027',
-    teamSerial: '234', // 阿尔克马尔（客队）vs 兹沃勒
-    matchTime: '2026-11-29 23:45:00',
+    teamSerial: '65', // 桑德兰（客队）vs 纽卡斯尔联
+    matchTime: '2026-12-06 22:00:00',
     roundSerial: '14',
-    teamChineseName: '阿尔克马尔',
+    teamChineseName: '桑德兰',
   },
   {
-    leagueSerial: '16',
-    leagueSlug: 'eredivisie',
+    leagueSerial: '36',
+    leagueSlug: 'epl',
     season: '2026-2027',
-    teamSerial: '239', // 奈梅亨（主队）vs 特温特
-    matchTime: '2026-11-30 03:00:00',
+    teamSerial: '31', // 埃弗顿（主队）vs 富勒姆
+    matchTime: '2026-12-06 22:00:00',
     roundSerial: '14',
-    teamChineseName: '奈梅亨',
+    teamChineseName: '埃弗顿',
   },
   {
-    leagueSerial: '16',
-    leagueSlug: 'eredivisie',
+    leagueSerial: '36',
+    leagueSlug: 'epl',
     season: '2026-2027',
-    teamSerial: '250', // 特温特（客队）vs 奈梅亨
-    matchTime: '2026-11-30 03:00:00',
+    teamSerial: '29', // 富勒姆（客队）vs 埃弗顿
+    matchTime: '2026-12-06 22:00:00',
     roundSerial: '14',
-    teamChineseName: '特温特',
+    teamChineseName: '富勒姆',
+  },
+  {
+    leagueSerial: '36',
+    leagueSlug: 'epl',
+    season: '2026-2027',
+    teamSerial: '33', // 托特纳姆热刺（主队）vs 阿森纳
+    matchTime: '2026-12-07 00:30:00',
+    roundSerial: '14',
+    teamChineseName: '托特纳姆热刺',
+  },
+  {
+    leagueSerial: '36',
+    leagueSlug: 'epl',
+    season: '2026-2027',
+    teamSerial: '19', // 阿森纳（客队）vs 托特纳姆热刺
+    matchTime: '2026-12-07 00:30:00',
+    roundSerial: '14',
+    teamChineseName: '阿森纳',
   },
 ];
 

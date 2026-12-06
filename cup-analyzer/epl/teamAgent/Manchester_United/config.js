@@ -5,5 +5,7 @@ module.exports = {
   season: '2026-2027',
   teamSerial: '27',
   teamChineseName: '曼彻斯特联',
+  // 未来赛程来源使用的球队简称。
+  teamAliases: ['曼联'],
   teamEnglishName: 'Manchester United',
 };

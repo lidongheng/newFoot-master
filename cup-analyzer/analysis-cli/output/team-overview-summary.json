@@ -1,552 +1,551 @@
 {
-  "league": "serieA",
+  "league": "epl",
   "season": "2026-2027",
   "scope": "沿用现有报告；画像文案与关键指标可能来自不同统计范围，均不重算。",
   "sources": [
     {
-      "file": "C:\\www\\newFoot-master\\cup-analyzer\\serieA\\teamAgent\\xG告诉我们的故事.html",
-      "description": "意甲（serieA） · 2026-2027；数据来源：leagueRanking/26-27/teams 下的 standings、averageXg、averageShots、goalsMinusXg JSON。指标直接引用源值；统计范围及有效场次以源榜单为准。总亚盘排名、总亚盘赢盘率（%）直接读取 data/l34.js 的 TotalPanLu 下标 0、10；总大小盘排名、大球率（%）直接读取 data/bs34.js 的 TotalBs 下标 0、6，通过下标 1 的球队ID关联。四列沿用本地源文件的总盘统计范围，不随轮次、日期或阶段筛选重算；杯赛源总盘可能包含资格赛，不代表仅正赛范围。"
+      "file": "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamAgent\\xG告诉我们的故事.html",
+      "description": "英超（epl） · 2026-2027；数据来源：leagueRanking/26-27/teams 下的 standings、averageXg、averageShots、goalsMinusXg JSON。指标直接引用源值；统计范围及有效场次以源榜单为准。总亚盘排名、总亚盘赢盘率（%）直接读取 data/l36.js 的 TotalPanLu 下标 0、10；总大小盘排名、大球率（%）直接读取 data/bs36.js 的 TotalBs 下标 0、6，通过下标 1 的球队ID关联。四列沿用本地源文件的总盘统计范围，不随轮次、日期或阶段筛选重算；杯赛源总盘可能包含资格赛，不代表仅正赛范围。"
     },
     {
-      "file": "C:\\www\\newFoot-master\\cup-analyzer\\serieA\\teamAgent\\球队战力.html",
-      "description": "意甲（serieA） · 2026-2027；数据来源：leagueRanking/26-27/teams 下的 standings、homeStandings、totalMarketValue JSON。指标直接引用源值；统计范围及有效场次以源榜单为准。积分排名沿用总积分榜；胜场、主场胜场按数量降序排名，同值并列（1、1、3）。球队总身价排名及总身价（万）直接引用 totalMarketValue JSON，源值为 null 时显示缺失。"
+      "file": "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamAgent\\球队战力.html",
+      "description": "英超（epl） · 2026-2027；数据来源：leagueRanking/26-27/teams 下的 standings、homeStandings、totalMarketValue JSON。指标直接引用源值；统计范围及有效场次以源榜单为准。积分排名沿用总积分榜；胜场、主场胜场按数量降序排名，同值并列（1、1、3）。球队总身价排名及总身价（万）直接引用 totalMarketValue JSON，源值为 null 时显示缺失。"
     },
     {
-      "file": "C:\\www\\newFoot-master\\cup-analyzer\\serieA\\teamAgent\\赛程难度排行榜.html",
-      "description": "serieA · 2026-2027；统计时刻：北京时间2026/11/28 16:15:58。每队取状态为0、开赛时间晚于统计时刻的最近5场联赛比赛。赛程来源：data/s34.js；对手排名来源：leagueRanking/26-27/teams/standings/standings.json。难度值＝所选对手总积分榜名次之和÷实际比赛数，值越低越凶险、排名越靠前。同值并列；不足指定场数时按实际场数计算，无未来比赛者不计算难度和排名并置于表尾。平均排名显示两位小数，排序使用未舍入值。"
+      "file": "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamAgent\\赛程难度排行榜.html",
+      "description": "epl · 2026-2027；统计时刻：北京时间2026/12/5 13:33:29。每队取状态为0、开赛时间晚于统计时刻的最近5场联赛比赛。赛程来源：data/s36.js；对手排名来源：leagueRanking/26-27/teams/standings/standings.json。难度值＝所选对手总积分榜名次之和÷实际比赛数，值越低越凶险、排名越靠前。同值并列；不足指定场数时按实际场数计算，无未来比赛者不计算难度和排名并置于表尾。平均排名显示两位小数，排序使用未舍入值。"
     },
     {
-      "file": "C:\\www\\newFoot-master\\cup-analyzer\\serieA\\data\\冠军赔率.json",
-      "league": "serieA",
+      "file": "C:\\www\\newFoot-master\\cup-analyzer\\epl\\data\\冠军赔率.json",
+      "league": "epl",
       "market": "winner",
       "season": "2026/27",
       "collectedAt": "2026-11-29",
       "collectionTimezone": "Asia/Shanghai",
       "oddsFormat": "decimal",
       "oddsBasis": "BettingOdds.com 页面所列博彩公司报价中的最高赔率，分数赔率按“分子 ÷ 分母 + 1”换算为含本金的十进制赔率，保留两位小数。",
-      "quoteTimeNote": "2026-11-27 01:09（来源页面标注，未注明时区）。",
-      "sourceUrl": "https://www.bettingodds.com/football/serie-a",
+      "quoteTimeNote": "2026-11-28 22:11（来源页面标注，未注明时区）。",
+      "sourceUrl": "https://www.bettingodds.com/football/premier-league/winner",
       "notes": [
         "采集日期不等于报价日期；各公司报价可能不同步，以下保留来源报价，不视为市场共识。"
       ],
-      "quotedAt": "2026-11-27 01:09"
+      "quotedAt": "2026-11-28 22:11"
     },
     {
-      "file": "C:\\www\\newFoot-master\\cup-analyzer\\serieA\\data\\降级赔率.json",
-      "league": "serieA",
+      "file": "C:\\www\\newFoot-master\\cup-analyzer\\epl\\data\\降级赔率.json",
+      "league": "epl",
       "market": "relegation",
       "season": "2026/27",
       "collectedAt": "2026-11-29",
       "collectionTimezone": "Asia/Shanghai",
       "oddsFormat": "decimal",
-      "oddsBasis": "BettingLounge 页面“Probability to Be Relegated”表列出的各队最佳报价，分数赔率按“分子 ÷ 分母 + 1”换算为含本金的十进制赔率，保留两位小数。",
-      "quoteTimeNote": "2026-11-23（来源页面标注，未注明时区）。",
-      "sourceUrl": "https://bettinglounge.co.uk/odds/football/serie-a/relegation/",
+      "oddsBasis": "BettingOdds.com 页面所列博彩公司报价中的最高赔率，分数赔率按“分子 ÷ 分母 + 1”换算为含本金的十进制赔率，保留两位小数。",
+      "quoteTimeNote": "2026-11-28 20:43（来源页面标注，未注明时区）。",
+      "sourceUrl": "https://www.bettingodds.com/football/premier-league/relegation",
       "notes": [
-        "采集日期不等于报价日期；各公司报价可能不同步，以下保留来源报价，不视为市场共识。",
-        "本次取得的完整表为 2026-11-23 快照，未标为 11 月 29 日实时价。"
+        "采集日期不等于报价日期；各公司报价可能不同步，以下保留来源报价，不视为市场共识。"
       ],
-      "quotedAt": "2026-11-23"
+      "quotedAt": "2026-11-28 20:43"
     }
   ],
   "results": [
     {
-      "team": "AC米兰",
-      "teamId": "150",
+      "team": "阿森纳",
+      "teamId": "19",
       "status": "generated",
       "files": [
-        "C:\\www\\newFoot-master\\cup-analyzer\\serieA\\teamAgent\\AC_Milan\\球队概览.md",
-        "C:\\www\\newFoot-master\\cup-analyzer\\serieA\\teamAgent\\AC_Milan\\球队概览.html"
+        "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamAgent\\Arsenal\\球队概览.md",
+        "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamAgent\\Arsenal\\球队概览.html"
       ],
       "sources": [
         {
-          "file": "C:\\www\\newFoot-master\\cup-analyzer\\serieA\\teamAgent\\AC_Milan\\关键球员不首发时球队的表现.html",
-          "description": "AC米兰 · serieA · 2026-2027；统计范围：本赛季本地赛程全部已完赛比赛。关键球员取同范围 players 榜 goals、assists、tackles、clearances、successfulPasses、headersWon、interceptions、shotsBlocked 的本队正数最高值，最高值为0的指标不选人，跨队球员按本队期间拆分；正数最高值并列全取，同一球员合并指标。进球沿用 Goal＋Penalty、不含乌龙的榜单口径；headersWon 为争顶成功次数。球队比分取赛程，首发取比赛 lineup.json 的11人名单；不首发包含替补及未出场。球衣号按球员ID取逐场统计或首发、替补名单中的号码，缺失或冲突显示“-”。共12场，首发可判定12场，未知0场。胜3分、平1分、负0分；场次为0表示该组没有可统计比赛。两组样本量可能不同，表格只描述比赛结果，不推断因果。数据缺口：抢断：埃尔哈吉西塞（349795）缺少本队有效数据，未参与最高值选择；解围次数：埃尔哈吉西塞（349795）缺少本队有效数据，未参与最高值选择；传球成功次数：埃尔哈吉西塞（349795）缺少本队有效数据，未参与最高值选择；争顶成功：埃尔哈吉西塞（349795）缺少本队有效数据，未参与最高值选择；拦截：埃尔哈吉西塞（349795）缺少本队有效数据，未参与最高值选择；封堵：埃尔哈吉西塞（349795）缺少本队有效数据，未参与最高值选择。"
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamAgent\\Arsenal\\关键球员不首发时球队的表现.html",
+          "description": "阿森纳 · epl · 2026-2027；统计范围：本赛季本地赛程全部已完赛比赛。关键球员取同范围 players 榜 goals、assists、tackles、clearances、successfulPasses、headersWon、interceptions、shotsBlocked 的本队正数最高值，最高值为0的指标不选人，跨队球员按本队期间拆分；正数最高值并列全取，同一球员合并指标。进球沿用 Goal＋Penalty、不含乌龙的榜单口径；headersWon 为争顶成功次数。球队比分取赛程，首发取比赛 lineup.json 的11人名单；不首发包含替补及未出场。球衣号按球员ID取逐场统计或首发、替补名单中的号码，缺失或冲突显示“-”。共13场，首发可判定13场，未知0场。胜3分、平1分、负0分；场次为0表示该组没有可统计比赛。两组样本量可能不同，表格只描述比赛结果，不推断因果。"
         },
         {
-          "file": "C:\\www\\newFoot-master\\cup-analyzer\\serieA\\teamAgent\\AC_Milan\\球队未来一个月赛程.html",
-          "description": "AC米兰 · serieA · 2026-2027；来源：../../teamProfile/AC_Milan/AC_Milan.json。基准比赛时间（matchTime）：2026-12-01 03:45:00；截止时间：2026-12-31 03:45:00，均为北京时间。本场距上一场：98小时。展示最近3场已完赛、本场及之后30天内（含截止时刻）的全部赛事，共8场。按开球时间排序，间隔为距上一场开球的小时数；最早一场无上一场记录，间隔和等级留空。危险：≤66小时；警告：>66且≤92小时；良好：>92且≤120小时；一周一赛：>120小时。小时数最多显示两位小数。连续三场首尾≤144小时标6天3场，>144且≤168小时标7天3场，备注写在第三场，重叠窗口分别保留。"
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamAgent\\Arsenal\\球队未来一个月赛程.html",
+          "description": "阿森纳 · epl · 2026-2027；来源：../../teamProfile/Arsenal/Arsenal.json。基准比赛时间（matchTime）：2026-12-07 00:30:00；截止时间：2027-01-06 00:30:00，均为北京时间。本场距上一场：92.25小时。展示最近3场已完赛、本场及之后30天内（含截止时刻）的全部赛事，共10场。按开球时间排序，间隔为距上一场开球的小时数；最早一场无上一场记录，间隔和等级留空。危险：≤66小时；警告：>66且≤92小时；良好：>92且≤120小时；一周一赛：>120小时。小时数最多显示两位小数。连续三场首尾≤144小时标6天3场，>144且≤168小时标7天3场，备注写在第三场，重叠窗口分别保留。"
         },
         {
-          "file": "C:\\www\\newFoot-master\\cup-analyzer\\serieA\\teamProfile\\AC_Milan\\AC_Milan.json"
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamProfile\\Arsenal\\Arsenal.json"
         },
         {
-          "file": "C:\\www\\newFoot-master\\cup-analyzer\\serieA\\teamProfile\\AC_Milan\\AC米兰.md"
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamProfile\\Arsenal\\阿森纳.md"
         }
       ]
     },
     {
-      "team": "国际米兰",
-      "teamId": "152",
+      "team": "阿斯顿维拉",
+      "teamId": "20",
       "status": "generated",
       "files": [
-        "C:\\www\\newFoot-master\\cup-analyzer\\serieA\\teamAgent\\Inter_Milan\\球队概览.md",
-        "C:\\www\\newFoot-master\\cup-analyzer\\serieA\\teamAgent\\Inter_Milan\\球队概览.html"
+        "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamAgent\\Aston_Villa\\球队概览.md",
+        "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamAgent\\Aston_Villa\\球队概览.html"
       ],
       "sources": [
         {
-          "file": "C:\\www\\newFoot-master\\cup-analyzer\\serieA\\teamAgent\\Inter_Milan\\关键球员不首发时球队的表现.html",
-          "description": "国际米兰 · serieA · 2026-2027；统计范围：本赛季本地赛程全部已完赛比赛。关键球员取同范围 players 榜 goals、assists、tackles、clearances、successfulPasses、headersWon、interceptions、shotsBlocked 的本队正数最高值，最高值为0的指标不选人，跨队球员按本队期间拆分；正数最高值并列全取，同一球员合并指标。进球沿用 Goal＋Penalty、不含乌龙的榜单口径；headersWon 为争顶成功次数。球队比分取赛程，首发取比赛 lineup.json 的11人名单；不首发包含替补及未出场。球衣号按球员ID取逐场统计或首发、替补名单中的号码，缺失或冲突显示“-”。共12场，首发可判定12场，未知0场。胜3分、平1分、负0分；场次为0表示该组没有可统计比赛。两组样本量可能不同，表格只描述比赛结果，不推断因果。"
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamAgent\\Aston_Villa\\关键球员不首发时球队的表现.html",
+          "description": "阿斯顿维拉 · epl · 2026-2027；统计范围：本赛季本地赛程全部已完赛比赛。关键球员取同范围 players 榜 goals、assists、tackles、clearances、successfulPasses、headersWon、interceptions、shotsBlocked 的本队正数最高值，最高值为0的指标不选人，跨队球员按本队期间拆分；正数最高值并列全取，同一球员合并指标。进球沿用 Goal＋Penalty、不含乌龙的榜单口径；headersWon 为争顶成功次数。球队比分取赛程，首发取比赛 lineup.json 的11人名单；不首发包含替补及未出场。球衣号按球员ID取逐场统计或首发、替补名单中的号码，缺失或冲突显示“-”。共13场，首发可判定13场，未知0场。胜3分、平1分、负0分；场次为0表示该组没有可统计比赛。两组样本量可能不同，表格只描述比赛结果，不推断因果。"
         },
         {
-          "file": "C:\\www\\newFoot-master\\cup-analyzer\\serieA\\teamAgent\\Inter_Milan\\球队未来一个月赛程.html",
-          "description": "国际米兰 · serieA · 2026-2027；来源：../../teamProfile/Inter_Milan/Inter_Milan.json。基准比赛时间（matchTime）：2026-11-29 03:45:00；截止时间：2026-12-29 03:45:00，均为北京时间。本场距上一场：71.75小时。展示最近3场已完赛、本场及之后30天内（含截止时刻）的全部赛事，共10场。按开球时间排序，间隔为距上一场开球的小时数；最早一场无上一场记录，间隔和等级留空。危险：≤66小时；警告：>66且≤92小时；良好：>92且≤120小时；一周一赛：>120小时。小时数最多显示两位小数。连续三场首尾≤144小时标6天3场，>144且≤168小时标7天3场，备注写在第三场，重叠窗口分别保留。"
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamAgent\\Aston_Villa\\球队未来一个月赛程.html",
+          "description": "阿斯顿维拉 · epl · 2026-2027；来源：../../teamProfile/Aston_Villa/Aston_Villa.json。基准比赛时间（matchTime）：2026-12-05 23:00:00；截止时间：2027-01-04 23:00:00，均为北京时间。本场距上一场：66.75小时。展示最近3场已完赛、本场及之后30天内（含截止时刻）的全部赛事，共10场。按开球时间排序，间隔为距上一场开球的小时数；最早一场无上一场记录，间隔和等级留空。危险：≤66小时；警告：>66且≤92小时；良好：>92且≤120小时；一周一赛：>120小时。小时数最多显示两位小数。连续三场首尾≤144小时标6天3场，>144且≤168小时标7天3场，备注写在第三场，重叠窗口分别保留。"
         },
         {
-          "file": "C:\\www\\newFoot-master\\cup-analyzer\\serieA\\teamProfile\\Inter_Milan\\Inter_Milan.json"
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamProfile\\Aston_Villa\\Aston_Villa.json"
         },
         {
-          "file": "C:\\www\\newFoot-master\\cup-analyzer\\serieA\\teamProfile\\Inter_Milan\\国际米兰.md"
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamProfile\\Aston_Villa\\阿斯顿维拉.md"
         }
       ]
     },
     {
-      "team": "亚特兰大",
-      "teamId": "154",
+      "team": "切尔西",
+      "teamId": "24",
       "status": "generated",
       "files": [
-        "C:\\www\\newFoot-master\\cup-analyzer\\serieA\\teamAgent\\Atalanta\\球队概览.md",
-        "C:\\www\\newFoot-master\\cup-analyzer\\serieA\\teamAgent\\Atalanta\\球队概览.html"
+        "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamAgent\\Chelsea\\球队概览.md",
+        "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamAgent\\Chelsea\\球队概览.html"
       ],
       "sources": [
         {
-          "file": "C:\\www\\newFoot-master\\cup-analyzer\\serieA\\teamAgent\\Atalanta\\关键球员不首发时球队的表现.html",
-          "description": "亚特兰大 · serieA · 2026-2027；统计范围：本赛季本地赛程全部已完赛比赛。关键球员取同范围 players 榜 goals、assists、tackles、clearances、successfulPasses、headersWon、interceptions、shotsBlocked 的本队正数最高值，最高值为0的指标不选人，跨队球员按本队期间拆分；正数最高值并列全取，同一球员合并指标。进球沿用 Goal＋Penalty、不含乌龙的榜单口径；headersWon 为争顶成功次数。球队比分取赛程，首发取比赛 lineup.json 的11人名单；不首发包含替补及未出场。球衣号按球员ID取逐场统计或首发、替补名单中的号码，缺失或冲突显示“-”。共12场，首发可判定12场，未知0场。胜3分、平1分、负0分；场次为0表示该组没有可统计比赛。两组样本量可能不同，表格只描述比赛结果，不推断因果。"
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamAgent\\Chelsea\\关键球员不首发时球队的表现.html",
+          "description": "切尔西 · epl · 2026-2027；统计范围：本赛季本地赛程全部已完赛比赛。关键球员取同范围 players 榜 goals、assists、tackles、clearances、successfulPasses、headersWon、interceptions、shotsBlocked 的本队正数最高值，最高值为0的指标不选人，跨队球员按本队期间拆分；正数最高值并列全取，同一球员合并指标。进球沿用 Goal＋Penalty、不含乌龙的榜单口径；headersWon 为争顶成功次数。球队比分取赛程，首发取比赛 lineup.json 的11人名单；不首发包含替补及未出场。球衣号按球员ID取逐场统计或首发、替补名单中的号码，缺失或冲突显示“-”。共13场，首发可判定13场，未知0场。胜3分、平1分、负0分；场次为0表示该组没有可统计比赛。两组样本量可能不同，表格只描述比赛结果，不推断因果。"
         },
         {
-          "file": "C:\\www\\newFoot-master\\cup-analyzer\\serieA\\teamAgent\\Atalanta\\球队未来一个月赛程.html",
-          "description": "亚特兰大 · serieA · 2026-2027；来源：../../teamProfile/Atalanta/Atalanta.json。基准比赛时间（matchTime）：2026-12-01 01:30:00；截止时间：2026-12-31 01:30:00，均为北京时间。本场距上一场：93.5小时。展示最近3场已完赛、本场及之后30天内（含截止时刻）的全部赛事，共9场。按开球时间排序，间隔为距上一场开球的小时数；最早一场无上一场记录，间隔和等级留空。危险：≤66小时；警告：>66且≤92小时；良好：>92且≤120小时；一周一赛：>120小时。小时数最多显示两位小数。连续三场首尾≤144小时标6天3场，>144且≤168小时标7天3场，备注写在第三场，重叠窗口分别保留。"
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamAgent\\Chelsea\\球队未来一个月赛程.html",
+          "description": "切尔西 · epl · 2026-2027；来源：../../teamProfile/Chelsea/Chelsea.json。基准比赛时间（matchTime）：2026-12-05 20:30:00；截止时间：2027-01-04 20:30:00，均为北京时间。本场距上一场：65小时。展示最近3场已完赛、本场及之后30天内（含截止时刻）的全部赛事，共9场。按开球时间排序，间隔为距上一场开球的小时数；最早一场无上一场记录，间隔和等级留空。危险：≤66小时；警告：>66且≤92小时；良好：>92且≤120小时；一周一赛：>120小时。小时数最多显示两位小数。连续三场首尾≤144小时标6天3场，>144且≤168小时标7天3场，备注写在第三场，重叠窗口分别保留。"
         },
         {
-          "file": "C:\\www\\newFoot-master\\cup-analyzer\\serieA\\teamProfile\\Atalanta\\Atalanta.json"
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamProfile\\Chelsea\\Chelsea.json"
         },
         {
-          "file": "C:\\www\\newFoot-master\\cup-analyzer\\serieA\\teamProfile\\Atalanta\\亚特兰大.md"
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamProfile\\Chelsea\\切尔西.md"
         }
       ]
     },
     {
-      "team": "莱切",
-      "teamId": "158",
+      "team": "利物浦",
+      "teamId": "25",
       "status": "generated",
       "files": [
-        "C:\\www\\newFoot-master\\cup-analyzer\\serieA\\teamAgent\\Lecce\\球队概览.md",
-        "C:\\www\\newFoot-master\\cup-analyzer\\serieA\\teamAgent\\Lecce\\球队概览.html"
+        "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamAgent\\Liverpool\\球队概览.md",
+        "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamAgent\\Liverpool\\球队概览.html"
       ],
       "sources": [
         {
-          "file": "C:\\www\\newFoot-master\\cup-analyzer\\serieA\\teamAgent\\Lecce\\关键球员不首发时球队的表现.html",
-          "description": "莱切 · serieA · 2026-2027；统计范围：本赛季本地赛程全部已完赛比赛。关键球员取同范围 players 榜 goals、assists、tackles、clearances、successfulPasses、headersWon、interceptions、shotsBlocked 的本队正数最高值，最高值为0的指标不选人，跨队球员按本队期间拆分；正数最高值并列全取，同一球员合并指标。进球沿用 Goal＋Penalty、不含乌龙的榜单口径；headersWon 为争顶成功次数。球队比分取赛程，首发取比赛 lineup.json 的11人名单；不首发包含替补及未出场。球衣号按球员ID取逐场统计或首发、替补名单中的号码，缺失或冲突显示“-”。共12场，首发可判定12场，未知0场。胜3分、平1分、负0分；场次为0表示该组没有可统计比赛。两组样本量可能不同，表格只描述比赛结果，不推断因果。"
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamAgent\\Liverpool\\关键球员不首发时球队的表现.html",
+          "description": "利物浦 · epl · 2026-2027；统计范围：本赛季本地赛程全部已完赛比赛。关键球员取同范围 players 榜 goals、assists、tackles、clearances、successfulPasses、headersWon、interceptions、shotsBlocked 的本队正数最高值，最高值为0的指标不选人，跨队球员按本队期间拆分；正数最高值并列全取，同一球员合并指标。进球沿用 Goal＋Penalty、不含乌龙的榜单口径；headersWon 为争顶成功次数。球队比分取赛程，首发取比赛 lineup.json 的11人名单；不首发包含替补及未出场。球衣号按球员ID取逐场统计或首发、替补名单中的号码，缺失或冲突显示“-”。共13场，首发可判定13场，未知0场。胜3分、平1分、负0分；场次为0表示该组没有可统计比赛。两组样本量可能不同，表格只描述比赛结果，不推断因果。"
         },
         {
-          "file": "C:\\www\\newFoot-master\\cup-analyzer\\serieA\\teamAgent\\Lecce\\球队未来一个月赛程.html",
-          "description": "莱切 · serieA · 2026-2027；来源：../../teamProfile/Lecce/Lecce.json。基准比赛时间（matchTime）：2026-12-01 01:30:00；截止时间：2026-12-31 01:30:00，均为北京时间。本场距上一场：219.5小时。展示最近3场已完赛、本场及之后30天内（含截止时刻）的全部赛事，共7场。按开球时间排序，间隔为距上一场开球的小时数；最早一场无上一场记录，间隔和等级留空。危险：≤66小时；警告：>66且≤92小时；良好：>92且≤120小时；一周一赛：>120小时。小时数最多显示两位小数。连续三场首尾≤144小时标6天3场，>144且≤168小时标7天3场，备注写在第三场，重叠窗口分别保留。"
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamAgent\\Liverpool\\球队未来一个月赛程.html",
+          "description": "利物浦 · epl · 2026-2027；来源：../../teamProfile/Liverpool/Liverpool.json。基准比赛时间（matchTime）：2026-12-05 20:30:00；截止时间：2027-01-04 20:30:00，均为北京时间。本场距上一场：65小时。展示最近3场已完赛、本场及之后30天内（含截止时刻）的全部赛事，共11场。按开球时间排序，间隔为距上一场开球的小时数；最早一场无上一场记录，间隔和等级留空。危险：≤66小时；警告：>66且≤92小时；良好：>92且≤120小时；一周一赛：>120小时。小时数最多显示两位小数。连续三场首尾≤144小时标6天3场，>144且≤168小时标7天3场，备注写在第三场，重叠窗口分别保留。"
         },
         {
-          "file": "C:\\www\\newFoot-master\\cup-analyzer\\serieA\\teamProfile\\Lecce\\Lecce.json"
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamProfile\\Liverpool\\Liverpool.json"
         },
         {
-          "file": "C:\\www\\newFoot-master\\cup-analyzer\\serieA\\teamProfile\\Lecce\\莱切.md"
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamProfile\\Liverpool\\利物浦.md"
         }
       ]
     },
     {
-      "team": "尤文图斯",
-      "teamId": "166",
+      "team": "曼彻斯特城",
+      "teamId": "26",
       "status": "generated",
       "files": [
-        "C:\\www\\newFoot-master\\cup-analyzer\\serieA\\teamAgent\\Juventus\\球队概览.md",
-        "C:\\www\\newFoot-master\\cup-analyzer\\serieA\\teamAgent\\Juventus\\球队概览.html"
+        "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamAgent\\Manchester_City\\球队概览.md",
+        "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamAgent\\Manchester_City\\球队概览.html"
       ],
       "sources": [
         {
-          "file": "C:\\www\\newFoot-master\\cup-analyzer\\serieA\\teamAgent\\Juventus\\关键球员不首发时球队的表现.html",
-          "description": "尤文图斯 · serieA · 2026-2027；统计范围：本赛季本地赛程全部已完赛比赛。关键球员取同范围 players 榜 goals、assists、tackles、clearances、successfulPasses、headersWon、interceptions、shotsBlocked 的本队正数最高值，最高值为0的指标不选人，跨队球员按本队期间拆分；正数最高值并列全取，同一球员合并指标。进球沿用 Goal＋Penalty、不含乌龙的榜单口径；headersWon 为争顶成功次数。球队比分取赛程，首发取比赛 lineup.json 的11人名单；不首发包含替补及未出场。球衣号按球员ID取逐场统计或首发、替补名单中的号码，缺失或冲突显示“-”。共12场，首发可判定12场，未知0场。胜3分、平1分、负0分；场次为0表示该组没有可统计比赛。两组样本量可能不同，表格只描述比赛结果，不推断因果。"
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamAgent\\Manchester_City\\关键球员不首发时球队的表现.html",
+          "description": "曼彻斯特城 · epl · 2026-2027；统计范围：本赛季本地赛程全部已完赛比赛。关键球员取同范围 players 榜 goals、assists、tackles、clearances、successfulPasses、headersWon、interceptions、shotsBlocked 的本队正数最高值，最高值为0的指标不选人，跨队球员按本队期间拆分；正数最高值并列全取，同一球员合并指标。进球沿用 Goal＋Penalty、不含乌龙的榜单口径；headersWon 为争顶成功次数。球队比分取赛程，首发取比赛 lineup.json 的11人名单；不首发包含替补及未出场。球衣号按球员ID取逐场统计或首发、替补名单中的号码，缺失或冲突显示“-”。共13场，首发可判定13场，未知0场。胜3分、平1分、负0分；场次为0表示该组没有可统计比赛。两组样本量可能不同，表格只描述比赛结果，不推断因果。"
         },
         {
-          "file": "C:\\www\\newFoot-master\\cup-analyzer\\serieA\\teamAgent\\Juventus\\球队未来一个月赛程.html",
-          "description": "尤文图斯 · serieA · 2026-2027；来源：../../teamProfile/Juventus/Juventus.json。基准比赛时间（matchTime）：2026-11-30 03:45:00；截止时间：2026-12-30 03:45:00，均为北京时间。本场距上一场：71.75小时。展示最近3场已完赛、本场及之后30天内（含截止时刻）的全部赛事，共9场。按开球时间排序，间隔为距上一场开球的小时数；最早一场无上一场记录，间隔和等级留空。危险：≤66小时；警告：>66且≤92小时；良好：>92且≤120小时；一周一赛：>120小时。小时数最多显示两位小数。连续三场首尾≤144小时标6天3场，>144且≤168小时标7天3场，备注写在第三场，重叠窗口分别保留。"
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamAgent\\Manchester_City\\球队未来一个月赛程.html",
+          "description": "曼彻斯特城 · epl · 2026-2027；来源：../../teamProfile/Manchester_City/Manchester_City.json。基准比赛时间（matchTime）：2026-12-06 04:00:00；截止时间：2027-01-05 04:00:00，均为北京时间。本场距上一场：72.5小时。展示最近3场已完赛、本场及之后30天内（含截止时刻）的全部赛事，共11场。按开球时间排序，间隔为距上一场开球的小时数；最早一场无上一场记录，间隔和等级留空。危险：≤66小时；警告：>66且≤92小时；良好：>92且≤120小时；一周一赛：>120小时。小时数最多显示两位小数。连续三场首尾≤144小时标6天3场，>144且≤168小时标7天3场，备注写在第三场，重叠窗口分别保留。"
         },
         {
-          "file": "C:\\www\\newFoot-master\\cup-analyzer\\serieA\\teamProfile\\Juventus\\Juventus.json"
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamProfile\\Manchester_City\\Manchester_City.json"
         },
         {
-          "file": "C:\\www\\newFoot-master\\cup-analyzer\\serieA\\teamProfile\\Juventus\\尤文图斯.md"
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamProfile\\Manchester_City\\曼彻斯特城.md"
         }
       ]
     },
     {
-      "team": "罗马",
-      "teamId": "174",
+      "team": "曼彻斯特联",
+      "teamId": "27",
       "status": "generated",
       "files": [
-        "C:\\www\\newFoot-master\\cup-analyzer\\serieA\\teamAgent\\AS_Roma\\球队概览.md",
-        "C:\\www\\newFoot-master\\cup-analyzer\\serieA\\teamAgent\\AS_Roma\\球队概览.html"
+        "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamAgent\\Manchester_United\\球队概览.md",
+        "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamAgent\\Manchester_United\\球队概览.html"
       ],
       "sources": [
         {
-          "file": "C:\\www\\newFoot-master\\cup-analyzer\\serieA\\teamAgent\\AS_Roma\\关键球员不首发时球队的表现.html",
-          "description": "罗马 · serieA · 2026-2027；统计范围：本赛季本地赛程全部已完赛比赛。关键球员取同范围 players 榜 goals、assists、tackles、clearances、successfulPasses、headersWon、interceptions、shotsBlocked 的本队正数最高值，最高值为0的指标不选人，跨队球员按本队期间拆分；正数最高值并列全取，同一球员合并指标。进球沿用 Goal＋Penalty、不含乌龙的榜单口径；headersWon 为争顶成功次数。球队比分取赛程，首发取比赛 lineup.json 的11人名单；不首发包含替补及未出场。球衣号按球员ID取逐场统计或首发、替补名单中的号码，缺失或冲突显示“-”。共12场，首发可判定12场，未知0场。胜3分、平1分、负0分；场次为0表示该组没有可统计比赛。两组样本量可能不同，表格只描述比赛结果，不推断因果。"
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamAgent\\Manchester_United\\关键球员不首发时球队的表现.html",
+          "description": "曼彻斯特联 · epl · 2026-2027；统计范围：本赛季本地赛程全部已完赛比赛。关键球员取同范围 players 榜 goals、assists、tackles、clearances、successfulPasses、headersWon、interceptions、shotsBlocked 的本队正数最高值，最高值为0的指标不选人，跨队球员按本队期间拆分；正数最高值并列全取，同一球员合并指标。进球沿用 Goal＋Penalty、不含乌龙的榜单口径；headersWon 为争顶成功次数。球队比分取赛程，首发取比赛 lineup.json 的11人名单；不首发包含替补及未出场。球衣号按球员ID取逐场统计或首发、替补名单中的号码，缺失或冲突显示“-”。共13场，首发可判定13场，未知0场。胜3分、平1分、负0分；场次为0表示该组没有可统计比赛。两组样本量可能不同，表格只描述比赛结果，不推断因果。"
         },
         {
-          "file": "C:\\www\\newFoot-master\\cup-analyzer\\serieA\\teamAgent\\AS_Roma\\球队未来一个月赛程.html",
-          "description": "罗马 · serieA · 2026-2027；来源：../../teamProfile/AS_Roma/AS_Roma.json。基准比赛时间（matchTime）：2026-11-30 01:00:00；截止时间：2026-12-30 01:00:00，均为北京时间。本场距上一场：93小时。展示最近3场已完赛、本场及之后30天内（含截止时刻）的全部赛事，共8场。按开球时间排序，间隔为距上一场开球的小时数；最早一场无上一场记录，间隔和等级留空。危险：≤66小时；警告：>66且≤92小时；良好：>92且≤120小时；一周一赛：>120小时。小时数最多显示两位小数。连续三场首尾≤144小时标6天3场，>144且≤168小时标7天3场，备注写在第三场，重叠窗口分别保留。"
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamAgent\\Manchester_United\\球队未来一个月赛程.html",
+          "description": "曼彻斯特联 · epl · 2026-2027；来源：../../teamProfile/Manchester_United/Manchester_United.json。基准比赛时间（matchTime）：2026-12-05 23:00:00；截止时间：2027-01-04 23:00:00，均为北京时间。本场距上一场：66.75小时。展示最近3场已完赛、本场及之后30天内（含截止时刻）的全部赛事，共10场。按开球时间排序，间隔为距上一场开球的小时数；最早一场无上一场记录，间隔和等级留空。危险：≤66小时；警告：>66且≤92小时；良好：>92且≤120小时；一周一赛：>120小时。小时数最多显示两位小数。连续三场首尾≤144小时标6天3场，>144且≤168小时标7天3场，备注写在第三场，重叠窗口分别保留。"
         },
         {
-          "file": "C:\\www\\newFoot-master\\cup-analyzer\\serieA\\teamProfile\\AS_Roma\\AS_Roma.json"
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamProfile\\Manchester_United\\Manchester_United.json"
         },
         {
-          "file": "C:\\www\\newFoot-master\\cup-analyzer\\serieA\\teamProfile\\AS_Roma\\罗马.md"
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamProfile\\Manchester_United\\曼彻斯特联.md"
         }
       ]
     },
     {
-      "team": "佛罗伦萨",
-      "teamId": "176",
+      "team": "纽卡斯尔联",
+      "teamId": "28",
       "status": "generated",
       "files": [
-        "C:\\www\\newFoot-master\\cup-analyzer\\serieA\\teamAgent\\Fiorentina\\球队概览.md",
-        "C:\\www\\newFoot-master\\cup-analyzer\\serieA\\teamAgent\\Fiorentina\\球队概览.html"
+        "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamAgent\\Newcastle_United\\球队概览.md",
+        "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamAgent\\Newcastle_United\\球队概览.html"
       ],
       "sources": [
         {
-          "file": "C:\\www\\newFoot-master\\cup-analyzer\\serieA\\teamAgent\\Fiorentina\\关键球员不首发时球队的表现.html",
-          "description": "佛罗伦萨 · serieA · 2026-2027；统计范围：本赛季本地赛程全部已完赛比赛。关键球员取同范围 players 榜 goals、assists、tackles、clearances、successfulPasses、headersWon、interceptions、shotsBlocked 的本队正数最高值，最高值为0的指标不选人，跨队球员按本队期间拆分；正数最高值并列全取，同一球员合并指标。进球沿用 Goal＋Penalty、不含乌龙的榜单口径；headersWon 为争顶成功次数。球队比分取赛程，首发取比赛 lineup.json 的11人名单；不首发包含替补及未出场。球衣号按球员ID取逐场统计或首发、替补名单中的号码，缺失或冲突显示“-”。共12场，首发可判定12场，未知0场。胜3分、平1分、负0分；场次为0表示该组没有可统计比赛。两组样本量可能不同，表格只描述比赛结果，不推断因果。"
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamAgent\\Newcastle_United\\关键球员不首发时球队的表现.html",
+          "description": "纽卡斯尔联 · epl · 2026-2027；统计范围：本赛季本地赛程全部已完赛比赛。关键球员取同范围 players 榜 goals、assists、tackles、clearances、successfulPasses、headersWon、interceptions、shotsBlocked 的本队正数最高值，最高值为0的指标不选人，跨队球员按本队期间拆分；正数最高值并列全取，同一球员合并指标。进球沿用 Goal＋Penalty、不含乌龙的榜单口径；headersWon 为争顶成功次数。球队比分取赛程，首发取比赛 lineup.json 的11人名单；不首发包含替补及未出场。球衣号按球员ID取逐场统计或首发、替补名单中的号码，缺失或冲突显示“-”。共13场，首发可判定13场，未知0场。胜3分、平1分、负0分；场次为0表示该组没有可统计比赛。两组样本量可能不同，表格只描述比赛结果，不推断因果。"
         },
         {
-          "file": "C:\\www\\newFoot-master\\cup-analyzer\\serieA\\teamAgent\\Fiorentina\\球队未来一个月赛程.html",
-          "description": "佛罗伦萨 · serieA · 2026-2027；来源：../../teamProfile/Fiorentina/Fiorentina.json。基准比赛时间（matchTime）：2026-11-29 19:30:00；截止时间：2026-12-29 19:30:00，均为北京时间。本场距上一场：135.75小时。展示最近3场已完赛、本场及之后30天内（含截止时刻）的全部赛事，共8场。按开球时间排序，间隔为距上一场开球的小时数；最早一场无上一场记录，间隔和等级留空。危险：≤66小时；警告：>66且≤92小时；良好：>92且≤120小时；一周一赛：>120小时。小时数最多显示两位小数。连续三场首尾≤144小时标6天3场，>144且≤168小时标7天3场，备注写在第三场，重叠窗口分别保留。"
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamAgent\\Newcastle_United\\球队未来一个月赛程.html",
+          "description": "纽卡斯尔联 · epl · 2026-2027；来源：../../teamProfile/Newcastle_United/Newcastle_United.json。基准比赛时间（matchTime）：2026-12-06 22:00:00；截止时间：2027-01-05 22:00:00，均为北京时间。本场距上一场：89.75小时。展示最近3场已完赛、本场及之后30天内（含截止时刻）的全部赛事，共9场。按开球时间排序，间隔为距上一场开球的小时数；最早一场无上一场记录，间隔和等级留空。危险：≤66小时；警告：>66且≤92小时；良好：>92且≤120小时；一周一赛：>120小时。小时数最多显示两位小数。连续三场首尾≤144小时标6天3场，>144且≤168小时标7天3场，备注写在第三场，重叠窗口分别保留。"
         },
         {
-          "file": "C:\\www\\newFoot-master\\cup-analyzer\\serieA\\teamProfile\\Fiorentina\\Fiorentina.json"
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamProfile\\Newcastle_United\\Newcastle_United.json"
         },
         {
-          "file": "C:\\www\\newFoot-master\\cup-analyzer\\serieA\\teamProfile\\Fiorentina\\佛罗伦萨.md"
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamProfile\\Newcastle_United\\纽卡斯尔联.md"
         }
       ]
     },
     {
-      "team": "拉齐奥",
-      "teamId": "182",
+      "team": "富勒姆",
+      "teamId": "29",
       "status": "generated",
       "files": [
-        "C:\\www\\newFoot-master\\cup-analyzer\\serieA\\teamAgent\\Lazio\\球队概览.md",
-        "C:\\www\\newFoot-master\\cup-analyzer\\serieA\\teamAgent\\Lazio\\球队概览.html"
+        "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamAgent\\Fulham\\球队概览.md",
+        "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamAgent\\Fulham\\球队概览.html"
       ],
       "sources": [
         {
-          "file": "C:\\www\\newFoot-master\\cup-analyzer\\serieA\\teamAgent\\Lazio\\关键球员不首发时球队的表现.html",
-          "description": "拉齐奥 · serieA · 2026-2027；统计范围：本赛季本地赛程全部已完赛比赛。关键球员取同范围 players 榜 goals、assists、tackles、clearances、successfulPasses、headersWon、interceptions、shotsBlocked 的本队正数最高值，最高值为0的指标不选人，跨队球员按本队期间拆分；正数最高值并列全取，同一球员合并指标。进球沿用 Goal＋Penalty、不含乌龙的榜单口径；headersWon 为争顶成功次数。球队比分取赛程，首发取比赛 lineup.json 的11人名单；不首发包含替补及未出场。球衣号按球员ID取逐场统计或首发、替补名单中的号码，缺失或冲突显示“-”。共12场，首发可判定12场，未知0场。胜3分、平1分、负0分；场次为0表示该组没有可统计比赛。两组样本量可能不同，表格只描述比赛结果，不推断因果。"
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamAgent\\Fulham\\关键球员不首发时球队的表现.html",
+          "description": "富勒姆 · epl · 2026-2027；统计范围：本赛季本地赛程全部已完赛比赛。关键球员取同范围 players 榜 goals、assists、tackles、clearances、successfulPasses、headersWon、interceptions、shotsBlocked 的本队正数最高值，最高值为0的指标不选人，跨队球员按本队期间拆分；正数最高值并列全取，同一球员合并指标。进球沿用 Goal＋Penalty、不含乌龙的榜单口径；headersWon 为争顶成功次数。球队比分取赛程，首发取比赛 lineup.json 的11人名单；不首发包含替补及未出场。球衣号按球员ID取逐场统计或首发、替补名单中的号码，缺失或冲突显示“-”。共13场，首发可判定13场，未知0场。胜3分、平1分、负0分；场次为0表示该组没有可统计比赛。两组样本量可能不同，表格只描述比赛结果，不推断因果。"
         },
         {
-          "file": "C:\\www\\newFoot-master\\cup-analyzer\\serieA\\teamAgent\\Lazio\\球队未来一个月赛程.html",
-          "description": "拉齐奥 · serieA · 2026-2027；来源：../../teamProfile/Lazio/Lazio.json。基准比赛时间（matchTime）：2026-11-29 01:00:00；截止时间：2026-12-29 01:00:00，均为北京时间。本场距上一场：171小时。展示最近3场已完赛、本场及之后30天内（含截止时刻）的全部赛事，共8场。按开球时间排序，间隔为距上一场开球的小时数；最早一场无上一场记录，间隔和等级留空。危险：≤66小时；警告：>66且≤92小时；良好：>92且≤120小时；一周一赛：>120小时。小时数最多显示两位小数。连续三场首尾≤144小时标6天3场，>144且≤168小时标7天3场，备注写在第三场，重叠窗口分别保留。"
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamAgent\\Fulham\\球队未来一个月赛程.html",
+          "description": "富勒姆 · epl · 2026-2027；来源：../../teamProfile/Fulham/Fulham.json。基准比赛时间（matchTime）：2026-12-06 22:00:00；截止时间：2027-01-05 22:00:00，均为北京时间。本场距上一场：66小时。展示最近3场已完赛、本场及之后30天内（含截止时刻）的全部赛事，共9场。按开球时间排序，间隔为距上一场开球的小时数；最早一场无上一场记录，间隔和等级留空。危险：≤66小时；警告：>66且≤92小时；良好：>92且≤120小时；一周一赛：>120小时。小时数最多显示两位小数。连续三场首尾≤144小时标6天3场，>144且≤168小时标7天3场，备注写在第三场，重叠窗口分别保留。"
         },
         {
-          "file": "C:\\www\\newFoot-master\\cup-analyzer\\serieA\\teamProfile\\Lazio\\Lazio.json"
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamProfile\\Fulham\\Fulham.json"
         },
         {
-          "file": "C:\\www\\newFoot-master\\cup-analyzer\\serieA\\teamProfile\\Lazio\\拉齐奥.md"
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamProfile\\Fulham\\富勒姆.md"
         }
       ]
     },
     {
-      "team": "卡利亚里",
-      "teamId": "183",
+      "team": "埃弗顿",
+      "teamId": "31",
       "status": "generated",
       "files": [
-        "C:\\www\\newFoot-master\\cup-analyzer\\serieA\\teamAgent\\Cagliari\\球队概览.md",
-        "C:\\www\\newFoot-master\\cup-analyzer\\serieA\\teamAgent\\Cagliari\\球队概览.html"
+        "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamAgent\\Everton\\球队概览.md",
+        "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamAgent\\Everton\\球队概览.html"
       ],
       "sources": [
         {
-          "file": "C:\\www\\newFoot-master\\cup-analyzer\\serieA\\teamAgent\\Cagliari\\关键球员不首发时球队的表现.html",
-          "description": "卡利亚里 · serieA · 2026-2027；统计范围：本赛季本地赛程全部已完赛比赛。关键球员取同范围 players 榜 goals、assists、tackles、clearances、successfulPasses、headersWon、interceptions、shotsBlocked 的本队正数最高值，最高值为0的指标不选人，跨队球员按本队期间拆分；正数最高值并列全取，同一球员合并指标。进球沿用 Goal＋Penalty、不含乌龙的榜单口径；headersWon 为争顶成功次数。球队比分取赛程，首发取比赛 lineup.json 的11人名单；不首发包含替补及未出场。球衣号按球员ID取逐场统计或首发、替补名单中的号码，缺失或冲突显示“-”。共12场，首发可判定12场，未知0场。胜3分、平1分、负0分；场次为0表示该组没有可统计比赛。两组样本量可能不同，表格只描述比赛结果，不推断因果。"
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamAgent\\Everton\\关键球员不首发时球队的表现.html",
+          "description": "埃弗顿 · epl · 2026-2027；统计范围：本赛季本地赛程全部已完赛比赛。关键球员取同范围 players 榜 goals、assists、tackles、clearances、successfulPasses、headersWon、interceptions、shotsBlocked 的本队正数最高值，最高值为0的指标不选人，跨队球员按本队期间拆分；正数最高值并列全取，同一球员合并指标。进球沿用 Goal＋Penalty、不含乌龙的榜单口径；headersWon 为争顶成功次数。球队比分取赛程，首发取比赛 lineup.json 的11人名单；不首发包含替补及未出场。球衣号按球员ID取逐场统计或首发、替补名单中的号码，缺失或冲突显示“-”。共13场，首发可判定13场，未知0场。胜3分、平1分、负0分；场次为0表示该组没有可统计比赛。两组样本量可能不同，表格只描述比赛结果，不推断因果。"
         },
         {
-          "file": "C:\\www\\newFoot-master\\cup-analyzer\\serieA\\teamAgent\\Cagliari\\球队未来一个月赛程.html",
-          "description": "卡利亚里 · serieA · 2026-2027；来源：../../teamProfile/Cagliari/Cagliari.json。基准比赛时间（matchTime）：2026-12-01 03:45:00；截止时间：2026-12-31 03:45:00，均为北京时间。本场距上一场：221.75小时。展示最近3场已完赛、本场及之后30天内（含截止时刻）的全部赛事，共7场。按开球时间排序，间隔为距上一场开球的小时数；最早一场无上一场记录，间隔和等级留空。危险：≤66小时；警告：>66且≤92小时；良好：>92且≤120小时；一周一赛：>120小时。小时数最多显示两位小数。连续三场首尾≤144小时标6天3场，>144且≤168小时标7天3场，备注写在第三场，重叠窗口分别保留。"
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamAgent\\Everton\\球队未来一个月赛程.html",
+          "description": "埃弗顿 · epl · 2026-2027；来源：../../teamProfile/Everton/Everton.json。基准比赛时间（matchTime）：2026-12-06 22:00:00；截止时间：2027-01-05 22:00:00，均为北京时间。本场距上一场：89.75小时。展示最近3场已完赛、本场及之后30天内（含截止时刻）的全部赛事，共10场。按开球时间排序，间隔为距上一场开球的小时数；最早一场无上一场记录，间隔和等级留空。危险：≤66小时；警告：>66且≤92小时；良好：>92且≤120小时；一周一赛：>120小时。小时数最多显示两位小数。连续三场首尾≤144小时标6天3场，>144且≤168小时标7天3场，备注写在第三场，重叠窗口分别保留。"
         },
         {
-          "file": "C:\\www\\newFoot-master\\cup-analyzer\\serieA\\teamProfile\\Cagliari\\Cagliari.json"
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamProfile\\Everton\\Everton.json"
         },
         {
-          "file": "C:\\www\\newFoot-master\\cup-analyzer\\serieA\\teamProfile\\Cagliari\\卡利亚里.md"
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamProfile\\Everton\\埃弗顿.md"
         }
       ]
     },
     {
-      "team": "博洛尼亚",
-      "teamId": "185",
+      "team": "托特纳姆热刺",
+      "teamId": "33",
       "status": "generated",
       "files": [
-        "C:\\www\\newFoot-master\\cup-analyzer\\serieA\\teamAgent\\Bologna\\球队概览.md",
-        "C:\\www\\newFoot-master\\cup-analyzer\\serieA\\teamAgent\\Bologna\\球队概览.html"
+        "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamAgent\\Tottenham_Hotspur\\球队概览.md",
+        "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamAgent\\Tottenham_Hotspur\\球队概览.html"
       ],
       "sources": [
         {
-          "file": "C:\\www\\newFoot-master\\cup-analyzer\\serieA\\teamAgent\\Bologna\\关键球员不首发时球队的表现.html",
-          "description": "博洛尼亚 · serieA · 2026-2027；统计范围：本赛季本地赛程全部已完赛比赛。关键球员取同范围 players 榜 goals、assists、tackles、clearances、successfulPasses、headersWon、interceptions、shotsBlocked 的本队正数最高值，最高值为0的指标不选人，跨队球员按本队期间拆分；正数最高值并列全取，同一球员合并指标。进球沿用 Goal＋Penalty、不含乌龙的榜单口径；headersWon 为争顶成功次数。球队比分取赛程，首发取比赛 lineup.json 的11人名单；不首发包含替补及未出场。球衣号按球员ID取逐场统计或首发、替补名单中的号码，缺失或冲突显示“-”。共12场，首发可判定12场，未知0场。胜3分、平1分、负0分；场次为0表示该组没有可统计比赛。两组样本量可能不同，表格只描述比赛结果，不推断因果。"
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamAgent\\Tottenham_Hotspur\\关键球员不首发时球队的表现.html",
+          "description": "托特纳姆热刺 · epl · 2026-2027；统计范围：本赛季本地赛程全部已完赛比赛。关键球员取同范围 players 榜 goals、assists、tackles、clearances、successfulPasses、headersWon、interceptions、shotsBlocked 的本队正数最高值，最高值为0的指标不选人，跨队球员按本队期间拆分；正数最高值并列全取，同一球员合并指标。进球沿用 Goal＋Penalty、不含乌龙的榜单口径；headersWon 为争顶成功次数。球队比分取赛程，首发取比赛 lineup.json 的11人名单；不首发包含替补及未出场。球衣号按球员ID取逐场统计或首发、替补名单中的号码，缺失或冲突显示“-”。共13场，首发可判定13场，未知0场。胜3分、平1分、负0分；场次为0表示该组没有可统计比赛。两组样本量可能不同，表格只描述比赛结果，不推断因果。"
         },
         {
-          "file": "C:\\www\\newFoot-master\\cup-analyzer\\serieA\\teamAgent\\Bologna\\球队未来一个月赛程.html",
-          "description": "博洛尼亚 · serieA · 2026-2027；来源：../../teamProfile/Bologna/Bologna.json。基准比赛时间（matchTime）：2026-11-28 03:45:00；截止时间：2026-12-28 03:45:00，均为北京时间。本场距上一场：125.75小时。展示最近3场已完赛、本场及之后30天内（含截止时刻）的全部赛事，共8场。按开球时间排序，间隔为距上一场开球的小时数；最早一场无上一场记录，间隔和等级留空。危险：≤66小时；警告：>66且≤92小时；良好：>92且≤120小时；一周一赛：>120小时。小时数最多显示两位小数。连续三场首尾≤144小时标6天3场，>144且≤168小时标7天3场，备注写在第三场，重叠窗口分别保留。"
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamAgent\\Tottenham_Hotspur\\球队未来一个月赛程.html",
+          "description": "托特纳姆热刺 · epl · 2026-2027；来源：../../teamProfile/Tottenham_Hotspur/Tottenham_Hotspur.json。基准比赛时间（matchTime）：2026-12-07 00:30:00；截止时间：2027-01-06 00:30:00，均为北京时间。本场距上一场：68.5小时。展示最近3场已完赛、本场及之后30天内（含截止时刻）的全部赛事，共9场。按开球时间排序，间隔为距上一场开球的小时数；最早一场无上一场记录，间隔和等级留空。危险：≤66小时；警告：>66且≤92小时；良好：>92且≤120小时；一周一赛：>120小时。小时数最多显示两位小数。连续三场首尾≤144小时标6天3场，>144且≤168小时标7天3场，备注写在第三场，重叠窗口分别保留。"
         },
         {
-          "file": "C:\\www\\newFoot-master\\cup-analyzer\\serieA\\teamProfile\\Bologna\\Bologna.json"
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamProfile\\Tottenham_Hotspur\\Tottenham_Hotspur.json"
         },
         {
-          "file": "C:\\www\\newFoot-master\\cup-analyzer\\serieA\\teamProfile\\Bologna\\博洛尼亚.md"
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamProfile\\Tottenham_Hotspur\\托特纳姆热刺.md"
         }
       ]
     },
     {
-      "team": "乌迪内斯",
-      "teamId": "187",
+      "team": "水晶宫",
+      "teamId": "35",
       "status": "generated",
       "files": [
-        "C:\\www\\newFoot-master\\cup-analyzer\\serieA\\teamAgent\\Udinese\\球队概览.md",
-        "C:\\www\\newFoot-master\\cup-analyzer\\serieA\\teamAgent\\Udinese\\球队概览.html"
+        "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamAgent\\Crystal_Palace\\球队概览.md",
+        "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamAgent\\Crystal_Palace\\球队概览.html"
       ],
       "sources": [
         {
-          "file": "C:\\www\\newFoot-master\\cup-analyzer\\serieA\\teamAgent\\Udinese\\关键球员不首发时球队的表现.html",
-          "description": "乌迪内斯 · serieA · 2026-2027；统计范围：本赛季本地赛程全部已完赛比赛。关键球员取同范围 players 榜 goals、assists、tackles、clearances、successfulPasses、headersWon、interceptions、shotsBlocked 的本队正数最高值，最高值为0的指标不选人，跨队球员按本队期间拆分；正数最高值并列全取，同一球员合并指标。进球沿用 Goal＋Penalty、不含乌龙的榜单口径；headersWon 为争顶成功次数。球队比分取赛程，首发取比赛 lineup.json 的11人名单；不首发包含替补及未出场。球衣号按球员ID取逐场统计或首发、替补名单中的号码，缺失或冲突显示“-”。共12场，首发可判定12场，未知0场。胜3分、平1分、负0分；场次为0表示该组没有可统计比赛。两组样本量可能不同，表格只描述比赛结果，不推断因果。"
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamAgent\\Crystal_Palace\\关键球员不首发时球队的表现.html",
+          "description": "水晶宫 · epl · 2026-2027；统计范围：本赛季本地赛程全部已完赛比赛。关键球员取同范围 players 榜 goals、assists、tackles、clearances、successfulPasses、headersWon、interceptions、shotsBlocked 的本队正数最高值，最高值为0的指标不选人，跨队球员按本队期间拆分；正数最高值并列全取，同一球员合并指标。进球沿用 Goal＋Penalty、不含乌龙的榜单口径；headersWon 为争顶成功次数。球队比分取赛程，首发取比赛 lineup.json 的11人名单；不首发包含替补及未出场。球衣号按球员ID取逐场统计或首发、替补名单中的号码，缺失或冲突显示“-”。共13场，首发可判定13场，未知0场。胜3分、平1分、负0分；场次为0表示该组没有可统计比赛。两组样本量可能不同，表格只描述比赛结果，不推断因果。"
         },
         {
-          "file": "C:\\www\\newFoot-master\\cup-analyzer\\serieA\\teamAgent\\Udinese\\球队未来一个月赛程.html",
-          "description": "乌迪内斯 · serieA · 2026-2027；来源：../../teamProfile/Udinese/Udinese.json。基准比赛时间（matchTime）：2026-11-29 19:30:00；截止时间：2026-12-29 19:30:00，均为北京时间。本场距上一场：165.5小时。展示最近3场已完赛、本场及之后30天内（含截止时刻）的全部赛事，共7场。按开球时间排序，间隔为距上一场开球的小时数；最早一场无上一场记录，间隔和等级留空。危险：≤66小时；警告：>66且≤92小时；良好：>92且≤120小时；一周一赛：>120小时。小时数最多显示两位小数。连续三场首尾≤144小时标6天3场，>144且≤168小时标7天3场，备注写在第三场，重叠窗口分别保留。"
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamAgent\\Crystal_Palace\\球队未来一个月赛程.html",
+          "description": "水晶宫 · epl · 2026-2027；来源：../../teamProfile/Crystal_Palace/Crystal_Palace.json。基准比赛时间（matchTime）：2026-12-05 23:00:00；截止时间：2027-01-04 23:00:00，均为北京时间。本场距上一场：67.5小时。展示最近3场已完赛、本场及之后30天内（含截止时刻）的全部赛事，共11场。按开球时间排序，间隔为距上一场开球的小时数；最早一场无上一场记录，间隔和等级留空。危险：≤66小时；警告：>66且≤92小时；良好：>92且≤120小时；一周一赛：>120小时。小时数最多显示两位小数。连续三场首尾≤144小时标6天3场，>144且≤168小时标7天3场，备注写在第三场，重叠窗口分别保留。"
         },
         {
-          "file": "C:\\www\\newFoot-master\\cup-analyzer\\serieA\\teamProfile\\Udinese\\Udinese.json"
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamProfile\\Crystal_Palace\\Crystal_Palace.json"
         },
         {
-          "file": "C:\\www\\newFoot-master\\cup-analyzer\\serieA\\teamProfile\\Udinese\\乌迪内斯.md"
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamProfile\\Crystal_Palace\\水晶宫.md"
         }
       ]
     },
     {
-      "team": "帕尔马",
-      "teamId": "189",
+      "team": "诺丁汉森林",
+      "teamId": "49",
       "status": "generated",
       "files": [
-        "C:\\www\\newFoot-master\\cup-analyzer\\serieA\\teamAgent\\Parma\\球队概览.md",
-        "C:\\www\\newFoot-master\\cup-analyzer\\serieA\\teamAgent\\Parma\\球队概览.html"
+        "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamAgent\\Nottingham_Forest\\球队概览.md",
+        "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamAgent\\Nottingham_Forest\\球队概览.html"
       ],
       "sources": [
         {
-          "file": "C:\\www\\newFoot-master\\cup-analyzer\\serieA\\teamAgent\\Parma\\关键球员不首发时球队的表现.html",
-          "description": "帕尔马 · serieA · 2026-2027；统计范围：本赛季本地赛程全部已完赛比赛。关键球员取同范围 players 榜 goals、assists、tackles、clearances、successfulPasses、headersWon、interceptions、shotsBlocked 的本队正数最高值，最高值为0的指标不选人，跨队球员按本队期间拆分；正数最高值并列全取，同一球员合并指标。进球沿用 Goal＋Penalty、不含乌龙的榜单口径；headersWon 为争顶成功次数。球队比分取赛程，首发取比赛 lineup.json 的11人名单；不首发包含替补及未出场。球衣号按球员ID取逐场统计或首发、替补名单中的号码，缺失或冲突显示“-”。共12场，首发可判定12场，未知0场。胜3分、平1分、负0分；场次为0表示该组没有可统计比赛。两组样本量可能不同，表格只描述比赛结果，不推断因果。"
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamAgent\\Nottingham_Forest\\关键球员不首发时球队的表现.html",
+          "description": "诺丁汉森林 · epl · 2026-2027；统计范围：本赛季本地赛程全部已完赛比赛。关键球员取同范围 players 榜 goals、assists、tackles、clearances、successfulPasses、headersWon、interceptions、shotsBlocked 的本队正数最高值，最高值为0的指标不选人，跨队球员按本队期间拆分；正数最高值并列全取，同一球员合并指标。进球沿用 Goal＋Penalty、不含乌龙的榜单口径；headersWon 为争顶成功次数。球队比分取赛程，首发取比赛 lineup.json 的11人名单；不首发包含替补及未出场。球衣号按球员ID取逐场统计或首发、替补名单中的号码，缺失或冲突显示“-”。共13场，首发可判定13场，未知0场。胜3分、平1分、负0分；场次为0表示该组没有可统计比赛。两组样本量可能不同，表格只描述比赛结果，不推断因果。"
         },
         {
-          "file": "C:\\www\\newFoot-master\\cup-analyzer\\serieA\\teamAgent\\Parma\\球队未来一个月赛程.html",
-          "description": "帕尔马 · serieA · 2026-2027；来源：../../teamProfile/Parma/Parma.json。基准比赛时间（matchTime）：2026-11-28 22:00:00；截止时间：2026-12-28 22:00:00，均为北京时间。本场距上一场：165小时。展示最近3场已完赛、本场及之后30天内（含截止时刻）的全部赛事，共7场。按开球时间排序，间隔为距上一场开球的小时数；最早一场无上一场记录，间隔和等级留空。危险：≤66小时；警告：>66且≤92小时；良好：>92且≤120小时；一周一赛：>120小时。小时数最多显示两位小数。连续三场首尾≤144小时标6天3场，>144且≤168小时标7天3场，备注写在第三场，重叠窗口分别保留。"
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamAgent\\Nottingham_Forest\\球队未来一个月赛程.html",
+          "description": "诺丁汉森林 · epl · 2026-2027；来源：../../teamProfile/Nottingham_Forest/Nottingham_Forest.json。基准比赛时间（matchTime）：2026-12-06 01:30:00；截止时间：2027-01-05 01:30:00，均为北京时间。本场距上一场：70小时。展示最近3场已完赛、本场及之后30天内（含截止时刻）的全部赛事，共9场。按开球时间排序，间隔为距上一场开球的小时数；最早一场无上一场记录，间隔和等级留空。危险：≤66小时；警告：>66且≤92小时；良好：>92且≤120小时；一周一赛：>120小时。小时数最多显示两位小数。连续三场首尾≤144小时标6天3场，>144且≤168小时标7天3场，备注写在第三场，重叠窗口分别保留。"
         },
         {
-          "file": "C:\\www\\newFoot-master\\cup-analyzer\\serieA\\teamProfile\\Parma\\Parma.json"
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamProfile\\Nottingham_Forest\\Nottingham_Forest.json"
         },
         {
-          "file": "C:\\www\\newFoot-master\\cup-analyzer\\serieA\\teamProfile\\Parma\\帕尔马.md"
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamProfile\\Nottingham_Forest\\诺丁汉森林.md"
         }
       ]
     },
     {
-      "team": "热那亚",
-      "teamId": "552",
+      "team": "利兹联",
+      "teamId": "56",
       "status": "generated",
       "files": [
-        "C:\\www\\newFoot-master\\cup-analyzer\\serieA\\teamAgent\\Genoa\\球队概览.md",
-        "C:\\www\\newFoot-master\\cup-analyzer\\serieA\\teamAgent\\Genoa\\球队概览.html"
+        "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamAgent\\Leeds_United\\球队概览.md",
+        "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamAgent\\Leeds_United\\球队概览.html"
       ],
       "sources": [
         {
-          "file": "C:\\www\\newFoot-master\\cup-analyzer\\serieA\\teamAgent\\Genoa\\关键球员不首发时球队的表现.html",
-          "description": "热那亚 · serieA · 2026-2027；统计范围：本赛季本地赛程全部已完赛比赛。关键球员取同范围 players 榜 goals、assists、tackles、clearances、successfulPasses、headersWon、interceptions、shotsBlocked 的本队正数最高值，最高值为0的指标不选人，跨队球员按本队期间拆分；正数最高值并列全取，同一球员合并指标。进球沿用 Goal＋Penalty、不含乌龙的榜单口径；headersWon 为争顶成功次数。球队比分取赛程，首发取比赛 lineup.json 的11人名单；不首发包含替补及未出场。球衣号按球员ID取逐场统计或首发、替补名单中的号码，缺失或冲突显示“-”。共12场，首发可判定12场，未知0场。胜3分、平1分、负0分；场次为0表示该组没有可统计比赛。两组样本量可能不同，表格只描述比赛结果，不推断因果。"
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamAgent\\Leeds_United\\关键球员不首发时球队的表现.html",
+          "description": "利兹联 · epl · 2026-2027；统计范围：本赛季本地赛程全部已完赛比赛。关键球员取同范围 players 榜 goals、assists、tackles、clearances、successfulPasses、headersWon、interceptions、shotsBlocked 的本队正数最高值，最高值为0的指标不选人，跨队球员按本队期间拆分；正数最高值并列全取，同一球员合并指标。进球沿用 Goal＋Penalty、不含乌龙的榜单口径；headersWon 为争顶成功次数。球队比分取赛程，首发取比赛 lineup.json 的11人名单；不首发包含替补及未出场。球衣号按球员ID取逐场统计或首发、替补名单中的号码，缺失或冲突显示“-”。共13场，首发可判定13场，未知0场。胜3分、平1分、负0分；场次为0表示该组没有可统计比赛。两组样本量可能不同，表格只描述比赛结果，不推断因果。数据缺口：抢断：伊莉亚·格鲁夫（178234）缺少本队有效数据，未参与最高值选择；解围次数：伊莉亚·格鲁夫（178234）缺少本队有效数据，未参与最高值选择；传球成功次数：伊莉亚·格鲁夫（178234）缺少本队有效数据，未参与最高值选择；争顶成功：伊莉亚·格鲁夫（178234）缺少本队有效数据，未参与最高值选择；拦截：伊莉亚·格鲁夫（178234）缺少本队有效数据，未参与最高值选择；封堵：伊莉亚·格鲁夫（178234）缺少本队有效数据，未参与最高值选择。"
         },
         {
-          "file": "C:\\www\\newFoot-master\\cup-analyzer\\serieA\\teamAgent\\Genoa\\球队未来一个月赛程.html",
-          "description": "热那亚 · serieA · 2026-2027；来源：../../teamProfile/Genoa/Genoa.json。基准比赛时间（matchTime）：2026-11-29 03:45:00；截止时间：2026-12-29 03:45:00，均为北京时间。本场距上一场：149.75小时。展示最近3场已完赛、本场及之后30天内（含截止时刻）的全部赛事，共8场。按开球时间排序，间隔为距上一场开球的小时数；最早一场无上一场记录，间隔和等级留空。危险：≤66小时；警告：>66且≤92小时；良好：>92且≤120小时；一周一赛：>120小时。小时数最多显示两位小数。连续三场首尾≤144小时标6天3场，>144且≤168小时标7天3场，备注写在第三场，重叠窗口分别保留。"
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamAgent\\Leeds_United\\球队未来一个月赛程.html",
+          "description": "利兹联 · epl · 2026-2027；来源：../../teamProfile/Leeds_United/Leeds_United.json。基准比赛时间（matchTime）：2026-12-05 23:00:00；截止时间：2027-01-04 23:00:00，均为北京时间。本场距上一场：67.5小时。展示最近3场已完赛、本场及之后30天内（含截止时刻）的全部赛事，共9场。按开球时间排序，间隔为距上一场开球的小时数；最早一场无上一场记录，间隔和等级留空。危险：≤66小时；警告：>66且≤92小时；良好：>92且≤120小时；一周一赛：>120小时。小时数最多显示两位小数。连续三场首尾≤144小时标6天3场，>144且≤168小时标7天3场，备注写在第三场，重叠窗口分别保留。"
         },
         {
-          "file": "C:\\www\\newFoot-master\\cup-analyzer\\serieA\\teamProfile\\Genoa\\Genoa.json"
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamProfile\\Leeds_United\\Leeds_United.json"
         },
         {
-          "file": "C:\\www\\newFoot-master\\cup-analyzer\\serieA\\teamProfile\\Genoa\\热那亚.md"
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamProfile\\Leeds_United\\利兹联.md"
         }
       ]
     },
     {
-      "team": "威尼斯",
-      "teamId": "557",
+      "team": "考文垂",
+      "teamId": "57",
       "status": "generated",
       "files": [
-        "C:\\www\\newFoot-master\\cup-analyzer\\serieA\\teamAgent\\Venezia\\球队概览.md",
-        "C:\\www\\newFoot-master\\cup-analyzer\\serieA\\teamAgent\\Venezia\\球队概览.html"
+        "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamAgent\\Coventry_City\\球队概览.md",
+        "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamAgent\\Coventry_City\\球队概览.html"
       ],
       "sources": [
         {
-          "file": "C:\\www\\newFoot-master\\cup-analyzer\\serieA\\teamAgent\\Venezia\\关键球员不首发时球队的表现.html",
-          "description": "威尼斯 · serieA · 2026-2027；统计范围：本赛季本地赛程全部已完赛比赛。关键球员取同范围 players 榜 goals、assists、tackles、clearances、successfulPasses、headersWon、interceptions、shotsBlocked 的本队正数最高值，最高值为0的指标不选人，跨队球员按本队期间拆分；正数最高值并列全取，同一球员合并指标。进球沿用 Goal＋Penalty、不含乌龙的榜单口径；headersWon 为争顶成功次数。球队比分取赛程，首发取比赛 lineup.json 的11人名单；不首发包含替补及未出场。球衣号按球员ID取逐场统计或首发、替补名单中的号码，缺失或冲突显示“-”。共12场，首发可判定12场，未知0场。胜3分、平1分、负0分；场次为0表示该组没有可统计比赛。两组样本量可能不同，表格只描述比赛结果，不推断因果。"
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamAgent\\Coventry_City\\关键球员不首发时球队的表现.html",
+          "description": "考文垂 · epl · 2026-2027；统计范围：本赛季本地赛程全部已完赛比赛。关键球员取同范围 players 榜 goals、assists、tackles、clearances、successfulPasses、headersWon、interceptions、shotsBlocked 的本队正数最高值，最高值为0的指标不选人，跨队球员按本队期间拆分；正数最高值并列全取，同一球员合并指标。进球沿用 Goal＋Penalty、不含乌龙的榜单口径；headersWon 为争顶成功次数。球队比分取赛程，首发取比赛 lineup.json 的11人名单；不首发包含替补及未出场。球衣号按球员ID取逐场统计或首发、替补名单中的号码，缺失或冲突显示“-”。共13场，首发可判定13场，未知0场。胜3分、平1分、负0分；场次为0表示该组没有可统计比赛。两组样本量可能不同，表格只描述比赛结果，不推断因果。"
         },
         {
-          "file": "C:\\www\\newFoot-master\\cup-analyzer\\serieA\\teamAgent\\Venezia\\球队未来一个月赛程.html",
-          "description": "威尼斯 · serieA · 2026-2027；来源：../../teamProfile/Venezia/Venezia.json。基准比赛时间（matchTime）：2026-11-28 03:45:00；截止时间：2026-12-28 03:45:00，均为北京时间。本场距上一场：128.25小时。展示最近3场已完赛、本场及之后30天内（含截止时刻）的全部赛事，共7场。按开球时间排序，间隔为距上一场开球的小时数；最早一场无上一场记录，间隔和等级留空。危险：≤66小时；警告：>66且≤92小时；良好：>92且≤120小时；一周一赛：>120小时。小时数最多显示两位小数。连续三场首尾≤144小时标6天3场，>144且≤168小时标7天3场，备注写在第三场，重叠窗口分别保留。"
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamAgent\\Coventry_City\\球队未来一个月赛程.html",
+          "description": "考文垂 · epl · 2026-2027；来源：../../teamProfile/Coventry_City/Coventry_City.json。基准比赛时间（matchTime）：2026-12-05 23:00:00；截止时间：2027-01-04 23:00:00，均为北京时间。本场距上一场：91小时。展示最近3场已完赛、本场及之后30天内（含截止时刻）的全部赛事，共9场。按开球时间排序，间隔为距上一场开球的小时数；最早一场无上一场记录，间隔和等级留空。危险：≤66小时；警告：>66且≤92小时；良好：>92且≤120小时；一周一赛：>120小时。小时数最多显示两位小数。连续三场首尾≤144小时标6天3场，>144且≤168小时标7天3场，备注写在第三场，重叠窗口分别保留。"
         },
         {
-          "file": "C:\\www\\newFoot-master\\cup-analyzer\\serieA\\teamProfile\\Venezia\\Venezia.json"
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamProfile\\Coventry_City\\Coventry_City.json"
         },
         {
-          "file": "C:\\www\\newFoot-master\\cup-analyzer\\serieA\\teamProfile\\Venezia\\威尼斯.md"
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamProfile\\Coventry_City\\考文垂.md"
         }
       ]
     },
     {
-      "team": "都灵",
-      "teamId": "558",
+      "team": "布莱顿",
+      "teamId": "60",
       "status": "generated",
       "files": [
-        "C:\\www\\newFoot-master\\cup-analyzer\\serieA\\teamAgent\\Torino\\球队概览.md",
-        "C:\\www\\newFoot-master\\cup-analyzer\\serieA\\teamAgent\\Torino\\球队概览.html"
+        "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamAgent\\Brighton_Hove_Albion\\球队概览.md",
+        "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamAgent\\Brighton_Hove_Albion\\球队概览.html"
       ],
       "sources": [
         {
-          "file": "C:\\www\\newFoot-master\\cup-analyzer\\serieA\\teamAgent\\Torino\\关键球员不首发时球队的表现.html",
-          "description": "都灵 · serieA · 2026-2027；统计范围：本赛季本地赛程全部已完赛比赛。关键球员取同范围 players 榜 goals、assists、tackles、clearances、successfulPasses、headersWon、interceptions、shotsBlocked 的本队正数最高值，最高值为0的指标不选人，跨队球员按本队期间拆分；正数最高值并列全取，同一球员合并指标。进球沿用 Goal＋Penalty、不含乌龙的榜单口径；headersWon 为争顶成功次数。球队比分取赛程，首发取比赛 lineup.json 的11人名单；不首发包含替补及未出场。球衣号按球员ID取逐场统计或首发、替补名单中的号码，缺失或冲突显示“-”。共12场，首发可判定12场，未知0场。胜3分、平1分、负0分；场次为0表示该组没有可统计比赛。两组样本量可能不同，表格只描述比赛结果，不推断因果。"
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamAgent\\Brighton_Hove_Albion\\关键球员不首发时球队的表现.html",
+          "description": "布莱顿 · epl · 2026-2027；统计范围：本赛季本地赛程全部已完赛比赛。关键球员取同范围 players 榜 goals、assists、tackles、clearances、successfulPasses、headersWon、interceptions、shotsBlocked 的本队正数最高值，最高值为0的指标不选人，跨队球员按本队期间拆分；正数最高值并列全取，同一球员合并指标。进球沿用 Goal＋Penalty、不含乌龙的榜单口径；headersWon 为争顶成功次数。球队比分取赛程，首发取比赛 lineup.json 的11人名单；不首发包含替补及未出场。球衣号按球员ID取逐场统计或首发、替补名单中的号码，缺失或冲突显示“-”。共13场，首发可判定13场，未知0场。胜3分、平1分、负0分；场次为0表示该组没有可统计比赛。两组样本量可能不同，表格只描述比赛结果，不推断因果。"
         },
         {
-          "file": "C:\\www\\newFoot-master\\cup-analyzer\\serieA\\teamAgent\\Torino\\球队未来一个月赛程.html",
-          "description": "都灵 · serieA · 2026-2027；来源：../../teamProfile/Torino/Torino.json。基准比赛时间（matchTime）：2026-11-29 01:00:00；截止时间：2026-12-29 01:00:00，均为北京时间。本场距上一场：165.25小时。展示最近3场已完赛、本场及之后30天内（含截止时刻）的全部赛事，共7场。按开球时间排序，间隔为距上一场开球的小时数；最早一场无上一场记录，间隔和等级留空。危险：≤66小时；警告：>66且≤92小时；良好：>92且≤120小时；一周一赛：>120小时。小时数最多显示两位小数。连续三场首尾≤144小时标6天3场，>144且≤168小时标7天3场，备注写在第三场，重叠窗口分别保留。"
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamAgent\\Brighton_Hove_Albion\\球队未来一个月赛程.html",
+          "description": "布莱顿 · epl · 2026-2027；来源：../../teamProfile/Brighton_Hove_Albion/Brighton_Hove_Albion.json。基准比赛时间（matchTime）：2026-12-06 01:30:00；截止时间：2027-01-05 01:30:00，均为北京时间。本场距上一场：69.25小时。展示最近3场已完赛、本场及之后30天内（含截止时刻）的全部赛事，共11场。按开球时间排序，间隔为距上一场开球的小时数；最早一场无上一场记录，间隔和等级留空。危险：≤66小时；警告：>66且≤92小时；良好：>92且≤120小时；一周一赛：>120小时。小时数最多显示两位小数。连续三场首尾≤144小时标6天3场，>144且≤168小时标7天3场，备注写在第三场，重叠窗口分别保留。"
         },
         {
-          "file": "C:\\www\\newFoot-master\\cup-analyzer\\serieA\\teamProfile\\Torino\\Torino.json"
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamProfile\\Brighton_Hove_Albion\\Brighton_Hove_Albion.json"
         },
         {
-          "file": "C:\\www\\newFoot-master\\cup-analyzer\\serieA\\teamProfile\\Torino\\都灵.md"
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamProfile\\Brighton_Hove_Albion\\布莱顿.md"
         }
       ]
     },
     {
-      "team": "弗洛西诺尼",
-      "teamId": "1359",
+      "team": "桑德兰",
+      "teamId": "65",
       "status": "generated",
       "files": [
-        "C:\\www\\newFoot-master\\cup-analyzer\\serieA\\teamAgent\\Frosinone\\球队概览.md",
-        "C:\\www\\newFoot-master\\cup-analyzer\\serieA\\teamAgent\\Frosinone\\球队概览.html"
+        "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamAgent\\Sunderland_A.F.C\\球队概览.md",
+        "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamAgent\\Sunderland_A.F.C\\球队概览.html"
       ],
       "sources": [
         {
-          "file": "C:\\www\\newFoot-master\\cup-analyzer\\serieA\\teamAgent\\Frosinone\\关键球员不首发时球队的表现.html",
-          "description": "弗洛西诺尼 · serieA · 2026-2027；统计范围：本赛季本地赛程全部已完赛比赛。关键球员取同范围 players 榜 goals、assists、tackles、clearances、successfulPasses、headersWon、interceptions、shotsBlocked 的本队正数最高值，最高值为0的指标不选人，跨队球员按本队期间拆分；正数最高值并列全取，同一球员合并指标。进球沿用 Goal＋Penalty、不含乌龙的榜单口径；headersWon 为争顶成功次数。球队比分取赛程，首发取比赛 lineup.json 的11人名单；不首发包含替补及未出场。球衣号按球员ID取逐场统计或首发、替补名单中的号码，缺失或冲突显示“-”。共12场，首发可判定12场，未知0场。胜3分、平1分、负0分；场次为0表示该组没有可统计比赛。两组样本量可能不同，表格只描述比赛结果，不推断因果。"
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamAgent\\Sunderland_A.F.C\\关键球员不首发时球队的表现.html",
+          "description": "桑德兰 · epl · 2026-2027；统计范围：本赛季本地赛程全部已完赛比赛。关键球员取同范围 players 榜 goals、assists、tackles、clearances、successfulPasses、headersWon、interceptions、shotsBlocked 的本队正数最高值，最高值为0的指标不选人，跨队球员按本队期间拆分；正数最高值并列全取，同一球员合并指标。进球沿用 Goal＋Penalty、不含乌龙的榜单口径；headersWon 为争顶成功次数。球队比分取赛程，首发取比赛 lineup.json 的11人名单；不首发包含替补及未出场。球衣号按球员ID取逐场统计或首发、替补名单中的号码，缺失或冲突显示“-”。共13场，首发可判定13场，未知0场。胜3分、平1分、负0分；场次为0表示该组没有可统计比赛。两组样本量可能不同，表格只描述比赛结果，不推断因果。"
         },
         {
-          "file": "C:\\www\\newFoot-master\\cup-analyzer\\serieA\\teamAgent\\Frosinone\\球队未来一个月赛程.html",
-          "description": "弗洛西诺尼 · serieA · 2026-2027；来源：../../teamProfile/Frosinone/Frosinone.json。基准比赛时间（matchTime）：2026-11-28 22:00:00；截止时间：2026-12-28 22:00:00，均为北京时间。本场距上一场：141小时。展示最近3场已完赛、本场及之后30天内（含截止时刻）的全部赛事，共7场。按开球时间排序，间隔为距上一场开球的小时数；最早一场无上一场记录，间隔和等级留空。危险：≤66小时；警告：>66且≤92小时；良好：>92且≤120小时；一周一赛：>120小时。小时数最多显示两位小数。连续三场首尾≤144小时标6天3场，>144且≤168小时标7天3场，备注写在第三场，重叠窗口分别保留。"
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamAgent\\Sunderland_A.F.C\\球队未来一个月赛程.html",
+          "description": "桑德兰 · epl · 2026-2027；来源：../../teamProfile/Sunderland_A.F.C/Sunderland_A.F.C.json。基准比赛时间（matchTime）：2026-12-06 22:00:00；截止时间：2027-01-05 22:00:00，均为北京时间。本场距上一场：90.5小时。展示最近3场已完赛、本场及之后30天内（含截止时刻）的全部赛事，共11场。按开球时间排序，间隔为距上一场开球的小时数；最早一场无上一场记录，间隔和等级留空。危险：≤66小时；警告：>66且≤92小时；良好：>92且≤120小时；一周一赛：>120小时。小时数最多显示两位小数。连续三场首尾≤144小时标6天3场，>144且≤168小时标7天3场，备注写在第三场，重叠窗口分别保留。"
         },
         {
-          "file": "C:\\www\\newFoot-master\\cup-analyzer\\serieA\\teamProfile\\Frosinone\\Frosinone.json"
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamProfile\\Sunderland_A.F.C\\Sunderland_A.F.C.json"
         },
         {
-          "file": "C:\\www\\newFoot-master\\cup-analyzer\\serieA\\teamProfile\\Frosinone\\弗洛西诺尼.md"
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamProfile\\Sunderland_A.F.C\\桑德兰.md"
         }
       ]
     },
     {
-      "team": "科莫",
-      "teamId": "1397",
+      "team": "伊普斯维奇",
+      "teamId": "68",
       "status": "generated",
       "files": [
-        "C:\\www\\newFoot-master\\cup-analyzer\\serieA\\teamAgent\\Como\\球队概览.md",
-        "C:\\www\\newFoot-master\\cup-analyzer\\serieA\\teamAgent\\Como\\球队概览.html"
+        "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamAgent\\Ipswich_Town\\球队概览.md",
+        "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamAgent\\Ipswich_Town\\球队概览.html"
       ],
       "sources": [
         {
-          "file": "C:\\www\\newFoot-master\\cup-analyzer\\serieA\\teamAgent\\Como\\关键球员不首发时球队的表现.html",
-          "description": "科莫 · serieA · 2026-2027；统计范围：本赛季本地赛程全部已完赛比赛。关键球员取同范围 players 榜 goals、assists、tackles、clearances、successfulPasses、headersWon、interceptions、shotsBlocked 的本队正数最高值，最高值为0的指标不选人，跨队球员按本队期间拆分；正数最高值并列全取，同一球员合并指标。进球沿用 Goal＋Penalty、不含乌龙的榜单口径；headersWon 为争顶成功次数。球队比分取赛程，首发取比赛 lineup.json 的11人名单；不首发包含替补及未出场。球衣号按球员ID取逐场统计或首发、替补名单中的号码，缺失或冲突显示“-”。共12场，首发可判定12场，未知0场。胜3分、平1分、负0分；场次为0表示该组没有可统计比赛。两组样本量可能不同，表格只描述比赛结果，不推断因果。"
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamAgent\\Ipswich_Town\\关键球员不首发时球队的表现.html",
+          "description": "伊普斯维奇 · epl · 2026-2027；统计范围：本赛季本地赛程全部已完赛比赛。关键球员取同范围 players 榜 goals、assists、tackles、clearances、successfulPasses、headersWon、interceptions、shotsBlocked 的本队正数最高值，最高值为0的指标不选人，跨队球员按本队期间拆分；正数最高值并列全取，同一球员合并指标。进球沿用 Goal＋Penalty、不含乌龙的榜单口径；headersWon 为争顶成功次数。球队比分取赛程，首发取比赛 lineup.json 的11人名单；不首发包含替补及未出场。球衣号按球员ID取逐场统计或首发、替补名单中的号码，缺失或冲突显示“-”。共13场，首发可判定13场，未知0场。胜3分、平1分、负0分；场次为0表示该组没有可统计比赛。两组样本量可能不同，表格只描述比赛结果，不推断因果。"
         },
         {
-          "file": "C:\\www\\newFoot-master\\cup-analyzer\\serieA\\teamAgent\\Como\\球队未来一个月赛程.html",
-          "description": "科莫 · serieA · 2026-2027；来源：../../teamProfile/Como/Como.json。基准比赛时间（matchTime）：2026-11-30 03:45:00；截止时间：2026-12-30 03:45:00，均为北京时间。本场距上一场：119.75小时。展示最近3场已完赛、本场及之后30天内（含截止时刻）的全部赛事，共9场。按开球时间排序，间隔为距上一场开球的小时数；最早一场无上一场记录，间隔和等级留空。危险：≤66小时；警告：>66且≤92小时；良好：>92且≤120小时；一周一赛：>120小时。小时数最多显示两位小数。连续三场首尾≤144小时标6天3场，>144且≤168小时标7天3场，备注写在第三场，重叠窗口分别保留。"
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamAgent\\Ipswich_Town\\球队未来一个月赛程.html",
+          "description": "伊普斯维奇 · epl · 2026-2027；来源：../../teamProfile/Ipswich_Town/Ipswich_Town.json。基准比赛时间（matchTime）：2026-12-05 23:00:00；截止时间：2027-01-04 23:00:00，均为北京时间。本场距上一场：91小时。展示最近3场已完赛、本场及之后30天内（含截止时刻）的全部赛事，共9场。按开球时间排序，间隔为距上一场开球的小时数；最早一场无上一场记录，间隔和等级留空。危险：≤66小时；警告：>66且≤92小时；良好：>92且≤120小时；一周一赛：>120小时。小时数最多显示两位小数。连续三场首尾≤144小时标6天3场，>144且≤168小时标7天3场，备注写在第三场，重叠窗口分别保留。"
         },
         {
-          "file": "C:\\www\\newFoot-master\\cup-analyzer\\serieA\\teamProfile\\Como\\Como.json"
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamProfile\\Ipswich_Town\\Ipswich_Town.json"
         },
         {
-          "file": "C:\\www\\newFoot-master\\cup-analyzer\\serieA\\teamProfile\\Como\\科莫.md"
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamProfile\\Ipswich_Town\\伊普斯维奇.md"
         }
       ]
     },
     {
-      "team": "那不勒斯",
-      "teamId": "1419",
+      "team": "伯恩茅斯",
+      "teamId": "348",
       "status": "generated",
       "files": [
-        "C:\\www\\newFoot-master\\cup-analyzer\\serieA\\teamAgent\\Napoli\\球队概览.md",
-        "C:\\www\\newFoot-master\\cup-analyzer\\serieA\\teamAgent\\Napoli\\球队概览.html"
+        "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamAgent\\AFC_Bournemouth\\球队概览.md",
+        "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamAgent\\AFC_Bournemouth\\球队概览.html"
       ],
       "sources": [
         {
-          "file": "C:\\www\\newFoot-master\\cup-analyzer\\serieA\\teamAgent\\Napoli\\关键球员不首发时球队的表现.html",
-          "description": "那不勒斯 · serieA · 2026-2027；统计范围：本赛季本地赛程全部已完赛比赛。关键球员取同范围 players 榜 goals、assists、tackles、clearances、successfulPasses、headersWon、interceptions、shotsBlocked 的本队正数最高值，最高值为0的指标不选人，跨队球员按本队期间拆分；正数最高值并列全取，同一球员合并指标。进球沿用 Goal＋Penalty、不含乌龙的榜单口径；headersWon 为争顶成功次数。球队比分取赛程，首发取比赛 lineup.json 的11人名单；不首发包含替补及未出场。球衣号按球员ID取逐场统计或首发、替补名单中的号码，缺失或冲突显示“-”。共12场，首发可判定12场，未知0场。胜3分、平1分、负0分；场次为0表示该组没有可统计比赛。两组样本量可能不同，表格只描述比赛结果，不推断因果。"
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamAgent\\AFC_Bournemouth\\关键球员不首发时球队的表现.html",
+          "description": "伯恩茅斯 · epl · 2026-2027；统计范围：本赛季本地赛程全部已完赛比赛。关键球员取同范围 players 榜 goals、assists、tackles、clearances、successfulPasses、headersWon、interceptions、shotsBlocked 的本队正数最高值，最高值为0的指标不选人，跨队球员按本队期间拆分；正数最高值并列全取，同一球员合并指标。进球沿用 Goal＋Penalty、不含乌龙的榜单口径；headersWon 为争顶成功次数。球队比分取赛程，首发取比赛 lineup.json 的11人名单；不首发包含替补及未出场。球衣号按球员ID取逐场统计或首发、替补名单中的号码，缺失或冲突显示“-”。共13场，首发可判定13场，未知0场。胜3分、平1分、负0分；场次为0表示该组没有可统计比赛。两组样本量可能不同，表格只描述比赛结果，不推断因果。"
         },
         {
-          "file": "C:\\www\\newFoot-master\\cup-analyzer\\serieA\\teamAgent\\Napoli\\球队未来一个月赛程.html",
-          "description": "那不勒斯 · serieA · 2026-2027；来源：../../teamProfile/Napoli/Napoli.json。基准比赛时间（matchTime）：2026-11-29 22:00:00；截止时间：2026-12-29 22:00:00，均为北京时间。本场距上一场：114小时。展示最近3场已完赛、本场及之后30天内（含截止时刻）的全部赛事，共9场。按开球时间排序，间隔为距上一场开球的小时数；最早一场无上一场记录，间隔和等级留空。危险：≤66小时；警告：>66且≤92小时；良好：>92且≤120小时；一周一赛：>120小时。小时数最多显示两位小数。连续三场首尾≤144小时标6天3场，>144且≤168小时标7天3场，备注写在第三场，重叠窗口分别保留。"
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamAgent\\AFC_Bournemouth\\球队未来一个月赛程.html",
+          "description": "伯恩茅斯 · epl · 2026-2027；来源：../../teamProfile/AFC_Bournemouth/AFC_Bournemouth.json。基准比赛时间（matchTime）：2026-12-05 23:00:00；截止时间：2027-01-04 23:00:00，均为北京时间。本场距上一场：66.75小时。展示最近3场已完赛、本场及之后30天内（含截止时刻）的全部赛事，共11场。按开球时间排序，间隔为距上一场开球的小时数；最早一场无上一场记录，间隔和等级留空。危险：≤66小时；警告：>66且≤92小时；良好：>92且≤120小时；一周一赛：>120小时。小时数最多显示两位小数。连续三场首尾≤144小时标6天3场，>144且≤168小时标7天3场，备注写在第三场，重叠窗口分别保留。"
         },
         {
-          "file": "C:\\www\\newFoot-master\\cup-analyzer\\serieA\\teamProfile\\Napoli\\Napoli.json"
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamProfile\\AFC_Bournemouth\\AFC_Bournemouth.json"
         },
         {
-          "file": "C:\\www\\newFoot-master\\cup-analyzer\\serieA\\teamProfile\\Napoli\\那不勒斯.md"
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamProfile\\AFC_Bournemouth\\伯恩茅斯.md"
         }
       ]
     },
     {
-      "team": "蒙扎",
-      "teamId": "2667",
+      "team": "布伦特福德",
+      "teamId": "365",
       "status": "generated",
       "files": [
-        "C:\\www\\newFoot-master\\cup-analyzer\\serieA\\teamAgent\\Monza\\球队概览.md",
-        "C:\\www\\newFoot-master\\cup-analyzer\\serieA\\teamAgent\\Monza\\球队概览.html"
+        "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamAgent\\Brentford\\球队概览.md",
+        "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamAgent\\Brentford\\球队概览.html"
       ],
       "sources": [
         {
-          "file": "C:\\www\\newFoot-master\\cup-analyzer\\serieA\\teamAgent\\Monza\\关键球员不首发时球队的表现.html",
-          "description": "蒙扎 · serieA · 2026-2027；统计范围：本赛季本地赛程全部已完赛比赛。关键球员取同范围 players 榜 goals、assists、tackles、clearances、successfulPasses、headersWon、interceptions、shotsBlocked 的本队正数最高值，最高值为0的指标不选人，跨队球员按本队期间拆分；正数最高值并列全取，同一球员合并指标。进球沿用 Goal＋Penalty、不含乌龙的榜单口径；headersWon 为争顶成功次数。球队比分取赛程，首发取比赛 lineup.json 的11人名单；不首发包含替补及未出场。球衣号按球员ID取逐场统计或首发、替补名单中的号码，缺失或冲突显示“-”。共12场，首发可判定12场，未知0场。胜3分、平1分、负0分；场次为0表示该组没有可统计比赛。两组样本量可能不同，表格只描述比赛结果，不推断因果。"
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamAgent\\Brentford\\关键球员不首发时球队的表现.html",
+          "description": "布伦特福德 · epl · 2026-2027；统计范围：本赛季本地赛程全部已完赛比赛。关键球员取同范围 players 榜 goals、assists、tackles、clearances、successfulPasses、headersWon、interceptions、shotsBlocked 的本队正数最高值，最高值为0的指标不选人，跨队球员按本队期间拆分；正数最高值并列全取，同一球员合并指标。进球沿用 Goal＋Penalty、不含乌龙的榜单口径；headersWon 为争顶成功次数。球队比分取赛程，首发取比赛 lineup.json 的11人名单；不首发包含替补及未出场。球衣号按球员ID取逐场统计或首发、替补名单中的号码，缺失或冲突显示“-”。共13场，首发可判定13场，未知0场。胜3分、平1分、负0分；场次为0表示该组没有可统计比赛。两组样本量可能不同，表格只描述比赛结果，不推断因果。"
         },
         {
-          "file": "C:\\www\\newFoot-master\\cup-analyzer\\serieA\\teamAgent\\Monza\\球队未来一个月赛程.html",
-          "description": "蒙扎 · serieA · 2026-2027；来源：../../teamProfile/Monza/Monza.json。基准比赛时间（matchTime）：2026-11-30 01:00:00；截止时间：2026-12-30 01:00:00，均为北京时间。本场距上一场：141.25小时。展示最近3场已完赛、本场及之后30天内（含截止时刻）的全部赛事，共7场。按开球时间排序，间隔为距上一场开球的小时数；最早一场无上一场记录，间隔和等级留空。危险：≤66小时；警告：>66且≤92小时；良好：>92且≤120小时；一周一赛：>120小时。小时数最多显示两位小数。连续三场首尾≤144小时标6天3场，>144且≤168小时标7天3场，备注写在第三场，重叠窗口分别保留。"
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamAgent\\Brentford\\球队未来一个月赛程.html",
+          "description": "布伦特福德 · epl · 2026-2027；来源：../../teamProfile/Brentford/Brentford.json。基准比赛时间（matchTime）：2026-12-06 04:00:00；截止时间：2027-01-05 04:00:00，均为北京时间。本场距上一场：71.75小时。展示最近3场已完赛、本场及之后30天内（含截止时刻）的全部赛事，共9场。按开球时间排序，间隔为距上一场开球的小时数；最早一场无上一场记录，间隔和等级留空。危险：≤66小时；警告：>66且≤92小时；良好：>92且≤120小时；一周一赛：>120小时。小时数最多显示两位小数。连续三场首尾≤144小时标6天3场，>144且≤168小时标7天3场，备注写在第三场，重叠窗口分别保留。"
         },
         {
-          "file": "C:\\www\\newFoot-master\\cup-analyzer\\serieA\\teamProfile\\Monza\\Monza.json"
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamProfile\\Brentford\\Brentford.json"
         },
         {
-          "file": "C:\\www\\newFoot-master\\cup-analyzer\\serieA\\teamProfile\\Monza\\蒙扎.md"
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamProfile\\Brentford\\布伦特福德.md"
         }
       ]
     },
     {
-      "team": "萨索洛",
-      "teamId": "2960",
+      "team": "赫尔城",
+      "teamId": "384",
       "status": "generated",
       "files": [
-        "C:\\www\\newFoot-master\\cup-analyzer\\serieA\\teamAgent\\Sassuolo\\球队概览.md",
-        "C:\\www\\newFoot-master\\cup-analyzer\\serieA\\teamAgent\\Sassuolo\\球队概览.html"
+        "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamAgent\\Hull_City\\球队概览.md",
+        "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamAgent\\Hull_City\\球队概览.html"
       ],
       "sources": [
         {
-          "file": "C:\\www\\newFoot-master\\cup-analyzer\\serieA\\teamAgent\\Sassuolo\\关键球员不首发时球队的表现.html",
-          "description": "萨索洛 · serieA · 2026-2027；统计范围：本赛季本地赛程全部已完赛比赛。关键球员取同范围 players 榜 goals、assists、tackles、clearances、successfulPasses、headersWon、interceptions、shotsBlocked 的本队正数最高值，最高值为0的指标不选人，跨队球员按本队期间拆分；正数最高值并列全取，同一球员合并指标。进球沿用 Goal＋Penalty、不含乌龙的榜单口径；headersWon 为争顶成功次数。球队比分取赛程，首发取比赛 lineup.json 的11人名单；不首发包含替补及未出场。球衣号按球员ID取逐场统计或首发、替补名单中的号码，缺失或冲突显示“-”。共12场，首发可判定12场，未知0场。胜3分、平1分、负0分；场次为0表示该组没有可统计比赛。两组样本量可能不同，表格只描述比赛结果，不推断因果。"
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamAgent\\Hull_City\\关键球员不首发时球队的表现.html",
+          "description": "赫尔城 · epl · 2026-2027；统计范围：本赛季本地赛程全部已完赛比赛。关键球员取同范围 players 榜 goals、assists、tackles、clearances、successfulPasses、headersWon、interceptions、shotsBlocked 的本队正数最高值，最高值为0的指标不选人，跨队球员按本队期间拆分；正数最高值并列全取，同一球员合并指标。进球沿用 Goal＋Penalty、不含乌龙的榜单口径；headersWon 为争顶成功次数。球队比分取赛程，首发取比赛 lineup.json 的11人名单；不首发包含替补及未出场。球衣号按球员ID取逐场统计或首发、替补名单中的号码，缺失或冲突显示“-”。共13场，首发可判定13场，未知0场。胜3分、平1分、负0分；场次为0表示该组没有可统计比赛。两组样本量可能不同，表格只描述比赛结果，不推断因果。"
         },
         {
-          "file": "C:\\www\\newFoot-master\\cup-analyzer\\serieA\\teamAgent\\Sassuolo\\球队未来一个月赛程.html",
-          "description": "萨索洛 · serieA · 2026-2027；来源：../../teamProfile/Sassuolo/Sassuolo.json。基准比赛时间（matchTime）：2026-11-29 22:00:00；截止时间：2026-12-29 22:00:00，均为北京时间。本场距上一场：168小时。展示最近3场已完赛、本场及之后30天内（含截止时刻）的全部赛事，共8场。按开球时间排序，间隔为距上一场开球的小时数；最早一场无上一场记录，间隔和等级留空。危险：≤66小时；警告：>66且≤92小时；良好：>92且≤120小时；一周一赛：>120小时。小时数最多显示两位小数。连续三场首尾≤144小时标6天3场，>144且≤168小时标7天3场，备注写在第三场，重叠窗口分别保留。"
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamAgent\\Hull_City\\球队未来一个月赛程.html",
+          "description": "赫尔城 · epl · 2026-2027；来源：../../teamProfile/Hull_City/Hull_City.json。基准比赛时间（matchTime）：2026-12-05 23:00:00；截止时间：2027-01-04 23:00:00，均为北京时间。本场距上一场：67.5小时。展示最近3场已完赛、本场及之后30天内（含截止时刻）的全部赛事，共9场。按开球时间排序，间隔为距上一场开球的小时数；最早一场无上一场记录，间隔和等级留空。危险：≤66小时；警告：>66且≤92小时；良好：>92且≤120小时；一周一赛：>120小时。小时数最多显示两位小数。连续三场首尾≤144小时标6天3场，>144且≤168小时标7天3场，备注写在第三场，重叠窗口分别保留。"
         },
         {
-          "file": "C:\\www\\newFoot-master\\cup-analyzer\\serieA\\teamProfile\\Sassuolo\\Sassuolo.json"
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamProfile\\Hull_City\\Hull_City.json"
         },
         {
-          "file": "C:\\www\\newFoot-master\\cup-analyzer\\serieA\\teamProfile\\Sassuolo\\萨索洛.md"
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\epl\\teamProfile\\Hull_City\\赫尔城.md"
         }
       ]
     }

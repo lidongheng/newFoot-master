@@ -29,8 +29,8 @@
     ],
     "stats": 76,
     "ability": 76,
-    "caps": 13,
-    "lineups": 13,
+    "caps": 14,
+    "lineups": 14,
     "goals": 0,
     "assists": 0,
     "age": 26,
@@ -93,9 +93,9 @@
     "recentTransfers": []
   },
   {
-    "person_id": "50452192",
-    "name": "夸利亚塔",
-    "nation": "意大利",
+    "person_id": "50201115",
+    "name": "安赫利尼奥",
+    "nation": "西班牙",
     "staff": "DF",
     "attr": "DF",
     "attrDes": "DF",
@@ -103,19 +103,36 @@
     "position": [
       "LM"
     ],
-    "stats": 74,
-    "ability": 74,
-    "caps": 13,
-    "lineups": 12,
+    "stats": 81,
+    "ability": 81,
+    "caps": 2,
+    "lineups": 1,
     "goals": 0,
     "assists": 0,
-    "age": 26,
-    "number": 12,
-    "height": 180,
+    "age": 29,
+    "number": 17,
+    "height": 171,
     "weight": 69,
     "socialStatus": "400",
     "currentClub": "拉科鲁尼亚",
-    "recentTransfers": []
+    "recentTransfers": [
+      {
+        "season": "2026-2027",
+        "date": "2027-06-30",
+        "from": "拉科鲁尼亚",
+        "to": "罗马",
+        "fee": "",
+        "type": "租借回归"
+      },
+      {
+        "season": "2026-2027",
+        "date": "2026-08-05",
+        "from": "罗马",
+        "to": "拉科鲁尼亚",
+        "fee": "",
+        "type": "租借"
+      }
+    ]
   },
   {
     "person_id": "50096510",
@@ -143,6 +160,31 @@
     "recentTransfers": []
   },
   {
+    "person_id": "50452192",
+    "name": "夸利亚塔",
+    "nation": "意大利",
+    "staff": "DF",
+    "attr": "DF",
+    "attrDes": "DF",
+    "qiutanPosition": "左中场",
+    "position": [
+      "LM"
+    ],
+    "stats": 74,
+    "ability": 74,
+    "caps": 14,
+    "lineups": 13,
+    "goals": 0,
+    "assists": 0,
+    "age": 26,
+    "number": 12,
+    "height": 180,
+    "weight": 69,
+    "socialStatus": "400",
+    "currentClub": "拉科鲁尼亚",
+    "recentTransfers": []
+  },
+  {
     "person_id": "50169752",
     "name": "希门尼斯",
     "nation": "乌拉圭",
@@ -155,8 +197,8 @@
     ],
     "stats": 83,
     "ability": 83,
-    "caps": 12,
-    "lineups": 9,
+    "caps": 13,
+    "lineups": 10,
     "goals": 0,
     "assists": 0,
     "age": 31,
@@ -197,8 +239,8 @@
     ],
     "stats": 77,
     "ability": 77,
-    "caps": 9,
-    "lineups": 6,
+    "caps": 10,
+    "lineups": 7,
     "goals": 0,
     "assists": 0,
     "age": 25,
@@ -216,14 +258,14 @@
     "staff": "DF",
     "attr": "DF",
     "attrDes": "DF",
-    "qiutanPosition": "后腰",
+    "qiutanPosition": "中后卫",
     "position": [
-      "CDM"
+      "CB"
     ],
     "stats": 74,
     "ability": 74,
-    "caps": 9,
-    "lineups": 6,
+    "caps": 10,
+    "lineups": 7,
     "goals": 0,
     "assists": 0,
     "age": 30,
@@ -241,9 +283,9 @@
     "staff": "DF",
     "attr": "DF",
     "attrDes": "DF",
-    "qiutanPosition": "右后卫",
+    "qiutanPosition": "中后卫",
     "position": [
-      "RB"
+      "CB"
     ],
     "stats": 73,
     "ability": 73,
@@ -290,48 +332,6 @@
         "to": "拉科鲁尼亚",
         "fee": "600万欧",
         "type": "转会"
-      }
-    ]
-  },
-  {
-    "person_id": "50201115",
-    "name": "安赫利尼奥",
-    "nation": "西班牙",
-    "staff": "DF",
-    "attr": "DF",
-    "attrDes": "DF",
-    "qiutanPosition": "左中场",
-    "position": [
-      "LM"
-    ],
-    "stats": 81,
-    "ability": 81,
-    "caps": 2,
-    "lineups": 1,
-    "goals": 0,
-    "assists": 0,
-    "age": 29,
-    "number": 17,
-    "height": 171,
-    "weight": 69,
-    "socialStatus": "400",
-    "currentClub": "拉科鲁尼亚",
-    "recentTransfers": [
-      {
-        "season": "2026-2027",
-        "date": "2027-06-30",
-        "from": "拉科鲁尼亚",
-        "to": "罗马",
-        "fee": "",
-        "type": "租借回归"
-      },
-      {
-        "season": "2026-2027",
-        "date": "2026-08-05",
-        "from": "罗马",
-        "to": "拉科鲁尼亚",
-        "fee": "",
-        "type": "租借"
       }
     ]
   },
@@ -384,13 +384,13 @@
     "staff": "MF",
     "attr": "MF",
     "attrDes": "MF",
-    "qiutanPosition": "前腰",
+    "qiutanPosition": "中前卫",
     "position": [
-      "CAM"
+      "CM"
     ],
     "stats": 77,
     "ability": 77,
-    "caps": 13,
+    "caps": 14,
     "lineups": 12,
     "goals": 2,
     "assists": 2,
@@ -437,65 +437,6 @@
     ]
   },
   {
-    "person_id": "50456756",
-    "name": "迭戈-比利亚雷斯",
-    "nation": "西班牙",
-    "staff": "MF",
-    "attr": "MF",
-    "attrDes": "MF",
-    "qiutanPosition": "后腰",
-    "position": [
-      "CDM"
-    ],
-    "stats": 73,
-    "ability": 73,
-    "caps": 7,
-    "lineups": 3,
-    "goals": 1,
-    "assists": 0,
-    "age": 30,
-    "number": 8,
-    "height": 180,
-    "weight": 75,
-    "socialStatus": "100",
-    "currentClub": "拉科鲁尼亚",
-    "recentTransfers": []
-  },
-  {
-    "person_id": "50611062",
-    "name": "阿马图奇",
-    "nation": "意大利",
-    "staff": "MF",
-    "attr": "MF",
-    "attrDes": "MF",
-    "qiutanPosition": "后腰",
-    "position": [
-      "CDM"
-    ],
-    "stats": 75,
-    "ability": 75,
-    "caps": 11,
-    "lineups": 9,
-    "goals": 0,
-    "assists": 1,
-    "age": 22,
-    "number": 16,
-    "height": 172,
-    "weight": 71,
-    "socialStatus": "1000",
-    "currentClub": "拉科鲁尼亚",
-    "recentTransfers": [
-      {
-        "season": "2026-2027",
-        "date": "2026-07-09",
-        "from": "佛罗伦萨",
-        "to": "拉科鲁尼亚",
-        "fee": "210万欧",
-        "type": "转会"
-      }
-    ]
-  },
-  {
     "person_id": "50456196",
     "name": "里基-罗德里格斯",
     "nation": "西班牙",
@@ -521,6 +462,65 @@
     "recentTransfers": []
   },
   {
+    "person_id": "50456756",
+    "name": "迭戈-比利亚雷斯",
+    "nation": "西班牙",
+    "staff": "MF",
+    "attr": "MF",
+    "attrDes": "MF",
+    "qiutanPosition": "中前卫",
+    "position": [
+      "CM"
+    ],
+    "stats": 73,
+    "ability": 73,
+    "caps": 8,
+    "lineups": 3,
+    "goals": 1,
+    "assists": 0,
+    "age": 30,
+    "number": 8,
+    "height": 180,
+    "weight": 75,
+    "socialStatus": "100",
+    "currentClub": "拉科鲁尼亚",
+    "recentTransfers": []
+  },
+  {
+    "person_id": "50611062",
+    "name": "阿马图奇",
+    "nation": "意大利",
+    "staff": "MF",
+    "attr": "MF",
+    "attrDes": "MF",
+    "qiutanPosition": "后腰",
+    "position": [
+      "CDM"
+    ],
+    "stats": 75,
+    "ability": 75,
+    "caps": 12,
+    "lineups": 10,
+    "goals": 0,
+    "assists": 1,
+    "age": 22,
+    "number": 16,
+    "height": 172,
+    "weight": 71,
+    "socialStatus": "1000",
+    "currentClub": "拉科鲁尼亚",
+    "recentTransfers": [
+      {
+        "season": "2026-2027",
+        "date": "2026-07-09",
+        "from": "佛罗伦萨",
+        "to": "拉科鲁尼亚",
+        "fee": "210万欧",
+        "type": "转会"
+      }
+    ]
+  },
+  {
     "person_id": "50527439",
     "name": "卡萨多",
     "nation": "西班牙",
@@ -533,8 +533,8 @@
     ],
     "stats": 76,
     "ability": 76,
-    "caps": 5,
-    "lineups": 3,
+    "caps": 6,
+    "lineups": 4,
     "goals": 0,
     "assists": 0,
     "age": 23,
@@ -596,9 +596,9 @@
     ],
     "stats": 83,
     "ability": 83,
-    "caps": 10,
-    "lineups": 7,
-    "goals": 5,
+    "caps": 11,
+    "lineups": 8,
+    "goals": 6,
     "assists": 2,
     "age": 37,
     "number": 7,
@@ -630,7 +630,7 @@
     ],
     "stats": 76,
     "ability": 76,
-    "caps": 13,
+    "caps": 14,
     "lineups": 10,
     "goals": 1,
     "assists": 2,
@@ -639,6 +639,31 @@
     "height": 166,
     "weight": 62,
     "socialStatus": "200",
+    "currentClub": "拉科鲁尼亚",
+    "recentTransfers": []
+  },
+  {
+    "person_id": "50494127",
+    "name": "埃达乔里",
+    "nation": "荷兰",
+    "staff": "FW",
+    "attr": "FW",
+    "attrDes": "FW",
+    "qiutanPosition": "中锋",
+    "position": [
+      "ST"
+    ],
+    "stats": 73,
+    "ability": 73,
+    "caps": 5,
+    "lineups": 0,
+    "goals": 1,
+    "assists": 0,
+    "age": 26,
+    "number": 9,
+    "height": 187,
+    "weight": 78,
+    "socialStatus": "250",
     "currentClub": "拉科鲁尼亚",
     "recentTransfers": []
   },
@@ -655,8 +680,8 @@
     ],
     "stats": 72,
     "ability": 72,
-    "caps": 13,
-    "lineups": 11,
+    "caps": 14,
+    "lineups": 12,
     "goals": 2,
     "assists": 0,
     "age": 22,
@@ -680,8 +705,8 @@
     ],
     "stats": 79,
     "ability": 79,
-    "caps": 12,
-    "lineups": 7,
+    "caps": 13,
+    "lineups": 8,
     "goals": 1,
     "assists": 1,
     "age": 23,
@@ -689,31 +714,6 @@
     "height": 169,
     "weight": 64,
     "socialStatus": "2500",
-    "currentClub": "拉科鲁尼亚",
-    "recentTransfers": []
-  },
-  {
-    "person_id": "50494127",
-    "name": "埃达乔里",
-    "nation": "荷兰",
-    "staff": "FW",
-    "attr": "FW",
-    "attrDes": "FW",
-    "qiutanPosition": "中锋",
-    "position": [
-      "ST"
-    ],
-    "stats": 73,
-    "ability": 73,
-    "caps": 4,
-    "lineups": 0,
-    "goals": 1,
-    "assists": 0,
-    "age": 26,
-    "number": 9,
-    "height": 187,
-    "weight": 78,
-    "socialStatus": "250",
     "currentClub": "拉科鲁尼亚",
     "recentTransfers": []
   },
@@ -730,7 +730,7 @@
     ],
     "stats": 75,
     "ability": 75,
-    "caps": 10,
+    "caps": 11,
     "lineups": 0,
     "goals": 0,
     "assists": 0,
@@ -764,8 +764,8 @@
     ],
     "stats": 74,
     "ability": 74,
-    "caps": 7,
-    "lineups": 5,
+    "caps": 8,
+    "lineups": 6,
     "goals": 0,
     "assists": 0,
     "age": 21,

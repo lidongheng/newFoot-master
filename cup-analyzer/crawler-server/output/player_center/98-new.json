@@ -3,14 +3,14 @@
   "teamChineseName": "赫塔菲",
   "isNation": false,
   "matchByName": false,
-  "analysisDate": "2026-11-28T05:01:46.493Z",
+  "analysisDate": "2026-12-04T15:13:41.064Z",
   "mostUsedFormation": "442",
   "recommendedLineup": [
     {
       "name": "索里亚",
       "number": 13,
-      "caps": 13,
-      "lineups": 13,
+      "caps": 14,
+      "lineups": 14,
       "matches": [
         {
           "id": 3013642,
@@ -193,14 +193,28 @@
           "handicapResult": "lose",
           "totalLine": "2/2.5",
           "totalGoalsResult": "over"
+        },
+        {
+          "id": 3013776,
+          "round": 14,
+          "position": "GK",
+          "caps": 1,
+          "lineups": 1,
+          "goals": 0,
+          "assists": 0,
+          "handicap": 0.25,
+          "score": "0-0",
+          "handicapResult": "win",
+          "totalLine": "2",
+          "totalGoalsResult": "under"
         }
       ],
       "positions": {
-        "GK": 13
+        "GK": 14
       },
       "goals": 0,
       "assists": 0,
-      "minutesPlayed": 1170,
+      "minutesPlayed": 1260,
       "substitutedIn": 0,
       "substitutedOut": 0,
       "alternativeNames": [],
@@ -214,7 +228,7 @@
         "GK"
       ],
       "positionsWithCounts": {
-        "GK": 13
+        "GK": 14
       },
       "mainPositionGroup": "GK",
       "recommendedPosition": "GK"
@@ -222,8 +236,8 @@
     {
       "name": "J·莫希卡",
       "number": 22,
-      "caps": 11,
-      "lineups": 10,
+      "caps": 12,
+      "lineups": 11,
       "matches": [
         {
           "id": 3013642,
@@ -392,15 +406,29 @@
           "handicapResult": "lose",
           "totalLine": "2/2.5",
           "totalGoalsResult": "over"
+        },
+        {
+          "id": 3013776,
+          "round": 14,
+          "position": "LB",
+          "caps": 1,
+          "lineups": 1,
+          "goals": 0,
+          "assists": 0,
+          "handicap": 0.25,
+          "score": "0-0",
+          "handicapResult": "win",
+          "totalLine": "2",
+          "totalGoalsResult": "under"
         }
       ],
       "positions": {
-        "LB": 9,
+        "LB": 10,
         "LM": 1
       },
       "goals": 0,
       "assists": 0,
-      "minutesPlayed": 880,
+      "minutesPlayed": 970,
       "substitutedIn": 1,
       "substitutedOut": 2,
       "alternativeNames": [],
@@ -424,7 +452,7 @@
         "LM"
       ],
       "positionsWithCounts": {
-        "LB": 9,
+        "LB": 10,
         "LM": 1
       },
       "mainPositionGroup": "DF",
@@ -635,8 +663,8 @@
     {
       "name": "古德利",
       "number": 8,
-      "caps": 10,
-      "lineups": 9,
+      "caps": 11,
+      "lineups": 10,
       "matches": [
         {
           "id": 3013667,
@@ -777,16 +805,30 @@
           "handicapResult": "lose",
           "totalLine": "2.5",
           "totalGoalsResult": "under"
+        },
+        {
+          "id": 3013776,
+          "round": 14,
+          "position": "CB",
+          "caps": 1,
+          "lineups": 1,
+          "goals": 0,
+          "assists": 0,
+          "handicap": 0.25,
+          "score": "0-0",
+          "handicapResult": "win",
+          "totalLine": "2",
+          "totalGoalsResult": "under"
         }
       ],
       "positions": {
         "RCB": 1,
-        "CB": 3,
+        "CB": 4,
         "CDM": 5
       },
       "goals": 0,
       "assists": 0,
-      "minutesPlayed": 830,
+      "minutesPlayed": 920,
       "substitutedIn": 1,
       "substitutedOut": 0,
       "alternativeNames": [],
@@ -812,22 +854,22 @@
       ],
       "positionsWithCounts": {
         "CDM": 5,
-        "CB": 3,
+        "CB": 4,
         "RCB": 1
       },
       "mainPositionGroup": "MF",
       "recommendedPosition": "CB"
     },
     {
-      "name": "费梅尼亚",
-      "number": 17,
-      "caps": 9,
-      "lineups": 6,
+      "name": "A·加西亚",
+      "number": 21,
+      "caps": 13,
+      "lineups": 10,
       "matches": [
         {
           "id": 3013642,
           "round": 1,
-          "position": "RB",
+          "position": "ST",
           "caps": 1,
           "lineups": 1,
           "goals": 0,
@@ -839,9 +881,23 @@
           "totalGoalsResult": "over"
         },
         {
+          "id": 3013657,
+          "round": 2,
+          "position": "RB",
+          "caps": 1,
+          "lineups": 1,
+          "goals": 0,
+          "assists": 0,
+          "handicap": 0.5,
+          "score": "1-0",
+          "handicapResult": "win",
+          "totalLine": "1.5/2",
+          "totalGoalsResult": "under"
+        },
+        {
           "id": 3013667,
           "round": 3,
-          "position": "RB",
+          "position": "RM",
           "caps": 1,
           "lineups": 1,
           "goals": 0,
@@ -855,9 +911,9 @@
         {
           "id": 3013677,
           "round": 4,
-          "position": "RB",
+          "position": "Substitute",
           "caps": 1,
-          "lineups": 1,
+          "lineups": 0,
           "goals": 0,
           "assists": 0,
           "handicap": 0,
@@ -867,9 +923,37 @@
           "totalGoalsResult": "draw"
         },
         {
+          "id": 3013694,
+          "round": 6,
+          "position": "RB",
+          "caps": 1,
+          "lineups": 1,
+          "goals": 0,
+          "assists": 0,
+          "handicap": 0.5,
+          "score": "1-0",
+          "handicapResult": "lose",
+          "totalLine": "2/2.5",
+          "totalGoalsResult": "under"
+        },
+        {
+          "id": 3013707,
+          "round": 7,
+          "position": "RCB",
+          "caps": 1,
+          "lineups": 1,
+          "goals": 0,
+          "assists": 0,
+          "handicap": 0.25,
+          "score": "1-0",
+          "handicapResult": "win",
+          "totalLine": "2",
+          "totalGoalsResult": "under"
+        },
+        {
           "id": 3013715,
           "round": 8,
-          "position": "RB",
+          "position": "RM",
           "caps": 1,
           "lineups": 1,
           "goals": 0,
@@ -883,9 +967,9 @@
         {
           "id": 3013726,
           "round": 9,
-          "position": "RM",
+          "position": "Substitute",
           "caps": 1,
-          "lineups": 1,
+          "lineups": 0,
           "goals": 0,
           "assists": 0,
           "handicap": 0,
@@ -897,9 +981,9 @@
         {
           "id": 3013733,
           "round": 10,
-          "position": "RB",
+          "position": "Substitute",
           "caps": 1,
-          "lineups": 1,
+          "lineups": 0,
           "goals": 0,
           "assists": 0,
           "handicap": 1,
@@ -911,11 +995,11 @@
         {
           "id": 3013747,
           "round": 11,
-          "position": "Substitute",
+          "position": "RM",
           "caps": 1,
-          "lineups": 0,
+          "lineups": 1,
           "goals": 0,
-          "assists": 0,
+          "assists": 1,
           "handicap": 0,
           "score": "3-1",
           "handicapResult": "win",
@@ -925,9 +1009,9 @@
         {
           "id": 3013761,
           "round": 12,
-          "position": "Substitute",
+          "position": "RM",
           "caps": 1,
-          "lineups": 0,
+          "lineups": 1,
           "goals": 0,
           "assists": 0,
           "handicap": 1,
@@ -939,9 +1023,9 @@
         {
           "id": 3013765,
           "round": 13,
-          "position": "Substitute",
+          "position": "RB",
           "caps": 1,
-          "lineups": 0,
+          "lineups": 1,
           "goals": 0,
           "assists": 0,
           "handicap": -0.75,
@@ -949,31 +1033,68 @@
           "handicapResult": "lose",
           "totalLine": "2/2.5",
           "totalGoalsResult": "over"
+        },
+        {
+          "id": 3013776,
+          "round": 14,
+          "position": "RB",
+          "caps": 1,
+          "lineups": 1,
+          "goals": 0,
+          "assists": 0,
+          "handicap": 0.25,
+          "score": "0-0",
+          "handicapResult": "win",
+          "totalLine": "2",
+          "totalGoalsResult": "under"
         }
       ],
       "positions": {
-        "RB": 5,
-        "RM": 1
+        "ST": 1,
+        "RB": 4,
+        "RM": 4,
+        "RCB": 1
       },
       "goals": 0,
-      "assists": 0,
-      "minutesPlayed": 520,
+      "assists": 1,
+      "minutesPlayed": 820,
       "substitutedIn": 3,
-      "substitutedOut": 4,
+      "substitutedOut": 7,
       "alternativeNames": [],
-      "age": 35,
-      "socialStatus": 50,
+      "age": 23,
+      "socialStatus": 700,
       "nation": "西班牙",
-      "height": 174,
+      "height": 183,
       "currentClub": "赫塔菲",
-      "recentTransfers": [],
+      "recentTransfers": [
+        {
+          "season": "2026-2027",
+          "date": "2027-06-30",
+          "from": "赫塔费",
+          "to": "阿斯顿维拉",
+          "fee": "",
+          "type": "租借回归"
+        },
+        {
+          "season": "2026-2027",
+          "date": "2026-07-16",
+          "from": "阿斯顿维拉",
+          "to": "赫塔费",
+          "fee": "",
+          "type": "租借"
+        }
+      ],
       "positionPreferences": [
         "RB",
-        "RM"
+        "RM",
+        "ST",
+        "RCB"
       ],
       "positionsWithCounts": {
-        "RB": 5,
-        "RM": 1
+        "RB": 4,
+        "RM": 4,
+        "ST": 1,
+        "RCB": 1
       },
       "mainPositionGroup": "DF",
       "recommendedPosition": "RB"
@@ -981,8 +1102,8 @@
     {
       "name": "马丁·萨特里亚诺",
       "number": 10,
-      "caps": 13,
-      "lineups": 11,
+      "caps": 14,
+      "lineups": 12,
       "matches": [
         {
           "id": 3013642,
@@ -1165,15 +1286,29 @@
           "handicapResult": "lose",
           "totalLine": "2/2.5",
           "totalGoalsResult": "over"
+        },
+        {
+          "id": 3013776,
+          "round": 14,
+          "position": "ST",
+          "caps": 1,
+          "lineups": 1,
+          "goals": 0,
+          "assists": 0,
+          "handicap": 0.25,
+          "score": "0-0",
+          "handicapResult": "win",
+          "totalLine": "2",
+          "totalGoalsResult": "under"
         }
       ],
       "positions": {
-        "ST": 4,
+        "ST": 5,
         "LM": 7
       },
       "goals": 3,
       "assists": 2,
-      "minutesPlayed": 890,
+      "minutesPlayed": 980,
       "substitutedIn": 2,
       "substitutedOut": 7,
       "alternativeNames": [],
@@ -1198,16 +1333,205 @@
       ],
       "positionsWithCounts": {
         "LM": 7,
-        "ST": 4
+        "ST": 5
       },
       "mainPositionGroup": "MF",
       "recommendedPosition": "LM"
     },
     {
+      "name": "M.马丁",
+      "number": 6,
+      "caps": 10,
+      "lineups": 9,
+      "matches": [
+        {
+          "id": 3013642,
+          "round": 1,
+          "position": "CM",
+          "caps": 1,
+          "lineups": 1,
+          "goals": 0,
+          "assists": 0,
+          "handicap": 0.25,
+          "score": "3-0",
+          "handicapResult": "lose",
+          "totalLine": "1.5/2",
+          "totalGoalsResult": "over"
+        },
+        {
+          "id": 3013677,
+          "round": 4,
+          "position": "LM",
+          "caps": 1,
+          "lineups": 1,
+          "goals": 0,
+          "assists": 0,
+          "handicap": 0,
+          "score": "1-1",
+          "handicapResult": "draw",
+          "totalLine": "2",
+          "totalGoalsResult": "draw"
+        },
+        {
+          "id": 3013684,
+          "round": 5,
+          "position": "CDM",
+          "caps": 1,
+          "lineups": 1,
+          "goals": 0,
+          "assists": 0,
+          "handicap": 0.25,
+          "score": "1-1",
+          "handicapResult": "lose",
+          "totalLine": "1.5/2",
+          "totalGoalsResult": "over"
+        },
+        {
+          "id": 3013694,
+          "round": 6,
+          "position": "CAM",
+          "caps": 1,
+          "lineups": 1,
+          "goals": 0,
+          "assists": 0,
+          "handicap": 0.5,
+          "score": "1-0",
+          "handicapResult": "lose",
+          "totalLine": "2/2.5",
+          "totalGoalsResult": "under"
+        },
+        {
+          "id": 3013715,
+          "round": 8,
+          "position": "CDM",
+          "caps": 1,
+          "lineups": 1,
+          "goals": 0,
+          "assists": 0,
+          "handicap": 2.75,
+          "score": "3-0",
+          "handicapResult": "lose",
+          "totalLine": "4",
+          "totalGoalsResult": "under"
+        },
+        {
+          "id": 3013726,
+          "round": 9,
+          "position": "CDM",
+          "caps": 1,
+          "lineups": 1,
+          "goals": 0,
+          "assists": 0,
+          "handicap": 0,
+          "score": "1-1",
+          "handicapResult": "draw",
+          "totalLine": "2",
+          "totalGoalsResult": "draw"
+        },
+        {
+          "id": 3013733,
+          "round": 10,
+          "position": "CDM",
+          "caps": 1,
+          "lineups": 1,
+          "goals": 0,
+          "assists": 0,
+          "handicap": 1,
+          "score": "4-0",
+          "handicapResult": "lose",
+          "totalLine": "2/2.5",
+          "totalGoalsResult": "over"
+        },
+        {
+          "id": 3013761,
+          "round": 12,
+          "position": "CAM",
+          "caps": 1,
+          "lineups": 1,
+          "goals": 0,
+          "assists": 0,
+          "handicap": 1,
+          "score": "2-0",
+          "handicapResult": "lose",
+          "totalLine": "2.5",
+          "totalGoalsResult": "under"
+        },
+        {
+          "id": 3013765,
+          "round": 13,
+          "position": "Substitute",
+          "caps": 1,
+          "lineups": 0,
+          "goals": 0,
+          "assists": 0,
+          "handicap": -0.75,
+          "score": "0-3",
+          "handicapResult": "lose",
+          "totalLine": "2/2.5",
+          "totalGoalsResult": "over"
+        },
+        {
+          "id": 3013776,
+          "round": 14,
+          "position": "LM",
+          "caps": 1,
+          "lineups": 1,
+          "goals": 0,
+          "assists": 0,
+          "handicap": 0.25,
+          "score": "0-0",
+          "handicapResult": "win",
+          "totalLine": "2",
+          "totalGoalsResult": "under"
+        }
+      ],
+      "positions": {
+        "CM": 1,
+        "LM": 2,
+        "CDM": 4,
+        "CAM": 2
+      },
+      "goals": 0,
+      "assists": 0,
+      "minutesPlayed": 750,
+      "substitutedIn": 1,
+      "substitutedOut": 4,
+      "alternativeNames": [],
+      "age": 22,
+      "socialStatus": 1000,
+      "nation": "西班牙",
+      "height": 178,
+      "currentClub": "赫塔菲",
+      "recentTransfers": [
+        {
+          "season": "2026-2027",
+          "date": "2026-07-01",
+          "from": "皇家马德里",
+          "to": "赫塔费",
+          "fee": "350万欧",
+          "type": "转会"
+        }
+      ],
+      "positionPreferences": [
+        "CDM",
+        "LM",
+        "CAM",
+        "CM"
+      ],
+      "positionsWithCounts": {
+        "CDM": 4,
+        "LM": 2,
+        "CAM": 2,
+        "CM": 1
+      },
+      "mainPositionGroup": "MF",
+      "recommendedPosition": "CDM"
+    },
+    {
       "name": "拉蒙·泰拉斯",
       "number": 11,
-      "caps": 12,
-      "lineups": 11,
+      "caps": 13,
+      "lineups": 12,
       "matches": [
         {
           "id": 3013642,
@@ -1376,18 +1700,32 @@
           "handicapResult": "lose",
           "totalLine": "2/2.5",
           "totalGoalsResult": "over"
+        },
+        {
+          "id": 3013776,
+          "round": 14,
+          "position": "RM",
+          "caps": 1,
+          "lineups": 1,
+          "goals": 0,
+          "assists": 0,
+          "handicap": 0.25,
+          "score": "0-0",
+          "handicapResult": "win",
+          "totalLine": "2",
+          "totalGoalsResult": "under"
         }
       ],
       "positions": {
         "CM": 3,
         "LM": 2,
-        "RM": 4,
+        "RM": 5,
         "ST": 1,
         "CAM": 1
       },
       "goals": 1,
       "assists": 0,
-      "minutesPlayed": 870,
+      "minutesPlayed": 960,
       "substitutedIn": 1,
       "substitutedOut": 7,
       "alternativeNames": [],
@@ -1414,7 +1752,7 @@
         "CAM"
       ],
       "positionsWithCounts": {
-        "RM": 4,
+        "RM": 5,
         "CM": 3,
         "LM": 2,
         "ST": 1,
@@ -1424,234 +1762,9 @@
       "recommendedPosition": "CDM"
     },
     {
-      "name": "A·加西亚",
-      "number": 21,
-      "caps": 12,
-      "lineups": 9,
-      "matches": [
-        {
-          "id": 3013642,
-          "round": 1,
-          "position": "ST",
-          "caps": 1,
-          "lineups": 1,
-          "goals": 0,
-          "assists": 0,
-          "handicap": 0.25,
-          "score": "3-0",
-          "handicapResult": "lose",
-          "totalLine": "1.5/2",
-          "totalGoalsResult": "over"
-        },
-        {
-          "id": 3013657,
-          "round": 2,
-          "position": "RB",
-          "caps": 1,
-          "lineups": 1,
-          "goals": 0,
-          "assists": 0,
-          "handicap": 0.5,
-          "score": "1-0",
-          "handicapResult": "win",
-          "totalLine": "1.5/2",
-          "totalGoalsResult": "under"
-        },
-        {
-          "id": 3013667,
-          "round": 3,
-          "position": "RM",
-          "caps": 1,
-          "lineups": 1,
-          "goals": 0,
-          "assists": 0,
-          "handicap": 0.25,
-          "score": "1-0",
-          "handicapResult": "lose",
-          "totalLine": "2",
-          "totalGoalsResult": "under"
-        },
-        {
-          "id": 3013677,
-          "round": 4,
-          "position": "Substitute",
-          "caps": 1,
-          "lineups": 0,
-          "goals": 0,
-          "assists": 0,
-          "handicap": 0,
-          "score": "1-1",
-          "handicapResult": "draw",
-          "totalLine": "2",
-          "totalGoalsResult": "draw"
-        },
-        {
-          "id": 3013694,
-          "round": 6,
-          "position": "RB",
-          "caps": 1,
-          "lineups": 1,
-          "goals": 0,
-          "assists": 0,
-          "handicap": 0.5,
-          "score": "1-0",
-          "handicapResult": "lose",
-          "totalLine": "2/2.5",
-          "totalGoalsResult": "under"
-        },
-        {
-          "id": 3013707,
-          "round": 7,
-          "position": "RCB",
-          "caps": 1,
-          "lineups": 1,
-          "goals": 0,
-          "assists": 0,
-          "handicap": 0.25,
-          "score": "1-0",
-          "handicapResult": "win",
-          "totalLine": "2",
-          "totalGoalsResult": "under"
-        },
-        {
-          "id": 3013715,
-          "round": 8,
-          "position": "RM",
-          "caps": 1,
-          "lineups": 1,
-          "goals": 0,
-          "assists": 0,
-          "handicap": 2.75,
-          "score": "3-0",
-          "handicapResult": "lose",
-          "totalLine": "4",
-          "totalGoalsResult": "under"
-        },
-        {
-          "id": 3013726,
-          "round": 9,
-          "position": "Substitute",
-          "caps": 1,
-          "lineups": 0,
-          "goals": 0,
-          "assists": 0,
-          "handicap": 0,
-          "score": "1-1",
-          "handicapResult": "draw",
-          "totalLine": "2",
-          "totalGoalsResult": "draw"
-        },
-        {
-          "id": 3013733,
-          "round": 10,
-          "position": "Substitute",
-          "caps": 1,
-          "lineups": 0,
-          "goals": 0,
-          "assists": 0,
-          "handicap": 1,
-          "score": "4-0",
-          "handicapResult": "lose",
-          "totalLine": "2/2.5",
-          "totalGoalsResult": "over"
-        },
-        {
-          "id": 3013747,
-          "round": 11,
-          "position": "RM",
-          "caps": 1,
-          "lineups": 1,
-          "goals": 0,
-          "assists": 1,
-          "handicap": 0,
-          "score": "3-1",
-          "handicapResult": "win",
-          "totalLine": "2",
-          "totalGoalsResult": "over"
-        },
-        {
-          "id": 3013761,
-          "round": 12,
-          "position": "RM",
-          "caps": 1,
-          "lineups": 1,
-          "goals": 0,
-          "assists": 0,
-          "handicap": 1,
-          "score": "2-0",
-          "handicapResult": "lose",
-          "totalLine": "2.5",
-          "totalGoalsResult": "under"
-        },
-        {
-          "id": 3013765,
-          "round": 13,
-          "position": "RB",
-          "caps": 1,
-          "lineups": 1,
-          "goals": 0,
-          "assists": 0,
-          "handicap": -0.75,
-          "score": "0-3",
-          "handicapResult": "lose",
-          "totalLine": "2/2.5",
-          "totalGoalsResult": "over"
-        }
-      ],
-      "positions": {
-        "ST": 1,
-        "RB": 3,
-        "RM": 4,
-        "RCB": 1
-      },
-      "goals": 0,
-      "assists": 1,
-      "minutesPlayed": 730,
-      "substitutedIn": 3,
-      "substitutedOut": 7,
-      "alternativeNames": [],
-      "age": 23,
-      "socialStatus": 700,
-      "nation": "西班牙",
-      "height": 183,
-      "currentClub": "赫塔菲",
-      "recentTransfers": [
-        {
-          "season": "2026-2027",
-          "date": "2027-06-30",
-          "from": "赫塔费",
-          "to": "阿斯顿维拉",
-          "fee": "",
-          "type": "租借回归"
-        },
-        {
-          "season": "2026-2027",
-          "date": "2026-07-16",
-          "from": "阿斯顿维拉",
-          "to": "赫塔费",
-          "fee": "",
-          "type": "租借"
-        }
-      ],
-      "positionPreferences": [
-        "RM",
-        "RB",
-        "ST",
-        "RCB"
-      ],
-      "positionsWithCounts": {
-        "RM": 4,
-        "RB": 3,
-        "ST": 1,
-        "RCB": 1
-      },
-      "mainPositionGroup": "MF",
-      "recommendedPosition": "CDM"
-    },
-    {
       "name": "伊万·阿森",
       "number": 20,
-      "caps": 9,
+      "caps": 10,
       "lineups": 6,
       "matches": [
         {
@@ -1779,6 +1892,20 @@
           "handicapResult": "lose",
           "totalLine": "2/2.5",
           "totalGoalsResult": "over"
+        },
+        {
+          "id": 3013776,
+          "round": 14,
+          "position": "Substitute",
+          "caps": 1,
+          "lineups": 0,
+          "goals": 0,
+          "assists": 0,
+          "handicap": 0.25,
+          "score": "0-0",
+          "handicapResult": "win",
+          "totalLine": "2",
+          "totalGoalsResult": "under"
         }
       ],
       "positions": {
@@ -1787,8 +1914,8 @@
       },
       "goals": 1,
       "assists": 1,
-      "minutesPlayed": 500,
-      "substitutedIn": 3,
+      "minutesPlayed": 520,
+      "substitutedIn": 4,
       "substitutedOut": 5,
       "alternativeNames": [],
       "age": 23,
@@ -1828,8 +1955,8 @@
     {
       "name": "于纳尔",
       "number": 19,
-      "caps": 12,
-      "lineups": 9,
+      "caps": 13,
+      "lineups": 10,
       "matches": [
         {
           "id": 3013642,
@@ -1998,16 +2125,30 @@
           "handicapResult": "lose",
           "totalLine": "2/2.5",
           "totalGoalsResult": "over"
+        },
+        {
+          "id": 3013776,
+          "round": 14,
+          "position": "ST",
+          "caps": 1,
+          "lineups": 1,
+          "goals": 0,
+          "assists": 0,
+          "handicap": 0.25,
+          "score": "0-0",
+          "handicapResult": "win",
+          "totalLine": "2",
+          "totalGoalsResult": "under"
         }
       ],
       "positions": {
-        "ST": 9
+        "ST": 10
       },
       "goals": 2,
       "assists": 1,
-      "minutesPlayed": 810,
+      "minutesPlayed": 880,
       "substitutedIn": 3,
-      "substitutedOut": 3,
+      "substitutedOut": 4,
       "alternativeNames": [],
       "age": 29,
       "socialStatus": 700,
@@ -2028,7 +2169,7 @@
         "ST"
       ],
       "positionsWithCounts": {
-        "ST": 9
+        "ST": 10
       },
       "mainPositionGroup": "FW",
       "recommendedPosition": "ST"
@@ -2036,8 +2177,8 @@
     {
       "name": "罗梅罗",
       "number": 24,
-      "caps": 8,
-      "lineups": 8,
+      "caps": 9,
+      "lineups": 9,
       "matches": [
         {
           "id": 3013642,
@@ -2150,16 +2291,30 @@
           "handicapResult": "lose",
           "totalLine": "2/2.5",
           "totalGoalsResult": "over"
+        },
+        {
+          "id": 3013776,
+          "round": 14,
+          "position": "LCB",
+          "caps": 1,
+          "lineups": 1,
+          "goals": 0,
+          "assists": 0,
+          "handicap": 0.25,
+          "score": "0-0",
+          "handicapResult": "win",
+          "totalLine": "2",
+          "totalGoalsResult": "under"
         }
       ],
       "positions": {
-        "LCB": 5,
+        "LCB": 6,
         "CB": 2,
         "LB": 1
       },
       "goals": 0,
       "assists": 0,
-      "minutesPlayed": 700,
+      "minutesPlayed": 790,
       "substitutedIn": 0,
       "substitutedOut": 1,
       "alternativeNames": [],
@@ -2184,7 +2339,7 @@
         "LB"
       ],
       "positionsWithCounts": {
-        "LCB": 5,
+        "LCB": 6,
         "CB": 2,
         "LB": 1
       },
@@ -2380,6 +2535,20 @@
           "handicapResult": "lose",
           "totalLine": "2/2.5",
           "totalGoalsResult": "over"
+        },
+        {
+          "id": 3013776,
+          "round": 14,
+          "position": "Substitute",
+          "caps": 0,
+          "lineups": 0,
+          "goals": 0,
+          "assists": 0,
+          "handicap": 0.25,
+          "score": "0-0",
+          "handicapResult": "win",
+          "totalLine": "2",
+          "totalGoalsResult": "under"
         }
       ],
       "positions": {},
@@ -2775,6 +2944,20 @@
           "handicapResult": "lose",
           "totalLine": "2/2.5",
           "totalGoalsResult": "over"
+        },
+        {
+          "id": 3013776,
+          "round": 14,
+          "position": "Substitute",
+          "caps": 0,
+          "lineups": 0,
+          "goals": 0,
+          "assists": 0,
+          "handicap": 0.25,
+          "score": "0-0",
+          "handicapResult": "win",
+          "totalLine": "2",
+          "totalGoalsResult": "under"
         }
       ],
       "positions": {
@@ -2980,6 +3163,20 @@
           "handicapResult": "lose",
           "totalLine": "2/2.5",
           "totalGoalsResult": "over"
+        },
+        {
+          "id": 3013776,
+          "round": 14,
+          "position": "Substitute",
+          "caps": 0,
+          "lineups": 0,
+          "goals": 0,
+          "assists": 0,
+          "handicap": 0.25,
+          "score": "0-0",
+          "handicapResult": "win",
+          "totalLine": "2",
+          "totalGoalsResult": "under"
         }
       ],
       "positions": {
@@ -3124,6 +3321,20 @@
           "handicapResult": "lose",
           "totalLine": "2/2.5",
           "totalGoalsResult": "over"
+        },
+        {
+          "id": 3013776,
+          "round": 14,
+          "position": "Substitute",
+          "caps": 0,
+          "lineups": 0,
+          "goals": 0,
+          "assists": 0,
+          "handicap": 0.25,
+          "score": "0-0",
+          "handicapResult": "win",
+          "totalLine": "2",
+          "totalGoalsResult": "under"
         }
       ],
       "positions": {
@@ -3145,8 +3356,8 @@
     "6": {
       "name": "M.马丁",
       "number": 6,
-      "caps": 9,
-      "lineups": 8,
+      "caps": 10,
+      "lineups": 9,
       "matches": [
         {
           "id": 3013642,
@@ -3273,19 +3484,33 @@
           "handicapResult": "lose",
           "totalLine": "2/2.5",
           "totalGoalsResult": "over"
+        },
+        {
+          "id": 3013776,
+          "round": 14,
+          "position": "LM",
+          "caps": 1,
+          "lineups": 1,
+          "goals": 0,
+          "assists": 0,
+          "handicap": 0.25,
+          "score": "0-0",
+          "handicapResult": "win",
+          "totalLine": "2",
+          "totalGoalsResult": "under"
         }
       ],
       "positions": {
         "CM": 1,
-        "LM": 1,
+        "LM": 2,
         "CDM": 4,
         "CAM": 2
       },
       "goals": 0,
       "assists": 0,
-      "minutesPlayed": 680,
+      "minutesPlayed": 750,
       "substitutedIn": 1,
-      "substitutedOut": 3,
+      "substitutedOut": 4,
       "alternativeNames": [],
       "age": 22,
       "socialStatus": 1000,
@@ -3306,8 +3531,8 @@
     "8": {
       "name": "古德利",
       "number": 8,
-      "caps": 10,
-      "lineups": 9,
+      "caps": 11,
+      "lineups": 10,
       "matches": [
         {
           "id": 3013667,
@@ -3448,16 +3673,30 @@
           "handicapResult": "lose",
           "totalLine": "2.5",
           "totalGoalsResult": "under"
+        },
+        {
+          "id": 3013776,
+          "round": 14,
+          "position": "CB",
+          "caps": 1,
+          "lineups": 1,
+          "goals": 0,
+          "assists": 0,
+          "handicap": 0.25,
+          "score": "0-0",
+          "handicapResult": "win",
+          "totalLine": "2",
+          "totalGoalsResult": "under"
         }
       ],
       "positions": {
         "RCB": 1,
-        "CB": 3,
+        "CB": 4,
         "CDM": 5
       },
       "goals": 0,
       "assists": 0,
-      "minutesPlayed": 830,
+      "minutesPlayed": 920,
       "substitutedIn": 1,
       "substitutedOut": 0,
       "alternativeNames": [],
@@ -3636,6 +3875,20 @@
           "handicapResult": "lose",
           "totalLine": "2/2.5",
           "totalGoalsResult": "over"
+        },
+        {
+          "id": 3013776,
+          "round": 14,
+          "position": "Substitute",
+          "caps": 0,
+          "lineups": 0,
+          "goals": 0,
+          "assists": 0,
+          "handicap": 0.25,
+          "score": "0-0",
+          "handicapResult": "win",
+          "totalLine": "2",
+          "totalGoalsResult": "under"
         }
       ],
       "positions": {},
@@ -3655,8 +3908,8 @@
     "10": {
       "name": "马丁·萨特里亚诺",
       "number": 10,
-      "caps": 13,
-      "lineups": 11,
+      "caps": 14,
+      "lineups": 12,
       "matches": [
         {
           "id": 3013642,
@@ -3839,15 +4092,29 @@
           "handicapResult": "lose",
           "totalLine": "2/2.5",
           "totalGoalsResult": "over"
+        },
+        {
+          "id": 3013776,
+          "round": 14,
+          "position": "ST",
+          "caps": 1,
+          "lineups": 1,
+          "goals": 0,
+          "assists": 0,
+          "handicap": 0.25,
+          "score": "0-0",
+          "handicapResult": "win",
+          "totalLine": "2",
+          "totalGoalsResult": "under"
         }
       ],
       "positions": {
-        "ST": 4,
+        "ST": 5,
         "LM": 7
       },
       "goals": 3,
       "assists": 2,
-      "minutesPlayed": 890,
+      "minutesPlayed": 980,
       "substitutedIn": 2,
       "substitutedOut": 7,
       "alternativeNames": [],
@@ -3870,8 +4137,8 @@
     "11": {
       "name": "拉蒙·泰拉斯",
       "number": 11,
-      "caps": 12,
-      "lineups": 11,
+      "caps": 13,
+      "lineups": 12,
       "matches": [
         {
           "id": 3013642,
@@ -4040,18 +4307,32 @@
           "handicapResult": "lose",
           "totalLine": "2/2.5",
           "totalGoalsResult": "over"
+        },
+        {
+          "id": 3013776,
+          "round": 14,
+          "position": "RM",
+          "caps": 1,
+          "lineups": 1,
+          "goals": 0,
+          "assists": 0,
+          "handicap": 0.25,
+          "score": "0-0",
+          "handicapResult": "win",
+          "totalLine": "2",
+          "totalGoalsResult": "under"
         }
       ],
       "positions": {
         "CM": 3,
         "LM": 2,
-        "RM": 4,
+        "RM": 5,
         "ST": 1,
         "CAM": 1
       },
       "goals": 1,
       "assists": 0,
-      "minutesPlayed": 870,
+      "minutesPlayed": 960,
       "substitutedIn": 1,
       "substitutedOut": 7,
       "alternativeNames": [],
@@ -4074,8 +4355,8 @@
     "13": {
       "name": "索里亚",
       "number": 13,
-      "caps": 13,
-      "lineups": 13,
+      "caps": 14,
+      "lineups": 14,
       "matches": [
         {
           "id": 3013642,
@@ -4258,14 +4539,28 @@
           "handicapResult": "lose",
           "totalLine": "2/2.5",
           "totalGoalsResult": "over"
+        },
+        {
+          "id": 3013776,
+          "round": 14,
+          "position": "GK",
+          "caps": 1,
+          "lineups": 1,
+          "goals": 0,
+          "assists": 0,
+          "handicap": 0.25,
+          "score": "0-0",
+          "handicapResult": "win",
+          "totalLine": "2",
+          "totalGoalsResult": "under"
         }
       ],
       "positions": {
-        "GK": 13
+        "GK": 14
       },
       "goals": 0,
       "assists": 0,
-      "minutesPlayed": 1170,
+      "minutesPlayed": 1260,
       "substitutedIn": 0,
       "substitutedOut": 0,
       "alternativeNames": [],
@@ -4376,8 +4671,8 @@
     "15": {
       "name": "塞巴斯蒂安.博塞利",
       "number": 15,
-      "caps": 9,
-      "lineups": 3,
+      "caps": 10,
+      "lineups": 4,
       "matches": [
         {
           "id": 3013642,
@@ -4546,19 +4841,34 @@
           "handicapResult": "lose",
           "totalLine": "2.5",
           "totalGoalsResult": "under"
+        },
+        {
+          "id": 3013776,
+          "round": 14,
+          "position": "RCB",
+          "caps": 1,
+          "lineups": 1,
+          "goals": 0,
+          "assists": 0,
+          "handicap": 0.25,
+          "score": "0-0",
+          "handicapResult": "win",
+          "totalLine": "2",
+          "totalGoalsResult": "under"
         }
       ],
       "positions": {
         "RB": 1,
-        "CB": 2
+        "CB": 2,
+        "RCB": 1
       },
       "goals": 0,
       "assists": 0,
-      "minutesPlayed": 370,
+      "minutesPlayed": 460,
       "substitutedIn": 6,
       "substitutedOut": 1,
       "alternativeNames": [],
-      "age": 22,
+      "age": 23,
       "socialStatus": 150,
       "nation": "乌拉圭",
       "height": 183,
@@ -4577,7 +4887,7 @@
     "16": {
       "name": "塞拉诺",
       "number": 16,
-      "caps": 11,
+      "caps": 12,
       "lineups": 8,
       "matches": [
         {
@@ -4733,6 +5043,20 @@
           "handicapResult": "lose",
           "totalLine": "2/2.5",
           "totalGoalsResult": "over"
+        },
+        {
+          "id": 3013776,
+          "round": 14,
+          "position": "Substitute",
+          "caps": 1,
+          "lineups": 0,
+          "goals": 0,
+          "assists": 0,
+          "handicap": 0.25,
+          "score": "0-0",
+          "handicapResult": "win",
+          "totalLine": "2",
+          "totalGoalsResult": "under"
         }
       ],
       "positions": {
@@ -4742,8 +5066,8 @@
       },
       "goals": 0,
       "assists": 1,
-      "minutesPlayed": 680,
-      "substitutedIn": 3,
+      "minutesPlayed": 700,
+      "substitutedIn": 4,
       "substitutedOut": 5,
       "alternativeNames": [],
       "age": 25,
@@ -4893,6 +5217,20 @@
           "handicapResult": "lose",
           "totalLine": "2/2.5",
           "totalGoalsResult": "over"
+        },
+        {
+          "id": 3013776,
+          "round": 14,
+          "position": "Substitute",
+          "caps": 0,
+          "lineups": 0,
+          "goals": 0,
+          "assists": 0,
+          "handicap": 0.25,
+          "score": "0-0",
+          "handicapResult": "win",
+          "totalLine": "2",
+          "totalGoalsResult": "under"
         }
       ],
       "positions": {
@@ -4915,8 +5253,8 @@
     "19": {
       "name": "于纳尔",
       "number": 19,
-      "caps": 12,
-      "lineups": 9,
+      "caps": 13,
+      "lineups": 10,
       "matches": [
         {
           "id": 3013642,
@@ -5085,16 +5423,30 @@
           "handicapResult": "lose",
           "totalLine": "2/2.5",
           "totalGoalsResult": "over"
+        },
+        {
+          "id": 3013776,
+          "round": 14,
+          "position": "ST",
+          "caps": 1,
+          "lineups": 1,
+          "goals": 0,
+          "assists": 0,
+          "handicap": 0.25,
+          "score": "0-0",
+          "handicapResult": "win",
+          "totalLine": "2",
+          "totalGoalsResult": "under"
         }
       ],
       "positions": {
-        "ST": 9
+        "ST": 10
       },
       "goals": 2,
       "assists": 1,
-      "minutesPlayed": 810,
+      "minutesPlayed": 880,
       "substitutedIn": 3,
-      "substitutedOut": 3,
+      "substitutedOut": 4,
       "alternativeNames": [],
       "age": 29,
       "socialStatus": 700,
@@ -5115,7 +5467,7 @@
     "20": {
       "name": "伊万·阿森",
       "number": 20,
-      "caps": 9,
+      "caps": 10,
       "lineups": 6,
       "matches": [
         {
@@ -5243,6 +5595,20 @@
           "handicapResult": "lose",
           "totalLine": "2/2.5",
           "totalGoalsResult": "over"
+        },
+        {
+          "id": 3013776,
+          "round": 14,
+          "position": "Substitute",
+          "caps": 1,
+          "lineups": 0,
+          "goals": 0,
+          "assists": 0,
+          "handicap": 0.25,
+          "score": "0-0",
+          "handicapResult": "win",
+          "totalLine": "2",
+          "totalGoalsResult": "under"
         }
       ],
       "positions": {
@@ -5251,8 +5617,8 @@
       },
       "goals": 1,
       "assists": 1,
-      "minutesPlayed": 500,
-      "substitutedIn": 3,
+      "minutesPlayed": 520,
+      "substitutedIn": 4,
       "substitutedOut": 5,
       "alternativeNames": [],
       "age": 23,
@@ -5282,8 +5648,8 @@
     "21": {
       "name": "A·加西亚",
       "number": 21,
-      "caps": 12,
-      "lineups": 9,
+      "caps": 13,
+      "lineups": 10,
       "matches": [
         {
           "id": 3013642,
@@ -5452,17 +5818,31 @@
           "handicapResult": "lose",
           "totalLine": "2/2.5",
           "totalGoalsResult": "over"
+        },
+        {
+          "id": 3013776,
+          "round": 14,
+          "position": "RB",
+          "caps": 1,
+          "lineups": 1,
+          "goals": 0,
+          "assists": 0,
+          "handicap": 0.25,
+          "score": "0-0",
+          "handicapResult": "win",
+          "totalLine": "2",
+          "totalGoalsResult": "under"
         }
       ],
       "positions": {
         "ST": 1,
-        "RB": 3,
+        "RB": 4,
         "RM": 4,
         "RCB": 1
       },
       "goals": 0,
       "assists": 1,
-      "minutesPlayed": 730,
+      "minutesPlayed": 820,
       "substitutedIn": 3,
       "substitutedOut": 7,
       "alternativeNames": [],
@@ -5493,8 +5873,8 @@
     "22": {
       "name": "J·莫希卡",
       "number": 22,
-      "caps": 11,
-      "lineups": 10,
+      "caps": 12,
+      "lineups": 11,
       "matches": [
         {
           "id": 3013642,
@@ -5663,15 +6043,29 @@
           "handicapResult": "lose",
           "totalLine": "2/2.5",
           "totalGoalsResult": "over"
+        },
+        {
+          "id": 3013776,
+          "round": 14,
+          "position": "LB",
+          "caps": 1,
+          "lineups": 1,
+          "goals": 0,
+          "assists": 0,
+          "handicap": 0.25,
+          "score": "0-0",
+          "handicapResult": "win",
+          "totalLine": "2",
+          "totalGoalsResult": "under"
         }
       ],
       "positions": {
-        "LB": 9,
+        "LB": 10,
         "LM": 1
       },
       "goals": 0,
       "assists": 0,
-      "minutesPlayed": 880,
+      "minutesPlayed": 970,
       "substitutedIn": 1,
       "substitutedOut": 2,
       "alternativeNames": [],
@@ -5694,8 +6088,8 @@
     "23": {
       "name": "O·曼加拉",
       "number": 23,
-      "caps": 10,
-      "lineups": 8,
+      "caps": 11,
+      "lineups": 9,
       "matches": [
         {
           "id": 3013642,
@@ -5836,15 +6230,29 @@
           "handicapResult": "lose",
           "totalLine": "2/2.5",
           "totalGoalsResult": "over"
+        },
+        {
+          "id": 3013776,
+          "round": 14,
+          "position": "CDM",
+          "caps": 1,
+          "lineups": 1,
+          "goals": 0,
+          "assists": 0,
+          "handicap": 0.25,
+          "score": "0-0",
+          "handicapResult": "win",
+          "totalLine": "2",
+          "totalGoalsResult": "under"
         }
       ],
       "positions": {
-        "CDM": 6,
+        "CDM": 7,
         "CAM": 2
       },
       "goals": 1,
       "assists": 0,
-      "minutesPlayed": 680,
+      "minutesPlayed": 770,
       "substitutedIn": 2,
       "substitutedOut": 4,
       "alternativeNames": [],
@@ -5875,8 +6283,8 @@
     "24": {
       "name": "罗梅罗",
       "number": 24,
-      "caps": 8,
-      "lineups": 8,
+      "caps": 9,
+      "lineups": 9,
       "matches": [
         {
           "id": 3013642,
@@ -5989,16 +6397,30 @@
           "handicapResult": "lose",
           "totalLine": "2/2.5",
           "totalGoalsResult": "over"
+        },
+        {
+          "id": 3013776,
+          "round": 14,
+          "position": "LCB",
+          "caps": 1,
+          "lineups": 1,
+          "goals": 0,
+          "assists": 0,
+          "handicap": 0.25,
+          "score": "0-0",
+          "handicapResult": "win",
+          "totalLine": "2",
+          "totalGoalsResult": "under"
         }
       ],
       "positions": {
-        "LCB": 5,
+        "LCB": 6,
         "CB": 2,
         "LB": 1
       },
       "goals": 0,
       "assists": 0,
-      "minutesPlayed": 700,
+      "minutesPlayed": 790,
       "substitutedIn": 0,
       "substitutedOut": 1,
       "alternativeNames": [],
@@ -6205,6 +6627,20 @@
           "handicapResult": "lose",
           "totalLine": "2/2.5",
           "totalGoalsResult": "over"
+        },
+        {
+          "id": 3013776,
+          "round": 14,
+          "position": "Substitute",
+          "caps": 0,
+          "lineups": 0,
+          "goals": 0,
+          "assists": 0,
+          "handicap": 0.25,
+          "score": "0-0",
+          "handicapResult": "win",
+          "totalLine": "2",
+          "totalGoalsResult": "under"
         }
       ],
       "positions": {
@@ -6442,6 +6878,20 @@
           "handicapResult": "lose",
           "totalLine": "2/2.5",
           "totalGoalsResult": "over"
+        },
+        {
+          "id": 3013776,
+          "round": 14,
+          "position": "Substitute",
+          "caps": 0,
+          "lineups": 0,
+          "goals": 0,
+          "assists": 0,
+          "handicap": 0.25,
+          "score": "0-0",
+          "handicapResult": "win",
+          "totalLine": "2",
+          "totalGoalsResult": "under"
         }
       ],
       "positions": {},
@@ -6549,17 +6999,17 @@
     "352": 2,
     "442": 4,
     "451": 1,
-    "532": 1,
+    "532": 2,
     "541": 2,
     "4141": 2,
     "4231": 1
   },
   "asianHandicap": {
-    "total": 13,
-    "win": 3,
+    "total": 14,
+    "win": 4,
     "lose": 8,
     "draw": 2,
-    "winRate": "23.08",
+    "winRate": "28.57",
     "matches": [
       {
         "score": "3-0",
@@ -6651,15 +7101,22 @@
         "status": "home",
         "handicapResult": "away_win",
         "teamResult": "lose"
+      },
+      {
+        "score": "0-0",
+        "handicap": 0.25,
+        "status": "guest",
+        "handicapResult": "away_win",
+        "teamResult": "win"
       }
     ]
   },
   "totalGoals": {
-    "total": 13,
+    "total": 14,
     "over": 5,
-    "under": 6,
+    "under": 7,
     "draw": 2,
-    "overRate": "38.46",
+    "overRate": "35.71",
     "matches": [
       {
         "score": "3-0",
@@ -6764,6 +7221,14 @@
         "status": "home",
         "totalGoals": 3,
         "result": "over"
+      },
+      {
+        "score": "0-0",
+        "totalLine": "2",
+        "totalLineValue": 2,
+        "status": "guest",
+        "totalGoals": 0,
+        "result": "under"
       }
     ]
   }
