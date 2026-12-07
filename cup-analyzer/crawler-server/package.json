@@ -49,13 +49,16 @@
     "generate:match-squad": "node processors/matchSquadGenerator.js",
     "generate:cycle-report": "node processors/cycleReportGenerator.js",
     "generate:worldcup-routes": "cross-env CUP_ANALYZER_CUP=theWorldCup node processors/worldCupTeamRouteMonitor.js",
-    "crawl:match-statistics": "node crawlers/matchStatisticsCrawler.js"
+    "crawl:match-statistics": "node crawlers/matchStatisticsCrawler.js",
+    "db:init:epl": "node processors/teamDatabaseInitializer.js --league epl",
+    "db:players:sync:epl": "node processors/teamPlayersSync.js --league epl"
   },
   "keywords": ["world-cup", "champions-league", "crawler", "football"],
   "author": "donghengli",
   "license": "ISC",
   "dependencies": {
     "axios": "^1.7.0",
+    "better-sqlite3": "12.11.1",
     "cheerio": "^1.0.0",
     "iconv-lite": "^0.6.3",
     "koa": "^2.15.0",
