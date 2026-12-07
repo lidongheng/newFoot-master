@@ -3,18 +3,35 @@ const path = require('node:path');
 const Database = require('better-sqlite3');
 const { openTeamDatabase } = require('./teamDatabase');
 
-const schema = fs.readFileSync(path.resolve(__dirname, '../database/epl/schema.sql'), 'utf8');
-const reference = new Database(':memory:');
-reference.exec(schema);
-const expectedColumns = reference.pragma('table_info(players)');
-reference.close();
-const columns = expectedColumns.map((column) => column.name);
+// 各联赛的 players 表共用同一结构；schema 文件按联赛目录存放，便于以后单独调整。
+const schemas = new Map();
+
+function schemaFor(leagueSlug) {
+  if (!schemas.has(leagueSlug)) {
+    const schema = fs.readFileSync(path.resolve(__dirname, `../database/${leagueSlug}/schema.sql`), 'utf8');
+    const reference = new Database(':memory:');
+    reference.exec(schema);
+    const expectedColumns = reference.pragma('table_info(players)');
+    reference.close();
+    schemas.set(leagueSlug, {
+      schema,
+      expectedColumns,
+      columns: expectedColumns.map((column) => column.name),
+    });
+  }
+  return schemas.get(leagueSlug);
+}
+
+// 四个联赛的结构一致；导出 epl 列名仅用于兼容既有调用方与测试。
+const { columns } = schemaFor('epl');
 
 function replacePlayers(teamDirectory, records) {
   if (records.length === 0 || new Set(records.map((record) => record.person_id)).size !== records.length) {
     throw new Error('球员名单为空或 person_id 重复，拒绝写入');
   }
-  const values = records.map((record) => columns.map((column) => {
+  const config = require(path.join(fs.realpathSync(teamDirectory), 'config.js'));
+  const { schema, expectedColumns, columns: leagueColumns } = schemaFor(config.leagueSlug);
+  const values = records.map((record) => leagueColumns.map((column) => {
     if (!Object.hasOwn(record, column) || record[column] === undefined) {
       throw new Error(`person_id=${record.person_id} 缺少字段 ${column}`);
     }
@@ -30,7 +47,7 @@ function replacePlayers(teamDirectory, records) {
         throw new Error('已有 players 表结构与公共 schema 不一致，拒绝自动迁移');
       }
       database.exec('DELETE FROM players');
-      const insert = database.prepare(`INSERT INTO players (${columns.join(', ')}) VALUES (${columns.map(() => '?').join(', ')})`);
+      const insert = database.prepare(`INSERT INTO players (${leagueColumns.join(', ')}) VALUES (${leagueColumns.map(() => '?').join(', ')})`);
       for (const row of values) {
         insert.run(...row);
       }

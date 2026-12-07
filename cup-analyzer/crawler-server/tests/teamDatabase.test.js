@@ -14,7 +14,7 @@ function fixture(t) {
   for (const team of ['Arsenal', 'Liverpool']) {
     const teamDirectory = path.join(directory, team);
     fs.mkdirSync(teamDirectory);
-    fs.writeFileSync(path.join(teamDirectory, 'config.js'), "module.exports = { leagueSlug: 'epl' };\n");
+    fs.writeFileSync(path.join(teamDirectory, 'config.js'), "module.exports = { leagueSlug: 'epl', leagueSerial: '36', season: '2026-2027' };\n");
   }
   return directory;
 }
@@ -68,7 +68,7 @@ test('重复初始化保留数据，球队数据库相互隔离，事务失败�
   }
 });
 
-test('访问未初始化数据库或非英超配置时明确报错，不自动创建文件', (t) => {
+test('访问未初始化数据库或非登记联赛配置时明确报错，不自动创建文件', (t) => {
   const root = fixture(t);
   const team = path.join(root, 'Arsenal');
   assert.throws(() => openTeamDatabase(team), /does not exist|CANTOPEN/);
@@ -76,7 +76,18 @@ test('访问未初始化数据库或非英超配置时明确报错，不自动�
   assert.throws(() => getTeamDatabasePath('Arsenal'), /绝对路径/);
   const other = path.join(root, 'Other');
   fs.mkdirSync(other);
-  fs.writeFileSync(path.join(other, 'config.js'), "module.exports = { leagueSlug: 'laLiga' };\n");
-  assert.throws(() => initializeTeamDatabase(other), /仅支持英超/);
+  fs.writeFileSync(path.join(other, 'config.js'), "module.exports = { leagueSlug: 'notALeague', leagueSerial: '36', season: '2026-2027' };\n");
+  assert.throws(() => initializeTeamDatabase(other), /已登记联赛/);
   assert.equal(fs.existsSync(path.join(other, 'database')), false);
+  const wrongSerial = path.join(root, 'WrongSerial');
+  fs.mkdirSync(wrongSerial);
+  fs.writeFileSync(path.join(wrongSerial, 'config.js'), "module.exports = { leagueSlug: 'serieA', leagueSerial: '31', season: '2026-2027' };\n");
+  assert.throws(() => initializeTeamDatabase(wrongSerial), /已登记联赛/);
+  assert.equal(fs.existsSync(path.join(wrongSerial, 'database')), false);
+  // 已登记联赛（如意甲）即使全局 season 配置与本地赛程不同，也允许初始化数据库。
+  const serieA = path.join(root, 'SerieA');
+  fs.mkdirSync(serieA);
+  fs.writeFileSync(path.join(serieA, 'config.js'), "module.exports = { leagueSlug: 'serieA', leagueSerial: '34', season: '2026-2027' };\n");
+  assert.equal(initializeTeamDatabase(serieA), path.join(serieA, 'database', 'team.sqlite'));
+  fs.rmSync(path.join(serieA, 'database'), { recursive: true, force: true });
 });

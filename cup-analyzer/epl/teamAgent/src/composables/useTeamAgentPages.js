@@ -2,11 +2,11 @@ import { computed, ref } from 'vue';
 import XgStory from '../pages/XgStory.vue';
 import MarketOdds from '../pages/MarketOdds.vue';
 import BroadStrength from '../pages/BroadStrength.vue';
-import SplitStandings from '../pages/SplitStandings.vue';
+import BlackHorse from '../pages/BlackHorse.vue';
 
 export function useTeamAgentPages() {
   const activePage = ref('xg');
-  const pages = new Map([['xg', XgStory], ['odds', MarketOdds], ['strength', BroadStrength], ['splitStandings', SplitStandings]]);
+  const pages = new Map([['xg', XgStory], ['odds', MarketOdds], ['strength', BroadStrength], ['blackHorse', BlackHorse]]);
   const activeComponent = computed(() => pages.get(activePage.value));
 
   function showXgStory() {
@@ -21,9 +21,9 @@ export function useTeamAgentPages() {
     activePage.value = 'strength';
   }
 
-  function showSplitStandings() {
-    activePage.value = 'splitStandings';
+  function showBlackHorse() {
+    activePage.value = 'blackHorse';
   }
 
-  return { activePage, activeComponent, showXgStory, showOdds, showBroadStrength, showSplitStandings };
+  return { activePage, activeComponent, showXgStory, showOdds, showBroadStrength, showBlackHorse };
 }

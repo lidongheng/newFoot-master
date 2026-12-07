@@ -1,0 +1,8 @@
+node_modules/
+dist/
+
+# 球队 HTML 报告被上级规则忽略，保留 Vite 入口。
+!index.html
+
+# Local SQLite database and journal files.
+database/*.sqlite*

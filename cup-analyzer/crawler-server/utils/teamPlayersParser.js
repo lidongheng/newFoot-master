@@ -99,7 +99,7 @@ function parseRoster(body) {
   return [...members.values()];
 }
 
-function parseStatistics(body, season, isGoalkeeper) {
+function parseStatistics(body, season, isGoalkeeper, competitionName = '英超') {
   if (!Array.isArray(body?.league)) {
     throw new Error('球员统计缺少 league 数组');
   }
@@ -109,7 +109,7 @@ function parseStatistics(body, season, isGoalkeeper) {
     object(row, '联赛统计记录');
     text(row.season?.name, 'season.name');
     text(row.competition?.short_name, 'competition.short_name');
-    if (row.season.name !== season || row.competition.short_name !== '英超') {
+    if (row.season.name !== season || row.competition.short_name !== competitionName) {
       continue;
     }
     text(row.id, '联赛统计 id');

@@ -4,10 +4,10 @@ const Router = require('koa-router');
 const Database = require('better-sqlite3');
 const { getTeamDatabasePath } = require('../utils/teamDatabase');
 
-function createTeamPlayersRouter(teamRoot) {
+function createTeamPlayersRouter(teamRoot, league) {
   const router = new Router();
   router.get('/teams/:team/players', (ctx) => {
-    const { directory, config } = getConfiguredTeam(ctx, teamRoot);
+    const { directory, config } = getConfiguredTeam(ctx, teamRoot, league);
     const file = getTeamDatabasePath(directory);
     if (!fs.existsSync(file)) {
       ctx.throw(503, '球队球员数据尚未准备完成');
@@ -31,7 +31,7 @@ function createTeamPlayersRouter(teamRoot) {
     }
   });
   router.get('/teams/:team/future-schedule', (ctx) => {
-    const { directory, config } = getConfiguredTeam(ctx, teamRoot);
+    const { directory, config } = getConfiguredTeam(ctx, teamRoot, league);
     const reportPath = path.join(directory, '球队未来一个月赛程.html');
     if (!fs.existsSync(reportPath)) {
       ctx.throw(503, '球队未来一个月赛程报告尚未准备完成');
@@ -59,7 +59,7 @@ function createTeamPlayersRouter(teamRoot) {
       ctx.throw(500, '球队未来一个月赛程报告结构无效');
     }
     const note = decodeHtmlText(noteMatch[1]);
-    if (!note.includes(config.teamChineseName) || !note.includes(config.season) || !note.includes('epl')) {
+    if (!note.includes(config.teamChineseName) || !note.includes(config.season) || !note.includes(league.cupName)) {
       ctx.throw(503, '球队未来一个月赛程报告与球队配置不匹配');
     }
     ctx.set('Cache-Control', 'no-store');
@@ -74,13 +74,13 @@ function createTeamPlayersRouter(teamRoot) {
   return router;
 }
 
-function getConfiguredTeam(ctx, teamRoot) {
+function getConfiguredTeam(ctx, teamRoot, league) {
   // 只接受实际球队目录名，不把 URL 参数直接当作磁盘路径使用。
   const teams = fs.readdirSync(teamRoot, { withFileTypes: true }).filter((entry) =>
     entry.isDirectory() && fs.existsSync(path.join(teamRoot, entry.name, 'config.js'))
   );
   if (!teams.some((entry) => entry.name === ctx.params.team)) {
-    ctx.throw(404, '未找到该英超球队');
+    ctx.throw(404, `未找到该${league.chineseName}球队`);
   }
   const directory = path.join(teamRoot, ctx.params.team);
   return { directory, config: require(path.join(directory, 'config.js')) };

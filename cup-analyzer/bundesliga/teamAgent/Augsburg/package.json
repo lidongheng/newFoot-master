@@ -1,0 +1,17 @@
+{
+  "name": "@bundesliga/augsburg",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@bundesliga/team-app-shared": "workspace:*",
+    "vue": "3.5.46"
+  },
+  "devDependencies": {
+    "vite": "7.3.8"
+  }
+}

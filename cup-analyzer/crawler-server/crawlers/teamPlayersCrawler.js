@@ -63,9 +63,9 @@ async function crawlTeamPlayers(target, log) {
         sportHeaders,
         `https://topic.dongqiudi.com/webapp/career-stats/career-stats.html?id=${personId}`,
       );
-      Object.assign(record, parseStatistics(statistics, target.season, member.attr === '门将'));
+      Object.assign(record, parseStatistics(statistics, target.season, member.attr === '门将', target.competitionName));
       record.stats_season = target.season;
-      record.stats_league_serial = 36;
+      record.stats_league_serial = Number(target.leagueSerial);
       if (record.caps === null) {
         missingStatistics.push(personId);
       }

@@ -1,7 +1,7 @@
 {
   "openapi": "3.1.0",
   "info": {
-    "title": "英超球队前端只读接口",
+    "title": "联赛球队前端只读接口（英超、意甲、西甲、德甲）",
     "version": "1.0.0"
   },
   "servers": [
@@ -240,8 +240,8 @@
               }
             }
           },
-          "503": {
-            "description": "数据库文件或 players 表未准备完成",
+          "500": {
+            "description": "数据库读取失败",
             "content": {
               "application/json": {
                 "schema": {
@@ -262,8 +262,8 @@
               }
             }
           },
-          "500": {
-            "description": "数据库读取失败",
+          "503": {
+            "description": "数据库文件或 players 表未准备完成",
             "content": {
               "application/json": {
                 "schema": {
@@ -309,32 +309,69 @@
               "application/json": {
                 "schema": {
                   "type": "object",
-                  "required": ["success", "data"],
+                  "required": [
+                    "success",
+                    "data"
+                  ],
                   "properties": {
-                    "success": { "const": true },
+                    "success": {
+                      "const": true
+                    },
                     "data": {
                       "type": "object",
-                      "required": ["team", "schedule"],
+                      "required": [
+                        "team",
+                        "schedule"
+                      ],
                       "properties": {
                         "team": {
                           "type": "object",
-                          "required": ["directory", "name", "season"],
+                          "required": [
+                            "directory",
+                            "name",
+                            "season"
+                          ],
                           "properties": {
-                            "directory": { "type": "string" },
-                            "name": { "type": "string" },
-                            "season": { "type": "string" }
+                            "directory": {
+                              "type": "string"
+                            },
+                            "name": {
+                              "type": "string"
+                            },
+                            "season": {
+                              "type": "string"
+                            }
                           }
                         },
                         "schedule": {
                           "type": "object",
-                          "required": ["title", "note", "columns", "rows"],
+                          "required": [
+                            "title",
+                            "note",
+                            "columns",
+                            "rows"
+                          ],
                           "properties": {
-                            "title": { "const": "球队未来一个月赛程" },
-                            "note": { "type": "string" },
-                            "columns": { "type": "array", "items": { "type": "string" } },
+                            "title": {
+                              "const": "球队未来一个月赛程"
+                            },
+                            "note": {
+                              "type": "string"
+                            },
+                            "columns": {
+                              "type": "array",
+                              "items": {
+                                "type": "string"
+                              }
+                            },
                             "rows": {
                               "type": "array",
-                              "items": { "type": "object", "additionalProperties": { "type": "string" } }
+                              "items": {
+                                "type": "object",
+                                "additionalProperties": {
+                                  "type": "string"
+                                }
+                              }
                             }
                           }
                         }
@@ -345,9 +382,15 @@
               }
             }
           },
-          "404": { "description": "未找到球队" },
-          "503": { "description": "赛程报告缺失或与球队配置不匹配" },
-          "500": { "description": "赛程报告格式无效或读取失败" }
+          "404": {
+            "description": "未找到球队"
+          },
+          "500": {
+            "description": "赛程报告格式无效或读取失败"
+          },
+          "503": {
+            "description": "赛程报告缺失或与球队配置不匹配"
+          }
         }
       }
     },
@@ -360,7 +403,9 @@
             "name": "team",
             "in": "path",
             "required": true,
-            "schema": { "type": "string" },
+            "schema": {
+              "type": "string"
+            },
             "example": "Arsenal"
           }
         ],
@@ -371,30 +416,81 @@
               "application/json": {
                 "schema": {
                   "type": "object",
-                  "required": ["success", "data"],
+                  "required": [
+                    "success",
+                    "data"
+                  ],
                   "properties": {
-                    "success": { "const": true },
+                    "success": {
+                      "const": true
+                    },
                     "data": {
                       "type": "object",
-                      "required": ["team", "matches"],
+                      "required": [
+                        "team",
+                        "matches"
+                      ],
                       "properties": {
-                        "team": { "$ref": "#/components/schemas/TeamIdentity" },
+                        "team": {
+                          "$ref": "#/components/schemas/TeamIdentity"
+                        },
                         "matches": {
                           "type": "array",
                           "items": {
                             "type": "object",
-                            "required": ["matchId", "status", "date", "round", "home", "away", "score", "ownSide", "dataStatus", "issue"],
+                            "required": [
+                              "matchId",
+                              "status",
+                              "date",
+                              "round",
+                              "home",
+                              "away",
+                              "score",
+                              "ownSide",
+                              "dataStatus",
+                              "issue"
+                            ],
                             "properties": {
-                              "matchId": { "type": "string" },
-                              "status": { "const": -1 },
-                              "date": { "type": "string" },
-                              "round": { "type": "integer" },
-                              "home": { "$ref": "#/components/schemas/MatchTeam" },
-                              "away": { "$ref": "#/components/schemas/MatchTeam" },
-                              "score": { "type": "string" },
-                              "ownSide": { "enum": ["home", "away"] },
-                              "dataStatus": { "enum": ["available", "missing", "invalid"] },
-                              "issue": { "type": ["string", "null"] }
+                              "matchId": {
+                                "type": "string"
+                              },
+                              "status": {
+                                "const": -1
+                              },
+                              "date": {
+                                "type": "string"
+                              },
+                              "round": {
+                                "type": "integer"
+                              },
+                              "home": {
+                                "$ref": "#/components/schemas/MatchTeam"
+                              },
+                              "away": {
+                                "$ref": "#/components/schemas/MatchTeam"
+                              },
+                              "score": {
+                                "type": "string"
+                              },
+                              "ownSide": {
+                                "enum": [
+                                  "home",
+                                  "away"
+                                ]
+                              },
+                              "dataStatus": {
+                                "enum": [
+                                  "available",
+                                  "missing",
+                                  "invalid"
+                                ]
+                              },
+                              "issue": {
+                                "type": [
+                                  "string",
+                                  "null"
+                                ]
+                              }
                             }
                           }
                         }
@@ -405,8 +501,12 @@
               }
             }
           },
-          "404": { "description": "未找到球队或赛季配置不匹配" },
-          "500": { "description": "本地赛程配置无效" }
+          "404": {
+            "description": "未找到球队或赛季配置不匹配"
+          },
+          "500": {
+            "description": "本地赛程配置无效"
+          }
         }
       }
     },
@@ -419,14 +519,19 @@
             "name": "team",
             "in": "path",
             "required": true,
-            "schema": { "type": "string" },
+            "schema": {
+              "type": "string"
+            },
             "example": "Arsenal"
           },
           {
             "name": "matchId",
             "in": "path",
             "required": true,
-            "schema": { "type": "string", "pattern": "^[0-9]+$" },
+            "schema": {
+              "type": "string",
+              "pattern": "^[0-9]+$"
+            },
             "example": "3003971"
           }
         ],
@@ -437,40 +542,102 @@
               "application/json": {
                 "schema": {
                   "type": "object",
-                  "required": ["success", "data"],
+                  "required": [
+                    "success",
+                    "data"
+                  ],
                   "properties": {
-                    "success": { "const": true },
+                    "success": {
+                      "const": true
+                    },
                     "data": {
                       "type": "object",
-                      "required": ["team", "match", "indicators", "players"],
+                      "required": [
+                        "team",
+                        "match",
+                        "indicators",
+                        "players"
+                      ],
                       "properties": {
-                        "team": { "$ref": "#/components/schemas/TeamIdentity" },
+                        "team": {
+                          "$ref": "#/components/schemas/TeamIdentity"
+                        },
                         "match": {
                           "type": "object",
-                          "required": ["matchId", "status", "date", "round", "home", "away", "score", "ownSide"],
+                          "required": [
+                            "matchId",
+                            "status",
+                            "date",
+                            "round",
+                            "home",
+                            "away",
+                            "score",
+                            "ownSide"
+                          ],
                           "properties": {
-                            "matchId": { "type": "string" },
-                            "status": { "const": -1 },
-                            "date": { "type": "string" },
-                            "round": { "type": "integer" },
-                            "home": { "$ref": "#/components/schemas/MatchTeam" },
-                            "away": { "$ref": "#/components/schemas/MatchTeam" },
-                            "score": { "type": "string" },
-                            "ownSide": { "enum": ["home", "away"] }
+                            "matchId": {
+                              "type": "string"
+                            },
+                            "status": {
+                              "const": -1
+                            },
+                            "date": {
+                              "type": "string"
+                            },
+                            "round": {
+                              "type": "integer"
+                            },
+                            "home": {
+                              "$ref": "#/components/schemas/MatchTeam"
+                            },
+                            "away": {
+                              "$ref": "#/components/schemas/MatchTeam"
+                            },
+                            "score": {
+                              "type": "string"
+                            },
+                            "ownSide": {
+                              "enum": [
+                                "home",
+                                "away"
+                              ]
+                            }
                           }
                         },
                         "indicators": {
                           "type": "array",
                           "items": {
                             "type": "object",
-                            "required": ["id", "kind", "field", "label", "group", "unit"],
+                            "required": [
+                              "id",
+                              "kind",
+                              "field",
+                              "label",
+                              "group",
+                              "unit"
+                            ],
                             "properties": {
-                              "id": { "type": "string" },
-                              "kind": { "enum": ["stat", "event"] },
-                              "field": { "type": "string" },
-                              "label": { "type": "string" },
-                              "group": { "type": "string" },
-                              "unit": { "type": "string" }
+                              "id": {
+                                "type": "string"
+                              },
+                              "kind": {
+                                "enum": [
+                                  "stat",
+                                  "event"
+                                ]
+                              },
+                              "field": {
+                                "type": "string"
+                              },
+                              "label": {
+                                "type": "string"
+                              },
+                              "group": {
+                                "type": "string"
+                              },
+                              "unit": {
+                                "type": "string"
+                              }
                             }
                           }
                         },
@@ -478,18 +645,67 @@
                           "type": "array",
                           "items": {
                             "type": "object",
-                            "required": ["key", "playerId", "playerName", "shirtNumber", "side", "teamId", "teamName", "position", "minutes", "values"],
+                            "required": [
+                              "key",
+                              "playerId",
+                              "playerName",
+                              "shirtNumber",
+                              "side",
+                              "teamId",
+                              "teamName",
+                              "position",
+                              "minutes",
+                              "values"
+                            ],
                             "properties": {
-                              "key": { "type": "string" },
-                              "playerId": { "type": "integer" },
-                              "playerName": { "type": "string" },
-                              "shirtNumber": { "type": ["integer", "null"] },
-                              "side": { "enum": ["home", "away"] },
-                              "teamId": { "type": "string" },
-                              "teamName": { "type": "string" },
-                              "position": { "type": ["string", "null"] },
-                              "minutes": { "type": ["number", "null"] },
-                              "values": { "type": "object", "additionalProperties": { "type": ["number", "null"] } }
+                              "key": {
+                                "type": "string"
+                              },
+                              "playerId": {
+                                "type": "integer"
+                              },
+                              "playerName": {
+                                "type": "string"
+                              },
+                              "shirtNumber": {
+                                "type": [
+                                  "integer",
+                                  "null"
+                                ]
+                              },
+                              "side": {
+                                "enum": [
+                                  "home",
+                                  "away"
+                                ]
+                              },
+                              "teamId": {
+                                "type": "string"
+                              },
+                              "teamName": {
+                                "type": "string"
+                              },
+                              "position": {
+                                "type": [
+                                  "string",
+                                  "null"
+                                ]
+                              },
+                              "minutes": {
+                                "type": [
+                                  "number",
+                                  "null"
+                                ]
+                              },
+                              "values": {
+                                "type": "object",
+                                "additionalProperties": {
+                                  "type": [
+                                    "number",
+                                    "null"
+                                  ]
+                                }
+                              }
                             }
                           }
                         }
@@ -500,11 +716,2193 @@
               }
             }
           },
-          "404": { "description": "球队不存在、比赛不是本队的已完赛比赛" },
-          "409": { "description": "playerStats.json 的比赛或球队身份冲突" },
-          "422": { "description": "playerStats.json 内容无效" },
-          "503": { "description": "该场比赛缺少 playerStats.json" },
-          "500": { "description": "本地赛程文件无效" }
+          "404": {
+            "description": "球队不存在、比赛不是本队的已完赛比赛"
+          },
+          "409": {
+            "description": "playerStats.json 的比赛或球队身份冲突"
+          },
+          "422": {
+            "description": "playerStats.json 内容无效"
+          },
+          "500": {
+            "description": "本地赛程文件无效"
+          },
+          "503": {
+            "description": "该场比赛缺少 playerStats.json"
+          }
+        }
+      }
+    },
+    "/api/serieA/teams/{team}/players": {
+      "get": {
+        "operationId": "getSerieATeamPlayers",
+        "description": "按实际球队目录名查询本地 SQLite players，全量返回包含主教练的记录，person_id 升序，原样保留 NULL，不创建或修改数据库。",
+        "parameters": [
+          {
+            "name": "team",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "example": "AC_Milan"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "球员记录列表；合法空表返回 players 空数组",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "required": [
+                    "success",
+                    "data"
+                  ],
+                  "properties": {
+                    "success": {
+                      "const": true
+                    },
+                    "data": {
+                      "type": "object",
+                      "required": [
+                        "team",
+                        "players"
+                      ],
+                      "properties": {
+                        "team": {
+                          "type": "object",
+                          "required": [
+                            "directory",
+                            "name",
+                            "season",
+                            "teamSerial"
+                          ],
+                          "properties": {
+                            "directory": {
+                              "type": "string"
+                            },
+                            "name": {
+                              "type": "string"
+                            },
+                            "season": {
+                              "type": "string"
+                            },
+                            "teamSerial": {
+                              "type": "string"
+                            }
+                          }
+                        },
+                        "players": {
+                          "type": "array",
+                          "items": {
+                            "type": "object",
+                            "required": [
+                              "person_id",
+                              "person_name",
+                              "attr",
+                              "shirt_number",
+                              "person_en_name",
+                              "caps",
+                              "lineups",
+                              "goals",
+                              "assists",
+                              "rescues",
+                              "stats_season",
+                              "stats_league_serial",
+                              "ability",
+                              "position",
+                              "age",
+                              "social_status",
+                              "nationality",
+                              "height",
+                              "weight"
+                            ],
+                            "additionalProperties": false,
+                            "properties": {
+                              "person_id": {
+                                "type": "integer"
+                              },
+                              "person_name": {
+                                "type": [
+                                  "string",
+                                  "null"
+                                ]
+                              },
+                              "attr": {
+                                "type": [
+                                  "string",
+                                  "null"
+                                ]
+                              },
+                              "shirt_number": {
+                                "type": [
+                                  "string",
+                                  "null"
+                                ]
+                              },
+                              "person_en_name": {
+                                "type": [
+                                  "string",
+                                  "null"
+                                ]
+                              },
+                              "caps": {
+                                "type": [
+                                  "integer",
+                                  "null"
+                                ]
+                              },
+                              "lineups": {
+                                "type": [
+                                  "integer",
+                                  "null"
+                                ]
+                              },
+                              "goals": {
+                                "type": [
+                                  "integer",
+                                  "null"
+                                ]
+                              },
+                              "assists": {
+                                "type": [
+                                  "integer",
+                                  "null"
+                                ]
+                              },
+                              "rescues": {
+                                "type": [
+                                  "integer",
+                                  "null"
+                                ]
+                              },
+                              "stats_season": {
+                                "type": [
+                                  "string",
+                                  "null"
+                                ]
+                              },
+                              "stats_league_serial": {
+                                "type": [
+                                  "integer",
+                                  "null"
+                                ]
+                              },
+                              "ability": {
+                                "type": [
+                                  "integer",
+                                  "null"
+                                ]
+                              },
+                              "position": {
+                                "type": [
+                                  "string",
+                                  "null"
+                                ]
+                              },
+                              "age": {
+                                "type": [
+                                  "string",
+                                  "null"
+                                ]
+                              },
+                              "social_status": {
+                                "type": [
+                                  "string",
+                                  "null"
+                                ]
+                              },
+                              "nationality": {
+                                "type": [
+                                  "string",
+                                  "null"
+                                ]
+                              },
+                              "height": {
+                                "type": [
+                                  "integer",
+                                  "null"
+                                ]
+                              },
+                              "weight": {
+                                "type": [
+                                  "integer",
+                                  "null"
+                                ]
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "球队目录名不存在或不属于球队目录",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "required": [
+                    "success",
+                    "message"
+                  ],
+                  "properties": {
+                    "success": {
+                      "const": false
+                    },
+                    "message": {
+                      "type": "string"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "500": {
+            "description": "数据库读取失败",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "required": [
+                    "success",
+                    "message"
+                  ],
+                  "properties": {
+                    "success": {
+                      "const": false
+                    },
+                    "message": {
+                      "type": "string"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "503": {
+            "description": "数据库文件或 players 表未准备完成",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "required": [
+                    "success",
+                    "message"
+                  ],
+                  "properties": {
+                    "success": {
+                      "const": false
+                    },
+                    "message": {
+                      "type": "string"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/serieA/teams/{team}/future-schedule": {
+      "get": {
+        "operationId": "getSerieATeamFutureSchedule",
+        "description": "只读读取指定球队现有的球队未来一个月赛程 HTML 报告，返回报告说明、列和原始行数据。",
+        "parameters": [
+          {
+            "name": "team",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "example": "AC_Milan"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "赛程报告数据",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "required": [
+                    "success",
+                    "data"
+                  ],
+                  "properties": {
+                    "success": {
+                      "const": true
+                    },
+                    "data": {
+                      "type": "object",
+                      "required": [
+                        "team",
+                        "schedule"
+                      ],
+                      "properties": {
+                        "team": {
+                          "type": "object",
+                          "required": [
+                            "directory",
+                            "name",
+                            "season"
+                          ],
+                          "properties": {
+                            "directory": {
+                              "type": "string"
+                            },
+                            "name": {
+                              "type": "string"
+                            },
+                            "season": {
+                              "type": "string"
+                            }
+                          }
+                        },
+                        "schedule": {
+                          "type": "object",
+                          "required": [
+                            "title",
+                            "note",
+                            "columns",
+                            "rows"
+                          ],
+                          "properties": {
+                            "title": {
+                              "const": "球队未来一个月赛程"
+                            },
+                            "note": {
+                              "type": "string"
+                            },
+                            "columns": {
+                              "type": "array",
+                              "items": {
+                                "type": "string"
+                              }
+                            },
+                            "rows": {
+                              "type": "array",
+                              "items": {
+                                "type": "object",
+                                "additionalProperties": {
+                                  "type": "string"
+                                }
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "未找到球队"
+          },
+          "500": {
+            "description": "赛程报告格式无效或读取失败"
+          },
+          "503": {
+            "description": "赛程报告缺失或与球队配置不匹配"
+          }
+        }
+      }
+    },
+    "/api/serieA/teams/{team}/matches": {
+      "get": {
+        "operationId": "getSerieATeamMatchesWithPlayerDataStatus",
+        "description": "返回本队配置赛季全部已完赛比赛，并校验本队 playerStats.json 的身份与可用状态。",
+        "parameters": [
+          {
+            "name": "team",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "example": "AC_Milan"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "本队已完赛列表，按日期倒序",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "required": [
+                    "success",
+                    "data"
+                  ],
+                  "properties": {
+                    "success": {
+                      "const": true
+                    },
+                    "data": {
+                      "type": "object",
+                      "required": [
+                        "team",
+                        "matches"
+                      ],
+                      "properties": {
+                        "team": {
+                          "$ref": "#/components/schemas/TeamIdentity"
+                        },
+                        "matches": {
+                          "type": "array",
+                          "items": {
+                            "type": "object",
+                            "required": [
+                              "matchId",
+                              "status",
+                              "date",
+                              "round",
+                              "home",
+                              "away",
+                              "score",
+                              "ownSide",
+                              "dataStatus",
+                              "issue"
+                            ],
+                            "properties": {
+                              "matchId": {
+                                "type": "string"
+                              },
+                              "status": {
+                                "const": -1
+                              },
+                              "date": {
+                                "type": "string"
+                              },
+                              "round": {
+                                "type": "integer"
+                              },
+                              "home": {
+                                "$ref": "#/components/schemas/MatchTeam"
+                              },
+                              "away": {
+                                "$ref": "#/components/schemas/MatchTeam"
+                              },
+                              "score": {
+                                "type": "string"
+                              },
+                              "ownSide": {
+                                "enum": [
+                                  "home",
+                                  "away"
+                                ]
+                              },
+                              "dataStatus": {
+                                "enum": [
+                                  "available",
+                                  "missing",
+                                  "invalid"
+                                ]
+                              },
+                              "issue": {
+                                "type": [
+                                  "string",
+                                  "null"
+                                ]
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "未找到球队或赛季配置不匹配"
+          },
+          "500": {
+            "description": "本地赛程配置无效"
+          }
+        }
+      }
+    },
+    "/api/serieA/teams/{team}/matches/{matchId}/player-rankings": {
+      "get": {
+        "operationId": "getSerieASingleMatchPlayerRankingsData",
+        "description": "返回用户选定的一场比赛的双方球员原始指标数值与事件计数，不跨场汇总。名次由客户端在本场数据内计算。",
+        "parameters": [
+          {
+            "name": "team",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "example": "AC_Milan"
+          },
+          {
+            "name": "matchId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "pattern": "^[0-9]+$"
+            },
+            "example": "3003971"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "单场双方球员和指标目录",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "required": [
+                    "success",
+                    "data"
+                  ],
+                  "properties": {
+                    "success": {
+                      "const": true
+                    },
+                    "data": {
+                      "type": "object",
+                      "required": [
+                        "team",
+                        "match",
+                        "indicators",
+                        "players"
+                      ],
+                      "properties": {
+                        "team": {
+                          "$ref": "#/components/schemas/TeamIdentity"
+                        },
+                        "match": {
+                          "type": "object",
+                          "required": [
+                            "matchId",
+                            "status",
+                            "date",
+                            "round",
+                            "home",
+                            "away",
+                            "score",
+                            "ownSide"
+                          ],
+                          "properties": {
+                            "matchId": {
+                              "type": "string"
+                            },
+                            "status": {
+                              "const": -1
+                            },
+                            "date": {
+                              "type": "string"
+                            },
+                            "round": {
+                              "type": "integer"
+                            },
+                            "home": {
+                              "$ref": "#/components/schemas/MatchTeam"
+                            },
+                            "away": {
+                              "$ref": "#/components/schemas/MatchTeam"
+                            },
+                            "score": {
+                              "type": "string"
+                            },
+                            "ownSide": {
+                              "enum": [
+                                "home",
+                                "away"
+                              ]
+                            }
+                          }
+                        },
+                        "indicators": {
+                          "type": "array",
+                          "items": {
+                            "type": "object",
+                            "required": [
+                              "id",
+                              "kind",
+                              "field",
+                              "label",
+                              "group",
+                              "unit"
+                            ],
+                            "properties": {
+                              "id": {
+                                "type": "string"
+                              },
+                              "kind": {
+                                "enum": [
+                                  "stat",
+                                  "event"
+                                ]
+                              },
+                              "field": {
+                                "type": "string"
+                              },
+                              "label": {
+                                "type": "string"
+                              },
+                              "group": {
+                                "type": "string"
+                              },
+                              "unit": {
+                                "type": "string"
+                              }
+                            }
+                          }
+                        },
+                        "players": {
+                          "type": "array",
+                          "items": {
+                            "type": "object",
+                            "required": [
+                              "key",
+                              "playerId",
+                              "playerName",
+                              "shirtNumber",
+                              "side",
+                              "teamId",
+                              "teamName",
+                              "position",
+                              "minutes",
+                              "values"
+                            ],
+                            "properties": {
+                              "key": {
+                                "type": "string"
+                              },
+                              "playerId": {
+                                "type": "integer"
+                              },
+                              "playerName": {
+                                "type": "string"
+                              },
+                              "shirtNumber": {
+                                "type": [
+                                  "integer",
+                                  "null"
+                                ]
+                              },
+                              "side": {
+                                "enum": [
+                                  "home",
+                                  "away"
+                                ]
+                              },
+                              "teamId": {
+                                "type": "string"
+                              },
+                              "teamName": {
+                                "type": "string"
+                              },
+                              "position": {
+                                "type": [
+                                  "string",
+                                  "null"
+                                ]
+                              },
+                              "minutes": {
+                                "type": [
+                                  "number",
+                                  "null"
+                                ]
+                              },
+                              "values": {
+                                "type": "object",
+                                "additionalProperties": {
+                                  "type": [
+                                    "number",
+                                    "null"
+                                  ]
+                                }
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "球队不存在、比赛不是本队的已完赛比赛"
+          },
+          "409": {
+            "description": "playerStats.json 的比赛或球队身份冲突"
+          },
+          "422": {
+            "description": "playerStats.json 内容无效"
+          },
+          "500": {
+            "description": "本地赛程文件无效"
+          },
+          "503": {
+            "description": "该场比赛缺少 playerStats.json"
+          }
+        }
+      }
+    },
+    "/api/laLiga/teams/{team}/players": {
+      "get": {
+        "operationId": "getLaLigaTeamPlayers",
+        "description": "按实际球队目录名查询本地 SQLite players，全量返回包含主教练的记录，person_id 升序，原样保留 NULL，不创建或修改数据库。",
+        "parameters": [
+          {
+            "name": "team",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "example": "Barcelona"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "球员记录列表；合法空表返回 players 空数组",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "required": [
+                    "success",
+                    "data"
+                  ],
+                  "properties": {
+                    "success": {
+                      "const": true
+                    },
+                    "data": {
+                      "type": "object",
+                      "required": [
+                        "team",
+                        "players"
+                      ],
+                      "properties": {
+                        "team": {
+                          "type": "object",
+                          "required": [
+                            "directory",
+                            "name",
+                            "season",
+                            "teamSerial"
+                          ],
+                          "properties": {
+                            "directory": {
+                              "type": "string"
+                            },
+                            "name": {
+                              "type": "string"
+                            },
+                            "season": {
+                              "type": "string"
+                            },
+                            "teamSerial": {
+                              "type": "string"
+                            }
+                          }
+                        },
+                        "players": {
+                          "type": "array",
+                          "items": {
+                            "type": "object",
+                            "required": [
+                              "person_id",
+                              "person_name",
+                              "attr",
+                              "shirt_number",
+                              "person_en_name",
+                              "caps",
+                              "lineups",
+                              "goals",
+                              "assists",
+                              "rescues",
+                              "stats_season",
+                              "stats_league_serial",
+                              "ability",
+                              "position",
+                              "age",
+                              "social_status",
+                              "nationality",
+                              "height",
+                              "weight"
+                            ],
+                            "additionalProperties": false,
+                            "properties": {
+                              "person_id": {
+                                "type": "integer"
+                              },
+                              "person_name": {
+                                "type": [
+                                  "string",
+                                  "null"
+                                ]
+                              },
+                              "attr": {
+                                "type": [
+                                  "string",
+                                  "null"
+                                ]
+                              },
+                              "shirt_number": {
+                                "type": [
+                                  "string",
+                                  "null"
+                                ]
+                              },
+                              "person_en_name": {
+                                "type": [
+                                  "string",
+                                  "null"
+                                ]
+                              },
+                              "caps": {
+                                "type": [
+                                  "integer",
+                                  "null"
+                                ]
+                              },
+                              "lineups": {
+                                "type": [
+                                  "integer",
+                                  "null"
+                                ]
+                              },
+                              "goals": {
+                                "type": [
+                                  "integer",
+                                  "null"
+                                ]
+                              },
+                              "assists": {
+                                "type": [
+                                  "integer",
+                                  "null"
+                                ]
+                              },
+                              "rescues": {
+                                "type": [
+                                  "integer",
+                                  "null"
+                                ]
+                              },
+                              "stats_season": {
+                                "type": [
+                                  "string",
+                                  "null"
+                                ]
+                              },
+                              "stats_league_serial": {
+                                "type": [
+                                  "integer",
+                                  "null"
+                                ]
+                              },
+                              "ability": {
+                                "type": [
+                                  "integer",
+                                  "null"
+                                ]
+                              },
+                              "position": {
+                                "type": [
+                                  "string",
+                                  "null"
+                                ]
+                              },
+                              "age": {
+                                "type": [
+                                  "string",
+                                  "null"
+                                ]
+                              },
+                              "social_status": {
+                                "type": [
+                                  "string",
+                                  "null"
+                                ]
+                              },
+                              "nationality": {
+                                "type": [
+                                  "string",
+                                  "null"
+                                ]
+                              },
+                              "height": {
+                                "type": [
+                                  "integer",
+                                  "null"
+                                ]
+                              },
+                              "weight": {
+                                "type": [
+                                  "integer",
+                                  "null"
+                                ]
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "球队目录名不存在或不属于球队目录",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "required": [
+                    "success",
+                    "message"
+                  ],
+                  "properties": {
+                    "success": {
+                      "const": false
+                    },
+                    "message": {
+                      "type": "string"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "500": {
+            "description": "数据库读取失败",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "required": [
+                    "success",
+                    "message"
+                  ],
+                  "properties": {
+                    "success": {
+                      "const": false
+                    },
+                    "message": {
+                      "type": "string"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "503": {
+            "description": "数据库文件或 players 表未准备完成",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "required": [
+                    "success",
+                    "message"
+                  ],
+                  "properties": {
+                    "success": {
+                      "const": false
+                    },
+                    "message": {
+                      "type": "string"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/laLiga/teams/{team}/future-schedule": {
+      "get": {
+        "operationId": "getLaLigaTeamFutureSchedule",
+        "description": "只读读取指定球队现有的球队未来一个月赛程 HTML 报告，返回报告说明、列和原始行数据。",
+        "parameters": [
+          {
+            "name": "team",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "example": "Barcelona"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "赛程报告数据",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "required": [
+                    "success",
+                    "data"
+                  ],
+                  "properties": {
+                    "success": {
+                      "const": true
+                    },
+                    "data": {
+                      "type": "object",
+                      "required": [
+                        "team",
+                        "schedule"
+                      ],
+                      "properties": {
+                        "team": {
+                          "type": "object",
+                          "required": [
+                            "directory",
+                            "name",
+                            "season"
+                          ],
+                          "properties": {
+                            "directory": {
+                              "type": "string"
+                            },
+                            "name": {
+                              "type": "string"
+                            },
+                            "season": {
+                              "type": "string"
+                            }
+                          }
+                        },
+                        "schedule": {
+                          "type": "object",
+                          "required": [
+                            "title",
+                            "note",
+                            "columns",
+                            "rows"
+                          ],
+                          "properties": {
+                            "title": {
+                              "const": "球队未来一个月赛程"
+                            },
+                            "note": {
+                              "type": "string"
+                            },
+                            "columns": {
+                              "type": "array",
+                              "items": {
+                                "type": "string"
+                              }
+                            },
+                            "rows": {
+                              "type": "array",
+                              "items": {
+                                "type": "object",
+                                "additionalProperties": {
+                                  "type": "string"
+                                }
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "未找到球队"
+          },
+          "500": {
+            "description": "赛程报告格式无效或读取失败"
+          },
+          "503": {
+            "description": "赛程报告缺失或与球队配置不匹配"
+          }
+        }
+      }
+    },
+    "/api/laLiga/teams/{team}/matches": {
+      "get": {
+        "operationId": "getLaLigaTeamMatchesWithPlayerDataStatus",
+        "description": "返回本队配置赛季全部已完赛比赛，并校验本队 playerStats.json 的身份与可用状态。",
+        "parameters": [
+          {
+            "name": "team",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "example": "Barcelona"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "本队已完赛列表，按日期倒序",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "required": [
+                    "success",
+                    "data"
+                  ],
+                  "properties": {
+                    "success": {
+                      "const": true
+                    },
+                    "data": {
+                      "type": "object",
+                      "required": [
+                        "team",
+                        "matches"
+                      ],
+                      "properties": {
+                        "team": {
+                          "$ref": "#/components/schemas/TeamIdentity"
+                        },
+                        "matches": {
+                          "type": "array",
+                          "items": {
+                            "type": "object",
+                            "required": [
+                              "matchId",
+                              "status",
+                              "date",
+                              "round",
+                              "home",
+                              "away",
+                              "score",
+                              "ownSide",
+                              "dataStatus",
+                              "issue"
+                            ],
+                            "properties": {
+                              "matchId": {
+                                "type": "string"
+                              },
+                              "status": {
+                                "const": -1
+                              },
+                              "date": {
+                                "type": "string"
+                              },
+                              "round": {
+                                "type": "integer"
+                              },
+                              "home": {
+                                "$ref": "#/components/schemas/MatchTeam"
+                              },
+                              "away": {
+                                "$ref": "#/components/schemas/MatchTeam"
+                              },
+                              "score": {
+                                "type": "string"
+                              },
+                              "ownSide": {
+                                "enum": [
+                                  "home",
+                                  "away"
+                                ]
+                              },
+                              "dataStatus": {
+                                "enum": [
+                                  "available",
+                                  "missing",
+                                  "invalid"
+                                ]
+                              },
+                              "issue": {
+                                "type": [
+                                  "string",
+                                  "null"
+                                ]
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "未找到球队或赛季配置不匹配"
+          },
+          "500": {
+            "description": "本地赛程配置无效"
+          }
+        }
+      }
+    },
+    "/api/laLiga/teams/{team}/matches/{matchId}/player-rankings": {
+      "get": {
+        "operationId": "getLaLigaSingleMatchPlayerRankingsData",
+        "description": "返回用户选定的一场比赛的双方球员原始指标数值与事件计数，不跨场汇总。名次由客户端在本场数据内计算。",
+        "parameters": [
+          {
+            "name": "team",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "example": "Barcelona"
+          },
+          {
+            "name": "matchId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "pattern": "^[0-9]+$"
+            },
+            "example": "3003971"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "单场双方球员和指标目录",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "required": [
+                    "success",
+                    "data"
+                  ],
+                  "properties": {
+                    "success": {
+                      "const": true
+                    },
+                    "data": {
+                      "type": "object",
+                      "required": [
+                        "team",
+                        "match",
+                        "indicators",
+                        "players"
+                      ],
+                      "properties": {
+                        "team": {
+                          "$ref": "#/components/schemas/TeamIdentity"
+                        },
+                        "match": {
+                          "type": "object",
+                          "required": [
+                            "matchId",
+                            "status",
+                            "date",
+                            "round",
+                            "home",
+                            "away",
+                            "score",
+                            "ownSide"
+                          ],
+                          "properties": {
+                            "matchId": {
+                              "type": "string"
+                            },
+                            "status": {
+                              "const": -1
+                            },
+                            "date": {
+                              "type": "string"
+                            },
+                            "round": {
+                              "type": "integer"
+                            },
+                            "home": {
+                              "$ref": "#/components/schemas/MatchTeam"
+                            },
+                            "away": {
+                              "$ref": "#/components/schemas/MatchTeam"
+                            },
+                            "score": {
+                              "type": "string"
+                            },
+                            "ownSide": {
+                              "enum": [
+                                "home",
+                                "away"
+                              ]
+                            }
+                          }
+                        },
+                        "indicators": {
+                          "type": "array",
+                          "items": {
+                            "type": "object",
+                            "required": [
+                              "id",
+                              "kind",
+                              "field",
+                              "label",
+                              "group",
+                              "unit"
+                            ],
+                            "properties": {
+                              "id": {
+                                "type": "string"
+                              },
+                              "kind": {
+                                "enum": [
+                                  "stat",
+                                  "event"
+                                ]
+                              },
+                              "field": {
+                                "type": "string"
+                              },
+                              "label": {
+                                "type": "string"
+                              },
+                              "group": {
+                                "type": "string"
+                              },
+                              "unit": {
+                                "type": "string"
+                              }
+                            }
+                          }
+                        },
+                        "players": {
+                          "type": "array",
+                          "items": {
+                            "type": "object",
+                            "required": [
+                              "key",
+                              "playerId",
+                              "playerName",
+                              "shirtNumber",
+                              "side",
+                              "teamId",
+                              "teamName",
+                              "position",
+                              "minutes",
+                              "values"
+                            ],
+                            "properties": {
+                              "key": {
+                                "type": "string"
+                              },
+                              "playerId": {
+                                "type": "integer"
+                              },
+                              "playerName": {
+                                "type": "string"
+                              },
+                              "shirtNumber": {
+                                "type": [
+                                  "integer",
+                                  "null"
+                                ]
+                              },
+                              "side": {
+                                "enum": [
+                                  "home",
+                                  "away"
+                                ]
+                              },
+                              "teamId": {
+                                "type": "string"
+                              },
+                              "teamName": {
+                                "type": "string"
+                              },
+                              "position": {
+                                "type": [
+                                  "string",
+                                  "null"
+                                ]
+                              },
+                              "minutes": {
+                                "type": [
+                                  "number",
+                                  "null"
+                                ]
+                              },
+                              "values": {
+                                "type": "object",
+                                "additionalProperties": {
+                                  "type": [
+                                    "number",
+                                    "null"
+                                  ]
+                                }
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "球队不存在、比赛不是本队的已完赛比赛"
+          },
+          "409": {
+            "description": "playerStats.json 的比赛或球队身份冲突"
+          },
+          "422": {
+            "description": "playerStats.json 内容无效"
+          },
+          "500": {
+            "description": "本地赛程文件无效"
+          },
+          "503": {
+            "description": "该场比赛缺少 playerStats.json"
+          }
+        }
+      }
+    },
+    "/api/bundesliga/teams/{team}/players": {
+      "get": {
+        "operationId": "getBundesligaTeamPlayers",
+        "description": "按实际球队目录名查询本地 SQLite players，全量返回包含主教练的记录，person_id 升序，原样保留 NULL，不创建或修改数据库。",
+        "parameters": [
+          {
+            "name": "team",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "example": "Bayern_Munchen"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "球员记录列表；合法空表返回 players 空数组",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "required": [
+                    "success",
+                    "data"
+                  ],
+                  "properties": {
+                    "success": {
+                      "const": true
+                    },
+                    "data": {
+                      "type": "object",
+                      "required": [
+                        "team",
+                        "players"
+                      ],
+                      "properties": {
+                        "team": {
+                          "type": "object",
+                          "required": [
+                            "directory",
+                            "name",
+                            "season",
+                            "teamSerial"
+                          ],
+                          "properties": {
+                            "directory": {
+                              "type": "string"
+                            },
+                            "name": {
+                              "type": "string"
+                            },
+                            "season": {
+                              "type": "string"
+                            },
+                            "teamSerial": {
+                              "type": "string"
+                            }
+                          }
+                        },
+                        "players": {
+                          "type": "array",
+                          "items": {
+                            "type": "object",
+                            "required": [
+                              "person_id",
+                              "person_name",
+                              "attr",
+                              "shirt_number",
+                              "person_en_name",
+                              "caps",
+                              "lineups",
+                              "goals",
+                              "assists",
+                              "rescues",
+                              "stats_season",
+                              "stats_league_serial",
+                              "ability",
+                              "position",
+                              "age",
+                              "social_status",
+                              "nationality",
+                              "height",
+                              "weight"
+                            ],
+                            "additionalProperties": false,
+                            "properties": {
+                              "person_id": {
+                                "type": "integer"
+                              },
+                              "person_name": {
+                                "type": [
+                                  "string",
+                                  "null"
+                                ]
+                              },
+                              "attr": {
+                                "type": [
+                                  "string",
+                                  "null"
+                                ]
+                              },
+                              "shirt_number": {
+                                "type": [
+                                  "string",
+                                  "null"
+                                ]
+                              },
+                              "person_en_name": {
+                                "type": [
+                                  "string",
+                                  "null"
+                                ]
+                              },
+                              "caps": {
+                                "type": [
+                                  "integer",
+                                  "null"
+                                ]
+                              },
+                              "lineups": {
+                                "type": [
+                                  "integer",
+                                  "null"
+                                ]
+                              },
+                              "goals": {
+                                "type": [
+                                  "integer",
+                                  "null"
+                                ]
+                              },
+                              "assists": {
+                                "type": [
+                                  "integer",
+                                  "null"
+                                ]
+                              },
+                              "rescues": {
+                                "type": [
+                                  "integer",
+                                  "null"
+                                ]
+                              },
+                              "stats_season": {
+                                "type": [
+                                  "string",
+                                  "null"
+                                ]
+                              },
+                              "stats_league_serial": {
+                                "type": [
+                                  "integer",
+                                  "null"
+                                ]
+                              },
+                              "ability": {
+                                "type": [
+                                  "integer",
+                                  "null"
+                                ]
+                              },
+                              "position": {
+                                "type": [
+                                  "string",
+                                  "null"
+                                ]
+                              },
+                              "age": {
+                                "type": [
+                                  "string",
+                                  "null"
+                                ]
+                              },
+                              "social_status": {
+                                "type": [
+                                  "string",
+                                  "null"
+                                ]
+                              },
+                              "nationality": {
+                                "type": [
+                                  "string",
+                                  "null"
+                                ]
+                              },
+                              "height": {
+                                "type": [
+                                  "integer",
+                                  "null"
+                                ]
+                              },
+                              "weight": {
+                                "type": [
+                                  "integer",
+                                  "null"
+                                ]
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "球队目录名不存在或不属于球队目录",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "required": [
+                    "success",
+                    "message"
+                  ],
+                  "properties": {
+                    "success": {
+                      "const": false
+                    },
+                    "message": {
+                      "type": "string"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "500": {
+            "description": "数据库读取失败",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "required": [
+                    "success",
+                    "message"
+                  ],
+                  "properties": {
+                    "success": {
+                      "const": false
+                    },
+                    "message": {
+                      "type": "string"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "503": {
+            "description": "数据库文件或 players 表未准备完成",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "required": [
+                    "success",
+                    "message"
+                  ],
+                  "properties": {
+                    "success": {
+                      "const": false
+                    },
+                    "message": {
+                      "type": "string"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/bundesliga/teams/{team}/future-schedule": {
+      "get": {
+        "operationId": "getBundesligaTeamFutureSchedule",
+        "description": "只读读取指定球队现有的球队未来一个月赛程 HTML 报告，返回报告说明、列和原始行数据。",
+        "parameters": [
+          {
+            "name": "team",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "example": "Bayern_Munchen"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "赛程报告数据",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "required": [
+                    "success",
+                    "data"
+                  ],
+                  "properties": {
+                    "success": {
+                      "const": true
+                    },
+                    "data": {
+                      "type": "object",
+                      "required": [
+                        "team",
+                        "schedule"
+                      ],
+                      "properties": {
+                        "team": {
+                          "type": "object",
+                          "required": [
+                            "directory",
+                            "name",
+                            "season"
+                          ],
+                          "properties": {
+                            "directory": {
+                              "type": "string"
+                            },
+                            "name": {
+                              "type": "string"
+                            },
+                            "season": {
+                              "type": "string"
+                            }
+                          }
+                        },
+                        "schedule": {
+                          "type": "object",
+                          "required": [
+                            "title",
+                            "note",
+                            "columns",
+                            "rows"
+                          ],
+                          "properties": {
+                            "title": {
+                              "const": "球队未来一个月赛程"
+                            },
+                            "note": {
+                              "type": "string"
+                            },
+                            "columns": {
+                              "type": "array",
+                              "items": {
+                                "type": "string"
+                              }
+                            },
+                            "rows": {
+                              "type": "array",
+                              "items": {
+                                "type": "object",
+                                "additionalProperties": {
+                                  "type": "string"
+                                }
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "未找到球队"
+          },
+          "500": {
+            "description": "赛程报告格式无效或读取失败"
+          },
+          "503": {
+            "description": "赛程报告缺失或与球队配置不匹配"
+          }
+        }
+      }
+    },
+    "/api/bundesliga/teams/{team}/matches": {
+      "get": {
+        "operationId": "getBundesligaTeamMatchesWithPlayerDataStatus",
+        "description": "返回本队配置赛季全部已完赛比赛，并校验本队 playerStats.json 的身份与可用状态。",
+        "parameters": [
+          {
+            "name": "team",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "example": "Bayern_Munchen"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "本队已完赛列表，按日期倒序",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "required": [
+                    "success",
+                    "data"
+                  ],
+                  "properties": {
+                    "success": {
+                      "const": true
+                    },
+                    "data": {
+                      "type": "object",
+                      "required": [
+                        "team",
+                        "matches"
+                      ],
+                      "properties": {
+                        "team": {
+                          "$ref": "#/components/schemas/TeamIdentity"
+                        },
+                        "matches": {
+                          "type": "array",
+                          "items": {
+                            "type": "object",
+                            "required": [
+                              "matchId",
+                              "status",
+                              "date",
+                              "round",
+                              "home",
+                              "away",
+                              "score",
+                              "ownSide",
+                              "dataStatus",
+                              "issue"
+                            ],
+                            "properties": {
+                              "matchId": {
+                                "type": "string"
+                              },
+                              "status": {
+                                "const": -1
+                              },
+                              "date": {
+                                "type": "string"
+                              },
+                              "round": {
+                                "type": "integer"
+                              },
+                              "home": {
+                                "$ref": "#/components/schemas/MatchTeam"
+                              },
+                              "away": {
+                                "$ref": "#/components/schemas/MatchTeam"
+                              },
+                              "score": {
+                                "type": "string"
+                              },
+                              "ownSide": {
+                                "enum": [
+                                  "home",
+                                  "away"
+                                ]
+                              },
+                              "dataStatus": {
+                                "enum": [
+                                  "available",
+                                  "missing",
+                                  "invalid"
+                                ]
+                              },
+                              "issue": {
+                                "type": [
+                                  "string",
+                                  "null"
+                                ]
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "未找到球队或赛季配置不匹配"
+          },
+          "500": {
+            "description": "本地赛程配置无效"
+          }
+        }
+      }
+    },
+    "/api/bundesliga/teams/{team}/matches/{matchId}/player-rankings": {
+      "get": {
+        "operationId": "getBundesligaSingleMatchPlayerRankingsData",
+        "description": "返回用户选定的一场比赛的双方球员原始指标数值与事件计数，不跨场汇总。名次由客户端在本场数据内计算。",
+        "parameters": [
+          {
+            "name": "team",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "example": "Bayern_Munchen"
+          },
+          {
+            "name": "matchId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "pattern": "^[0-9]+$"
+            },
+            "example": "3003971"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "单场双方球员和指标目录",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "required": [
+                    "success",
+                    "data"
+                  ],
+                  "properties": {
+                    "success": {
+                      "const": true
+                    },
+                    "data": {
+                      "type": "object",
+                      "required": [
+                        "team",
+                        "match",
+                        "indicators",
+                        "players"
+                      ],
+                      "properties": {
+                        "team": {
+                          "$ref": "#/components/schemas/TeamIdentity"
+                        },
+                        "match": {
+                          "type": "object",
+                          "required": [
+                            "matchId",
+                            "status",
+                            "date",
+                            "round",
+                            "home",
+                            "away",
+                            "score",
+                            "ownSide"
+                          ],
+                          "properties": {
+                            "matchId": {
+                              "type": "string"
+                            },
+                            "status": {
+                              "const": -1
+                            },
+                            "date": {
+                              "type": "string"
+                            },
+                            "round": {
+                              "type": "integer"
+                            },
+                            "home": {
+                              "$ref": "#/components/schemas/MatchTeam"
+                            },
+                            "away": {
+                              "$ref": "#/components/schemas/MatchTeam"
+                            },
+                            "score": {
+                              "type": "string"
+                            },
+                            "ownSide": {
+                              "enum": [
+                                "home",
+                                "away"
+                              ]
+                            }
+                          }
+                        },
+                        "indicators": {
+                          "type": "array",
+                          "items": {
+                            "type": "object",
+                            "required": [
+                              "id",
+                              "kind",
+                              "field",
+                              "label",
+                              "group",
+                              "unit"
+                            ],
+                            "properties": {
+                              "id": {
+                                "type": "string"
+                              },
+                              "kind": {
+                                "enum": [
+                                  "stat",
+                                  "event"
+                                ]
+                              },
+                              "field": {
+                                "type": "string"
+                              },
+                              "label": {
+                                "type": "string"
+                              },
+                              "group": {
+                                "type": "string"
+                              },
+                              "unit": {
+                                "type": "string"
+                              }
+                            }
+                          }
+                        },
+                        "players": {
+                          "type": "array",
+                          "items": {
+                            "type": "object",
+                            "required": [
+                              "key",
+                              "playerId",
+                              "playerName",
+                              "shirtNumber",
+                              "side",
+                              "teamId",
+                              "teamName",
+                              "position",
+                              "minutes",
+                              "values"
+                            ],
+                            "properties": {
+                              "key": {
+                                "type": "string"
+                              },
+                              "playerId": {
+                                "type": "integer"
+                              },
+                              "playerName": {
+                                "type": "string"
+                              },
+                              "shirtNumber": {
+                                "type": [
+                                  "integer",
+                                  "null"
+                                ]
+                              },
+                              "side": {
+                                "enum": [
+                                  "home",
+                                  "away"
+                                ]
+                              },
+                              "teamId": {
+                                "type": "string"
+                              },
+                              "teamName": {
+                                "type": "string"
+                              },
+                              "position": {
+                                "type": [
+                                  "string",
+                                  "null"
+                                ]
+                              },
+                              "minutes": {
+                                "type": [
+                                  "number",
+                                  "null"
+                                ]
+                              },
+                              "values": {
+                                "type": "object",
+                                "additionalProperties": {
+                                  "type": [
+                                    "number",
+                                    "null"
+                                  ]
+                                }
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "球队不存在、比赛不是本队的已完赛比赛"
+          },
+          "409": {
+            "description": "playerStats.json 的比赛或球队身份冲突"
+          },
+          "422": {
+            "description": "playerStats.json 内容无效"
+          },
+          "500": {
+            "description": "本地赛程文件无效"
+          },
+          "503": {
+            "description": "该场比赛缺少 playerStats.json"
+          }
         }
       }
     }
@@ -513,20 +2911,40 @@
     "schemas": {
       "TeamIdentity": {
         "type": "object",
-        "required": ["directory", "name", "season", "teamSerial"],
+        "required": [
+          "directory",
+          "name",
+          "season",
+          "teamSerial"
+        ],
         "properties": {
-          "directory": { "type": "string" },
-          "name": { "type": "string" },
-          "season": { "type": "string" },
-          "teamSerial": { "type": "string" }
+          "directory": {
+            "type": "string"
+          },
+          "name": {
+            "type": "string"
+          },
+          "season": {
+            "type": "string"
+          },
+          "teamSerial": {
+            "type": "string"
+          }
         }
       },
       "MatchTeam": {
         "type": "object",
-        "required": ["teamId", "teamName"],
+        "required": [
+          "teamId",
+          "teamName"
+        ],
         "properties": {
-          "teamId": { "type": "string" },
-          "teamName": { "type": "string" }
+          "teamId": {
+            "type": "string"
+          },
+          "teamName": {
+            "type": "string"
+          }
         }
       }
     }

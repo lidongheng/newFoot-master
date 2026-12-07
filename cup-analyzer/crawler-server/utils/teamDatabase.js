@@ -1,6 +1,7 @@
 const fs = require('node:fs');
 const path = require('node:path');
 const Database = require('better-sqlite3');
+const { cups } = require('../config');
 
 function getTeamDatabasePath(teamDirectory) {
   if (!path.isAbsolute(teamDirectory)) {
@@ -8,8 +9,9 @@ function getTeamDatabasePath(teamDirectory) {
   }
   const directory = fs.realpathSync(teamDirectory);
   const config = require(path.join(directory, 'config.js'));
-  if (config.leagueSlug !== 'epl') {
-    throw new Error(`当前仅支持英超球队数据库：${directory}`);
+  const league = cups[config.leagueSlug];
+  if (!league || league.type !== 'league' || String(config.leagueSerial) !== String(league.cupSerial)) {
+    throw new Error(`当前仅支持已登记联赛的球队数据库：${directory}`);
   }
   return path.join(directory, 'database', 'team.sqlite');
 }

@@ -4,7 +4,7 @@ import { createRequire } from 'node:module';
 
 const require = createRequire(import.meta.url);
 const { createXgStoryData } = require('./scripts/xgStoryData.cjs');
-const { createSplitStandingsData } = require('./scripts/splitStandingsData.cjs');
+const { createBlackHorseData } = require('./scripts/blackHorseData.cjs');
 
 function xgStoryDataPlugin() {
   const moduleId = 'virtual:xg-story-data';
@@ -21,23 +21,23 @@ function xgStoryDataPlugin() {
   };
 }
 
-function splitStandingsDataPlugin() {
-  const moduleId = 'virtual:split-standings-data';
+function blackHorseDataPlugin() {
+  const moduleId = 'virtual:black-horse-data';
   const resolvedId = '\0' + moduleId;
   return {
-    name: 'split-standings-data',
+    name: 'black-horse-data',
     resolveId(id) {
       if (id === moduleId) return resolvedId;
     },
     load(id) {
-      // 赛程在本地构建时读取，浏览器无需访问磁盘或数据库。
-      if (id === resolvedId) return `export default ${JSON.stringify(createSplitStandingsData())};`;
+      // 预期积分与赛程在本地构建时读取；缺失预期积分时导出“暂无数据”占位。
+      if (id === resolvedId) return `export default ${JSON.stringify(createBlackHorseData())};`;
     },
   };
 }
 
 export default defineConfig({
-  plugins: [vue(), xgStoryDataPlugin(), splitStandingsDataPlugin()],
+  plugins: [vue(), xgStoryDataPlugin(), blackHorseDataPlugin()],
   publicDir: false,
   server: {
     host: '127.0.0.1',

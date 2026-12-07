@@ -65,20 +65,24 @@ function getTeamContext(ctx, teamRoot, league) {
   );
   const entry = entries.find((item) => item.name === ctx.params.team);
   if (!entry) {
-    ctx.throw(404, '未找到该英超球队');
+    ctx.throw(404, `未找到该${league.chineseName}球队`);
   }
   const directory = path.join(teamRoot, entry.name);
   const teamConfig = require(path.join(directory, 'config.js'));
-  if (teamConfig.leagueSlug !== 'epl' || String(teamConfig.leagueSerial) !== String(league.cupSerial) || teamConfig.season !== league.season) {
-    ctx.throw(404, '球队配置不属于当前英超赛季');
+  if (teamConfig.leagueSlug !== league.cupName || String(teamConfig.leagueSerial) !== String(league.cupSerial)) {
+    ctx.throw(404, `球队配置不属于当前${league.chineseName}联赛`);
   }
   const schedule = readSchedule(league.paths.cupScheduleData, league);
+  // 本地赛季以赛程文件为准；个别联赛的全局 season 配置与本地赛程可能不一致。
+  if (teamConfig.season !== schedule.season) {
+    ctx.throw(404, `球队配置不属于当前${league.chineseName}赛季`);
+  }
   const teamRows = new Map(schedule.teamRows.map((row) => [String(row[0]), row]));
   const scheduleTeam = teamRows.get(String(teamConfig.teamSerial));
   if (!scheduleTeam) {
-    ctx.throw(404, '球队不在当前英超赛程中');
+    ctx.throw(404, `球队不在当前${league.chineseName}赛程中`);
   }
-  const teams = readConfiguredTeams(teamRoot, schedule.teamRows, league);
+  const teams = readConfiguredTeams(teamRoot, schedule.teamRows, league, schedule.season);
   const team = teams.get(String(teamConfig.teamSerial));
   const teamIdentity = {
     directory: entry.name,
@@ -104,33 +108,33 @@ function getTeamContext(ctx, teamRoot, league) {
       score: row[6],
     });
   }
-  return { team, teamIdentity, directory, shortSeason: league.season.split('-').map((part) => part.slice(-2)).join('-'), teams, matches };
+  return { team, teamIdentity, directory, shortSeason: schedule.season.split('-').map((part) => part.slice(-2)).join('-'), teams, matches };
 }
 
 function readSchedule(schedulePath, league) {
   const source = fs.readFileSync(schedulePath, 'utf8');
   if (/^\s*</.test(source)) {
-    throw createError(500, '本地英超赛程文件不是 JavaScript 数据');
+    throw createError(500, `本地${league.chineseName}赛程文件不是 JavaScript 数据`);
   }
   const data = { jh: {} };
   try {
     vm.runInNewContext(source, data, { filename: schedulePath, timeout: 5000 });
   } catch (error) {
-    throw createError(500, `读取本地英超赛程失败：${error.message}`);
+    throw createError(500, `读取本地${league.chineseName}赛程失败：${error.message}`);
   }
   if (
     !Array.isArray(data.arrLeague) ||
     String(data.arrLeague[0]) !== String(league.cupSerial) ||
-    data.arrLeague[4] !== league.season ||
+    typeof data.arrLeague[4] !== 'string' ||
     !Array.isArray(data.arrTeam) ||
     !data.jh || typeof data.jh !== 'object'
   ) {
-    throw createError(500, '本地英超赛程的联赛或赛季信息不匹配');
+    throw createError(500, `本地${league.chineseName}赛程的联赛或赛季信息不匹配`);
   }
-  return { data, teamRows: data.arrTeam };
+  return { data, teamRows: data.arrTeam, season: data.arrLeague[4] };
 }
 
-function readConfiguredTeams(teamRoot, scheduleTeamRows, league) {
+function readConfiguredTeams(teamRoot, scheduleTeamRows, league, season) {
   const scheduled = new Map(scheduleTeamRows.map((row) => [String(row[0]), row]));
   const teams = new Map();
   for (const entry of fs.readdirSync(teamRoot, { withFileTypes: true })) {
@@ -142,13 +146,13 @@ function readConfiguredTeams(teamRoot, scheduleTeamRows, league) {
       continue;
     }
     const config = require(configPath);
-    if (config.leagueSlug !== 'epl' || String(config.leagueSerial) !== String(league.cupSerial) || config.season !== league.season) {
+    if (config.leagueSlug !== league.cupName || String(config.leagueSerial) !== String(league.cupSerial) || config.season !== season) {
       continue;
     }
     const teamId = String(config.teamSerial);
     const row = scheduled.get(teamId);
     if (!row || teams.has(teamId)) {
-      throw createError(500, `球队配置与英超赛程不匹配或重复：${entry.name}`);
+      throw createError(500, `球队配置与${league.chineseName}赛程不匹配或重复：${entry.name}`);
     }
     const aliases = Array.isArray(config.teamAliases) ? config.teamAliases : [];
     teams.set(teamId, {

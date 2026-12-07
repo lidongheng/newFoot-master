@@ -31,7 +31,7 @@ function fixture(t) {
   for (const name of ['Arsenal', 'Liverpool']) {
     const directory = path.join(root, name);
     fs.mkdirSync(directory);
-    fs.writeFileSync(path.join(directory, 'config.js'), "module.exports = { leagueSlug: 'epl' };\n");
+    fs.writeFileSync(path.join(directory, 'config.js'), "module.exports = { leagueSlug: 'epl', leagueSerial: '36', season: '2026-2027' };\n");
     initializeTeamDatabase(directory);
   }
   return root;
@@ -61,10 +61,13 @@ test('名单保留主教练与球员，排除管理人员，保留字符串含�
   assert.throws(() => parseRoster(invalid), /age/);
 });
 
-test('统计只累计指定赛季英超的不同记录，门将扑救单独处理，不以零代替缺失', () => {
+test('统计只累计指定赛季与联赛的不同记录，门将扑救单独处理，不以零代替缺失', () => {
   const rows = [statsRow('a', '2026/2027', '英超', '2'), statsRow('b', '2026/2027', '英超', '3'), statsRow('c', '2025/2026', '英超', '100'), statsRow('d', '2026/2027', '足总杯', '100')];
   assert.deepEqual(parseStatistics({ league: rows }, '2026/2027', true), { caps: 5, lineups: 2, goals: 0, assists: 0, rescues: 6 });
   assert.equal(parseStatistics({ league: rows }, '2026/2027', false).rescues, null);
+  // 其他联赛传入各自的赛事短名，同样只累计目标联赛记录。
+  const italian = [statsRow('a', '2026/2027', '意甲', '2'), statsRow('b', '2026/2027', '意甲', '3'), statsRow('c', '2026/2027', '英超', '100')];
+  assert.deepEqual(parseStatistics({ league: italian }, '2026/2027', true, '意甲'), { caps: 5, lineups: 2, goals: 0, assists: 0, rescues: 6 });
   assert.deepEqual(parseStatistics({ league: [] }, '2026/2027', true), { caps: null, lineups: null, goals: null, assists: null, rescues: null });
   assert.throws(() => parseStatistics({ league: [rows[0], rows[0]] }, '2026/2027', false), /重复/);
   rows[0].base_info.goals = undefined;
@@ -163,4 +166,27 @@ test('20 队映射及单队选择，单队失败继续其他球队并汇总', as
   assert.equal(results[0].success, false);
   assert.equal(results[1].success, true);
   assert.deepEqual(writes, [targets[1].directory]);
+});
+
+test('意甲、西甲、德甲按各自配置映射球队与懂球帝 ID', () => {
+  const leagueProfiles = {
+    serieA: { count: 20, serial: '34', competitionName: '意甲', sampleTeam: 'AC_Milan', sampleDqd: '50001038' },
+    laLiga: { count: 20, serial: '31', competitionName: '西甲', sampleTeam: 'Barcelona', sampleDqd: '50001756' },
+    bundesliga: { count: 18, serial: '8', competitionName: '德甲', sampleTeam: 'Bayern_Munchen', sampleDqd: '50000804' },
+  };
+  for (const [leagueSlug, profile] of Object.entries(leagueProfiles)) {
+    const targets = selectTargets(['--league', leagueSlug]);
+    assert.equal(targets.length, profile.count, leagueSlug);
+    assert.equal(new Set(targets.map((target) => target.dqdTeamId)).size, profile.count, leagueSlug);
+    assert.equal(new Set(targets.map((target) => target.qiutanTeamId)).size, profile.count, leagueSlug);
+    for (const target of targets) {
+      assert.equal(target.competitionName, profile.competitionName, leagueSlug);
+      assert.equal(target.leagueSerial, profile.serial, leagueSlug);
+      assert.match(target.season, /^\d{4}\/\d{4}$/, leagueSlug);
+    }
+    assert.equal(selectTargets(['--league', leagueSlug, '--team', profile.sampleTeam])[0].dqdTeamId, profile.sampleDqd, leagueSlug);
+    assert.throws(() => selectTargets(['--league', leagueSlug, '--team', `../${profile.sampleTeam}`]), /未找到/, leagueSlug);
+  }
+  assert.throws(() => selectTargets(['--league', 'jLeague']), /用法/);
+  assert.throws(() => selectTargets(['--league', 'epl', '--team']), /用法/);
 });

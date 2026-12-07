@@ -1,0 +1,19 @@
+{
+  "name": "@serieA/team-app-shared",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    "./vite": "./vite.config.mjs",
+    "./bootstrap": "./src/bootstrap.js",
+    "./echarts": "./src/echarts.js",
+    "./team-workspace": "./src/composables/useTeamWorkspace.js"
+  },
+  "dependencies": {
+    "vue": "3.5.46"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "6.1.1",
+    "vite": "7.3.8"
+  }
+}
