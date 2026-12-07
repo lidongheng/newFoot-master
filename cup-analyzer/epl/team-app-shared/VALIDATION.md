@@ -49,3 +49,37 @@
 - 通过真实 Vite 开发服务器验证，普通 URL 与 `/@fs/` 路径访问数据库均返回 403，数据库目录已排除文件监听。
 - 阿森纳项目重新构建成功，仍仅转换 12 个模块，数据库未进入前端产物。
 - SQLite 驱动原生模块已安装成功，全仓冻结锁文件检查通过；本轮之前的依赖锁定内容逐项保持一致。
+
+## 球员概览页面验收
+
+2026-12-07：20 队最终构建全部成功，顺序构建进程总耗时 31.539 秒；每队仅转换 17 个模块，Element Plus 和 ECharts 继续使用共享成品。
+
+- 只读接口及现有数据库、采集流程回归共 24 项测试通过，覆盖 19 列、NULL/0 保留、球队隔离、404/503/500、POST 拒绝以及不创建或修改数据库。
+- 实际启动 crawler-server，逐一请求 20 队接口，返回 570 条真实人员记录。
+- Chrome 验证 Arsenal、Tottenham_Hotspur 的开发与构建预览，共四个场景，分别展示 25 和 32 条记录。
+- 四个场景均验证齿轮打开、取消体重列、清空展示列和全选恢复，NULL 显示为“缺失”、真实进球 0 显示为 0。
+- 实际停止并恢复本次启动的后端进程，验证页面错误提示和刷新恢复。
+- 请求前后逐个比较 20 个 SQLite 文件 SHA-256，全部一致；测试启动的后台、开发及预览进程均已停止。
+
+| 球队目录 | 构建进程耗时（秒） |
+| --- | ---: |
+| AFC_Bournemouth | 1.522 |
+| Arsenal | 1.598 |
+| Aston_Villa | 1.649 |
+| Brentford | 1.892 |
+| Brighton_Hove_Albion | 1.486 |
+| Chelsea | 1.560 |
+| Coventry_City | 1.662 |
+| Crystal_Palace | 1.614 |
+| Everton | 1.518 |
+| Fulham | 1.441 |
+| Hull_City | 1.436 |
+| Ipswich_Town | 1.580 |
+| Leeds_United | 1.476 |
+| Liverpool | 1.579 |
+| Manchester_City | 1.446 |
+| Manchester_United | 1.556 |
+| Newcastle_United | 1.747 |
+| Nottingham_Forest | 1.520 |
+| Sunderland_A.F.C | 1.668 |
+| Tottenham_Hotspur | 1.582 |

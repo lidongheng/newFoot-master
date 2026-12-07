@@ -6,7 +6,8 @@
   "exports": {
     "./vite": "./vite.config.mjs",
     "./bootstrap": "./src/bootstrap.js",
-    "./echarts": "./src/echarts.js"
+    "./echarts": "./src/echarts.js",
+    "./team-workspace": "./src/composables/useTeamWorkspace.js"
   },
   "dependencies": {
     "vue": "3.5.46"

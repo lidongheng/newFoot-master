@@ -1,6 +1,6 @@
 # 英超球队本地数据库
 
-每队使用 `epl/teamAgent/{球队目录}/database/team.sqlite`。数据库文件初始化与球员同步分别执行。球员同步会创建公共 players 表并采集懂球帝实时数据，不迁移现有 JSON、不增加 HTTP 接口，前端继续保持空壳。
+每队使用 `epl/teamAgent/{球队目录}/database/team.sqlite`。数据库文件初始化与球员同步分别执行。球员同步会创建公共 players 表并采集懂球帝实时数据，不迁移现有 JSON；球队前端通过只读接口展示球员概览。
 
 ## 初始化
 
@@ -137,12 +137,32 @@ function insertPlayer(teamDirectory, player) {
 
 数据库及 SQLite 日志文件不进入 Git，也不进入前端构建产物。Vite 不监听 `database` 目录，并拒绝通过开发服务器下载数据库。
 
-前端日后通过 Koa 业务接口访问数据，不直接读取数据库文件，也不接收或发送任意 SQL。
+前端通过 Koa 只读接口访问数据，不直接读取数据库文件，也不接收或发送任意 SQL。
+
+## 球员概览接口
+
+`GET /api/epl/teams/{team}/players` 中的 `team` 使用实际球队目录名，例如 `Arsenal`。成功响应为 `{ success: true, data: { team, players } }`；team 包含 directory、name、season、teamSerial，players 包含数据库原始 19 列及主教练记录，按 person_id 升序，NULL 保持 NULL。
+
+接口使用只读 SQLite 连接，不建库、不建表、不修改球员。合法空表返回空数组；未知球队返回 404，数据库文件或 players 表缺失返回 503，读取失败返回 500。接口契约保存在 `crawler-server/api/team-players.openapi.json`。
+
+在 `crawler-server` 启动 `pnpm start` 后，各队项目的 `pnpm dev`、`pnpm preview` 均可通过 Vite 的同源代理使用该接口。表格右上角的齿轮只改变前端展示列，不改变数据库结构或内容。
+
+## 球队未来一个月赛程页面
+
+`GET /api/epl/teams/{team}/future-schedule` 从对应球队现有的 `球队未来一个月赛程.html` 读取 `ranking-data` 内嵌 JSON 和赛程说明，不重新计算赛程，也不改写 HTML 报告。报告缺失、数据结构无效或报告球队身份与配置不匹配时明确返回错误。前端保留报告列、搜索和排序；危险为红色、警告为黄色、良好为黑色、一周一赛为绿色。接口与球员概览共用 `crawler-server/api/team-players.openapi.json` 契约和 `/api` 代理。
+
+## 单场球员表现接口
+
+`GET /api/epl/teams/{team}/matches` 返回本队配置赛季中已完赛比赛，附 `playerStats.json` 的可用、缺失或无效状态。页面必须由用户手动选择比赛。
+
+`GET /api/epl/teams/{team}/matches/{matchId}/player-rankings` 读取本队比赛目录中的单份 `playerStats.json`。比赛日期、轮次、主客队和比分以本地赛程为准；比赛文件的 ID、双方名称、球员 ID 与重复记录均须校验。指标包括文件 `statTitles` 中全部数值字段，以及 `events` 中已知和实际出现的事件类型；`Position` 作为球员资料。接口保留缺失值为 NULL，不把缺失变成零。
+
+前端按单场值计算全场和所属队名次，数值并列采用竞赛排名 `1、1、3`，表格只显示所选范围前五名。明确记录为 0 分钟的球员不进入排名；事件数组为空时对应事件次数为零，数组缺失时事件指标保持缺失。接口不读取或修改 SQLite，也不聚合其他比赛。
 
 ## 验证
 
 ```powershell
-node --test tests/teamDatabase.test.js tests/teamPlayers.test.js
+node --test tests/teamDatabase.test.js tests/teamPlayers.test.js tests/teamPlayersApi.test.js
 ```
 
 测试使用临时数据库检查空库、19 列表结构、名单替换、球队隔离、事务回滚、其他表保留和错误路径，并通过接口样本检查解析规则。测试不修改真实球队数据；真实联网同步结果以批次汇总和数据库实查为准。

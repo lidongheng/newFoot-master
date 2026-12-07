@@ -101,9 +101,16 @@ function renderScheduleLine(fixture, anchorTime, teamName, isUpcomingMatch) {
   const hours = fixture.startTime === null
     ? '待定'
     : `${Math.round(Math.abs(fixture.startTime - anchorTime) / (60 * 60 * 1000))}小时${isUpcomingMatch ? '' : '前'}`;
-  const matchup = fixture.teamSide === 'A'
-    ? `${teamName}vs${fixture.opponentName}`
-    : `${fixture.opponentName}vs${teamName}`;
+  let matchup;
+  if (fixture.teamSide === 'A') {
+    matchup = isPlayed(fixture.raw)
+      ? `${teamName} ${fixture.raw.fs_A}-${fixture.raw.fs_B} ${fixture.opponentName}`
+      : `${teamName}vs${fixture.opponentName}`;
+  } else {
+    matchup = isPlayed(fixture.raw)
+      ? `${fixture.opponentName} ${fixture.raw.fs_A}-${fixture.raw.fs_B} ${teamName}`
+      : `${fixture.opponentName}vs${teamName}`;
+  }
   return markdownCell(`${dateTime} ${competitionRound} ${matchup} ${hours}`);
 }
 
@@ -112,7 +119,7 @@ function makeSection(anchorTime, recent, upcoming, teamName, futureSchedule) {
     SECTION_START,
     '## 近期与未来赛程',
     '',
-    '### 最近 3 场已完赛',
+    '### 最近 30 天已完赛',
     ...recent.map((fixture) => renderScheduleLine(fixture, anchorTime, teamName, false)),
     '',
     '### 未来 30 天内的比赛',
@@ -178,8 +185,10 @@ class TeamScheduleProcessor extends BaseCrawler {
       throw new Error(`球队 ${squadTarget.teamSerial} 在北京时间 ${squadTarget.matchTime} 匹配到 ${anchors.length} 场比赛，要求唯一`);
     }
     const anchor = anchors[0];
-    const recent = teamMatches.filter((match) => isPlayed(match.raw) && match.startTime !== null && match.startTime < anchorTime)
-      .sort((a, b) => b.startTime - a.startTime).slice(0, 3).reverse();
+    // 已完赛窗口与未来窗口都以配置的 matchTime 为基准，避免依赖运行当天日期。
+    const recentStartTime = anchorTime - 30 * 24 * 60 * 60 * 1000;
+    const recent = teamMatches.filter((match) => isPlayed(match.raw) && match.startTime !== null && match.startTime >= recentStartTime && match.startTime < anchorTime)
+      .sort((a, b) => a.startTime - b.startTime);
     // 以配置的比赛时间为基准，取未来 30 天内所有时间已确定的未赛比赛。
     const upcomingEndTime = anchorTime + 30 * 24 * 60 * 60 * 1000;
     const upcoming = teamMatches.filter((match) => isUpcoming(match.raw) && match.startTime !== null && match.startTime > anchorTime && match.startTime <= upcomingEndTime)

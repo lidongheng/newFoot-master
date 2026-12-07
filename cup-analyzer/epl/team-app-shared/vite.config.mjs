@@ -1,11 +1,15 @@
 import { createReadStream } from 'node:fs';
 import { stat } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
-import { resolve } from 'node:path';
+import { resolve, basename } from 'node:path';
+import { createRequire } from 'node:module';
 import { defineConfig } from 'vite';
 import vue from '@vitejs/plugin-vue';
 
 const sharedAssetsDirectory = fileURLToPath(new URL('../../../shared-assets/', import.meta.url));
+const require = createRequire(import.meta.url);
+const crawlerConfig = require('../../crawler-server/config');
+const apiProxy = { '/api': { target: `http://127.0.0.1:${crawlerConfig.port}` } };
 const resourceFiles = new Map([
   ['/shared-assets/element-plus/index.full.min.js', 'text/javascript'],
   ['/shared-assets/element-plus/zh-cn.min.js', 'text/javascript'],
@@ -64,20 +68,38 @@ function sharedAssetsPlugin() {
 }
 
 export function createTeamConfig(directory) {
+  const root = fileURLToPath(directory);
+  const teamConfig = require(resolve(root, 'config.js'));
+  const teamIdentity = { directory: basename(root), name: teamConfig.teamChineseName, season: teamConfig.season };
+  const identityModule = '\0virtual:epl-team-identity';
   return defineConfig({
-    root: fileURLToPath(directory),
+    root,
     publicDir: false,
-    plugins: [vue(), sharedAssetsPlugin()],
+    plugins: [vue(), sharedAssetsPlugin(), {
+      name: 'epl-team-identity',
+      resolveId(id) {
+        if (id === 'virtual:epl-team-identity') {
+          return identityModule;
+        }
+      },
+      load(id) {
+        // 身份在开发或构建时读取；浏览器不直接访问球队 config.js。
+        if (id === identityModule) {
+          return `export default ${JSON.stringify(teamIdentity)};`;
+        }
+      },
+    }],
     resolve: { dedupe: ['vue'] },
     server: {
       host: '127.0.0.1',
+      proxy: apiProxy,
       watch: { ignored: ['**/basicData/**', '**/database/**', '**/*.md'] },
       fs: {
         // Vite 的源码目录同时存放数据，禁止通过开发服务器读取这些数据。
         deny: ['.env', '.env.*', '*.{crt,pem}', '**/.git/**', '**/basicData/**', '**/database/**', '**/config.js', '**/workflow.md'],
       },
     },
-    preview: { host: '127.0.0.1' },
+    preview: { host: '127.0.0.1', proxy: apiProxy },
     build: { outDir: 'dist', emptyOutDir: true },
   });
 }

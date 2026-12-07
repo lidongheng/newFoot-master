@@ -201,7 +201,7 @@ npm：`npm run process:league-squad`（运行前需已在本 shell 中导出 `CU
 npx cross-env CUP_ANALYZER_CUP=epl node processors/teamScheduleProcessor.js
 ```
 
-每次执行都会请求懂球帝的球队当前赛季与最新赛程，再生成最近 3 场已完赛及未来 3 场比赛；接口失败会终止本次生成。`output/{球队序号}-schedule.json` 保存本次响应，不作为断网时的替代数据。赛程区块写入 `squad/`，并同步到已存在的 `squad-final/` 和 `teamProfile/`；对阵按实际主客顺序显示。时间间隔以配置的 `matchTime` 为基准。
+每次执行都会请求懂球帝的球队当前赛季与最新赛程，再生成配置的 `matchTime` 之前最近 30 天内的全部完赛场次，以及之后未来 30 天内的全部比赛；完赛场次展示比分，画像 JSON 保存完赛比分、比赛身份及时间。接口失败会终止本次生成。`output/{球队序号}-schedule.json` 保存本次响应，不作为断网时的替代数据。赛程区块写入 `squad/`，并同步到已存在的 `squad-final/` 和 `teamProfile/`；对阵按实际主客顺序显示。时间间隔以配置的 `matchTime` 为基准。
 
 ### 7. `squadFinalInitializer.js` — 初选 `squad/` → 最终名单草稿 `squad-final/`
 

@@ -4,6 +4,7 @@ import { createRequire } from 'node:module';
 
 const require = createRequire(import.meta.url);
 const { createXgStoryData } = require('./scripts/xgStoryData.cjs');
+const { createSplitStandingsData } = require('./scripts/splitStandingsData.cjs');
 
 function xgStoryDataPlugin() {
   const moduleId = 'virtual:xg-story-data';
@@ -20,8 +21,23 @@ function xgStoryDataPlugin() {
   };
 }
 
+function splitStandingsDataPlugin() {
+  const moduleId = 'virtual:split-standings-data';
+  const resolvedId = '\0' + moduleId;
+  return {
+    name: 'split-standings-data',
+    resolveId(id) {
+      if (id === moduleId) return resolvedId;
+    },
+    load(id) {
+      // 赛程在本地构建时读取，浏览器无需访问磁盘或数据库。
+      if (id === resolvedId) return `export default ${JSON.stringify(createSplitStandingsData())};`;
+    },
+  };
+}
+
 export default defineConfig({
-  plugins: [vue(), xgStoryDataPlugin()],
+  plugins: [vue(), xgStoryDataPlugin(), splitStandingsDataPlugin()],
   publicDir: false,
   server: {
     host: '127.0.0.1',

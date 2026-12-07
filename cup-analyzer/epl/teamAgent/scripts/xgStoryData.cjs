@@ -8,6 +8,7 @@ const { buildTeamIndicators } = require('../../../analysis-cli/src/aggregators/t
 const { metricsFor } = require('../../../analysis-cli/src/metrics');
 const { tableRows } = require('../../../analysis-cli/src/renderers');
 const { buildRows, loadMarketInputs } = require('../../../analysis-cli/bin/xgStory');
+const { buildRanking } = require('../../../crawler-server/utils/recentMarketRanking');
 
 function loadXgStorySource() {
   const schedule = { jh: {} };
@@ -17,10 +18,33 @@ function loadXgStorySource() {
   const dataset = readMatches(context);
   const normalized = normalize(context, dataset);
   const market = loadMarketInputs(options);
-  return { options, context, dataset, normalized, market };
+  return { options, context, dataset, normalized, market, schedule };
 }
 
-function buildRange(source, start, end) {
+function buildRangeMarkets(schedule, start, end) {
+  const jh = Object.fromEntries(Object.entries(schedule.jh).filter(([key]) => {
+    const match = /^R_(\d+)$/.exec(key);
+    return match !== null && Number(match[1]) >= start && Number(match[1]) <= end;
+  }));
+  const markets = {};
+  for (const market of ['asianHandicap', 'overUnder']) {
+    // 先按真实轮次筛选，再取全部样本，不使用近 N 场代替轮次区间。
+    const { ranking } = buildRanking({ arrTeam: schedule.arrTeam, jh }, { market, venue: 'all', round: Number.MAX_SAFE_INTEGER });
+    ranking.sort((a, b) => b.wins * a.count - a.wins * b.count);
+    const values = new Map(schedule.arrTeam.map((team) => [String(team[0]), { rank: null, rate: null }]));
+    let rank = 0;
+    ranking.forEach((item, index) => {
+      const previous = ranking[index - 1];
+      // 比较未舍入的分数，同率并列；展示舍入不影响排名。
+      if (index === 0 || item.wins * previous.count !== previous.wins * item.count) rank = index + 1;
+      values.set(String(item.teamId), { rank, rate: item.winRate * 100 });
+    });
+    markets[market] = values;
+  }
+  return markets;
+}
+
+function buildRange(source, start, end, useTotalMarket = false) {
   const { context, dataset, normalized, market } = source;
   const options = { ...source.options, roundRange: { start, end } };
   const selected = selectMatches(context, options);
@@ -36,6 +60,19 @@ function buildRange(source, start, end) {
   const inputs = { ...market };
   for (const id of options.metrics) inputs[id] = tableRows('teams', rankings[id]);
   const rows = buildRows(inputs);
+  if (!useTotalMarket) {
+    const markets = buildRangeMarkets(source.schedule, start, end);
+    const teamIds = new Map(context.teams.map((team) => [team.name, team.id]));
+    for (const row of rows) {
+      const id = teamIds.get(row['球队']);
+      const asian = markets.asianHandicap.get(id);
+      const total = markets.overUnder.get(id);
+      row['总亚盘排名'] = asian.rank;
+      row['总亚盘赢盘率（%）'] = asian.rate;
+      row['总大小盘排名'] = total.rank;
+      row['大球率（%）'] = total.rate;
+    }
+  }
   const samples = rankings.averageXg.items.map((item) => ({
     team: item.name,
     expected: item.expectedSamples,
@@ -66,7 +103,10 @@ function createXgStoryData(source = loadXgStorySource()) {
       reports[key] = { ...report, rows: report.rows.map((row) => Object.values(row)) };
     }
   }
-  return { season: source.options.season, rounds, defaultStart: rounds[0], defaultEnd: Math.max(...completedRounds), columns, ranges, reports };
+  const defaultStart = rounds[0];
+  const defaultEnd = rounds[rounds.length - 1];
+  const allReport = buildRange(source, defaultStart, defaultEnd, true);
+  return { season: source.options.season, rounds, defaultStart, defaultEnd, columns, ranges, reports, allReport: { ...allReport, rows: allReport.rows.map((row) => Object.values(row)) } };
 }
 
-module.exports = { loadXgStorySource, buildRange, createXgStoryData };
+module.exports = { loadXgStorySource, buildRangeMarkets, buildRange, createXgStoryData };

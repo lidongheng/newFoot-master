@@ -24,6 +24,10 @@ function futureScheduleData(teamId, sourceTeamId, anchorTime, upcoming, formatTi
       opponentId,
       opponentName: fixture.opponentName,
       venue,
+      teamScore: fixture.teamScore,
+      opponentScore: fixture.opponentScore,
+      teamPenaltyScore: fixture.teamPenaltyScore,
+      opponentPenaltyScore: fixture.opponentPenaltyScore,
       startTime: formatTime(fixture.startPlay),
       status: fixture.status,
     };
@@ -35,6 +39,7 @@ function futureScheduleData(teamId, sourceTeamId, anchorTime, upcoming, formatTi
     anchorTime,
     timezone: 'Asia/Shanghai',
     windowDays: 30,
+    recentWindowDays: 30,
     recentMatches: recent.map(serialize),
     currentMatch: serialize(current),
     matches: upcoming.map(serialize),

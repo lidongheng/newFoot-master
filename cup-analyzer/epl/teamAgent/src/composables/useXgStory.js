@@ -4,6 +4,7 @@ import data from 'virtual:xg-story-data';
 export function useXgStory() {
   const startRound = ref(data.defaultStart);
   const endRound = ref(data.defaultEnd);
+  const isAllRounds = ref(true);
   const query = ref('');
   const sortColumn = ref('名次');
   const sortDirection = ref(1);
@@ -14,7 +15,16 @@ export function useXgStory() {
   });
   const report = computed(() => {
     if (rangeError.value) return null;
+    if (isAllRounds.value) return data.allReport;
     return data.reports[data.ranges[`${startRound.value}-${endRound.value}`]];
+  });
+  const rangeLabel = computed(() => {
+    if (isAllRounds.value) return '全部轮次';
+    return `第 ${startRound.value}–${endRound.value} 轮（含起止轮次）`;
+  });
+  const marketNote = computed(() => {
+    if (isAllRounds.value) return '当前为全部轮次：四项盘口数据使用 l36.js 的 TotalPanLu 和 bs36.js 的 TotalBs 原值及排名。';
+    return '当前为轮次区间：四项盘口数据按 s36.js 所选轮次的已完赛比赛计算，亚盘取下标 10、大小球取下标 12。赢半计赢、输半计输，走盘计入分母；相同比率并列排名。';
   });
   const rows = computed(() => {
     if (report.value === null) return [];
@@ -47,9 +57,20 @@ export function useXgStory() {
     sortDirection.value = 1;
   }
 
+  function selectRange() {
+    isAllRounds.value = false;
+  }
+
+  function showAllRounds() {
+    startRound.value = data.defaultStart;
+    endRound.value = data.defaultEnd;
+    isAllRounds.value = true;
+  }
+
   function formatCell(value, column) {
     if (value === null) return '缺失';
     if (['场均xG', '场均射门', '实际进球-xG'].includes(column)) return value.toFixed(2);
+    if (['总亚盘赢盘率（%）', '大球率（%）'].includes(column)) return value.toFixed(1);
     return value;
   }
 
@@ -59,5 +80,5 @@ export function useXgStory() {
     return 'descending';
   }
 
-  return { season: data.season, rounds: data.rounds, columns: data.columns, startRound, endRound, query, rangeError, report, rows, visibleRows, incompleteSamples, sortBy, formatCell, ariaSort };
+  return { season: data.season, rounds: data.rounds, columns: data.columns, startRound, endRound, isAllRounds, rangeLabel, marketNote, selectRange, showAllRounds, query, rangeError, report, rows, visibleRows, incompleteSamples, sortBy, formatCell, ariaSort };
 }
