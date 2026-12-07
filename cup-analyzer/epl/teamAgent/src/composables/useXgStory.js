@@ -14,7 +14,7 @@ export function useXgStory() {
   });
   const report = computed(() => {
     if (rangeError.value) return null;
-    return data.ranges[`${startRound.value}-${endRound.value}`];
+    return data.reports[data.ranges[`${startRound.value}-${endRound.value}`]];
   });
   const rows = computed(() => {
     if (report.value === null) return [];

@@ -14,13 +14,13 @@ const { season, rounds, columns, startRound, endRound, query, rangeError, report
 
     <section class="filters" aria-label="报告筛选">
       <label>开始轮次
-        <select v-model="startRound">
+        <select v-model="startRound" aria-label="开始轮次">
           <option v-for="round in rounds" :key="round" :value="round">第 {{ round }} 轮</option>
         </select>
       </label>
       <span class="range-divider">至</span>
       <label>结束轮次
-        <select v-model="endRound">
+        <select v-model="endRound" aria-label="结束轮次">
           <option v-for="round in rounds" :key="round" :value="round">第 {{ round }} 轮</option>
         </select>
       </label>

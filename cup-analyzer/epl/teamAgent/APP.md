@@ -8,6 +8,7 @@
 pnpm dev
 pnpm build
 pnpm preview
+pnpm test
 ```
 
 也可在仓库根目录执行 `pnpm --filter @epl/team-agent dev`。

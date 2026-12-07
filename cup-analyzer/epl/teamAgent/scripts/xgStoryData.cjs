@@ -50,16 +50,23 @@ function createXgStoryData(source = loadXgStorySource()) {
   const completedRounds = [...source.context.matches.values()].filter((match) => match.status === -1).map((match) => match.round);
   if (!rounds.length || !completedRounds.length) throw new Error('本地赛程没有可用于 xG 报告的已完赛轮次。');
   const ranges = {};
+  const reports = {};
   let columns;
   for (const start of rounds) {
     for (const end of rounds.filter((round) => round >= start)) {
+      const completed = completedRounds.filter((round) => round >= start && round <= end);
+      let key = 'empty';
+      if (completed.length) key = `${Math.min(...completed)}-${Math.max(...completed)}`;
+      ranges[`${start}-${end}`] = key;
+      // 包含未赛轮次的不同选择可能对应同一组已完赛比赛，只传输一次统计结果。
+      if (Object.hasOwn(reports, key)) continue;
       const report = buildRange(source, start, end);
       if (report.rows.length) columns = Object.keys(report.rows[0]);
       // 按列保存数值，避免每个区间重复传输十二列的字段名称。
-      ranges[`${start}-${end}`] = { ...report, rows: report.rows.map((row) => Object.values(row)) };
+      reports[key] = { ...report, rows: report.rows.map((row) => Object.values(row)) };
     }
   }
-  return { season: source.options.season, rounds, defaultStart: rounds[0], defaultEnd: Math.max(...completedRounds), columns, ranges };
+  return { season: source.options.season, rounds, defaultStart: rounds[0], defaultEnd: Math.max(...completedRounds), columns, ranges, reports };
 }
 
 module.exports = { loadXgStorySource, buildRange, createXgStoryData };
