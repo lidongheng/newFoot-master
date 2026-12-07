@@ -5,6 +5,7 @@ import { createRequire } from 'node:module';
 const require = createRequire(import.meta.url);
 const { createXgStoryData } = require('./scripts/xgStoryData.cjs');
 const { createBlackHorseData } = require('./scripts/blackHorseData.cjs');
+const { createMasterTheoryData } = require('./scripts/masterTheoryData.cjs');
 
 function xgStoryDataPlugin() {
   const moduleId = 'virtual:xg-story-data';
@@ -36,8 +37,23 @@ function blackHorseDataPlugin() {
   };
 }
 
+function masterTheoryDataPlugin() {
+  const moduleId = 'virtual:master-theory-data';
+  const resolvedId = '\0' + moduleId;
+  return {
+    name: 'master-theory-data',
+    resolveId(id) {
+      if (id === moduleId) return resolvedId;
+    },
+    load(id) {
+      // 启动/构建时读取各球队文件夹的 basicData 与本地赛程，生成六大理论分析数据。
+      if (id === resolvedId) return `export default ${JSON.stringify(createMasterTheoryData({ league: 'laLiga' }))};`;
+    },
+  };
+}
+
 export default defineConfig({
-  plugins: [vue(), xgStoryDataPlugin(), blackHorseDataPlugin()],
+  plugins: [vue(), xgStoryDataPlugin(), blackHorseDataPlugin(), masterTheoryDataPlugin()],
   publicDir: false,
   server: {
     host: '127.0.0.1',

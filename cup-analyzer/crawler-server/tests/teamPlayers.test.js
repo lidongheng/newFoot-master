@@ -61,6 +61,18 @@ test('名单保留主教练与球员，排除管理人员，保留字符串含�
   assert.throws(() => parseRoster(invalid), /age/);
 });
 
+test('临时主教练归入主教练岗位，缺失不补，出现多名仍拒绝采集', () => {
+  const body = roster();
+  body.data.list[0].data[1].type = '临时主教练';
+  assert.equal(parseRoster(body)[0].attr, '主教练');
+  body.data.list[0].data.push({ type: '主教练', person_id: '3', person_name: '另一教练', age: '40岁' });
+  assert.throws(() => parseRoster(body), /最多包含一名主教练/);
+  body.data.list[0].data = [{ type: '战术教练' }, { type: '体能教练' }];
+  const members = parseRoster(body);
+  assert.equal(members.length, 1);
+  assert.equal(members[0].attr, '门将');
+});
+
 test('统计只累计指定赛季与联赛的不同记录，门将扑救单独处理，不以零代替缺失', () => {
   const rows = [statsRow('a', '2026/2027', '英超', '2'), statsRow('b', '2026/2027', '英超', '3'), statsRow('c', '2025/2026', '英超', '100'), statsRow('d', '2026/2027', '足总杯', '100')];
   assert.deepEqual(parseStatistics({ league: rows }, '2026/2027', true), { caps: 5, lineups: 2, goals: 0, assists: 0, rescues: 6 });

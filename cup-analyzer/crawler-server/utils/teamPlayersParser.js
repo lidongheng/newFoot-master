@@ -43,9 +43,10 @@ function parseRoster(body) {
     let entries = group.data;
     let attr;
     if (group.type === 'coach') {
-      entries = entries.filter((entry) => entry?.type === '主教练');
-      if (entries.length !== 1) {
-        throw new Error('教练分组必须且只能包含一名主教练');
+      // 科隆有临时主教练，埃尔切未提供主教练；缺失时不补作助教，存在时只允许一名。
+      entries = entries.filter((entry) => entry?.type === '主教练' || entry?.type === '临时主教练');
+      if (entries.length > 1) {
+        throw new Error('教练分组最多包含一名主教练');
       }
       attr = '主教练';
     } else {

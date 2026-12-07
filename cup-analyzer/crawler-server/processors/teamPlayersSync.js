@@ -67,6 +67,7 @@ async function syncTargets(targets, crawl, replace, log) {
         success: true,
         players: players.length,
         coaches: data.records.length - players.length,
+        missingHeadCoach: data.missingHeadCoach,
         missingAbilities: data.missingAbilities,
         missingStatistics: data.missingStatistics,
         missingWeights: data.missingWeights,
