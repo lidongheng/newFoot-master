@@ -37,6 +37,8 @@ function roundLabel(match) {
   const prefix = match.competitionName + ' ';
   if (match.matchTitle.startsWith(prefix) && match.matchTitle.slice(prefix.length).trim()) return match.matchTitle.slice(prefix.length).trim();
   if (match.gameweek.trim()) return `第${match.gameweek}轮`;
+  // 已核实的懂球帝友谊赛无轮次，按来源赛事标题展示，不编造轮次。
+  if (match.competitionId === '643' && match.competitionName === '友谊赛' && match.matchTitle === '友谊赛' && match.gameweek === '') return match.matchTitle;
   throw new Error(`比赛${match.matchId}缺少轮次或阶段。`);
 }
 

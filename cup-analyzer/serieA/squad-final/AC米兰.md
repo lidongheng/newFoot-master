@@ -2,8 +2,8 @@
 # AC米兰（AC Milan）赛季大名单（待审核）
 
 > 球队ID: 150 | 数据来源: titan007 + clubMatchAnalyzer
-> 赛季: 2026-2027 | 截至第 14 轮
-> 分析时间: 2026-12-04T14:13:01.303Z
+> 赛季: 2026-2027 | 截至第 15 轮
+> 分析时间: 2026-12-08T10:49:00.064Z
 
 - **主教练**: 阿莫林
 - **阵型**: 3-4-2-1
@@ -25,12 +25,12 @@
 | 31 | 帕夫洛维奇 | AC米兰 | 25 | 194cm | LCB | 4000 | 81 | 塞尔维亚 | - |
 | 22 | 迭戈-莫雷拉 | AC米兰 | 22 | 179cm | RB | 4500 | 82 | 比利时 | 26-27 斯特拉斯堡->AC米兰 |
 | 2 | 埃斯图皮尼安 | AC米兰 | 28 | 175cm | LB | 1200 | 80 | 厄瓜多尔 | - |
-| 21 | 丘库埃泽 | AC米兰 | 27 | 172cm | RB | 2000 | 80 | 尼日利亚 | - |
 | 13 | 迪亚瓦拉 | AC米兰 | 20 | 188cm | LCB | 200 | 72 | 法国 | 26-27 特鲁瓦->AC米兰 |
+| 21 | 丘库埃泽 | AC米兰 | 27 | 172cm | RB | 2000 | 80 | 尼日利亚 | - |
 | 33 | 巴尔泰萨吉 | AC米兰 | 20 | 193cm | LB | 2200 | 74 | 意大利 | - |
 | 23 | 托莫里 | AC米兰 | 28 | 185cm | RB | 1000 | 82 | 英格兰 | - |
 | 46 | 加比亚 | AC米兰 | 27 | 190cm | CB | 1700 | 83 | 意大利 | - |
-| 42 | 菲利波-泰拉恰诺 | AC米兰 | 23 | 186cm | RB | 450 | 72 | 意大利 | - |
+| 42 | 菲利波-泰拉恰诺 | AC米兰 | 23 | 186cm | LB | 450 | 72 | 意大利 | - |
 | 35 | 弗拉迪米罗夫 | AC米兰 | 18 | 190cm | CB | 80 | 62 | 保加利亚 | 26-27 米兰未来->AC米兰 |
 
 ## 中场（11人）
@@ -38,7 +38,7 @@
 | 球衣号 | 姓名 | 俱乐部 | 年龄 | 身高 | 位置 | 身价(万) | 能力 | 国籍 | 转会记录 |
 |--------|------|------|------|------|------|----------|------|------|----------|
 | 80 | 尤纳斯-穆萨 | AC米兰 | 24 | 178cm | CDM | 1800 | 77 | 美国 | - |
-| 12 | 拉比奥 | AC米兰 | 31 | 191cm | CDM | 1800 | 85 | 法国 | - |
+| 12 | 拉比奥 | AC米兰 | 31 | 191cm | RM | 1800 | 85 | 法国 | - |
 | 14 | 莫德里奇 | AC米兰 | 41 | 172cm | CDM | 350 | 83 | 克罗地亚 | - |
 | 11 | 普利希奇 | AC米兰 | 28 | 178cm | LM | 3500 | 85 | 美国 | - |
 | 70 | 阿尔法乔-西塞 | AC米兰 | 20 | 178cm | LM | 2000 | 70 | 意大利 | - |
@@ -46,7 +46,7 @@
 | 8 | 洛夫图斯-奇克 | AC米兰 | 30 | 191cm | RM | 850 | 81 | 英格兰 | - |
 | 20 | 奥马里-哈钦森 | AC米兰 | 23 | 174cm | RM | 3000 | 78 | 英格兰 | 26-27 诺丁汉森林->AC米兰 |
 | 56 | 萨勒马克尔斯 | AC米兰 | 27 | 180cm | LM | 1800 | 80 | 比利时 | - |
-| 28 | 科莫托 | AC米兰 | 18 | 185cm | CM | 1000 | 67 | 意大利 | - |
+| 28 | 科莫托 | AC米兰 | 18 | 185cm | CDM | 1000 | 67 | 意大利 | - |
 | - | 邦多 | AC米兰 | 23 | 177cm | CM | 400 | 72 | 法国 | - |
 
 ## 前锋（2人）
@@ -73,25 +73,26 @@
 <!-- TEAM_SCHEDULE_START -->
 ## 近期与未来赛程
 
-### 最近 3 场已完赛
-11月23日 01:00 意甲 第12轮 AC米兰vs弗罗西诺内 339小时前
-11月27日 01:45 欧联 联赛阶段 奥林匹亚科斯vsAC米兰 242小时前
-12月1日 03:45 意甲 第13轮 卡利亚里vsAC米兰 144小时前
+### 最近 30 天已完赛
+11月23日 01:00 意甲 第12轮 AC米兰 5-1 弗罗西诺内 507小时前
+11月27日 01:45 欧联 联赛阶段 奥林匹亚科斯 2-4 AC米兰 410小时前
+12月1日 03:45 意甲 第13轮 卡利亚里 0-1 AC米兰 312小时前
+12月7日 03:45 意甲 第14轮 AC米兰 1-0 帕尔马 168小时前
 
 ### 未来 30 天内的比赛
-12月11日 04:00 欧联 联赛阶段 AC米兰vs桑德兰 96小时
-12月14日 03:45 意甲 第15轮 那不勒斯vsAC米兰 168小时
-12月20日 01:00 意甲 第16轮 AC米兰vs科莫 309小时
-1月3日 03:45 意甲 第17轮 蒙扎vsAC米兰 648小时
-1月6日 03:45 意甲 第18轮 AC米兰vs佛罗伦萨 720小时
+12月20日 01:00 意甲 第16轮 AC米兰vs科莫 141小时
+1月3日 03:45 意甲 第17轮 蒙扎vsAC米兰 480小时
+1月6日 03:45 意甲 第18轮 AC米兰vs佛罗伦萨 552小时
+1月10日 01:00 意甲 第19轮 罗马vsAC米兰 645小时
 <!-- TEAM_SCHEDULE_DATA
 {
   "teamId": "150",
   "source": "dongqiudi",
   "sourceTeamId": "50001038",
-  "anchorTime": "2026-12-07 03:45:00",
+  "anchorTime": "2026-12-14 03:45:00",
   "timezone": "Asia/Shanghai",
   "windowDays": 30,
+  "recentWindowDays": 30,
   "recentMatches": [
     {
       "matchId": "54470958",
@@ -106,6 +107,10 @@
       "opponentId": "50002542",
       "opponentName": "弗罗西诺内",
       "venue": "home",
+      "teamScore": "5",
+      "opponentScore": "1",
+      "teamPenaltyScore": "",
+      "opponentPenaltyScore": "",
       "startTime": "2026-11-23 01:00:00",
       "status": "Played"
     },
@@ -122,6 +127,10 @@
       "opponentId": "50000871",
       "opponentName": "奥林匹亚科斯",
       "venue": "away",
+      "teamScore": "4",
+      "opponentScore": "2",
+      "teamPenaltyScore": "",
+      "opponentPenaltyScore": "",
       "startTime": "2026-11-27 01:45:00",
       "status": "Played"
     },
@@ -138,59 +147,55 @@
       "opponentId": "50001054",
       "opponentName": "卡利亚里",
       "venue": "away",
+      "teamScore": "1",
+      "opponentScore": "0",
+      "teamPenaltyScore": "",
+      "opponentPenaltyScore": "",
       "startTime": "2026-12-01 03:45:00",
+      "status": "Played"
+    },
+    {
+      "matchId": "54470981",
+      "competitionId": "9",
+      "competitionName": "意甲",
+      "gameweek": "14",
+      "matchTitle": "意甲 第14轮",
+      "homeTeamId": "50001038",
+      "homeTeamName": "AC米兰",
+      "awayTeamId": "50001041",
+      "awayTeamName": "帕尔马",
+      "opponentId": "50001041",
+      "opponentName": "帕尔马",
+      "venue": "home",
+      "teamScore": "1",
+      "opponentScore": "0",
+      "teamPenaltyScore": "",
+      "opponentPenaltyScore": "",
+      "startTime": "2026-12-07 03:45:00",
       "status": "Played"
     }
   ],
   "currentMatch": {
-    "matchId": "54470981",
+    "matchId": "54471012",
     "competitionId": "9",
     "competitionName": "意甲",
-    "gameweek": "14",
-    "matchTitle": "意甲 第14轮",
-    "homeTeamId": "50001038",
-    "homeTeamName": "AC米兰",
-    "awayTeamId": "50001041",
-    "awayTeamName": "帕尔马",
-    "opponentId": "50001041",
-    "opponentName": "帕尔马",
-    "venue": "home",
-    "startTime": "2026-12-07 03:45:00",
+    "gameweek": "15",
+    "matchTitle": "意甲 第15轮",
+    "homeTeamId": "50001068",
+    "homeTeamName": "那不勒斯",
+    "awayTeamId": "50001038",
+    "awayTeamName": "AC米兰",
+    "opponentId": "50001068",
+    "opponentName": "那不勒斯",
+    "venue": "away",
+    "teamScore": "",
+    "opponentScore": "",
+    "teamPenaltyScore": "",
+    "opponentPenaltyScore": "",
+    "startTime": "2026-12-14 03:45:00",
     "status": "Fixture"
   },
   "matches": [
-    {
-      "matchId": "54579445",
-      "competitionId": "14",
-      "competitionName": "欧联",
-      "gameweek": "6",
-      "matchTitle": "欧联 联赛阶段",
-      "homeTeamId": "50001038",
-      "homeTeamName": "AC米兰",
-      "awayTeamId": "50000536",
-      "awayTeamName": "桑德兰",
-      "opponentId": "50000536",
-      "opponentName": "桑德兰",
-      "venue": "home",
-      "startTime": "2026-12-11 04:00:00",
-      "status": "Fixture"
-    },
-    {
-      "matchId": "54471012",
-      "competitionId": "9",
-      "competitionName": "意甲",
-      "gameweek": "15",
-      "matchTitle": "意甲 第15轮",
-      "homeTeamId": "50001068",
-      "homeTeamName": "那不勒斯",
-      "awayTeamId": "50001038",
-      "awayTeamName": "AC米兰",
-      "opponentId": "50001068",
-      "opponentName": "那不勒斯",
-      "venue": "away",
-      "startTime": "2026-12-14 03:45:00",
-      "status": "Fixture"
-    },
     {
       "matchId": "54471038",
       "competitionId": "9",
@@ -204,6 +209,10 @@
       "opponentId": "50001081",
       "opponentName": "科莫",
       "venue": "home",
+      "teamScore": "",
+      "opponentScore": "",
+      "teamPenaltyScore": "",
+      "opponentPenaltyScore": "",
       "startTime": "2026-12-20 01:00:00",
       "status": "Fixture"
     },
@@ -220,6 +229,10 @@
       "opponentId": "50002077",
       "opponentName": "蒙扎",
       "venue": "away",
+      "teamScore": "",
+      "opponentScore": "",
+      "teamPenaltyScore": "",
+      "opponentPenaltyScore": "",
       "startTime": "2027-01-03 03:45:00",
       "status": "Fixture"
     },
@@ -236,7 +249,31 @@
       "opponentId": "50001057",
       "opponentName": "佛罗伦萨",
       "venue": "home",
+      "teamScore": "",
+      "opponentScore": "",
+      "teamPenaltyScore": "",
+      "opponentPenaltyScore": "",
       "startTime": "2027-01-06 03:45:00",
+      "status": "Fixture"
+    },
+    {
+      "matchId": "54471050",
+      "competitionId": "9",
+      "competitionName": "意甲",
+      "gameweek": "19",
+      "matchTitle": "意甲 第19轮",
+      "homeTeamId": "50001039",
+      "homeTeamName": "罗马",
+      "awayTeamId": "50001038",
+      "awayTeamName": "AC米兰",
+      "opponentId": "50001039",
+      "opponentName": "罗马",
+      "venue": "away",
+      "teamScore": "",
+      "opponentScore": "",
+      "teamPenaltyScore": "",
+      "opponentPenaltyScore": "",
+      "startTime": "2027-01-10 01:00:00",
       "status": "Fixture"
     }
   ]

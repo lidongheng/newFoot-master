@@ -2905,6 +2905,514 @@
           }
         }
       }
+    },
+    "/api/epl/teams/{team}/recent-schedule": {
+      "get": {
+        "operationId": "getEplTeamRecentSchedule",
+        "description": "只读读取球队画像 JSON 的完整 futureSchedule，包括最近已完赛、本场和全部后续比赛记录。",
+        "parameters": [
+          {
+            "name": "team",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "example": "Arsenal"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "球队完整结构化赛程 JSON",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "required": [
+                    "success",
+                    "data"
+                  ],
+                  "properties": {
+                    "success": {
+                      "type": "boolean",
+                      "const": true
+                    },
+                    "data": {
+                      "type": "object",
+                      "required": [
+                        "team",
+                        "schedule"
+                      ],
+                      "properties": {
+                        "team": {
+                          "type": "object",
+                          "required": [
+                            "directory",
+                            "name",
+                            "season"
+                          ],
+                          "properties": {
+                            "directory": {
+                              "type": "string"
+                            },
+                            "name": {
+                              "type": "string"
+                            },
+                            "season": {
+                              "type": "string"
+                            }
+                          }
+                        },
+                        "schedule": {
+                          "type": "object",
+                          "required": [
+                            "teamId",
+                            "recentMatches",
+                            "currentMatch",
+                            "matches"
+                          ],
+                          "properties": {
+                            "teamId": {
+                              "type": "string"
+                            },
+                            "source": {
+                              "type": "string"
+                            },
+                            "sourceTeamId": {
+                              "type": "string"
+                            },
+                            "anchorTime": {
+                              "type": "string"
+                            },
+                            "timezone": {
+                              "type": "string"
+                            },
+                            "windowDays": {
+                              "type": "integer"
+                            },
+                            "recentWindowDays": {
+                              "type": "integer"
+                            },
+                            "recentMatches": {
+                              "type": "array",
+                              "items": {
+                                "type": "object",
+                                "additionalProperties": true
+                              }
+                            },
+                            "currentMatch": {
+                              "type": "object",
+                              "additionalProperties": true
+                            },
+                            "matches": {
+                              "type": "array",
+                              "items": {
+                                "type": "object",
+                                "additionalProperties": true
+                              }
+                            }
+                          },
+                          "additionalProperties": true
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "未找到指定球队"
+          },
+          "500": {
+            "description": "球队画像 JSON 无效"
+          },
+          "503": {
+            "description": "球队画像或赛程数据尚未准备完成"
+          }
+        }
+      }
+    },
+    "/api/serieA/teams/{team}/recent-schedule": {
+      "get": {
+        "operationId": "getSerieATeamRecentSchedule",
+        "description": "只读读取球队画像 JSON 的完整 futureSchedule，包括最近已完赛、本场和全部后续比赛记录。",
+        "parameters": [
+          {
+            "name": "team",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "example": "AC_Milan"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "球队完整结构化赛程 JSON",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "required": [
+                    "success",
+                    "data"
+                  ],
+                  "properties": {
+                    "success": {
+                      "type": "boolean",
+                      "const": true
+                    },
+                    "data": {
+                      "type": "object",
+                      "required": [
+                        "team",
+                        "schedule"
+                      ],
+                      "properties": {
+                        "team": {
+                          "type": "object",
+                          "required": [
+                            "directory",
+                            "name",
+                            "season"
+                          ],
+                          "properties": {
+                            "directory": {
+                              "type": "string"
+                            },
+                            "name": {
+                              "type": "string"
+                            },
+                            "season": {
+                              "type": "string"
+                            }
+                          }
+                        },
+                        "schedule": {
+                          "type": "object",
+                          "required": [
+                            "teamId",
+                            "recentMatches",
+                            "currentMatch",
+                            "matches"
+                          ],
+                          "properties": {
+                            "teamId": {
+                              "type": "string"
+                            },
+                            "source": {
+                              "type": "string"
+                            },
+                            "sourceTeamId": {
+                              "type": "string"
+                            },
+                            "anchorTime": {
+                              "type": "string"
+                            },
+                            "timezone": {
+                              "type": "string"
+                            },
+                            "windowDays": {
+                              "type": "integer"
+                            },
+                            "recentWindowDays": {
+                              "type": "integer"
+                            },
+                            "recentMatches": {
+                              "type": "array",
+                              "items": {
+                                "type": "object",
+                                "additionalProperties": true
+                              }
+                            },
+                            "currentMatch": {
+                              "type": "object",
+                              "additionalProperties": true
+                            },
+                            "matches": {
+                              "type": "array",
+                              "items": {
+                                "type": "object",
+                                "additionalProperties": true
+                              }
+                            }
+                          },
+                          "additionalProperties": true
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "未找到指定球队"
+          },
+          "500": {
+            "description": "球队画像 JSON 无效"
+          },
+          "503": {
+            "description": "球队画像或赛程数据尚未准备完成"
+          }
+        }
+      }
+    },
+    "/api/bundesliga/teams/{team}/recent-schedule": {
+      "get": {
+        "operationId": "getBundesligaTeamRecentSchedule",
+        "description": "只读读取球队画像 JSON 的完整 futureSchedule，包括最近已完赛、本场和全部后续比赛记录。",
+        "parameters": [
+          {
+            "name": "team",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "example": "Bayern_Munchen"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "球队完整结构化赛程 JSON",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "required": [
+                    "success",
+                    "data"
+                  ],
+                  "properties": {
+                    "success": {
+                      "type": "boolean",
+                      "const": true
+                    },
+                    "data": {
+                      "type": "object",
+                      "required": [
+                        "team",
+                        "schedule"
+                      ],
+                      "properties": {
+                        "team": {
+                          "type": "object",
+                          "required": [
+                            "directory",
+                            "name",
+                            "season"
+                          ],
+                          "properties": {
+                            "directory": {
+                              "type": "string"
+                            },
+                            "name": {
+                              "type": "string"
+                            },
+                            "season": {
+                              "type": "string"
+                            }
+                          }
+                        },
+                        "schedule": {
+                          "type": "object",
+                          "required": [
+                            "teamId",
+                            "recentMatches",
+                            "currentMatch",
+                            "matches"
+                          ],
+                          "properties": {
+                            "teamId": {
+                              "type": "string"
+                            },
+                            "source": {
+                              "type": "string"
+                            },
+                            "sourceTeamId": {
+                              "type": "string"
+                            },
+                            "anchorTime": {
+                              "type": "string"
+                            },
+                            "timezone": {
+                              "type": "string"
+                            },
+                            "windowDays": {
+                              "type": "integer"
+                            },
+                            "recentWindowDays": {
+                              "type": "integer"
+                            },
+                            "recentMatches": {
+                              "type": "array",
+                              "items": {
+                                "type": "object",
+                                "additionalProperties": true
+                              }
+                            },
+                            "currentMatch": {
+                              "type": "object",
+                              "additionalProperties": true
+                            },
+                            "matches": {
+                              "type": "array",
+                              "items": {
+                                "type": "object",
+                                "additionalProperties": true
+                              }
+                            }
+                          },
+                          "additionalProperties": true
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "未找到指定球队"
+          },
+          "500": {
+            "description": "球队画像 JSON 无效"
+          },
+          "503": {
+            "description": "球队画像或赛程数据尚未准备完成"
+          }
+        }
+      }
+    },
+    "/api/laLiga/teams/{team}/recent-schedule": {
+      "get": {
+        "operationId": "getLaLigaTeamRecentSchedule",
+        "description": "只读读取球队画像 JSON 的完整 futureSchedule，包括最近已完赛、本场和全部后续比赛记录。",
+        "parameters": [
+          {
+            "name": "team",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "example": "Real_Madrid"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "球队完整结构化赛程 JSON",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "required": [
+                    "success",
+                    "data"
+                  ],
+                  "properties": {
+                    "success": {
+                      "type": "boolean",
+                      "const": true
+                    },
+                    "data": {
+                      "type": "object",
+                      "required": [
+                        "team",
+                        "schedule"
+                      ],
+                      "properties": {
+                        "team": {
+                          "type": "object",
+                          "required": [
+                            "directory",
+                            "name",
+                            "season"
+                          ],
+                          "properties": {
+                            "directory": {
+                              "type": "string"
+                            },
+                            "name": {
+                              "type": "string"
+                            },
+                            "season": {
+                              "type": "string"
+                            }
+                          }
+                        },
+                        "schedule": {
+                          "type": "object",
+                          "required": [
+                            "teamId",
+                            "recentMatches",
+                            "currentMatch",
+                            "matches"
+                          ],
+                          "properties": {
+                            "teamId": {
+                              "type": "string"
+                            },
+                            "source": {
+                              "type": "string"
+                            },
+                            "sourceTeamId": {
+                              "type": "string"
+                            },
+                            "anchorTime": {
+                              "type": "string"
+                            },
+                            "timezone": {
+                              "type": "string"
+                            },
+                            "windowDays": {
+                              "type": "integer"
+                            },
+                            "recentWindowDays": {
+                              "type": "integer"
+                            },
+                            "recentMatches": {
+                              "type": "array",
+                              "items": {
+                                "type": "object",
+                                "additionalProperties": true
+                              }
+                            },
+                            "currentMatch": {
+                              "type": "object",
+                              "additionalProperties": true
+                            },
+                            "matches": {
+                              "type": "array",
+                              "items": {
+                                "type": "object",
+                                "additionalProperties": true
+                              }
+                            }
+                          },
+                          "additionalProperties": true
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "未找到指定球队"
+          },
+          "500": {
+            "description": "球队画像 JSON 无效"
+          },
+          "503": {
+            "description": "球队画像或赛程数据尚未准备完成"
+          }
+        }
+      }
     }
   },
   "components": {

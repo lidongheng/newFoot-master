@@ -161,6 +161,8 @@ function insertPlayer(teamDirectory, player) {
 
 `GET /api/{联赛}/teams/{team}/future-schedule` 从对应球队现有的 `球队未来一个月赛程.html` 读取 `ranking-data` 内嵌 JSON 和赛程说明，不重新计算赛程，也不改写 HTML 报告。报告缺失、数据结构无效或报告球队、联赛、赛季身份与配置不匹配时明确返回错误。前端保留报告列、搜索和排序；危险为红色、警告为黄色、良好为黑色、一周一赛为绿色。接口与球员概览共用 `crawler-server/api/team-players.openapi.json` 契约和 `/api` 代理。
 
+`GET /api/{联赛}/teams/{team}/recent-schedule` 只读读取 `teamProfile/{球队目录名}/{球队目录名}.json` 中完整的 `futureSchedule` 对象，英超、意甲、德甲和西甲均可使用。响应保留原有赛程元数据、`recentMatches`、`currentMatch` 和全部 `matches` 项及其每个字段；不按时间再次截断、不补齐缺失字段、不修改画像 JSON。前端将 `recentMatches` 标为近一个月已完赛，并对来源字段动态生成表格列。画像文件缺失、身份不符或赛程结构无效时返回明确错误。接口契约见 `crawler-server/api/team-players.openapi.json`。
+
 ## 单场球员表现接口
 
 `GET /api/{联赛}/teams/{team}/matches` 返回本队配置赛季中已完赛比赛，附 `playerStats.json` 的可用、缺失或无效状态。页面必须由用户手动选择比赛。

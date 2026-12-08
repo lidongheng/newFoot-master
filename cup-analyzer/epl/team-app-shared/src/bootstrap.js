@@ -2,6 +2,7 @@ import * as Vue from 'vue';
 import { loadSharedAssets } from './sharedAssets.js';
 import PlayerOverview from './pages/PlayerOverview.vue';
 import FutureSchedule from './pages/FutureSchedule.vue';
+import RecentSchedule from './pages/RecentSchedule.vue';
 import PlayerMatchRankings from './pages/PlayerMatchRankings.vue';
 
 export async function mountTeamApp(component) {
@@ -12,6 +13,7 @@ export async function mountTeamApp(component) {
   app.use(window.ElementPlus, { locale: window.ElementPlusLocaleZhCn });
   app.component('PlayerOverview', PlayerOverview);
   app.component('FutureSchedule', FutureSchedule);
+  app.component('RecentSchedule', RecentSchedule);
   app.component('PlayerMatchRankings', PlayerMatchRankings);
   app.mount('#app');
   return app;

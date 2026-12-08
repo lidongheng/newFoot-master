@@ -6,6 +6,9 @@ const require = createRequire(import.meta.url);
 const { createXgStoryData } = require('./scripts/xgStoryData.cjs');
 const { createBlackHorseData } = require('./scripts/blackHorseData.cjs');
 const { createMasterTheoryData } = require('./scripts/masterTheoryData.cjs');
+const { createTeamPowerData } = require('./scripts/teamPowerData.cjs');
+const { createScheduleDifficultyData } = require('./scripts/scheduleDifficultyData.cjs');
+const { createTeamOverviewData } = require('./scripts/teamOverviewData.cjs');
 
 function xgStoryDataPlugin() {
   const moduleId = 'virtual:xg-story-data';
@@ -52,8 +55,50 @@ function masterTheoryDataPlugin() {
   };
 }
 
+function teamPowerDataPlugin() {
+  const moduleId = 'virtual:team-power-data';
+  const resolvedId = '\0' + moduleId;
+  return {
+    name: 'team-power-data',
+    resolveId(id) {
+      if (id === moduleId) return resolvedId;
+    },
+    load(id) {
+      if (id === resolvedId) return `export default ${JSON.stringify(createTeamPowerData('serieA'))};`;
+    },
+  };
+}
+
+function scheduleDifficultyDataPlugin() {
+  const moduleId = 'virtual:schedule-difficulty-data';
+  const resolvedId = '\0' + moduleId;
+  return {
+    name: 'schedule-difficulty-data',
+    resolveId(id) {
+      if (id === moduleId) return resolvedId;
+    },
+    load(id) {
+      if (id === resolvedId) return `export default ${JSON.stringify(createScheduleDifficultyData('serieA'))};`;
+    },
+  };
+}
+
+function teamOverviewDataPlugin() {
+  const moduleId = 'virtual:team-overview-data';
+  const resolvedId = '\0' + moduleId;
+  return {
+    name: 'team-overview-data',
+    resolveId(id) {
+      if (id === moduleId) return resolvedId;
+    },
+    load(id) {
+      if (id === resolvedId) return `export default ${JSON.stringify(createTeamOverviewData('serieA'))};`;
+    },
+  };
+}
+
 export default defineConfig({
-  plugins: [vue(), xgStoryDataPlugin(), blackHorseDataPlugin(), masterTheoryDataPlugin()],
+  plugins: [vue(), xgStoryDataPlugin(), blackHorseDataPlugin(), masterTheoryDataPlugin(), teamPowerDataPlugin(), scheduleDifficultyDataPlugin(), teamOverviewDataPlugin()],
   publicDir: false,
   server: {
     host: '127.0.0.1',

@@ -4,10 +4,13 @@ import MarketOdds from '../pages/MarketOdds.vue';
 import BroadStrength from '../pages/BroadStrength.vue';
 import BlackHorse from '../pages/BlackHorse.vue';
 import MasterTheory from '../pages/MasterTheory.vue';
+import TeamPower from '../pages/TeamPower.vue';
+import ScheduleDifficulty from '../pages/ScheduleDifficulty.vue';
+import TeamOverview from '../pages/TeamOverview.vue';
 
 export function useTeamAgentPages() {
-  const activePage = ref('theory');
-  const pages = new Map([['xg', XgStory], ['odds', MarketOdds], ['strength', BroadStrength], ['blackHorse', BlackHorse], ['theory', MasterTheory]]);
+  const activePage = ref('blackHorse');
+  const pages = new Map([['xg', XgStory], ['odds', MarketOdds], ['strength', BroadStrength], ['blackHorse', BlackHorse], ['theory', MasterTheory], ['power', TeamPower], ['scheduleDifficulty', ScheduleDifficulty], ['overview', TeamOverview]]);
   const activeComponent = computed(() => pages.get(activePage.value));
 
   function showXgStory() {
@@ -30,5 +33,17 @@ export function useTeamAgentPages() {
     activePage.value = 'theory';
   }
 
-  return { activePage, activeComponent, showXgStory, showOdds, showBroadStrength, showBlackHorse, showMasterTheory };
+  function showTeamPower() {
+    activePage.value = 'power';
+  }
+
+  function showScheduleDifficulty() {
+    activePage.value = 'scheduleDifficulty';
+  }
+
+  function showTeamOverview() {
+    activePage.value = 'overview';
+  }
+
+  return { activePage, activeComponent, showXgStory, showOdds, showBroadStrength, showBlackHorse, showMasterTheory, showTeamPower, showScheduleDifficulty, showTeamOverview };
 }

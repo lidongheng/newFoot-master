@@ -71,6 +71,49 @@ function createTeamPlayersRouter(teamRoot, league) {
       },
     };
   });
+  router.get('/teams/:team/recent-schedule', (ctx) => {
+    const { directory, config } = getConfiguredTeam(ctx, teamRoot, league);
+    // 画像目录与球队目录同属一个联赛，球队白名单同时约束两处路径。
+    const profilePath = path.resolve(teamRoot, '..', 'teamProfile', path.basename(directory), `${path.basename(directory)}.json`);
+    if (!fs.existsSync(profilePath)) {
+      ctx.throw(503, '球队画像赛程数据尚未准备完成');
+    }
+    let profile;
+    try {
+      profile = JSON.parse(fs.readFileSync(profilePath, 'utf8'));
+    } catch {
+      ctx.throw(500, '球队画像赛程 JSON 格式无效');
+    }
+    if (!isRecord(profile)) {
+      ctx.throw(500, '球队画像赛程 JSON 结构无效');
+    }
+    if (
+      profile.teamId !== config.teamSerial ||
+      profile.chineseName !== config.teamChineseName ||
+      profile.season !== config.season
+    ) {
+      ctx.throw(503, '球队画像与球队配置不匹配');
+    }
+    const schedule = profile.futureSchedule;
+    if (
+      !isRecord(schedule) ||
+      schedule.teamId !== config.teamSerial ||
+      !Array.isArray(schedule.recentMatches) ||
+      !isRecord(schedule.currentMatch) ||
+      !Array.isArray(schedule.matches) ||
+      ![...schedule.recentMatches, schedule.currentMatch, ...schedule.matches].every(isRecord)
+    ) {
+      ctx.throw(503, '球队画像缺少有效的完整赛程 JSON');
+    }
+    ctx.set('Cache-Control', 'no-store');
+    ctx.body = {
+      success: true,
+      data: {
+        team: { directory: path.basename(directory), name: config.teamChineseName, season: config.season },
+        schedule,
+      },
+    };
+  });
   return router;
 }
 
@@ -93,6 +136,10 @@ function decodeHtmlText(value) {
     .replace(/&quot;/g, '"')
     .replace(/&#39;/g, "'")
     .replace(/&amp;/g, '&');
+}
+
+function isRecord(value) {
+  return value !== null && typeof value === 'object' && !Array.isArray(value);
 }
 
 module.exports = { createTeamPlayersRouter };

@@ -11,7 +11,7 @@ const src = data.sources;
   <main class="app">
     <header>
       <p class="eyebrow">TEAM AGENT · {{ data.season }} · 大师理论</p>
-      <h1>大师理论 · 价值投注分析</h1>
+      <h1>大师理论 · 价值投注分析(供参考)</h1>
       <p class="subtitle">把格雷厄姆、巴菲特、马克斯、道氏、艾略特、欧奈尔的投资框架迁移到足球亚盘，用各球队文件夹里的比赛数据逐队实算。每个数据点旁的「?」可查看来源。</p>
     </header>
 

@@ -9,6 +9,7 @@ const { activePage } = useTeamWorkspace();
     <el-tabs v-model="activePage" class="team-page-tabs">
       <el-tab-pane label="球员概览" name="PlayerOverview" />
       <el-tab-pane label="球队未来一个月赛程" name="FutureSchedule" />
+      <el-tab-pane label="球队最近赛程" name="RecentSchedule" />
       <el-tab-pane label="单场球员表现" name="PlayerMatchRankings" />
     </el-tabs>
     <component :is="activePage" />

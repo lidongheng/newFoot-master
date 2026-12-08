@@ -2,8 +2,8 @@
 # RB莱比锡（RB Leipzig）赛季大名单（待审核）
 
 > 球队ID: 13201 | 数据来源: titan007 + clubMatchAnalyzer
-> 赛季: 2026-2027 | 截至第 12 轮
-> 分析时间: 2026-12-04T15:49:31.046Z
+> 赛季: 2026-2027 | 截至第 13 轮
+> 分析时间: 2026-12-08T11:07:02.772Z
 
 - **主教练**: 德米凯利斯
 - **阵型**: 4-2-3-1
@@ -45,7 +45,7 @@
 | 14 | 鲍姆加特纳 | RB莱比锡 | 27 | 180cm | CAM | 4000 | 84 | 奥地利 | - |
 | 8 | 阿桑-韦德拉奥果 | RB莱比锡 | 20 | 191cm | LDM | 2200 | 80 | 德国 | - |
 | 37 | 本诺-卡尔特弗莱特 | RB莱比锡 | 18 | 189cm | CDM | - | 61 | 德国 | - |
-| 47 | 格贝尔 | RB莱比锡 | 19 | 176cm | RM | 35 | 64 | 德国 | 26-27 RB莱比锡U19->RB莱比锡 |
+| 47 | 格贝尔 | RB莱比锡 | 19 | 176cm | LM | 35 | 64 | 德国 | 26-27 RB莱比锡U19->RB莱比锡 |
 
 ## 前锋（5人）
 
@@ -74,24 +74,46 @@
 <!-- TEAM_SCHEDULE_START -->
 ## 近期与未来赛程
 
-### 最近 3 场已完赛
-11月25日 04:00 欧冠 联赛阶段 RB莱比锡vs朗斯 259小时前
-11月29日 22:30 德甲 第11轮 弗赖堡vsRB莱比锡 144小时前
-12月3日 01:00 德国杯 1/8决赛 勒沃库森vsRB莱比锡 70小时前
+### 最近 30 天已完赛
+11月21日 22:30 德甲 第10轮 柏林联合 1-5 RB莱比锡 504小时前
+11月25日 04:00 欧冠 联赛阶段 RB莱比锡 3-1 朗斯 427小时前
+11月29日 22:30 德甲 第11轮 弗赖堡 2-2 RB莱比锡 312小时前
+12月3日 01:00 德国杯 1/8决赛 勒沃库森 4-5 RB莱比锡 238小时前
+12月5日 22:30 德甲 第12轮 RB莱比锡 1-3 美因茨 168小时前
 
 ### 未来 30 天内的比赛
-12月9日 04:00 欧冠 联赛阶段 曼联vsRB莱比锡 78小时
-12月12日 22:30 德甲 第13轮 科隆vsRB莱比锡 168小时
-12月20日 01:30 德甲 第14轮 RB莱比锡vs多特蒙德 339小时
+12月20日 01:30 德甲 第14轮 RB莱比锡vs多特蒙德 171小时
+1月9日 22:30 德甲 第15轮 帕德博恩vsRB莱比锡 672小时
 <!-- TEAM_SCHEDULE_DATA
 {
   "teamId": "13201",
   "source": "dongqiudi",
   "sourceTeamId": "50008568",
-  "anchorTime": "2026-12-05 22:30:00",
+  "anchorTime": "2026-12-12 22:30:00",
   "timezone": "Asia/Shanghai",
   "windowDays": 30,
+  "recentWindowDays": 30,
   "recentMatches": [
+    {
+      "matchId": "54494614",
+      "competitionId": "5",
+      "competitionName": "德甲",
+      "gameweek": "10",
+      "matchTitle": "德甲 第10轮",
+      "homeTeamId": "50000860",
+      "homeTeamName": "柏林联合",
+      "awayTeamId": "50008568",
+      "awayTeamName": "RB莱比锡",
+      "opponentId": "50000860",
+      "opponentName": "柏林联合",
+      "venue": "away",
+      "teamScore": "5",
+      "opponentScore": "1",
+      "teamPenaltyScore": "",
+      "opponentPenaltyScore": "",
+      "startTime": "2026-11-21 22:30:00",
+      "status": "Played"
+    },
     {
       "matchId": "54577356",
       "competitionId": "6",
@@ -105,6 +127,10 @@
       "opponentId": "50000737",
       "opponentName": "朗斯",
       "venue": "home",
+      "teamScore": "3",
+      "opponentScore": "1",
+      "teamPenaltyScore": "",
+      "opponentPenaltyScore": "",
       "startTime": "2026-11-25 04:00:00",
       "status": "Played"
     },
@@ -121,6 +147,10 @@
       "opponentId": "50000813",
       "opponentName": "弗赖堡",
       "venue": "away",
+      "teamScore": "2",
+      "opponentScore": "2",
+      "teamPenaltyScore": "",
+      "opponentPenaltyScore": "",
       "startTime": "2026-11-29 22:30:00",
       "status": "Played"
     },
@@ -137,59 +167,55 @@
       "opponentId": "50000806",
       "opponentName": "勒沃库森",
       "venue": "away",
+      "teamScore": "5",
+      "opponentScore": "4",
+      "teamPenaltyScore": "",
+      "opponentPenaltyScore": "",
       "startTime": "2026-12-03 01:00:00",
+      "status": "Played"
+    },
+    {
+      "matchId": "54494657",
+      "competitionId": "5",
+      "competitionName": "德甲",
+      "gameweek": "12",
+      "matchTitle": "德甲 第12轮",
+      "homeTeamId": "50008568",
+      "homeTeamName": "RB莱比锡",
+      "awayTeamId": "50000820",
+      "awayTeamName": "美因茨",
+      "opponentId": "50000820",
+      "opponentName": "美因茨",
+      "venue": "home",
+      "teamScore": "1",
+      "opponentScore": "3",
+      "teamPenaltyScore": "",
+      "opponentPenaltyScore": "",
+      "startTime": "2026-12-05 22:30:00",
       "status": "Played"
     }
   ],
   "currentMatch": {
-    "matchId": "54494657",
+    "matchId": "54494465",
     "competitionId": "5",
     "competitionName": "德甲",
-    "gameweek": "12",
-    "matchTitle": "德甲 第12轮",
-    "homeTeamId": "50008568",
-    "homeTeamName": "RB莱比锡",
-    "awayTeamId": "50000820",
-    "awayTeamName": "美因茨",
-    "opponentId": "50000820",
-    "opponentName": "美因茨",
-    "venue": "home",
-    "startTime": "2026-12-05 22:30:00",
+    "gameweek": "13",
+    "matchTitle": "德甲 第13轮",
+    "homeTeamId": "50000823",
+    "homeTeamName": "科隆",
+    "awayTeamId": "50008568",
+    "awayTeamName": "RB莱比锡",
+    "opponentId": "50000823",
+    "opponentName": "科隆",
+    "venue": "away",
+    "teamScore": "",
+    "opponentScore": "",
+    "teamPenaltyScore": "",
+    "opponentPenaltyScore": "",
+    "startTime": "2026-12-12 22:30:00",
     "status": "Fixture"
   },
   "matches": [
-    {
-      "matchId": "54577339",
-      "competitionId": "6",
-      "competitionName": "欧冠",
-      "gameweek": "6",
-      "matchTitle": "欧冠 联赛阶段",
-      "homeTeamId": "50000515",
-      "homeTeamName": "曼联",
-      "awayTeamId": "50008568",
-      "awayTeamName": "RB莱比锡",
-      "opponentId": "50000515",
-      "opponentName": "曼联",
-      "venue": "away",
-      "startTime": "2026-12-09 04:00:00",
-      "status": "Fixture"
-    },
-    {
-      "matchId": "54494465",
-      "competitionId": "5",
-      "competitionName": "德甲",
-      "gameweek": "13",
-      "matchTitle": "德甲 第13轮",
-      "homeTeamId": "50000823",
-      "homeTeamName": "科隆",
-      "awayTeamId": "50008568",
-      "awayTeamName": "RB莱比锡",
-      "opponentId": "50000823",
-      "opponentName": "科隆",
-      "venue": "away",
-      "startTime": "2026-12-12 22:30:00",
-      "status": "Fixture"
-    },
     {
       "matchId": "54494494",
       "competitionId": "5",
@@ -203,7 +229,31 @@
       "opponentId": "50000807",
       "opponentName": "多特蒙德",
       "venue": "home",
+      "teamScore": "",
+      "opponentScore": "",
+      "teamPenaltyScore": "",
+      "opponentPenaltyScore": "",
       "startTime": "2026-12-20 01:30:00",
+      "status": "Fixture"
+    },
+    {
+      "matchId": "54494537",
+      "competitionId": "5",
+      "competitionName": "德甲",
+      "gameweek": "15",
+      "matchTitle": "德甲 第15轮",
+      "homeTeamId": "50000851",
+      "homeTeamName": "帕德博恩",
+      "awayTeamId": "50008568",
+      "awayTeamName": "RB莱比锡",
+      "opponentId": "50000851",
+      "opponentName": "帕德博恩",
+      "venue": "away",
+      "teamScore": "",
+      "opponentScore": "",
+      "teamPenaltyScore": "",
+      "opponentPenaltyScore": "",
+      "startTime": "2027-01-09 22:30:00",
       "status": "Fixture"
     }
   ]

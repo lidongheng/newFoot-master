@@ -818,3 +818,54 @@ th .source-mark {
 th .source-mark {
   margin-left: 4px;
 }
+
+/* 战力表保留球队列，窄屏滚动时仍能对应各项排名。 */
+.team-power-table th:first-child, .team-power-table td:first-child { position: sticky; left: 0; text-align: left; }
+.team-power-table th:first-child { z-index: 3; }
+.team-power-table td:first-child { z-index: 2; background: #fff; border-right: 1px solid #e4eae7; }
+.team-power-table tbody tr:hover td { background: #f0f6f2; }
+.team-power-source { margin-top: 18px; }
+
+.schedule-difficulty-table td { vertical-align: top; }
+.schedule-difficulty-table .schedule-fixtures { min-width: 400px; white-space: normal; text-align: left; }
+.schedule-fixtures ul { margin: 0; padding: 0; list-style: none; }
+.schedule-fixtures li { padding: 5px 0; line-height: 1.8; }
+.schedule-fixtures li + li { border-top: 1px solid #edf0ee; }
+.schedule-source { line-height: 1.9; }
+
+/* 球队概览沿用大师理论的章节与指标卡，球员和赛程内容保持独立行。 */
+.overview-team-heading { display: flex; align-items: center; flex-wrap: wrap; gap: 12px; margin: 28px 0 14px; }
+.overview-team-heading h2 { margin: 0; font-size: 24px; }
+.overview-team-heading > span { padding: 4px 12px; border-radius: 20px; background: #e5efe9; color: #21654d; font-size: 12px; }
+.overview-rank { color: #557266; font-size: 12px; }
+.overview-fixture-summary { display: flex; flex-wrap: wrap; gap: 12px 32px; margin: 16px 0; color: #6b7782; font-size: 13px; }
+.overview-fixture-summary strong { color: #21654d; margin-left: 6px; }
+.overview-opponents { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 10px; padding: 0; list-style: none; }
+.overview-opponents li { display: flex; align-items: center; gap: 10px; padding: 14px 12px; border: 1px solid #e2e9e5; border-radius: 9px; background: #f8faf9; }
+.overview-opponents strong { flex: 1; font-size: 13px; }
+.overview-fixture-index { color: #829589; font-size: 11px; }
+.overview-venue { color: #376d54; font-size: 12px; }
+.overview-players { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin-top: 18px; }
+.overview-player { display: flex; align-items: flex-start; gap: 14px; padding: 18px; border: 1px solid #e1e8e4; border-radius: 10px; background: #fbfcfb; }
+.overview-shirt { display: grid; place-items: center; flex-shrink: 0; width: 38px; height: 42px; border-radius: 9px; color: #21654d; background: #e9f1ed; font-weight: 700; font-variant-numeric: tabular-nums; }
+.overview-player h3 { margin: 0; font-size: 15px; }
+.overview-player p { margin: 6px 0 10px; color: #66737e; font-size: 12px; line-height: 1.9; overflow-wrap: anywhere; }
+.overview-player-metrics { color: #21654d; font-size: 12px; }
+.overview-schedule { padding: 0; margin: 18px 0 0; list-style: none; }
+.overview-schedule li { display: grid; grid-template-columns: 135px minmax(0, 1fr) 120px; gap: 20px; align-items: center; padding: 18px 0; border-top: 1px solid #e8edea; }
+.overview-match-date, .overview-match-main, .overview-match-interval { display: grid; gap: 5px; font-variant-numeric: tabular-nums; }
+.overview-match-date strong, .overview-match-main strong, .overview-match-interval strong { font-size: 14px; }
+.overview-match-date span, .overview-match-main span, .overview-match-interval span { font-size: 12px; color: #6f7b85; }
+.overview-match-main strong { overflow-wrap: anywhere; }
+.overview-match-interval { text-align: right; }
+.overview-original { margin: 24px 0; font-size: 13px; color: #5f6c7b; }
+.overview-original summary { cursor: pointer; color: #21654d; }
+.overview-original > p { white-space: pre-line; overflow-wrap: anywhere; line-height: 1.9; }
+.overview-error { border-left: 3px solid #a56c30; }
+.overview-kicker { color: #80521b; font-size: 12px; }
+@media (max-width: 700px) {
+  .overview-players { grid-template-columns: 1fr; }
+  .overview-schedule li { grid-template-columns: 100px minmax(0, 1fr); gap: 10px 14px; }
+  .overview-match-interval { grid-column: 2; text-align: left; display: flex; gap: 10px; align-items: center; }
+  .overview-team-heading .source-mark .source-tip { left: auto; right: 0; width: 60vw; max-width: 60vw; transform: none; }
+}

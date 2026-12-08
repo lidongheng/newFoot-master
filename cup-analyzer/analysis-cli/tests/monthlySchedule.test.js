@@ -172,3 +172,14 @@ test('逐队隔离缺项；有效空赛程生成，失败不覆盖旧报告；MD
   assert.equal(fs.existsSync(path.join(root, 'teamAgent/Team3', title + '.html')), false);
   for (const source of sources) assert.equal(fs.readFileSync(source.file, 'utf8'), source.content);
 });
+
+test('已核实的友谊赛无轮次时展示源赛事标题，其他赛事缺轮次仍报错', () => {
+  const input = profile([72]);
+  const match = input.futureSchedule.matches[0];
+  Object.assign(match, { competitionId: '643', competitionName: '友谊赛', gameweek: '', matchTitle: '友谊赛' });
+  assert.equal(buildRows(input, '84', '2026-2027').rows.at(-1)['轮次或阶段'], '友谊赛');
+  match.competitionId = '7';
+  match.competitionName = '西甲';
+  match.matchTitle = '西甲';
+  assert.throws(() => buildRows(input, '84', '2026-2027'), /缺少轮次或阶段/);
+});

@@ -48,7 +48,7 @@ const echarts = getECharts();
 
 ## 球队页面
 
-每个球队项目顶部提供“球员概览”“球队未来一个月赛程”和“单场球员表现”三个页面，各队 `App.vue` 通过 `useTeamWorkspace.js` 管理当前页面。
+每个球队项目顶部提供“球员概览”“球队未来一个月赛程”“球队最近赛程”和“单场球员表现”四个页面，各队 `App.vue` 通过 `useTeamWorkspace.js` 管理当前页面。
 
 ### 球员概览
 
@@ -64,12 +64,16 @@ const echarts = getECharts();
 
 共用 `FutureSchedule.vue` 展示对应球队现有 HTML 报告中的说明和 `ranking-data` 表格，保留搜索和排序。危险显示红色、警告显示黄色、良好显示黑色、一周一赛显示绿色。页面只读取报告，不重新计算或修改原报告；缺少报告时显示接口错误，不以空列表代替。
 
+### 球队最近赛程
+
+共用 `RecentSchedule.vue` 读取球队画像 JSON 的完整 `futureSchedule`，展示近期已完赛、`currentMatch` 和全部 `matches`；近期已完赛行取自 `recentMatches`。赛程元数据和每场比赛对象的全部字段动态展示，支持搜索、排序和刷新，不重算或补齐 JSON 字段。
+
 ### 单场球员表现
 
 先从本队已完赛比赛中手动选择一场，页面不会自动选中。选择后按本场 `playerStats.json` 的 `statTitles` 展示全部数值指标，并分别统计事件数组中的进球、助攻、处罚、换人等事件。每个指标生成一张表，顶部指标表可搜索、全选和清空。
 
 - “全部（双方）”“本队”“对手”切换排行范围；各表只显示当前范围的前五名，同时显示全场名次和所属队名次。
-- 关注球员面板展示其已选指标的本场数值和完整名次；球员不在前五时，面板仍显示实际名次。
+- 关注球员面板展示其已选指标的本场数值和前五内名次；不在前五时显示“未进入前五”。
 - 并列名次采用 1、1、3；默认按数值从高到低。0 分钟球员不参与名次，缺失指标不按 0 处理。
 - 比赛列表仅含本队配置赛季的已完赛比赛；比赛文件缺失或身份校验失败时显示原因，不产生排行榜。
 
@@ -77,6 +81,6 @@ const echarts = getECharts();
 
 Vite 仅构建当前球队的入口依赖，`publicDir` 已关闭，不监听 `basicData`、`database` 和 Markdown 文件。开发服务器拒绝读取 `basicData`、`database`、球队 `config.js`、工作流及敏感文件。
 
-现有 `crawler-server` 提供只读接口 `GET /api/laLiga/teams/{球队目录名}/players`、`GET /api/laLiga/teams/{球队目录名}/future-schedule`、`GET /api/laLiga/teams/{球队目录名}/matches` 和 `GET /api/laLiga/teams/{球队目录名}/matches/{matchId}/player-rankings`。赛程接口读取现有 HTML 报告；单场球员接口从本队 `basicData/26-27/{matchId}/playerStats.json` 读取比赛数据，并以本地联赛赛程校验比赛身份。接口不初始化数据库、不接受 SQL、不修改比赛文件。接口契约见 `crawler-server/api/team-players.openapi.json`。
+现有 `crawler-server` 提供只读接口 `GET /api/laLiga/teams/{球队目录名}/players`、`GET /api/laLiga/teams/{球队目录名}/future-schedule`、`GET /api/laLiga/teams/{球队目录名}/recent-schedule`、`GET /api/laLiga/teams/{球队目录名}/matches` 和 `GET /api/laLiga/teams/{球队目录名}/matches/{matchId}/player-rankings`。最近赛程接口返回画像 JSON 的完整 `futureSchedule`；未来一个月赛程接口继续读取现有 HTML 报告。接口契约见 `crawler-server/api/team-players.openapi.json`。
 
 每队的本地 SQLite 位于 `database/team.sqlite`，已装载的球员数据直接供页面查询。初始化、同步命令和 Node.js 访问方式见 [球队数据库说明](../../crawler-server/TEAM_DATABASE.md)。
