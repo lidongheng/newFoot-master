@@ -69,6 +69,8 @@ laLiga/leagueRanking/26-27/
 
 命令行指标 ID 仍使用 xg，实际目录和文件名为 xG。球员没有个人 xG 来源，不生成 players/xG。
 
+球队 `xga` 指标中文名为「预期失球」：每场取同场对手全场 `EXPECTED_GOALS`，累计所选比赛的数值，按累计值升序排名，同值并列。真实 0 纳入统计；缺失、无效或副本冲突不补零，保留有效场次和缺失场次，具体待补比赛仅写入 MD。支持轮次、日期、近 N 场和单队筛选。使用 `node bin/cli.js build --league laLiga --season 2026-2027 --metrics xga` 仅更新该榜；输出为 `teams/xGA/xGA.md`、`xGA.html`、`xGA.json`，不生成球员 xGA。默认全指标生成及 `node bin/buildAll.js` 均包含此指标。
+
 每次运行覆盖所选指标的三个文件，不保留旧范围版本；例如 --team 84 会把所选指标更新为单队结果，运行前应确认命令范围。不指定 --metrics 时更新全部支持指标；仅指定部分指标时，其他指标文件保持原样。运行范围和质量问题数量在控制台摘要中显示。
 
 ## 统计口径

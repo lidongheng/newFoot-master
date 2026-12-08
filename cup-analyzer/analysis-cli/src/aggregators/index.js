@@ -101,6 +101,7 @@ function buildReport(context, dataset, normalized, options) {
   const teams = aggregate('teams', teamMatches, metricsFor('teams', options.metrics).filter((metric) => !SPECIAL.includes(metric.id)), context.teams.filter((team) => selected.has(team.id)), sampleCounts);
   const indicators = buildTeamIndicators(context, selected, dataset, options);
   const sampledMetrics = [['zeroShotsOnTarget', 'shotsOnTarget', 'TARGET'], ['averageXg', 'xg', 'EXPECTED_GOALS'], ['averageShots', 'shots', 'SHOOT'], ['shotConversionRate', 'shots', 'SHOOT'], ['shotOnTargetConversionRate', 'shotsOnTarget', 'TARGET'], ['shotsAgainst', 'shotsAgainst', 'SHOOT'], ['averageShotsAgainst', 'shotsAgainst', 'SHOOT']];
+  sampledMetrics.push(['xga', 'xga', 'EXPECTED_GOALS']);
   for (const [id, field, sourceField] of sampledMetrics) {
     if (!teams.rankings[id]) continue;
     const missing = [];

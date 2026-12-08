@@ -102,6 +102,7 @@ function html(title, rows, columns, assetsPrefix, options) {
 
 function metricName(id) {
   if (id === 'xg') return 'xG';
+  if (id === 'xga') return 'xGA';
   return id;
 }
 

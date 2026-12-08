@@ -5,7 +5,7 @@ const { cups } = require('../../crawler-server/config');
 const { scheduleSeason } = require('../../crawler-server/utils/teamProfileData');
 const { main } = require('./cli');
 
-const metrics = 'standings,firstHalfStandings,secondHalfStandings,homeStandings,awayStandings,averageAge,averageHeight,totalMarketValue,averagePossession,averageXg,averageShots,shotsAgainst,averageShotsAgainst,zeroShotsOnTarget,comebackPoints,pointsDropped,shotConversionRate,shotOnTargetConversionRate';
+const metrics = 'standings,firstHalfStandings,secondHalfStandings,homeStandings,awayStandings,averageAge,averageHeight,totalMarketValue,averagePossession,averageXg,averageShots,shotsAgainst,averageShotsAgainst,zeroShotsOnTarget,comebackPoints,pointsDropped,shotConversionRate,shotOnTargetConversionRate,xga';
 
 function buildAll() {
   const results = [];

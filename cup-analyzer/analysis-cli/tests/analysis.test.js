@@ -10,6 +10,71 @@ const { metricsFor } = require('../src/metrics');
 const { html, markdown, tableRows, writeReport } = require('../src/renderers');
 const { previewRepair, applyRepair } = require('../repairs/scripts/repairLineup');
 
+test('xGA读取同场对手xG并累计，支持范围筛选及三格式输出', (t) => {
+  const f = fixture(t);
+  const data = readMatches(f.context, f.history);
+  data.matches.find((match) => match.id === '12').files['techStats.json'].fullMatch.xG.home = 2.3;
+  const options = parseOptions(['--league', 'laLiga', '--season', '2026-2027', '--metrics', 'xga']);
+  const build = (extra = {}) => buildReport(f.context, data, normalize(f.context, data), { ...options, ...extra });
+  const report = build();
+  assert.deepEqual(report.teams.rankings.xga.items.map((item) => [item.id, item.value, item.rank]), [['2', 1.9, 1], ['1', 3, 2]]);
+  assert.equal(build({ team: '1', roundRange: { start: 1, end: 1 } }).teams.rankings.xga.items[0].value, 0.7);
+  assert.equal(build({ team: '1', last: 1 }).teams.rankings.xga.items[0].value, 2.3);
+  assert.equal(build({ team: '1', from: '2026-09-08', to: '2026-09-08' }).teams.rankings.xga.items[0].value, 2.3);
+  assert.equal(buildReport(f.context, data, normalize(f.context, data), f.options).teams.rankings.xga.metric.label, '预期失球');
+  assert.deepEqual(metricsFor('players', ['xga']), []);
+  const directory = writeReport(f.context, report);
+  const base = path.join(directory, 'teams/xGA/xGA');
+  const rows = tableRows('teams', report.teams.rankings.xga);
+  assert.deepEqual(JSON.parse(fs.readFileSync(base + '.json', 'utf8')), rows);
+  assert(fs.readFileSync(base + '.md', 'utf8').startsWith(markdown(rows, Object.keys(rows[0]))));
+  const page = fs.readFileSync(base + '.html', 'utf8');
+  assert.deepEqual(JSON.parse(page.match(/<script id="ranking-data" type="application\/json">(.*?)<\/script>/s)[1]).rows, rows);
+  assert(fs.readFileSync(path.join(directory, 'teams/README.md'), 'utf8').includes('| [xGA](xGA/xGA.md) | 预期失球 |'));
+  assert(!fs.existsSync(path.join(directory, 'players/xGA')));
+});
+
+test('xGA真实0参与统计，单侧缺失与无效值不补零，无样本不排名，提醒仅写MD', (t) => {
+  const f = fixture(t);
+  const data = readMatches(f.context, f.history);
+  const first = data.matches.find((match) => match.id === '11').files['techStats.json'].fullMatch.xG;
+  delete first.home;
+  first.away = 0;
+  const second = data.matches.find((match) => match.id === '12').files['techStats.json'].fullMatch.xG;
+  second.home = -1;
+  second.away = 'invalid';
+  const report = buildReport(f.context, data, normalize(f.context, data), { ...f.options, metrics: ['xga'] });
+  assert.deepEqual(report.teams.rankings.xga.items.map((item) => [item.id, item.value, item.rank, item.validSamples, item.missingSamples]), [['1', 0, 1, 1, 1], ['2', undefined, undefined, 0, 2]]);
+  assert.equal(report.missingData.length, 3);
+  assert(report.missingData.every((item) => item.metric === 'xga' && item.field === 'EXPECTED_GOALS'));
+  const directory = writeReport(f.context, report);
+  const base = path.join(directory, 'teams/xGA/xGA');
+  assert(fs.readFileSync(base + '.md', 'utf8').includes('## 待补数据'));
+  assert(fs.readFileSync(base + '.md', 'utf8').includes('EXPECTED_GOALS'));
+  assert(!fs.readFileSync(base + '.html', 'utf8').includes('未纳入统计'));
+  const rows = JSON.parse(fs.readFileSync(base + '.json', 'utf8'));
+  assert.equal(rows[1]['预期失球'], null);
+  assert.equal(rows[1]['排名'], null);
+  assert(!fs.readFileSync(base + '.json', 'utf8').includes('reason'));
+});
+
+test('xGA同值并列，副本冲突比赛不进入累计', (t) => {
+  const f = fixture(t);
+  const options = { ...f.options, metrics: ['xga'] };
+  const build = () => {
+    const data = readMatches(f.context, f.history);
+    return buildReport(f.context, data, normalize(f.context, data), options);
+  };
+  assert.deepEqual(build().teams.rankings.xga.items.map((item) => [item.value, item.rank]), [[1.9, 1], [1.9, 1]]);
+  const file = f.fileFor(0, '11', 'techStats.json');
+  const tech = JSON.parse(fs.readFileSync(file, 'utf8'));
+  tech.fullMatch.xG.away = 9;
+  fs.writeFileSync(file, JSON.stringify(tech));
+  const report = build();
+  assert(report.quality.some((item) => item.code === 'copyConflict' && item.matchId === '11'));
+  assert.deepEqual(report.teams.rankings.xga.items.map((item) => [item.id, item.value, item.validSamples, item.missingSamples]), [['2', 0.7, 1, 1], ['1', 1.2, 1, 1]]);
+});
+
 test('球队两项转化率按同样本累计相除，支持范围筛选及一致的三格式输出', (t) => {
   const f = fixture(t);
   const dataset = readMatches(f.context, f.history);

@@ -4,4 +4,5 @@ module.exports = {
   bundesliga: { leagueId: '37', okoooLeagueId: '35', name: '德甲' },
   laLiga: { leagueId: '62', okoooLeagueId: '8', name: '西甲' },
   serieA: { leagueId: '40', okoooLeagueId: '23', name: '意甲' },
+  championsLeague: { leagueId: '69', okoooLeagueId: '7', name: '欧冠' },
 };

@@ -38,7 +38,7 @@ function normalize(context, dataset) {
           const candidates = Object.values(section).filter((value) => value.kind === metric.field);
           if (candidates.length !== 1) continue;
           let valueSide = side;
-          // 被射门读取同一比赛的对方数值，单队筛选也不依赖对手是否参与排名。
+          // 被射门与预期失球读取同场对方数值，单队筛选不依赖对手是否参与排名。
           if (metric.side === 'opponent') valueSide = side === 'home' ? 'away' : 'home';
           const raw = candidates[0][valueSide];
           const value = numberValue(raw);

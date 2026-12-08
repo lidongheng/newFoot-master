@@ -63,6 +63,7 @@ const catalog = [
   { id: 'shotConversionRate', label: '射门转化率', entity: 'teams', source: 'derived', field: 'shots', unit: '%', additive: false, aggregation: 'conversionRate' },
   { id: 'shotOnTargetConversionRate', label: '射正转化率', entity: 'teams', source: 'derived', field: 'shotsOnTarget', unit: '%', additive: false, aggregation: 'conversionRate' },
   { id: 'shotsAgainst', label: '被对手射门', entity: 'teams', source: 'techStats', field: 'SHOOT', side: 'opponent', unit: '次', additive: true, order: 'asc' },
+  { id: 'xga', label: '预期失球', entity: 'teams', source: 'techStats', field: 'EXPECTED_GOALS', side: 'opponent', unit: '预期进球', additive: true, order: 'asc' },
   { id: 'averageShotsAgainst', label: '场均被对手射门', entity: 'teams', source: 'derived', field: 'shotsAgainst', unit: '次/场', additive: false, aggregation: 'average', order: 'asc' },
 ];
 for (const metric of catalog) {

@@ -79,6 +79,34 @@ test('四大联赛78条名称完整、唯一，与赛程球队一一对应', () 
   assert.equal(loadLeague('laLiga').byName.get('赫塔费'), '98');
 });
 
+test('默认包含欧冠，支持欧冠单独或与联赛组合运行', () => {
+  assert.deepEqual(parseOptions([]).leagues, ['epl', 'bundesliga', 'laLiga', 'serieA', 'championsLeague']);
+  assert.deepEqual(parseOptions(['--leagues', 'championsLeague']).leagues, ['championsLeague']);
+  assert.deepEqual(parseOptions(['--leagues', 'epl,championsLeague']).leagues, ['epl', 'championsLeague']);
+});
+
+test('欧冠36条映射覆盖正赛球队，资格赛阶段在校验前已排除', () => {
+  const l = loadLeague('championsLeague');
+  assert.equal(l.byName.size, 36);
+  assert.equal(l.data.arrTeam.length, 36);
+  assert.equal(l.byName.get('里斯本竞技'), '466');
+  assert.equal(l.byName.get('萨巴赫'), '35445');
+  assert.equal(Object.hasOwn(l.data.jh, 'G28780'), false);
+  assert.equal(Object.hasOwn(l.data.jh, 'G29090A'), true);
+  const matches = collectMatches(l, dateWindow('20261208'));
+  assert.equal(matches.length, 9);
+});
+
+test('欧冠正赛保留后续淘汰赛，排除资格赛和积分统计并递归去重', () => {
+  const { mainStageSchedule } = require('../utils/cupStages');
+  const row = (id) => [id, 103, 0, '2026-12-06 22:00', 1, 2, ''];
+  const schedule = mainStageSchedule({ arrTeam: [[1], [2], [3]], stageKinds: [[1, 0], [2, 1], [3, 0]],
+    rounds: { G1: [row(1)], G2A: [row(2)], G3: [[1, 2, 0, 0, row(3), row(4)], row(3)], S2A: [[1, 2]] } });
+  const l = { ...league(), slug: 'championsLeague', type: 'cup', data: { jh: schedule.rounds } };
+  assert.deepEqual(collectMatches(l, options).map((match) => match.id), [2, 3, 4]);
+  assert.deepEqual(schedule.arrTeam, [[1], [2]]);
+});
+
 test('官方覆盖日期、结构、业务状态、重复记录、总数均校验', () => {
   assert.equal(parseOfficial(payload([officialRow()]), options).matches.length, 1);
   assert.throws(() => parseOfficial(payload([]), { ...options, date: '2026-12-05' }), /未覆盖/);

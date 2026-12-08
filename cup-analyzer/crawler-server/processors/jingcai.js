@@ -5,6 +5,7 @@ const cheerio = require('cheerio');
 const iconv = require('iconv-lite');
 const config = require('../config');
 const leagueMap = require('../config/jingcaiMap');
+const { mainStageSchedule } = require('../utils/cupStages');
 
 const API_URL = 'https://webapi.sporttery.cn/gateway/uniform/football/getMatchListV1.qry?clientCode=3001';
 const OKOOO_URL = 'https://www.okooo.com/jingcai/';
@@ -45,14 +46,14 @@ function parseOptions(args, now = Date.now()) {
     const flag = args[index];
     const value = args[index + 1];
     if (!['--date', '--leagues'].includes(flag) || seen.has(flag) || !value || value.startsWith('--')) {
-      throw new Error('参数格式：--date YYYYMMDD --leagues epl,bundesliga,laLiga,serieA，参数不可重复');
+      throw new Error(`参数格式：--date YYYYMMDD --leagues ${Object.keys(leagueMap).join(',')}，参数不可重复`);
     }
     seen.add(flag);
     if (flag === '--date') date = value;
     if (flag === '--leagues') {
       leagues = value.split(',');
       if (new Set(leagues).size !== leagues.length || leagues.some((slug) => !Object.hasOwn(leagueMap, slug))) {
-        throw new Error('首版 --leagues 支持 epl,bundesliga,laLiga,serieA，使用英文逗号分隔且不可重复');
+        throw new Error(`--leagues 支持 ${Object.keys(leagueMap).join(',')}，使用英文逗号分隔且不可重复`);
       }
     }
   }
@@ -63,12 +64,17 @@ function loadLeague(slug) {
   const league = config.cups[slug];
   const file = league.paths.cupScheduleData;
   if (!/^[sc]\d+(?:_\d+)?\.js$/.test(path.basename(file))) throw new Error(`无效赛程路径：${file}`);
-  const data = { jh: {} };
+  let data = { jh: {} };
   vm.runInNewContext(fs.readFileSync(file, 'utf8'), data, { filename: file, timeout: 5000 });
   const metadata = league.type === 'league' ? data.arrLeague : data.arrCup;
   const season = league.type === 'league' ? metadata?.[4] : metadata?.[7];
   if (String(metadata?.[0]) !== league.cupSerial || !/^\d{4}(-\d{4})?$/.test(season) || !Array.isArray(data.arrTeam)) {
     throw new Error(`赛程元数据异常：${file}`);
+  }
+  if (league.type === 'cup' && league.mainStageOnly) {
+    // 正赛映射不包含资格赛球队，先筛选阶段及球队，再执行完整性校验。
+    const main = mainStageSchedule({ arrTeam: data.arrTeam, rounds: data.jh, stageKinds: data.arrCupKind });
+    data = { ...data, arrTeam: main.arrTeam, jh: main.rounds };
   }
   const teamConfig = JSON.parse(fs.readFileSync(path.join(path.dirname(file), 'config.json'), 'utf8'));
   const byName = new Map();
