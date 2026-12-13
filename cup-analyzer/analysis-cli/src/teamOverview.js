@@ -62,8 +62,18 @@ function readOdds(file, league, season, market, teams) {
   return { odds, source: { file, ...metadata } };
 }
 
-function oddsLine(label, odds, teamName) {
-  if (!Object.hasOwn(odds, teamName)) throw new Error(`缺少${teamName}的${label}。`);
+function readOptionalOdds(file, league, season, market, teams, allowMissing) {
+  // Only an explicitly allowed, absent file is unavailable; malformed files still fail validation.
+  if (allowMissing && !fs.existsSync(file)) return null;
+  return readOdds(file, league, season, market, teams);
+}
+
+function oddsLine(label, odds, teamName, allowUnquotedTeam = false) {
+  if (odds === null) return `${label}：暂无数据`;
+  if (!Object.hasOwn(odds, teamName)) {
+    if (allowUnquotedTeam) return `${label}：暂无报价`;
+    throw new Error(`缺少${teamName}的${label}。`);
+  }
   const value = odds[teamName];
   const values = Object.values(odds);
   if (values.some((item) => typeof item !== 'number' || !Number.isFinite(item) || item <= 1)) throw new Error(`${label}包含无效赔率。`);
@@ -178,16 +188,23 @@ function monthlyScheduleParagraph(teamName, report, league, season, aliases = []
   return `球队未来一个月赛程：\n${fixtures.join('\n')}`;
 }
 
-function profilePlayers(markdown) {
+function rosterLines(markdown) {
   const lines = markdown.split(/\r?\n/);
   const start = lines.findIndex((line) => /^##\s+.*球队阵容\s*$/.test(line));
   if (start === -1) throw new Error('画像缺少球队阵容段落。');
-  const players = new Map();
+  const entries = [];
   for (const line of lines.slice(start + 1)) {
     // 仅截取位置分组大名单，不能混入预测首发、替补的简略球员文案。
     if (/^##\s/.test(line) || /^###\s*预测/.test(line)) break;
     if (!line.includes('：') || /^#/.test(line)) continue;
-    const roster = line.slice(line.indexOf('：') + 1).trim();
+    entries.push(line.slice(line.indexOf('：') + 1).trim());
+  }
+  return entries;
+}
+
+function profilePlayers(markdown) {
+  const players = new Map();
+  for (const roster of rosterLines(markdown)) {
     for (const match of roster.matchAll(/(?:^|、)(\d+)-[^()\r\n]+\([^()\r\n]+\)(?=、|$)/g)) {
       const number = String(Number(match[1]));
       if (players.has(number)) throw new Error(`画像阵容球衣号重复：${number}`);
@@ -198,7 +215,19 @@ function profilePlayers(markdown) {
   return players;
 }
 
-function keyPlayers(rows, profile, markdown) {
+function explicitProfilePlayer(link, profile, markdown) {
+  const matches = profile.players.filter((player) => player.name === link.name);
+  if (matches.length !== 1 || !/^\d+$/.test(link.number)) throw new Error(`无法唯一核对已登记球员：${link.name}`);
+  const { number } = matches[0];
+  if (number !== null && String(number) !== link.number) throw new Error(`已登记球衣号与画像冲突：${link.name}`);
+  const prefix = number === null ? link.name : `${number}-${link.name}`;
+  const entries = rosterLines(markdown).flatMap((line) => line.split('、')).filter((entry) =>
+    entry.startsWith(prefix + '(') && entry.endsWith(')'));
+  if (entries.length !== 1) throw new Error(`画像阵容无法唯一关联已登记球员：${link.name}`);
+  return link.number + '-' + entries[0].slice(number === null ? 0 : String(number).length + 1);
+}
+
+function keyPlayers(rows, profile, markdown, links = {}) {
   if (!Array.isArray(rows) || !rows.length) throw new Error('关键球员报告无有效球员数据。');
   if (!Array.isArray(profile.players)) throw new Error('画像JSON缺少球员名单。');
   const roster = profilePlayers(markdown);
@@ -206,7 +235,9 @@ function keyPlayers(rows, profile, markdown) {
   const numbers = new Map();
   for (const row of rows) {
     const id = row['球员ID'];
-    const rawNumber = row['球衣号'];
+    // 按已核对的球探 ID 使用当前阵容号码，原始逐场号码与首发对比报告仍各自保留。
+    const link = links[id];
+    const rawNumber = link ? link.number : row['球衣号'];
     if (typeof id !== 'string' || !/^[1-9]\d*$/.test(id)) throw new Error('关键球员ID无效。');
     if (typeof row['关键指标'] !== 'string' || !row['关键指标']) throw new Error(`球员${id}缺少关键指标。`);
     const metrics = row['关键指标'].split('；').map((item) => {
@@ -230,23 +261,28 @@ function keyPlayers(rows, profile, markdown) {
     }
   }
   if (!selected.size) throw new Error('关键球员报告没有正数关键指标。');
-  return [...selected.values()].map((player) => {
+  return [...selected].map(([id, player]) => {
     if (player.statuses.size !== 2) throw new Error(`球衣号${player.number}缺少首发或不首发行。`);
+    const labels = metricOrder.filter((label) => player.metrics.includes(label));
+    if (Object.hasOwn(links, id)) return explicitProfilePlayer(links[id], profile, markdown) + '，' + labels.join('，');
     const matches = profile.players.filter((item) => item.number !== null && item.number !== undefined && String(item.number) === player.number);
     if (matches.length !== 1 || !roster.has(player.number)) throw new Error(`球衣号${player.number}无法唯一关联画像。`);
-    const labels = metricOrder.filter((label) => player.metrics.includes(label));
     return roster.get(player.number) + '，' + labels.join('，');
   });
 }
 
-function buildOverview(team, season, xg, strength, keys, profile, profileMarkdown, winnerOdds, relegationOdds, schedule, monthlySchedule, league) {
+function buildOverview(team, season, xg, strength, keys, profile, profileMarkdown, winnerOdds, relegationOdds, schedule, monthlySchedule, league, playerLinks) {
   if (xg['球队'] !== team.name || strength['球队'] !== team.name) throw new Error('报告球队与配置不匹配。');
   if (profile.teamId !== team.id || profile.season !== season || profile.chineseName !== team.name) throw new Error('画像球队或赛季与配置不匹配。');
   if (rank(xg, '名次') !== rank(strength, '积分排名')) throw new Error('两份报告的球队积分排名不一致，请核对统计范围。');
   const first = `${team.name}，联赛排名第${rank(xg, '名次')}，场均xG ${numberField(xg, '场均xG', false, 0).toFixed(2)}，排名第${rank(xg, '场均xG排名')}，场均射门${numberField(xg, '场均射门', false, 0).toFixed(2)}，排名第${rank(xg, '场均射门排名')}，实际进球与预期进球差值${numberField(xg, '实际进球-xG').toFixed(2)}，排名第${rank(xg, '实际进球-xG排名')}，总亚盘赢率${numberField(xg, '总亚盘赢盘率（%）', false, 0, 100)}%，排名第${rank(xg, '总亚盘排名')}，大球率${numberField(xg, '大球率（%）', false, 0, 100)}%，排名第${rank(xg, '总大小盘排名')}`;
   const second = `球队战力方面，球队积${numberField(strength, '积分', true)}分排名第${rank(strength, '积分排名')}，胜场数${numberField(strength, '胜场', true, 0)}场，排名第${rank(strength, '胜场排名')}，主场胜场数${numberField(strength, '主场胜场', true, 0)}场，排名第${rank(strength, '主场胜场排名')}，球队总身价${numberField(strength, '球队总身价（万）', false, 0)}万，排名第${rank(strength, '球队总身价排名')}`;
-  const third = '关键球员：\n' + keyPlayers(keys, profile, profileMarkdown).join('\n');
-  const odds = [oddsLine('争冠赔率', winnerOdds, team.name), oddsLine('降级赔率', relegationOdds, team.name)].join('\n');
+  const third = '关键球员：\n' + keyPlayers(keys, profile, profileMarkdown, playerLinks).join('\n');
+  // 荷甲降级市场只对部分球队报价，未报价的球队仍可生成其他概览内容。
+  const odds = [
+    oddsLine('争冠赔率', winnerOdds, team.name),
+    oddsLine('降级赔率', relegationOdds, team.name, league === 'eredivisie'),
+  ].join('\n');
   return [first, second, odds, scheduleParagraph(team.name, schedule), third, monthlyScheduleParagraph(team.name, monthlySchedule, league, season, team.aliases)];
 }
 
@@ -264,21 +300,39 @@ function generateLeague(context, season) {
   let schedule;
   let winnerOdds;
   let relegationOdds;
+  let playerLinks;
   let inputError;
   try {
     const root = path.join(context.directory, 'teamAgent');
+    const playerLinksFile = path.join(context.directory, 'data', '球队概览球员关联.json');
+    if (context.league === 'eredivisie' && fs.existsSync(playerLinksFile)) {
+      const data = JSON.parse(fs.readFileSync(playerLinksFile, 'utf8'));
+      if (data.season === season) {
+        playerLinks = data.teams;
+        sources.push({ file: playerLinksFile, sources: data.sources });
+      }
+    }
     const story = readReport(path.join(root, 'xG告诉我们的故事.html'), 'xG告诉我们的故事', context.league, season);
     const power = readReport(path.join(root, '球队战力.html'), '球队战力', context.league, season);
     const difficulty = readReport(path.join(root, '赛程难度排行榜.html'), '赛程难度排行榜', context.league, season);
     if (!difficulty.source.description.includes('每队取状态为0、开赛时间晚于统计时刻的最近5场联赛比赛。')) throw new Error('第四步报告范围不是按开球时间选择的未来5场联赛比赛。');
-    const winner = readOdds(path.join(context.directory, 'data', '冠军赔率.json'), context.league, season, 'winner', context.teams);
-    const relegation = readOdds(path.join(context.directory, 'data', '降级赔率.json'), context.league, season, 'relegation', context.teams);
+    const winnerFile = path.join(context.directory, 'data', '冠军赔率.json');
+    const relegationFile = path.join(context.directory, 'data', '降级赔率.json');
+    const allowMissingOdds = context.league === 'eredivisie';
+    const winner = readOptionalOdds(winnerFile, context.league, season, 'winner', context.teams, allowMissingOdds);
+    const relegation = readOptionalOdds(relegationFile, context.league, season, 'relegation', context.teams, allowMissingOdds);
     xg = indexTeams(story.rows, 'xG告诉我们的故事');
     strength = indexTeams(power.rows, '球队战力');
     schedule = indexTeams(difficulty.rows, '赛程难度排行榜');
-    winnerOdds = winner.odds;
-    relegationOdds = relegation.odds;
-    sources.push(story.source, power.source, difficulty.source, winner.source, relegation.source);
+    winnerOdds = winner === null ? null : winner.odds;
+    relegationOdds = relegation === null ? null : relegation.odds;
+    sources.push(
+      story.source,
+      power.source,
+      difficulty.source,
+      winner === null ? { file: winnerFile, status: 'missing' } : winner.source,
+      relegation === null ? { file: relegationFile, status: 'missing' } : relegation.source,
+    );
   } catch (error) {
     inputError = error;
   }
@@ -298,7 +352,7 @@ function generateLeague(context, season) {
       const profileMarkdownFile = path.join(profileRoot, team.name + '.md');
       teamSources.push({ file: profileFile }, { file: profileMarkdownFile });
       const profile = JSON.parse(fs.readFileSync(profileFile, 'utf8'));
-      const paragraphs = buildOverview(team, season, xg.get(team.name), strength.get(team.name), keyReport.rows, profile, fs.readFileSync(profileMarkdownFile, 'utf8'), winnerOdds, relegationOdds, schedule.get(team.name), monthlyReport, context.league);
+      const paragraphs = buildOverview(team, season, xg.get(team.name), strength.get(team.name), keyReport.rows, profile, fs.readFileSync(profileMarkdownFile, 'utf8'), winnerOdds, relegationOdds, schedule.get(team.name), monthlyReport, context.league, playerLinks?.[team.id]);
       const rendered = renderOverview(paragraphs);
       const files = [path.join(directory, '球队概览.md'), path.join(directory, '球队概览.html')];
       // 关联、数值校验和两种格式渲染全部完成后，才覆盖该队报告。

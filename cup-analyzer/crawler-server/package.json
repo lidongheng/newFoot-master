@@ -54,10 +54,12 @@
     "db:init:serieA": "node processors/teamDatabaseInitializer.js --league serieA",
     "db:init:laLiga": "node processors/teamDatabaseInitializer.js --league laLiga",
     "db:init:bundesliga": "node processors/teamDatabaseInitializer.js --league bundesliga",
+    "db:init:eredivisie": "node processors/teamDatabaseInitializer.js --league eredivisie",
     "db:players:sync:epl": "node processors/teamPlayersSync.js --league epl",
     "db:players:sync:serieA": "node processors/teamPlayersSync.js --league serieA",
     "db:players:sync:laLiga": "node processors/teamPlayersSync.js --league laLiga",
-    "db:players:sync:bundesliga": "node processors/teamPlayersSync.js --league bundesliga"
+    "db:players:sync:bundesliga": "node processors/teamPlayersSync.js --league bundesliga",
+    "db:players:sync:eredivisie": "node processors/teamPlayersSync.js --league eredivisie"
   },
   "keywords": ["world-cup", "champions-league", "crawler", "football"],
   "author": "donghengli",

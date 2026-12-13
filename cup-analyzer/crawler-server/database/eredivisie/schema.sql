@@ -1,0 +1,21 @@
+CREATE TABLE IF NOT EXISTS players (
+  person_id INTEGER PRIMARY KEY,
+  person_name TEXT,
+  attr TEXT,
+  shirt_number TEXT,
+  person_en_name TEXT,
+  caps INTEGER,
+  lineups INTEGER,
+  goals INTEGER,
+  assists INTEGER,
+  rescues INTEGER,
+  stats_season TEXT,
+  stats_league_serial INTEGER,
+  ability INTEGER,
+  position TEXT,
+  age TEXT,
+  social_status TEXT,
+  nationality TEXT,
+  height INTEGER,
+  weight INTEGER
+);

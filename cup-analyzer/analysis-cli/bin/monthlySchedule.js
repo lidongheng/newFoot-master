@@ -52,7 +52,7 @@ function buildRows(profile, teamId, season) {
   const matchTime = schedule.anchorTime;
   const start = parseBeijingTime(matchTime);
   const end = start + 30 * 24 * hour;
-  if (!Array.isArray(schedule.recentMatches) || schedule.recentMatches.length > 3 || !schedule.currentMatch) {
+  if (!Array.isArray(schedule.recentMatches) || !schedule.currentMatch) {
     throw new Error('画像赛程缺少最近3场或本场结构化数据，请重新生成球队赛程及画像。');
   }
   const unique = new Map();
@@ -91,10 +91,13 @@ function buildRows(profile, teamId, season) {
     matches.push({ ...match, timestamp, round: roundLabel(match) });
   }
   matches.sort((a, b) => a.timestamp - b.timestamp || a.matchId.localeCompare(b.matchId, 'en', { numeric: true }));
+  // 画像保存整个近况窗口，报告只取按实际开球时间排序后的最近三场。
+  const recentIds = new Set(matches.filter((match) => match.phase === '已完赛').slice(-3).map((match) => match.matchId));
   const rows = [];
   const times = [];
   let currentInterval = '无上一场已完赛数据，无法计算';
   for (const match of matches) {
+    if (match.phase === '已完赛' && !recentIds.has(match.matchId)) continue;
     let interval = '';
     let level = '';
     if (times.length) {

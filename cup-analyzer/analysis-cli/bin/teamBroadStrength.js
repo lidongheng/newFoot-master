@@ -10,7 +10,7 @@ const { indexTeams } = require('../src/reportInputs');
 const { markdown, html } = require('../src/renderers');
 
 const title = '球队广实排行榜';
-const leagues = ['epl', 'laLiga', 'serieA', 'bundesliga'];
+const leagues = ['epl', 'laLiga', 'serieA', 'bundesliga', 'eredivisie'];
 const metrics = ['standings', 'totalMarketValue', 'averageXg', 'averageShots', 'goalsMinusXg'];
 const columns = ['广实排名', '球队', '广实排名分', '联赛排名', '身价排名', '进攻效率排名', '防守效率排名', '进攻指标平均排名', '场均xG排名', '场均射门排名', '实际进球-xG排名', '积分', '总身价（万）', '场均xG', '场均射门', '实际进球-xG', '失球数'];
 const decimalColumns = ['广实排名分', '进攻指标平均排名', '场均xG', '场均射门', '实际进球-xG'];
@@ -104,7 +104,7 @@ function writeReport(context, inputs, sources) {
 function main(args) {
   parseArgs({ args, strict: true, allowPositionals: false, options: { league: { type: 'string' }, season: { type: 'string' } } });
   const options = parseOptions(args);
-  if (!leagues.includes(options.league)) throw new Error('球队广实排行榜仅支持英超、西甲、意甲、德甲。');
+  if (!leagues.includes(options.league)) throw new Error('球队广实排行榜仅支持英超、西甲、意甲、德甲、荷甲。');
   const context = loadContext(options);
   const inputs = {};
   const sources = metrics.map((metric) => {

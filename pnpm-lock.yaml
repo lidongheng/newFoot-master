@@ -622,6 +622,266 @@ importers:
         specifier: 7.3.8
         version: 7.3.8(@types/node@26.5.0)(less@4.9.1)(terser@5.51.2)
 
+  cup-analyzer/eredivisie/team-app-shared:
+    dependencies:
+      vue:
+        specifier: 3.5.46
+        version: 3.5.46
+    devDependencies:
+      '@vitejs/plugin-vue':
+        specifier: 6.1.1
+        version: 6.1.1(vite@7.3.8(@types/node@26.5.0)(less@4.9.1)(terser@5.51.2))(vue@3.5.46)
+      vite:
+        specifier: 7.3.8
+        version: 7.3.8(@types/node@26.5.0)(less@4.9.1)(terser@5.51.2)
+
+  cup-analyzer/eredivisie/teamAgent:
+    dependencies:
+      vue:
+        specifier: 3.5.46
+        version: 3.5.46
+    devDependencies:
+      '@vitejs/plugin-vue':
+        specifier: 6.1.1
+        version: 6.1.1(vite@7.3.8(@types/node@26.5.0)(less@4.9.1)(terser@5.51.2))(vue@3.5.46)
+      vite:
+        specifier: 7.3.8
+        version: 7.3.8(@types/node@26.5.0)(less@4.9.1)(terser@5.51.2)
+
+  cup-analyzer/eredivisie/teamAgent/ADO_Den_Haag:
+    dependencies:
+      '@eredivisie/team-app-shared':
+        specifier: workspace:*
+        version: link:../../team-app-shared
+      vue:
+        specifier: 3.5.46
+        version: 3.5.46
+    devDependencies:
+      vite:
+        specifier: 7.3.8
+        version: 7.3.8(@types/node@26.5.0)(less@4.9.1)(terser@5.51.2)
+
+  cup-analyzer/eredivisie/teamAgent/AFC_Ajax:
+    dependencies:
+      '@eredivisie/team-app-shared':
+        specifier: workspace:*
+        version: link:../../team-app-shared
+      vue:
+        specifier: 3.5.46
+        version: 3.5.46
+    devDependencies:
+      vite:
+        specifier: 7.3.8
+        version: 7.3.8(@types/node@26.5.0)(less@4.9.1)(terser@5.51.2)
+
+  cup-analyzer/eredivisie/teamAgent/AZ_Alkmaar:
+    dependencies:
+      '@eredivisie/team-app-shared':
+        specifier: workspace:*
+        version: link:../../team-app-shared
+      vue:
+        specifier: 3.5.46
+        version: 3.5.46
+    devDependencies:
+      vite:
+        specifier: 7.3.8
+        version: 7.3.8(@types/node@26.5.0)(less@4.9.1)(terser@5.51.2)
+
+  cup-analyzer/eredivisie/teamAgent/Excelsior_SBV:
+    dependencies:
+      '@eredivisie/team-app-shared':
+        specifier: workspace:*
+        version: link:../../team-app-shared
+      vue:
+        specifier: 3.5.46
+        version: 3.5.46
+    devDependencies:
+      vite:
+        specifier: 7.3.8
+        version: 7.3.8(@types/node@26.5.0)(less@4.9.1)(terser@5.51.2)
+
+  cup-analyzer/eredivisie/teamAgent/FC_Twente_Enschede:
+    dependencies:
+      '@eredivisie/team-app-shared':
+        specifier: workspace:*
+        version: link:../../team-app-shared
+      vue:
+        specifier: 3.5.46
+        version: 3.5.46
+    devDependencies:
+      vite:
+        specifier: 7.3.8
+        version: 7.3.8(@types/node@26.5.0)(less@4.9.1)(terser@5.51.2)
+
+  cup-analyzer/eredivisie/teamAgent/FC_Utrecht:
+    dependencies:
+      '@eredivisie/team-app-shared':
+        specifier: workspace:*
+        version: link:../../team-app-shared
+      vue:
+        specifier: 3.5.46
+        version: 3.5.46
+    devDependencies:
+      vite:
+        specifier: 7.3.8
+        version: 7.3.8(@types/node@26.5.0)(less@4.9.1)(terser@5.51.2)
+
+  cup-analyzer/eredivisie/teamAgent/Feyenoord:
+    dependencies:
+      '@eredivisie/team-app-shared':
+        specifier: workspace:*
+        version: link:../../team-app-shared
+      vue:
+        specifier: 3.5.46
+        version: 3.5.46
+    devDependencies:
+      vite:
+        specifier: 7.3.8
+        version: 7.3.8(@types/node@26.5.0)(less@4.9.1)(terser@5.51.2)
+
+  cup-analyzer/eredivisie/teamAgent/Fortuna_Sittard:
+    dependencies:
+      '@eredivisie/team-app-shared':
+        specifier: workspace:*
+        version: link:../../team-app-shared
+      vue:
+        specifier: 3.5.46
+        version: 3.5.46
+    devDependencies:
+      vite:
+        specifier: 7.3.8
+        version: 7.3.8(@types/node@26.5.0)(less@4.9.1)(terser@5.51.2)
+
+  cup-analyzer/eredivisie/teamAgent/Go_Ahead_Eagles:
+    dependencies:
+      '@eredivisie/team-app-shared':
+        specifier: workspace:*
+        version: link:../../team-app-shared
+      vue:
+        specifier: 3.5.46
+        version: 3.5.46
+    devDependencies:
+      vite:
+        specifier: 7.3.8
+        version: 7.3.8(@types/node@26.5.0)(less@4.9.1)(terser@5.51.2)
+
+  cup-analyzer/eredivisie/teamAgent/Groningen:
+    dependencies:
+      '@eredivisie/team-app-shared':
+        specifier: workspace:*
+        version: link:../../team-app-shared
+      vue:
+        specifier: 3.5.46
+        version: 3.5.46
+    devDependencies:
+      vite:
+        specifier: 7.3.8
+        version: 7.3.8(@types/node@26.5.0)(less@4.9.1)(terser@5.51.2)
+
+  cup-analyzer/eredivisie/teamAgent/NEC_Nijmegen:
+    dependencies:
+      '@eredivisie/team-app-shared':
+        specifier: workspace:*
+        version: link:../../team-app-shared
+      vue:
+        specifier: 3.5.46
+        version: 3.5.46
+    devDependencies:
+      vite:
+        specifier: 7.3.8
+        version: 7.3.8(@types/node@26.5.0)(less@4.9.1)(terser@5.51.2)
+
+  cup-analyzer/eredivisie/teamAgent/PEC_Zwolle:
+    dependencies:
+      '@eredivisie/team-app-shared':
+        specifier: workspace:*
+        version: link:../../team-app-shared
+      vue:
+        specifier: 3.5.46
+        version: 3.5.46
+    devDependencies:
+      vite:
+        specifier: 7.3.8
+        version: 7.3.8(@types/node@26.5.0)(less@4.9.1)(terser@5.51.2)
+
+  cup-analyzer/eredivisie/teamAgent/PSV_Eindhoven:
+    dependencies:
+      '@eredivisie/team-app-shared':
+        specifier: workspace:*
+        version: link:../../team-app-shared
+      vue:
+        specifier: 3.5.46
+        version: 3.5.46
+    devDependencies:
+      vite:
+        specifier: 7.3.8
+        version: 7.3.8(@types/node@26.5.0)(less@4.9.1)(terser@5.51.2)
+
+  cup-analyzer/eredivisie/teamAgent/SC_Cambuur:
+    dependencies:
+      '@eredivisie/team-app-shared':
+        specifier: workspace:*
+        version: link:../../team-app-shared
+      vue:
+        specifier: 3.5.46
+        version: 3.5.46
+    devDependencies:
+      vite:
+        specifier: 7.3.8
+        version: 7.3.8(@types/node@26.5.0)(less@4.9.1)(terser@5.51.2)
+
+  cup-analyzer/eredivisie/teamAgent/SC_Heerenveen:
+    dependencies:
+      '@eredivisie/team-app-shared':
+        specifier: workspace:*
+        version: link:../../team-app-shared
+      vue:
+        specifier: 3.5.46
+        version: 3.5.46
+    devDependencies:
+      vite:
+        specifier: 7.3.8
+        version: 7.3.8(@types/node@26.5.0)(less@4.9.1)(terser@5.51.2)
+
+  cup-analyzer/eredivisie/teamAgent/SC_Telstar:
+    dependencies:
+      '@eredivisie/team-app-shared':
+        specifier: workspace:*
+        version: link:../../team-app-shared
+      vue:
+        specifier: 3.5.46
+        version: 3.5.46
+    devDependencies:
+      vite:
+        specifier: 7.3.8
+        version: 7.3.8(@types/node@26.5.0)(less@4.9.1)(terser@5.51.2)
+
+  cup-analyzer/eredivisie/teamAgent/Sparta_Rotterdam:
+    dependencies:
+      '@eredivisie/team-app-shared':
+        specifier: workspace:*
+        version: link:../../team-app-shared
+      vue:
+        specifier: 3.5.46
+        version: 3.5.46
+    devDependencies:
+      vite:
+        specifier: 7.3.8
+        version: 7.3.8(@types/node@26.5.0)(less@4.9.1)(terser@5.51.2)
+
+  cup-analyzer/eredivisie/teamAgent/Willem_II:
+    dependencies:
+      '@eredivisie/team-app-shared':
+        specifier: workspace:*
+        version: link:../../team-app-shared
+      vue:
+        specifier: 3.5.46
+        version: 3.5.46
+    devDependencies:
+      vite:
+        specifier: 7.3.8
+        version: 7.3.8(@types/node@26.5.0)(less@4.9.1)(terser@5.51.2)
+
   cup-analyzer/laLiga/team-app-shared:
     dependencies:
       vue:

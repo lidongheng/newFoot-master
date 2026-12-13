@@ -7,3 +7,4 @@ module.exports = {
   teamChineseName: '特尔斯达',
   teamEnglishName: 'SC Telstar',
 };
+

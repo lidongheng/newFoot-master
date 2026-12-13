@@ -4,7 +4,7 @@ const fs = require('node:fs');
 const os = require('node:os');
 const path = require('node:path');
 const iconv = require('iconv-lite');
-const { dateWindow, parseTime, parseOkooo, checkHandicaps, renderReport, run } = require('../processors/jingcai');
+const { dateWindow, parseTime, parseOkooo, checkHandicaps, renderReport, run, loadLeague } = require('../processors/jingcai');
 
 const options = { ...dateWindow('20261206'), leagues: ['serieA'] };
 const time = parseTime('2026-12-07 03:45');
@@ -102,6 +102,11 @@ test('澳客失败或页面异常仍生成原有结果，标记整份报告不�
       async () => Buffer.from('blocked'), async () => iconv.encode(html(), 'gb18030')]) {
       const result = await run(['--date', '20261206', '--leagues', 'serieA'], {
         clock: () => now, outputDir: directory, request: async () => ({ data }), requestOkooo,
+        readTitanCookie: () => { throw new Error('测试中的球探离线'); },
+        // 固定比赛状态，避免历史赛程更新为完赛后破坏待开赛场景。
+        load: () => ({ ...loadLeague('serieA'), data: { jh: {
+          R_1: [[2993885, 34, 0, '2026-12-07 03:45', 150, 189, '', '', '', '', 1.75]],
+        } } }),
       });
       const text = fs.readFileSync(result.file, 'utf8');
       const milan = result.results.find((row) => row.id === 2993885);

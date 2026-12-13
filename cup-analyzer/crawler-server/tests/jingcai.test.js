@@ -169,6 +169,7 @@ test('请求失败、业务失败、日期未覆盖均不覆盖已有报告；�
   const directory = fs.mkdtempSync(path.join(os.tmpdir(), 'jingcai-test-'));
   const file = path.join(directory, '2026-12-06-jingcai.md');
   const dependencies = { clock: () => now, outputDir: directory, load: () => league(),
+    readTitanCookie: () => { throw new Error('测试中的球探离线'); },
     requestOkooo: async () => { throw new Error('测试中的澳客离线'); } };
   fs.writeFileSync(file, '旧报告');
   try {

@@ -7,3 +7,4 @@ module.exports = {
   teamChineseName: '特温特',
   teamEnglishName: 'FC Twente Enschede',
 };
+

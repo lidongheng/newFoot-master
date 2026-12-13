@@ -7,3 +7,4 @@ module.exports = {
   teamChineseName: '鹿特丹斯巴达',
   teamEnglishName: 'Sparta Rotterdam',
 };
+

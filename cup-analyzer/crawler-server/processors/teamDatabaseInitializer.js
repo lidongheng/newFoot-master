@@ -3,7 +3,7 @@ const path = require('node:path');
 const { cups } = require('../config');
 const { initializeTeamDatabase } = require('../utils/teamDatabase');
 
-const supportedLeagues = ['epl', 'serieA', 'laLiga', 'bundesliga'];
+const supportedLeagues = ['epl', 'serieA', 'laLiga', 'bundesliga', 'eredivisie'];
 
 function initializeLeagueDatabases(leagueSlug) {
   const league = cups[leagueSlug];
@@ -32,7 +32,7 @@ if (require.main === module) {
   try {
     const args = process.argv.slice(2);
     if (args.length !== 2 || args[0] !== '--league' || !supportedLeagues.includes(args[1])) {
-      throw new Error('用法：node processors/teamDatabaseInitializer.js --league epl|serieA|laLiga|bundesliga');
+      throw new Error('用法：node processors/teamDatabaseInitializer.js --league epl|serieA|laLiga|bundesliga|eredivisie');
     }
     const result = initializeLeagueDatabases(args[1]);
     process.exitCode = result.failures.length > 0 ? 1 : 0;

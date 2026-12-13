@@ -5,12 +5,12 @@ const { crawlTeamPlayers } = require('../crawlers/teamPlayersCrawler');
 const { replacePlayers } = require('../utils/teamPlayersRepository');
 
 // 支持同步球员数据库的联赛及其球队数量；数量来自各联赛本地赛程。
-const leagueTeamCounts = { epl: 20, serieA: 20, laLiga: 20, bundesliga: 18 };
+const leagueTeamCounts = { epl: 20, serieA: 20, laLiga: 20, bundesliga: 18, eredivisie: 18 };
 
 function loadTargets(leagueSlug) {
   const league = cups[leagueSlug];
   if (!league || !Object.hasOwn(leagueTeamCounts, leagueSlug)) {
-    throw new Error(`不支持的联赛：${leagueSlug}（可选 epl / serieA / laLiga / bundesliga）`);
+    throw new Error(`不支持的联赛：${leagueSlug}（可选 epl / serieA / laLiga / bundesliga / eredivisie）`);
   }
   const root = path.join(league.paths.cupAnalyzer, 'teamAgent');
   const mapping = JSON.parse(fs.readFileSync(path.join(league.paths.cupAnalyzer, 'data/config.json'), 'utf8'));
@@ -30,13 +30,13 @@ function loadTargets(leagueSlug) {
     }
     usedIds.add(config.teamSerial);
     usedDqdIds.add(matches[0][0]);
-    return { team: entry.name, directory, qiutanTeamId: config.teamSerial, dqdTeamId: matches[0][0], season: config.season.replace('-', '/'), leagueSerial: config.leagueSerial, competitionName: league.chineseName, positionMap: mapping.positionMap };
+    return { team: entry.name, directory, qiutanTeamId: config.teamSerial, dqdTeamId: matches[0][0], season: config.season.replace('-', '/'), leagueSerial: config.leagueSerial, competitionName: league.chineseName, positionMap: mapping.positionMap, allowMultipleHeadCoaches: leagueSlug === 'eredivisie' };
   });
 }
 
 function selectTargets(args) {
   if ((args.length !== 2 && args.length !== 4) || args[0] !== '--league' || !Object.hasOwn(leagueTeamCounts, args[1]) || (args.length === 4 && args[2] !== '--team')) {
-    throw new Error('用法：node processors/teamPlayersSync.js --league epl|serieA|laLiga|bundesliga [--team 球队目录名]');
+    throw new Error('用法：node processors/teamPlayersSync.js --league epl|serieA|laLiga|bundesliga|eredivisie [--team 球队目录名]');
   }
   const leagueSlug = args[1];
   const leagueName = cups[leagueSlug].chineseName;

@@ -7,227 +7,205 @@ const { spawn } = require('child_process');
 const commandDelayMs = 500;
 
 // 按数组顺序逐队更新，未填写的其他属性沿用 squadTarget.js。
-// 中国时区 2026-12-12 至 2026-12-15 西甲第16轮比赛球队（联赛格式 s/R_*）。
+// 中国时区 2026-12-12 至 2026-12-14 荷甲第16轮比赛球队（联赛格式 s/R_*）；特温特-鹿特丹斯巴达官方延期至 2027-02-07。
 const targets = [
   {
-    leagueSerial: '31',
-    leagueSlug: 'laLiga',
+    leagueSerial: '16',
+    leagueSlug: 'eredivisie',
     season: '2026-2027',
-    teamSerial: '126', // 埃尔切（主队）vs 塞维利亚
-    matchTime: '2026-12-12 04:00:00',
+    teamSerial: '237', // 乌德勒支（主队）vs 福图纳锡塔德
+    matchTime: '2026-12-12 23:30:00',
     roundSerial: '16',
     isNation: false,
     matchByName: false,
-    teamChineseName: '埃尔切',
+    teamChineseName: '乌德勒支',
   },
   {
-    leagueSerial: '31',
-    leagueSlug: 'laLiga',
+    leagueSerial: '16',
+    leagueSlug: 'eredivisie',
     season: '2026-2027',
-    teamSerial: '86', // 塞维利亚（客队）vs 埃尔切
-    matchTime: '2026-12-12 04:00:00',
+    teamSerial: '274', // 福图纳锡塔德（客队）vs 乌德勒支
+    matchTime: '2026-12-12 23:30:00',
     roundSerial: '16',
     isNation: false,
     matchByName: false,
-    teamChineseName: '塞维利亚',
+    teamChineseName: '福图纳锡塔德',
   },
   {
-    leagueSerial: '31',
-    leagueSlug: 'laLiga',
+    leagueSerial: '16',
+    leagueSlug: 'eredivisie',
     season: '2026-2027',
-    teamSerial: '103', // 莱万特（主队）vs 阿拉维斯
-    matchTime: '2026-12-12 21:00:00',
+    teamSerial: '235', // 海伦芬（主队）vs 前进之鹰
+    matchTime: '2026-12-13 01:45:00',
     roundSerial: '16',
     isNation: false,
     matchByName: false,
-    teamChineseName: '莱万特',
+    teamChineseName: '海伦芬',
   },
   {
-    leagueSerial: '31',
-    leagueSlug: 'laLiga',
+    leagueSerial: '16',
+    leagueSlug: 'eredivisie',
     season: '2026-2027',
-    teamSerial: '137', // 阿拉维斯（客队）vs 莱万特
-    matchTime: '2026-12-12 21:00:00',
+    teamSerial: '280', // 前进之鹰（客队）vs 海伦芬
+    matchTime: '2026-12-13 01:45:00',
     roundSerial: '16',
     isNation: false,
     matchByName: false,
-    teamChineseName: '阿拉维斯',
+    teamChineseName: '前进之鹰',
   },
   {
-    leagueSerial: '31',
-    leagueSlug: 'laLiga',
+    leagueSerial: '16',
+    leagueSlug: 'eredivisie',
     season: '2026-2027',
-    teamSerial: '107', // 比利亚雷亚尔（主队）vs 巴列卡诺
-    matchTime: '2026-12-12 23:15:00',
-    roundSerial: '16',
-    isNation: false,
-    matchByName: false,
-    teamChineseName: '比利亚雷亚尔',
-  },
-  {
-    leagueSerial: '31',
-    leagueSlug: 'laLiga',
-    season: '2026-2027',
-    teamSerial: '994', // 巴列卡诺（客队）vs 比利亚雷亚尔
-    matchTime: '2026-12-12 23:15:00',
-    roundSerial: '16',
-    isNation: false,
-    matchByName: false,
-    teamChineseName: '巴列卡诺',
-  },
-  {
-    leagueSerial: '31',
-    leagueSlug: 'laLiga',
-    season: '2026-2027',
-    teamSerial: '102', // 马拉加（主队）vs 巴塞罗那
-    matchTime: '2026-12-13 01:30:00',
-    roundSerial: '16',
-    isNation: false,
-    matchByName: false,
-    teamChineseName: '马拉加',
-  },
-  {
-    leagueSerial: '31',
-    leagueSlug: 'laLiga',
-    season: '2026-2027',
-    teamSerial: '84', // 巴塞罗那（客队）vs 马拉加
-    matchTime: '2026-12-13 01:30:00',
-    roundSerial: '16',
-    isNation: false,
-    matchByName: false,
-    teamChineseName: '巴塞罗那',
-  },
-  {
-    leagueSerial: '31',
-    leagueSlug: 'laLiga',
-    season: '2026-2027',
-    teamSerial: '96', // 皇家贝蒂斯（主队）vs 桑坦德竞技
+    teamSerial: '414', // 兹沃勒（主队）vs SBV精英
     matchTime: '2026-12-13 04:00:00',
     roundSerial: '16',
     isNation: false,
     matchByName: false,
-    teamChineseName: '皇家贝蒂斯',
+    teamChineseName: '兹沃勒',
   },
   {
-    leagueSerial: '31',
-    leagueSlug: 'laLiga',
+    leagueSerial: '16',
+    leagueSlug: 'eredivisie',
     season: '2026-2027',
-    teamSerial: '104', // 桑坦德竞技（客队）vs 皇家贝蒂斯
+    teamSerial: '270', // SBV精英（客队）vs 兹沃勒
     matchTime: '2026-12-13 04:00:00',
     roundSerial: '16',
     isNation: false,
     matchByName: false,
-    teamChineseName: '桑坦德竞技',
+    teamChineseName: 'SBV精英',
   },
   {
-    leagueSerial: '31',
-    leagueSlug: 'laLiga',
+    leagueSerial: '16',
+    leagueSlug: 'eredivisie',
     season: '2026-2027',
-    teamSerial: '109', // 马德里竞技（主队）vs 巴伦西亚
-    matchTime: '2026-12-13 21:00:00',
+    teamSerial: '254', // 埃因霍温（主队）vs 特尔斯达
+    matchTime: '2026-12-13 19:15:00',
     roundSerial: '16',
     isNation: false,
     matchByName: false,
-    teamChineseName: '马德里竞技',
+    teamChineseName: '埃因霍温',
   },
   {
-    leagueSerial: '31',
-    leagueSlug: 'laLiga',
+    leagueSerial: '16',
+    leagueSlug: 'eredivisie',
     season: '2026-2027',
-    teamSerial: '91', // 巴伦西亚（客队）vs 马德里竞技
-    matchTime: '2026-12-13 21:00:00',
+    teamSerial: '279', // 特尔斯达（客队）vs 埃因霍温
+    matchTime: '2026-12-13 19:15:00',
     roundSerial: '16',
     isNation: false,
     matchByName: false,
-    teamChineseName: '巴伦西亚',
+    teamChineseName: '特尔斯达',
   },
   {
-    leagueSerial: '31',
-    leagueSlug: 'laLiga',
+    leagueSerial: '16',
+    leagueSlug: 'eredivisie',
     season: '2026-2027',
-    teamSerial: '93', // 拉科鲁尼亚（主队）vs 毕尔巴鄂竞技
-    matchTime: '2026-12-13 23:15:00',
+    teamSerial: '225', // 威廉二世（主队）vs 海牙
+    matchTime: '2026-12-13 21:30:00',
     roundSerial: '16',
     isNation: false,
     matchByName: false,
-    teamChineseName: '拉科鲁尼亚',
+    teamChineseName: '威廉二世',
   },
   {
-    leagueSerial: '31',
-    leagueSlug: 'laLiga',
+    leagueSerial: '16',
+    leagueSlug: 'eredivisie',
     season: '2026-2027',
-    teamSerial: '92', // 毕尔巴鄂竞技（客队）vs 拉科鲁尼亚
-    matchTime: '2026-12-13 23:15:00',
+    teamSerial: '256', // 海牙（客队）vs 威廉二世
+    matchTime: '2026-12-13 21:30:00',
     roundSerial: '16',
     isNation: false,
     matchByName: false,
-    teamChineseName: '毕尔巴鄂竞技',
+    teamChineseName: '海牙',
   },
   {
-    leagueSerial: '31',
-    leagueSlug: 'laLiga',
+    leagueSerial: '16',
+    leagueSlug: 'eredivisie',
     season: '2026-2027',
-    teamSerial: '106', // 皇家社会（主队）vs 赫塔菲
-    matchTime: '2026-12-14 01:30:00',
+    teamSerial: '236', // 格罗宁根（主队）vs 费耶诺德
+    matchTime: '2026-12-13 21:30:00',
     roundSerial: '16',
     isNation: false,
     matchByName: false,
-    teamChineseName: '皇家社会',
+    teamChineseName: '格罗宁根',
   },
   {
-    leagueSerial: '31',
-    leagueSlug: 'laLiga',
+    leagueSerial: '16',
+    leagueSlug: 'eredivisie',
     season: '2026-2027',
-    teamSerial: '98', // 赫塔菲（客队）vs 皇家社会
-    matchTime: '2026-12-14 01:30:00',
+    teamSerial: '252', // 费耶诺德（客队）vs 格罗宁根
+    matchTime: '2026-12-13 21:30:00',
     roundSerial: '16',
     isNation: false,
     matchByName: false,
-    teamChineseName: '赫塔菲',
+    teamChineseName: '费耶诺德',
   },
   {
-    leagueSerial: '31',
-    leagueSlug: 'laLiga',
+    leagueSerial: '16',
+    leagueSlug: 'eredivisie',
     season: '2026-2027',
-    teamSerial: '82', // 皇家马德里（主队）vs 奥萨苏纳
-    matchTime: '2026-12-14 04:00:00',
+    teamSerial: '234', // 阿尔克马尔（主队）vs 奈梅亨
+    matchTime: '2026-12-13 23:45:00',
     roundSerial: '16',
     isNation: false,
     matchByName: false,
-    teamChineseName: '皇家马德里',
+    teamChineseName: '阿尔克马尔',
   },
   {
-    leagueSerial: '31',
-    leagueSlug: 'laLiga',
+    leagueSerial: '16',
+    leagueSlug: 'eredivisie',
     season: '2026-2027',
-    teamSerial: '94', // 奥萨苏纳（客队）vs 皇家马德里
-    matchTime: '2026-12-14 04:00:00',
+    teamSerial: '239', // 奈梅亨（客队）vs 阿尔克马尔
+    matchTime: '2026-12-13 23:45:00',
     roundSerial: '16',
     isNation: false,
     matchByName: false,
-    teamChineseName: '奥萨苏纳',
+    teamChineseName: '奈梅亨',
   },
   {
-    leagueSerial: '31',
-    leagueSlug: 'laLiga',
+    leagueSerial: '16',
+    leagueSlug: 'eredivisie',
     season: '2026-2027',
-    teamSerial: '100', // 西班牙人（主队）vs 塞尔塔
-    matchTime: '2026-12-15 04:00:00',
+    teamSerial: '253', // 阿贾克斯（主队）vs 坎布尔
+    matchTime: '2026-12-14 03:00:00',
     roundSerial: '16',
     isNation: false,
     matchByName: false,
-    teamChineseName: '西班牙人',
+    teamChineseName: '阿贾克斯',
   },
   {
-    leagueSerial: '31',
-    leagueSlug: 'laLiga',
+    leagueSerial: '16',
+    leagueSlug: 'eredivisie',
     season: '2026-2027',
-    teamSerial: '114', // 塞尔塔（客队）vs 西班牙人
-    matchTime: '2026-12-15 04:00:00',
+    teamSerial: '288', // 坎布尔（客队）vs 阿贾克斯
+    matchTime: '2026-12-14 03:00:00',
     roundSerial: '16',
     isNation: false,
     matchByName: false,
-    teamChineseName: '塞尔塔',
+    teamChineseName: '坎布尔',
+  },
+  {
+    leagueSerial: '16',
+    leagueSlug: 'eredivisie',
+    season: '2026-2027',
+    teamSerial: '250', // 特温特（主队）vs 鹿特丹斯巴达（第16轮延期至 2027-02-07），锚点取真实下一场：第17轮 费耶诺德vs特温特
+    matchTime: '2026-12-20 21:30:00',
+    roundSerial: '16',
+    isNation: false,
+    matchByName: false,
+    teamChineseName: '特温特',
+  },
+  {
+    leagueSerial: '16',
+    leagueSlug: 'eredivisie',
+    season: '2026-2027',
+    teamSerial: '273', // 鹿特丹斯巴达（客队）vs 特温特（第16轮延期至 2027-02-07），锚点取真实下一场：第17轮 福图纳锡塔德vs鹿特丹斯巴达
+    matchTime: '2026-12-20 01:45:00',
+    roundSerial: '16',
+    isNation: false,
+    matchByName: false,
+    teamChineseName: '鹿特丹斯巴达',
   },
 ];
 

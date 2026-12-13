@@ -21,7 +21,7 @@ router.use('/epl', teamPlayersRouter.routes(), teamPlayersRouter.allowedMethods(
 const teamMatchRankingsRouter = createTeamMatchRankingsRouter(path.resolve(__dirname, '../../epl/teamAgent'), cups.epl);
 router.use('/epl', teamMatchRankingsRouter.routes(), teamMatchRankingsRouter.allowedMethods());
 // 意甲、西甲、德甲与英超共用同一套球队前端接口，仅按各自联赛目录与配置注册。
-for (const leagueKey of ['serieA', 'laLiga', 'bundesliga']) {
+for (const leagueKey of ['serieA', 'laLiga', 'bundesliga', 'eredivisie']) {
   const league = cups[leagueKey];
   const teamRoot = path.resolve(__dirname, '../../', leagueKey, 'teamAgent');
   const playersRouter = createTeamPlayersRouter(teamRoot, league);

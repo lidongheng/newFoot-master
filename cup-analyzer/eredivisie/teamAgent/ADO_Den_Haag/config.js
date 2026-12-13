@@ -6,4 +6,6 @@ module.exports = {
   teamSerial: '256',
   teamChineseName: '海牙',
   teamEnglishName: 'ADO Den Haag',
+  teamAliases: ['ADO海牙'],
 };
+

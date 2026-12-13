@@ -6,4 +6,6 @@ module.exports = {
   teamSerial: '254',
   teamChineseName: '埃因霍温',
   teamEnglishName: 'PSV Eindhoven',
+  teamAliases: ['PSV埃因霍温'],
 };
+

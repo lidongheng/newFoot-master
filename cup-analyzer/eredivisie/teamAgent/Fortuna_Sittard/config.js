@@ -6,4 +6,6 @@ module.exports = {
   teamSerial: '274',
   teamChineseName: '福图纳锡塔德',
   teamEnglishName: 'Fortuna Sittard',
+  teamAliases: ['锡塔德幸运'],
 };
+

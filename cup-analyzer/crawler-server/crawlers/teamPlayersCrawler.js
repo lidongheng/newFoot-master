@@ -33,7 +33,7 @@ async function crawlTeamPlayers(target, log) {
     sportHeaders,
     `https://topic.dongqiudi.com/webapp/team_player/team_player.html?id=${id}&from=wxmp`,
   );
-  const roster = parseRoster(body);
+  const roster = parseRoster(body, { allowMultipleHeadCoaches: target.allowMultipleHeadCoaches });
   const missingHeadCoach = !roster.some((member) => member.attr === '主教练');
   if (missingHeadCoach) log(`${target.team} 名单未提供主教练，仅保存已提供的球员，不补教练记录。`);
   const records = [];

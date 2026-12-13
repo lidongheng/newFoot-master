@@ -6,6 +6,7 @@ const iconv = require('iconv-lite');
 const config = require('../config');
 const leagueMap = require('../config/jingcaiMap');
 const { mainStageSchedule } = require('../utils/cupStages');
+const { checkKelly } = require('../utils/jingcaiKelly');
 
 const API_URL = 'https://webapi.sporttery.cn/gateway/uniform/football/getMatchListV1.qry?clientCode=3001';
 const OKOOO_URL = 'https://www.okooo.com/jingcai/';
@@ -148,14 +149,22 @@ function parseOfficial(payload, options) {
   // 当前列表没有目标销售日期时，缺席不能证明当年、当日从未开售。
   if (!businessDates.has(options.date)) throw new Error(`竞彩当前列表未覆盖 ${options.date}，不支持还原历史或尚未公布日期`);
   const selectedIds = new Set(options.leagues.map((slug) => leagueMap[slug].leagueId));
-  const matches = rows.filter((row) => selectedIds.has(String(row.leagueId))).map((row) => {
+  const endDate = beijingTime(options.end).slice(0, 10);
+  const matches = [];
+  for (const row of rows) {
+    if (!selectedIds.has(String(row.leagueId))) continue;
+    if (typeof row.matchDate !== 'string' || !/^\d{4}-\d{2}-\d{2}$/.test(row.matchDate)) {
+      throw new Error(`竞彩比赛 ${row.matchId} 开赛日期异常`);
+    }
+    if (row.matchDate !== options.date && row.matchDate !== endDate) continue;
     const time = parseTime(`${row.matchDate} ${row.matchTime}`);
+    if (time < options.start || time >= options.end) continue;
     if (typeof row.homeTeamAllName !== 'string' || !row.homeTeamAllName.trim() ||
         typeof row.awayTeamAllName !== 'string' || !row.awayTeamAllName.trim() ||
         typeof row.matchNumStr !== 'string' || !row.matchNumStr.trim() || !Array.isArray(row.poolList) ||
         !['0', '1', '2'].includes(String(row.sellStatus))) throw new Error(`竞彩比赛 ${row.matchId} 字段异常`);
-    return { ...row, time };
-  });
+    matches.push({ ...row, time });
+  }
   return { matches, updated: value.lastUpdateTime };
 }
 
@@ -294,7 +303,7 @@ function cell(value) {
   return String(value).replaceAll('|', '\\|').replace(/[\r\n]/g, ' ');
 }
 
-function renderReport(options, loaded, official, comparison, now, handicap) {
+function renderReport(options, loaded, official, comparison, now, handicap, kelly) {
   const { results, issues } = comparison;
   const lines = [`# ${options.date} 竞彩开售比对`, '',
     `- 统计窗口：北京时间 ${beijingTime(options.start)} ≤ 开球时间 < ${beijingTime(options.end)}`,
@@ -346,6 +355,26 @@ function renderReport(options, loaded, official, comparison, now, handicap) {
     }
     lines.push('');
   }
+  if (kelly !== undefined) {
+    lines.push('## 竞彩官方初盘凯利 ≤ 0.83', '',
+      `- 检查时间：北京时间 ${beijingTime(kelly.fetchedAt)}`,
+      `- 检查状态：${kelly.complete ? '完成' : '未完成，详见待核对记录'}`,
+      `- 目标 ${kelly.target} 场；成功 ${kelly.checked} 场；失败 ${kelly.failed} 场。`,
+      '- 来源：球探胜平负“竞彩官方”详细页；只检查明确标注“初盘”的胜、平、负凯利，任一项 ≤ 0.83 即列出；初盘时间按源页显示。', '');
+    if (kelly.anomalies.length) {
+      lines.push('| 联赛 | 北京时间开球 | 主队 | 客队 | 竞彩编号 | 球探比赛 ID | 初盘时间 | 主胜凯利 | 平局凯利 | 客胜凯利 | 命中项 | 来源 |',
+        '| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |');
+      for (const row of kelly.anomalies) {
+        lines.push(`| ${[leagueMap[row.slug].name, beijingTime(row.time), row.home, row.away, row.number,
+          row.id, row.initialTime, row.win, row.draw, row.lose, row.hits.join('、'), `[详情](${row.url})`].map(cell).join(' | ')} |`);
+      }
+    } else if (kelly.complete) {
+      lines.push('无');
+    } else {
+      lines.push('检查未完成，无法确认是否存在初盘凯利命中。');
+    }
+    lines.push('');
+  }
   lines.push('## 待核对及非正常待开赛记录', '');
   if (!issues.length) lines.push('无');
   for (const issue of issues) lines.push(`- ${cell(issue)}`);
@@ -386,7 +415,11 @@ async function run(args, dependencies = {}) {
       issues: [`澳客让球检查未完成：${error.message}`] };
   }
   comparison.issues.push(...handicap.issues);
-  const report = renderReport(options, loaded, official, comparison, now, handicap);
+  const kelly = { ...await checkKelly(comparison.results, {
+    request: dependencies.requestTitan, readCookie: dependencies.readTitanCookie,
+  }), fetchedAt: clock() };
+  comparison.issues.push(...kelly.issues);
+  const report = renderReport(options, loaded, official, comparison, now, handicap, kelly);
   const file = path.join(outputDir, `${options.date}-jingcai.md`);
   const temporary = `${file}.${process.pid}.tmp`;
   // 请求、解析和比对均成功后才落盘，避免失败时覆盖上一次报告。
@@ -396,7 +429,7 @@ async function run(args, dependencies = {}) {
   } finally {
     if (fs.existsSync(temporary)) fs.unlinkSync(temporary);
   }
-  return { file, ...comparison, handicap };
+  return { file, ...comparison, handicap, kelly };
 }
 
 if (require.main === module) {

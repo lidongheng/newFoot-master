@@ -21,7 +21,7 @@ function counter(value, label) {
   return Number(value);
 }
 
-function parseRoster(body) {
+function parseRoster(body, { allowMultipleHeadCoaches = false } = {}) {
   object(body, '球队名单');
   if (body.code !== 0 || typeof body.message !== 'string' || !Array.isArray(body.data?.list)) {
     throw new Error('球队名单业务状态或 data.list 无效');
@@ -43,9 +43,9 @@ function parseRoster(body) {
     let entries = group.data;
     let attr;
     if (group.type === 'coach') {
-      // 科隆有临时主教练，埃尔切未提供主教练；缺失时不补作助教，存在时只允许一名。
+      // 默认沿用既有联赛的一名主教练约束；只有明确启用时才保留来源提供的多名主教练。
       entries = entries.filter((entry) => entry?.type === '主教练' || entry?.type === '临时主教练');
-      if (entries.length > 1) {
+      if (entries.length > 1 && !allowMultipleHeadCoaches) {
         throw new Error('教练分组最多包含一名主教练');
       }
       attr = '主教练';
