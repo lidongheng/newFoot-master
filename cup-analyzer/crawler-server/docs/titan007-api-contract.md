@@ -32,9 +32,9 @@
 
 `utils/jingcaiKelly.js` 只请求 HTTPS 的 `1x2.titan007.com` 和 `1x2d.titan007.com`，超时 20 秒且禁止自动重定向。请求使用本机 `%LOCALAPPDATA%\\cup-analyzer\\titan007.cookie` 中的认证 Cookie；不得把 Cookie 值写入文档、日志或提交记录。该链路有登录态要求，和无需该文件的常规赛程、比赛分析请求分开记录。
 
-### VIP 亚盘页面
+### VIP 亚盘公司详情页
 
-`utils/asianOdds.js` 通过原生 `fetch` 请求 `vip.titan007.com`，超时 20 秒并禁止自动重定向；使用 `utils/jingcaiKelly.js::readCookie()` 读取本机 Cookie，Referer 按当前赛事配置生成。请求头以浏览器文档导航头为准。这里不走公共 axios 服务，因为该服务会改写 Cookie。
+`utils/asianOdds.js` 用 `axios` 请求 `vip.titan007.com`，超时 20 秒并禁止自动重定向；使用 `utils/jingcaiKelly.js::readCookie()` 读取本机 Cookie，Referer 按当前赛事配置生成。请求头以浏览器文档导航头为准。请求直接使用本地 axios，不经过会改写 Cookie 的公共请求服务。
 
 请求头包含 `Accept`、`Accept-Language`、`Cache-Control`、`Priority`、`Referer`、`Sec-CH-UA*`、`Sec-Fetch-*`、`Upgrade-Insecure-Requests` 和 Chrome `User-Agent`。`Host` 由 `fetch` 按请求 URL 生成。Cookie 只发送到已校验的 VIP HTTPS URL；响应不跟随重定向。
 
@@ -55,13 +55,13 @@
 | 移动端比赛分析及赛后数据 | `GET https://m.titan007.com/Analy/ShiJian/{matchSerial}.htm` | 从 HTML 嵌入的 `var jsonData` 解析 `info.id/homeName/awayName/stateCode`、`events.eventList`、`conerEvent`、`techStat.itemList/firstHalfList/secondHalfList`、`lastTechStat/last5TechStat/last3TechStat`、`lineup`、`playerTech`、`jsq.jsqList`。生成比赛信息、事件、技术统计、阵容、球员统计和进球概率文件。 | 页面请求使用移动端 Referer/Host；本次实时请求未完成。 |
 | 移动端赛后总结 | `GET https://m.titan007.com/Common/CommonInterface.ashx?type=18&scheid={matchSerial}&lang=` | 读取 JSON 响应的 `content`，将其中 HTML 段落 `<p>` 文本合并为总结。赛后分析页面已有总结时优先使用页面内容，此接口作为补充。 | 使用移动端 Referer/Host；本次实时请求未完成。 |
 | 比赛分析、交锋、伤病页 | `GET https://zq.titan007.com/analysis/{matchSerial}cn.htm` | 从 HTML 读取页面标题、`v_data`、`h_data`、`a_data` 和初盘赔率表；从 `#porlet_21` 的表格读取历史伤病球员及原因。输出球队身份、交锋、双方近期赛果、未来赛程和页面列出的伤病信息。 | 页面抓取代码带对应 Host/Referer；本次实时请求未完成。 |
-| VIP 亚盘对比页 | `GET https://vip.titan007.com/AsianOdds_n.aspx?id={matchId}` | 校验 `#odds` 表头及公司行详情链接中的比赛 ID。初盘读取公司行第 4–6 个单元格（主队水位、主队盘口、客队水位）；即时盘读取 `oddstype="wholeLastOdds"` 的三个单元格。只保留 `澳*`、`Crow*`、`36*`、`香港马*` 且初盘、即时盘字段完整的公司。`goals` 属性用于比较盘口方向；展示盘口使用单元格文本。 | 需要本机球探认证 Cookie。浏览器页面 DOM 已在线读取；项目脚本的 Node 请求未完成，不能据此确认该执行环境的请求可达。 |
+| VIP 亚盘公司详情页 | `GET https://vip.titan007.com/changeDetail/handicap.aspx?id={matchId}&companyID={companyId}&l=0`；公司 ID `1` 澳彩、`3` Crown、`8` bet365、`48`香港马会 | 校验 HTTPS VIP 地址、比赛 ID、公司 ID 和 `l=0`。历史表头读取 `盘`、`变化时间`、`状态`；盘口两侧单元格分别为主队水位和客队水位。按详情页倒序记录读取状态为 `即` 或 `早` 的赛前记录，排除状态 `滚`；首条有效赛前记录作为即时盘，末条有效赛前记录作为初盘。展示盘口保留原文字，数值线按主队视角解析，`受让`记负值供 Crown 升退盘比较。只有初盘和即时盘完整的公司进入报告。 | 使用本机球探认证 Cookie。相同详情页路径的其他比赛页面已读到这些表头和状态；目标比赛 `3003994` 的四个链接尚未从当前网络环境验证。 |
 | 比赛阵容/技术详情 | `GET http://bf.titan007.com/detail/{matchSerial}cn.htm` | 读取 `.home a`、`.guest a` 的两队名称和球队 ID；从 `#matchBox2` 和比赛内容区解析阵型、首发球员、球衣号及事件。 | 本次实时请求未完成。 |
 | 竞彩官方胜平负列表 | `GET https://1x2.titan007.com/oddslist/{matchId}.htm` | 从页面脚本标签中要求恰好一个来源为 `1x2d.titan007.com/{matchId}.js` 的数据脚本。 | 需要本机认证 Cookie；本次未发起带凭据请求。 |
 | 竞彩比赛数据脚本 | `GET https://1x2d.titan007.com/{matchId}.js` | 校验 `ScheduleID`、`hometeamID`、`guestteamID`、开球时间，并解析唯一 `game` 数组中的官方公司记录（company ID `1129`），取得记录 ID。 | 需要本机认证 Cookie；本次未发起带凭据请求。 |
 | 竞彩官方凯利历史详情 | `GET https://1x2.titan007.com/OddsHistory.aspx?id={recordId}&sid={matchId}&cid=1129&l=0` | 校验主客队和凯利表；要求唯一 `(初盘)` 行，读取主胜、平局、客胜凯利值和初盘时间。 | 需要本机认证 Cookie；本次未发起带凭据请求。 |
 | 多家公司胜平负记录映射 | `GET https://1x2d.titan007.com/{matchId}.js` | 新脚本解析 `game` 数组中以 `|` 分隔的公司行，按 `row[0]` 匹配 `1129`、`281`、`80`、`432`、`115`、`82`、`81`、`545`，取 `row[1]` 作为历史记录 ID、`row[2]` 作为公司名；要求每家恰好一行且 27 列。此映射依据当前代码读取约定，尚未用多家公司实时响应核验。 | 需要本机认证 Cookie；本次未发起带凭据请求。 |
-| 多家公司胜平负历史 | `GET https://1x2.titan007.com/OddsHistory.aspx?id={recordId}&sid={matchId}&cid={companyId}&l=0` | 新脚本要求 `#odds` 标题、主队/和局/客队表头和 11 列历史记录；读取赔率列 `0–2`、凯利列 `7–9`、变化时间列 `10`，按最早和最晚记录生成初盘、即时盘。时间只有月日时，按开球时间处理跨年排序。字段布局沿用现有 `parseInitial()` 的 1129 历史表读取方式，其他公司尚未实时核验。 | 需要本机认证 Cookie；本次未发起带凭据请求。 |
+| 多家公司胜平负历史 | `GET https://1x2.titan007.com/OddsHistory.aspx?id={recordId}&sid={matchId}&cid={companyId}&l=0` | 新脚本要求 `#odds` 标题、主队/和局/客队表头和 11 列历史记录；读取赔率列 `0–2`、凯利列 `7–9`、变化时间列 `10`，按最早和最晚记录生成初盘、即时盘。时间戳相同时按页面顺序处理：最后一行作初盘、第一行作即时盘。时间只有月日时，按开球时间处理跨年排序。字段布局沿用现有 `parseInitial()` 的 1129 历史表读取方式，其他公司尚未实时核验。 | 需要本机认证 Cookie；本次未发起带凭据请求。 |
 
 ## 胜平负报告脚本
 
@@ -89,7 +89,8 @@ node processors/oneXTwoOddsReportGenerator.js --team 384 --time '2026-12-15 04:0
 | `jsData/matchResult/2026-2027/s36.js` | 连接 `198.18.17.112:80` 返回 `EACCES`；HTTPS 重试耗尽后触发 HTTP 回退 | 当前执行环境的网络策略阻断连接；没有收到球探 HTTP 响应，不能据此判断接口状态或响应结构。 |
 | `jsData/letGoal/2026-2027/l36.js` | 同上 | 未完成实时核验。 |
 | `jsData/bigSmall/2026-2027/bs36.js` | 同上 | 未完成实时核验。 |
-| `vip/AsianOdds_n.aspx?id=3003994` | Chrome 登录态页面已载入并读到 DOM；项目 Node 请求未完成 | 页面标题为赫尔城 vs 托特纳姆热刺；`#odds` 中可见四家目标公司及初盘/即时盘字段。当前页面样例的 Crown 初盘为 `1.06 / 受让半球/一球 / 0.82`，即时盘为 `1.01 / 受让半球 / 0.88`。这是浏览器页面快照，不能作为脚本请求已通过的证据。 |
+| `vip/changeDetail/handicap.aspx?id=3003994&companyID={1,3,8,48}&l=0` | 生成脚本对四家公司发起请求，Crown 请求返回 `EACCES`，未收到 HTTP 响应；`id=2998200&companyID=3` 的同路径页面可读 | 该[同路径样例](https://vip.titan007.com/changeDetail/handicap.aspx?companyid=3&id=2998200&l=0)显示表头 `时间、比分、主队、盘、客队、变化时间、状态`，状态含 `即`、`早`、`滚`，页面记录按时间倒序排列；这只能证明相同页面结构，不代表 3003994 的实时响应已核验。 |
+| `vip/AsianOdds_n.aspx?id=3003994`（旧来源） | Chrome 登录态页面已载入并读到 DOM；项目 Node 请求未完成 | 旧对比页样例可见四家目标公司的初盘/即时盘字段；Crown 初盘为 `1.06 / 受让半球/一球 / 0.82`，即时盘为 `1.01 / 受让半球 / 0.88`。该页面保留为既有结果参考，不再作为亚盘抓取源。 |
 
 本次没有请求需要认证的竞彩凯利接口，也没有读取或输出本机 Cookie。其余条目基于项目 URL 构造器、请求实现和解析代码完成静态核对，不能标为本次在线通过。
 

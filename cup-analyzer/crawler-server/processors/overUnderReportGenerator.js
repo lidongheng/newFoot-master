@@ -1,6 +1,8 @@
 const fs = require('fs');
 const path = require('path');
 
+const axios = require('axios');
+const { Agent } = require('node:https');
 const cheerio = require('cheerio');
 const iconv = require('iconv-lite');
 const config = require('../config');
@@ -9,11 +11,11 @@ const { readCookie } = require('../utils/jingcaiKelly');
 const { renderMarkdown } = require('./preMatchReportGenerator');
 const { readSchedule, seasonFolder } = require('../utils/teamAgent');
 
-const COMPANY_RULES = [
-  { name: '澳彩', pattern: /^澳\*$/ },
-  { name: 'Crown', pattern: /^Crow\*$/ },
-  { name: 'bet365', pattern: /^36\*$/ },
-  { name: '香港马会', pattern: /^香港马\*$/ },
+const COMPANIES = [
+  { name: '澳彩', companyId: '1' },
+  { name: 'Crown', companyId: '3' },
+  { name: 'bet365', companyId: '8' },
+  { name: '香港马会', companyId: '48' },
 ];
 
 const QUOTE_FIELDS = [
@@ -166,35 +168,22 @@ function readLine(cell, $) {
   return { handicap, line };
 }
 
-function readQuote(cells, start, $) {
-  if (cells.length < start + 3) return null;
-  const line = readLine(cells.eq(start + 1), $);
+function readQuote(cells, columns, $) {
+  if (Math.max(columns.big, columns.line, columns.small) >= cells.length) return null;
+  const line = readLine(cells.eq(columns.line), $);
 
   return {
-    bigWater: readWater(cells.eq(start), $),
+    bigWater: readWater(cells.eq(columns.big), $),
     handicap: line ? line.handicap : null,
     line: line ? line.line : null,
-    smallWater: readWater(cells.eq(start + 2), $),
+    smallWater: readWater(cells.eq(columns.small), $),
   };
 }
 
-function companyRule(sourceName) {
-  return COMPANY_RULES.find((company) => company.pattern.test(sourceName));
-}
-
-function verifyMatchLink(row, $, matchId) {
-  const links = $(row).find('a[href*="/changeDetail/overunder.aspx"]');
-  if (links.length !== 1) throw new Error('球探大小球公司行缺少唯一的盘口详情链接');
-
-  const link = new URL($(links[0]).attr('href'), 'https://vip.titan007.com');
-  if (
-    link.protocol !== 'https:' ||
-    link.hostname !== 'vip.titan007.com' ||
-    link.pathname !== '/changeDetail/overunder.aspx' ||
-    link.searchParams.get('id') !== String(matchId)
-  ) {
-    throw new Error('球探大小球页面的比赛 ID 与请求 ID 不一致');
-  }
+function directTableRows(table, $) {
+  const tableRows = $(table).children('tr');
+  if (tableRows.length > 0) return tableRows.toArray();
+  return $(table).children('tbody').children('tr').toArray();
 }
 
 function missingFields(quote, period) {
@@ -204,71 +193,61 @@ function missingFields(quote, period) {
     .map(([, label]) => `${period}${label}`);
 }
 
-function parseOverUnder(html, matchId) {
+function missingCompany(company, reason) {
+  return {
+    name: company.name,
+    companyId: company.companyId,
+    rowFound: false,
+    initial: null,
+    current: null,
+    missingFields: [reason],
+  };
+}
+
+function parseOverUnder(html, matchId, company) {
   if (!/^[1-9]\d*$/.test(String(matchId))) throw new Error(`球探比赛 ID 无效：${matchId}`);
   const $ = cheerio.load(html);
-  const table = $('#odds');
-  const tableRows = table.find('tr').toArray();
-  const headerCells = tableRows.length > 0
-    ? $(tableRows[0]).children('td, th').toArray().map((cell) => $(cell).text().trim())
-    : [];
-  const marketCells = tableRows.length > 1
-    ? $(tableRows[1]).children('td, th').toArray().map((cell) => $(cell).text().trim())
-    : [];
-  if (
-    !table.length ||
-    !headerCells.includes('公司') ||
-    !headerCells.includes('初') ||
-    !headerCells.includes('即时') ||
-    marketCells.filter((label) => label === '大球').length !== 2 ||
-    marketCells.filter((label) => label === '进球数').length !== 2 ||
-    marketCells.filter((label) => label === '小球').length !== 2
-  ) {
-    throw new Error('球探大小球表格缺失或结构无法识别');
-  }
+  const tables = $('table').toArray();
+  const histories = [];
 
-  const rows = table.find('tr').toArray()
-    .filter((row) => $(row).find('input[name="oddsShow"]').length === 1);
-  const records = new Map();
-
-  for (const row of rows) {
-    const cells = $(row).children('td');
-    if (cells.length < 2) continue;
-
-    const sourceName = cells.eq(1).text().trim();
-    const company = companyRule(sourceName);
-    if (!company) continue;
-    if (records.has(company.name)) throw new Error(`球探大小球公司重复：${company.name}`);
-    verifyMatchLink(row, $, matchId);
-
-    const initial = readQuote(cells, 3, $);
-    const current = readQuote(cells, 6, $);
-    const absentFields = [
-      ...missingFields(initial, '初盘'),
-      ...missingFields(current, '即时'),
-    ];
-    records.set(company.name, {
-      name: company.name,
-      sourceName,
-      rowFound: true,
-      initial,
-      current,
-      missingFields: absentFields,
-    });
-  }
-
-  const companies = COMPANY_RULES.map(({ name }) => {
-    const record = records.get(name);
-    if (record) return record;
-    return {
-      name,
-      sourceName: null,
-      rowFound: false,
-      initial: null,
-      current: null,
-      missingFields: ['公司行缺失'],
+  for (const table of tables) {
+    const rows = directTableRows(table, $);
+    if (rows.length === 0) continue;
+    const headers = $(rows[0]).children('td, th').toArray().map((cell) => $(cell).text().trim());
+    const columns = {
+      big: headers.indexOf('大球'),
+      line: headers.indexOf('进球数'),
+      small: headers.indexOf('小球'),
     };
-  });
+    if (columns.big !== -1 && columns.line !== -1 && columns.small !== -1) {
+      histories.push({ rows, columns });
+    }
+  }
+
+  if (histories.length !== 1) throw new Error('球探大小球详情表格缺失或结构无法唯一识别');
+  const { rows, columns } = histories[0];
+  const records = rows.slice(1).filter((row) => $(row).children('td').length > Math.max(columns.big, columns.line, columns.small));
+  if (records.length === 0) return missingCompany(company, '盘口历史记录缺失');
+
+  // 详情页按时间倒序排列；首条是即时盘，末条是初盘。
+  const current = readQuote($(records[0]).children('td'), columns, $);
+  const initial = readQuote($(records[records.length - 1]).children('td'), columns, $);
+  const absentFields = [
+    ...missingFields(initial, '初盘'),
+    ...missingFields(current, '即时'),
+  ];
+
+  return {
+    name: company.name,
+    companyId: company.companyId,
+    rowFound: true,
+    initial,
+    current,
+    missingFields: absentFields,
+  };
+}
+
+function buildOverUnder(matchId, companies) {
   const missingItems = companies.flatMap((company) =>
     company.missingFields.map((field) => `${company.name}${field}`)
   );
@@ -324,10 +303,8 @@ function analyzeCrown(crown) {
   };
 }
 
-function refererUrl(league) {
-  if (league.type !== 'league') throw new Error('大小球报告只支持 s 开头的联赛赛程');
-  const section = league.useSubLeagueReferer ? 'SubLeague' : 'League';
-  return `https://zq.titan007.com/cn/${section}/${league.season}/${league.cupSerial}.html`;
+function refererUrl(matchId) {
+  return `https://vip.titan007.com/OverDown_n.aspx?id=${matchId}&l=0`;
 }
 
 function decodeHtml(buffer, contentType) {
@@ -340,36 +317,51 @@ function decodeHtml(buffer, contentType) {
   return iconv.decode(buffer, charset);
 }
 
-async function fetchOverUnder(matchId, league) {
-  const url = `https://vip.titan007.com/OverDown_n.aspx?id=${matchId}&l=0`;
+async function fetchCompanyOverUnder(matchId, company) {
+  const url = `https://vip.titan007.com/changeDetail/overunder.aspx?id=${matchId}&companyID=${company.companyId}&l=0`;
   const parsedUrl = new URL(url);
   if (
     parsedUrl.protocol !== 'https:' ||
     parsedUrl.hostname !== 'vip.titan007.com' ||
-    parsedUrl.pathname !== '/OverDown_n.aspx' ||
+    parsedUrl.pathname !== '/changeDetail/overunder.aspx' ||
     parsedUrl.searchParams.get('id') !== String(matchId) ||
+    parsedUrl.searchParams.get('companyID') !== company.companyId ||
     parsedUrl.searchParams.get('l') !== '0'
   ) {
-    throw new Error('球探大小球请求地址无效');
+    throw new Error(`球探${company.name}大小球请求地址无效`);
   }
 
   // Cookie 仅发送到已校验的 VIP 域名，并拒绝重定向，避免凭据跨站转发。
-  const response = await fetch(url, {
-    redirect: 'error',
-    signal: AbortSignal.timeout(20000),
+  const response = await axios.get(url, {
+    // 球探 VIP 在默认 TLS 参数下会重置连接，仅对详情页指定 X25519。
+    httpsAgent: new Agent({ ecdhCurve: 'X25519' }),
+    maxRedirects: 0,
+    timeout: 20000,
+    responseType: 'arraybuffer',
+    validateStatus: () => true,
     headers: {
-      ...targets.titan007.vip.asianOddsHeaders(refererUrl(league)),
+      ...targets.titan007.vip.asianOddsHeaders(refererUrl(matchId)),
       Cookie: readCookie(),
     },
   });
-  if (!response.ok) throw new Error(`球探大小球 HTTP ${response.status}`);
-  const html = decodeHtml(Buffer.from(await response.arrayBuffer()), response.headers.get('content-type'));
-  return parseOverUnder(html, matchId);
+  if (response.status === 404) return missingCompany(company, '详情页缺失');
+  if (response.status < 200 || response.status >= 300) {
+    throw new Error(`球探${company.name}大小球 HTTP ${response.status}`);
+  }
+
+  const html = decodeHtml(Buffer.from(response.data), response.headers['content-type']);
+  return parseOverUnder(html, matchId, company);
+}
+
+async function fetchOverUnder(matchId) {
+  if (!/^[1-9]\d*$/.test(String(matchId))) throw new Error(`球探比赛 ID 无效：${matchId}`);
+  const companies = await Promise.all(COMPANIES.map((company) => fetchCompanyOverUnder(matchId, company)));
+  return buildOverUnder(matchId, companies);
 }
 
 function formatQuote(quote, rowFound) {
   if (!quote) {
-    if (!rowFound) return '缺项（公司行缺失）';
+    if (!rowFound) return '缺项（公司数据缺失）';
     return '缺项（盘口组缺失）';
   }
 
@@ -469,9 +461,9 @@ if (require.main === module) {
     if (!options.team) throw new Error('缺少必需参数：--team');
     if (!options['match-time']) throw new Error('缺少必需参数：--match-time');
 
-    const { league, expected, paths } = resolveMatch(options.team, options['match-time']);
+    const { expected, paths } = resolveMatch(options.team, options['match-time']);
     readReport(paths.jsonPath, expected);
-    const overUnder = await fetchOverUnder(expected.matchId, league);
+    const overUnder = await fetchOverUnder(expected.matchId);
     writeReport(paths, expected, overUnder);
   })().catch((error) => {
     console.error(`生成大小球报告失败：${error.message}`);

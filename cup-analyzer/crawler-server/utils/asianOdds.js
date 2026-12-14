@@ -1,3 +1,5 @@
+const axios = require('axios');
+const { Agent } = require('node:https');
 const cheerio = require('cheerio');
 const iconv = require('iconv-lite');
 const config = require('../config');
@@ -5,11 +7,35 @@ const targets = require('../config/targets');
 const { readCookie } = require('./jingcaiKelly');
 
 const COMPANY_RULES = [
-  { name: '澳彩', pattern: /^澳\*$/ },
-  { name: 'Crown', pattern: /^Crow\*$/ },
-  { name: 'bet365', pattern: /^36\*$/ },
-  { name: '香港马会', pattern: /^香港马\*$/ },
+  { name: '澳彩', companyId: '1' },
+  { name: 'Crown', companyId: '3' },
+  { name: 'bet365', companyId: '8' },
+  { name: '香港马会', companyId: '48' },
 ];
+
+const HANDICAP_LINES = new Map([
+  ['平手', 0],
+  ['平手/半球', 0.25],
+  ['半球', 0.5],
+  ['半球/一球', 0.75],
+  ['一球', 1],
+  ['一球/球半', 1.25],
+  ['球半', 1.5],
+  ['球半/两球', 1.75],
+  ['两球', 2],
+  ['两球/两球半', 2.25],
+  ['两球半', 2.5],
+  ['两球半/三球', 2.75],
+  ['三球', 3],
+  ['三球/三球半', 3.25],
+  ['三球半', 3.5],
+  ['三球半/四球', 3.75],
+  ['四球', 4],
+  ['四球/四球半', 4.25],
+  ['四球半', 4.5],
+  ['四球半/五球', 4.75],
+  ['五球', 5],
+]);
 
 function waterLevel(water) {
   if (typeof water !== 'string' || !/^\d+\.\d{2}$/.test(water) || Number(water) <= 0) {
@@ -32,7 +58,7 @@ function crownAnalysis(crown) {
   const initial = crown.initial;
   const current = crown.current;
   let movement;
-  // 球探 goals 值增大时，按本报告约定记录为升盘。
+  // line 按主队视角带符号，受让为负；数值增大表示盘口向主队有利方向变化。
   if (current.line > initial.line) {
     movement = `升盘至${current.handicap}${waterLevel(current.homeWater)}`;
   } else if (current.line < initial.line) {
@@ -54,82 +80,88 @@ function readWater(cell, $) {
 }
 
 function readLine(cell, $) {
-  const value = $(cell).attr('goals');
   const handicap = $(cell).text().trim();
-  if (!/^-?\d+(?:\.\d+)?$/.test(value || '') || !handicap) return null;
-  return { handicap, line: Number(value) };
+  const receiving = handicap.startsWith('受让');
+  const lineName = receiving ? handicap.slice(2) : handicap;
+  const value = HANDICAP_LINES.get(lineName);
+  if (value === undefined) return null;
+  return { handicap, line: receiving ? -value : value };
 }
 
-function companyRule(sourceName) {
-  return COMPANY_RULES.find((company) => company.pattern.test(sourceName));
+function directTableRows(table, $) {
+  const rows = $(table).children('tr');
+  if (rows.length > 0) return rows.toArray();
+  return $(table).children('tbody').children('tr').toArray();
 }
 
-function verifyMatchLink(row, $, matchId) {
-  const links = $(row).find('a[href*="/changeDetail/handicap.aspx"]');
-  if (links.length !== 1) throw new Error('球探亚盘公司行缺少唯一的盘口详情链接');
+function readQuote(row, columns, $) {
+  const cells = $(row).children('td');
+  const homeWater = readWater(cells.eq(columns.line - 1), $);
+  const line = readLine(cells.eq(columns.line), $);
+  const awayWater = readWater(cells.eq(columns.line + 1), $);
+  if (!homeWater || !line || !awayWater) return null;
 
-  const link = new URL($(links[0]).attr('href'), 'https://vip.titan007.com');
-  if (link.hostname !== 'vip.titan007.com' || link.pathname !== '/changeDetail/handicap.aspx' ||
-      link.searchParams.get('id') !== String(matchId)) {
-    throw new Error('球探亚盘页面的比赛 ID 与请求 ID 不一致');
-  }
+  return {
+    homeWater,
+    handicap: line.handicap,
+    awayWater,
+    line: line.line,
+  };
 }
 
-function parseAsianOdds(html, matchId) {
+function parseAsianOdds(html, matchId, company) {
   if (!/^[1-9]\d*$/.test(String(matchId))) throw new Error(`球探比赛 ID 无效：${matchId}`);
+  if (!company || typeof company.companyId !== 'string' || typeof company.name !== 'string') {
+    throw new Error('球探亚盘公司参数无效');
+  }
+  const companyRule = COMPANY_RULES.find((item) => item.companyId === company.companyId);
+  if (!companyRule || companyRule.name !== company.name) throw new Error('球探亚盘公司映射无效');
+
   const $ = cheerio.load(html);
-  const table = $('#odds');
-  const headerCells = table.find('tr').first().children('td, th').toArray().map((cell) => $(cell).text().trim());
-  if (!table.length || !headerCells.includes('公司') || !headerCells.includes('初') || !headerCells.includes('即时')) {
-    throw new Error('球探亚盘表格缺失或结构无法识别');
+  const histories = [];
+  for (const table of $('table').toArray()) {
+    const rows = directTableRows(table, $);
+    if (rows.length === 0) continue;
+    const headers = $(rows[0]).children('td, th').toArray().map((cell) => $(cell).text().trim());
+    const columns = {
+      line: headers.indexOf('盘'),
+      changeTime: headers.indexOf('变化时间'),
+      status: headers.indexOf('状态'),
+    };
+    if (columns.line > 0 && columns.changeTime !== -1 && columns.status !== -1 && columns.line + 1 < headers.length) {
+      histories.push({ rows, columns });
+    }
   }
 
-  const rows = table.find('tr').toArray().filter((row) => $(row).find('input[name="oddsShow"]').length === 1);
-  if (rows.length === 0) throw new Error('球探亚盘表格没有公司盘口记录');
-  verifyMatchLink(rows[0], $, matchId);
-
-  const records = new Map();
-  for (const row of rows) {
+  if (histories.length !== 1) throw new Error('球探亚盘详情表格缺失或结构无法唯一识别');
+  const { rows, columns } = histories[0];
+  const preMatchRecords = rows.slice(1).flatMap((row) => {
     const cells = $(row).children('td');
-    if (cells.length < 9) continue;
+    if (cells.length <= Math.max(columns.line + 1, columns.changeTime, columns.status)) return [];
+    const status = $(cells[columns.status]).text().trim();
+    if (status !== '即' && status !== '早') return [];
+    const quote = readQuote(row, columns, $);
+    if (!quote) return [];
+    return [{ quote }];
+  });
+  if (preMatchRecords.length === 0) return null;
 
-    const sourceName = cells.eq(1).text().trim();
-    const company = companyRule(sourceName);
-    if (!company) continue;
-    verifyMatchLink(row, $, matchId);
-    if (records.has(company.name)) throw new Error(`球探亚盘公司重复：${company.name}`);
+  const current = preMatchRecords[0].quote;
+  const initial = preMatchRecords[preMatchRecords.length - 1].quote;
 
-    const initialHome = readWater(cells[3], $);
-    const initialLine = readLine(cells[4], $);
-    const initialAway = readWater(cells[5], $);
-    const currentCells = $(row).find('td[oddstype="wholeLastOdds"]');
-    if (currentCells.length !== 3) continue;
+  const record = {
+    name: companyRule.name,
+    companyId: companyRule.companyId,
+    initial,
+    current,
+  };
+  return record;
+}
 
-    const currentHome = readWater(currentCells[0], $);
-    const currentLine = readLine(currentCells[1], $);
-    const currentAway = readWater(currentCells[2], $);
-    if (!initialHome || !initialLine || !initialAway || !currentHome || !currentLine || !currentAway) continue;
-
-    records.set(company.name, {
-      name: company.name,
-      sourceName,
-      initial: {
-        homeWater: initialHome,
-        handicap: initialLine.handicap,
-        awayWater: initialAway,
-        line: initialLine.line,
-      },
-      current: {
-        homeWater: currentHome,
-        handicap: currentLine.handicap,
-        awayWater: currentAway,
-        line: currentLine.line,
-      },
-    });
-  }
-
-  const companies = COMPANY_RULES.map(({ name }) => records.get(name)).filter(Boolean);
-  const result = { matchId: String(matchId), companies };
+function buildAsianOdds(matchId, companies) {
+  const records = new Map(companies.filter(Boolean).map((company) => [company.name, company]));
+  const availableCompanies = COMPANY_RULES.map(({ name }) => records.get(name)).filter(Boolean);
+  const result = { matchId: String(matchId), companies: availableCompanies };
   const analysis = crownAnalysis(records.get('Crown'));
   if (analysis) result.crownAnalysis = analysis;
   return result;
@@ -155,34 +187,49 @@ function decodeHtml(buffer, contentType) {
   return iconv.decode(buffer, charset);
 }
 
-async function fetchAsianOdds(matchId, leagueSlug) {
+async function fetchCompanyAsianOdds(matchId, leagueSlug, company, cookie) {
   if (!/^[1-9]\d*$/.test(String(matchId))) throw new Error(`球探比赛 ID 无效：${matchId}`);
-  if (!config.cups[leagueSlug]) throw new Error(`未知赛事：${leagueSlug}`);
-  const url = targets.titan007.vip.asianOddsUrl(matchId);
+  const url = targets.titan007.vip.asianOddsCompanyUrl(matchId, company.companyId);
   const parsedUrl = new URL(url);
   if (parsedUrl.protocol !== 'https:' || parsedUrl.hostname !== 'vip.titan007.com' ||
-      parsedUrl.pathname !== '/AsianOdds_n.aspx' || parsedUrl.searchParams.get('id') !== String(matchId)) {
-    throw new Error('球探亚盘请求地址无效');
+      parsedUrl.pathname !== '/changeDetail/handicap.aspx' || parsedUrl.searchParams.get('id') !== String(matchId) ||
+      parsedUrl.searchParams.get('companyID') !== company.companyId || parsedUrl.searchParams.get('l') !== '0') {
+    throw new Error(`球探${company.name}亚盘请求地址无效`);
   }
 
   // Cookie 只发给已校验的 VIP 域名，并拒绝重定向，避免凭据跨站转发。
   let response;
   try {
-    response = await fetch(url, {
-      redirect: 'error',
-      signal: AbortSignal.timeout(20000),
+    response = await axios.get(url, {
+      // 球探 VIP 在默认 TLS 参数下会重置连接，仅对详情页指定 X25519。
+      httpsAgent: new Agent({ ecdhCurve: 'X25519' }),
+      maxRedirects: 0,
+      timeout: 20000,
+      responseType: 'arraybuffer',
+      validateStatus: () => true,
       headers: {
         ...targets.titan007.vip.asianOddsHeaders(refererUrl(leagueSlug)),
-        Cookie: readCookie(),
+        Cookie: cookie,
       },
     });
   } catch (error) {
-    if (error.cause?.code) throw new Error(`球探亚盘请求失败：${error.cause.code}`, { cause: error });
+    if (error.code) throw new Error(`球探${company.name}亚盘请求失败：${error.code}`, { cause: error });
     throw error;
   }
-  if (!response.ok) throw new Error(`球探亚盘 HTTP ${response.status}`);
-  const html = decodeHtml(Buffer.from(await response.arrayBuffer()), response.headers.get('content-type'));
-  return parseAsianOdds(html, matchId);
+  if (response.status === 404) return null;
+  if (response.status < 200 || response.status >= 300) throw new Error(`球探亚盘 HTTP ${response.status}`);
+  const html = decodeHtml(Buffer.from(response.data), response.headers['content-type']);
+  return parseAsianOdds(html, matchId, company);
+}
+
+async function fetchAsianOdds(matchId, leagueSlug) {
+  if (!/^[1-9]\d*$/.test(String(matchId))) throw new Error(`球探比赛 ID 无效：${matchId}`);
+  if (!config.cups[leagueSlug]) throw new Error(`未知赛事：${leagueSlug}`);
+  const cookie = readCookie();
+  const companies = await Promise.all(COMPANY_RULES.map((company) =>
+    fetchCompanyAsianOdds(matchId, leagueSlug, company, cookie)
+  ));
+  return buildAsianOdds(matchId, companies);
 }
 
 module.exports = { crownAnalysis, fetchAsianOdds, parseAsianOdds, waterLevel };

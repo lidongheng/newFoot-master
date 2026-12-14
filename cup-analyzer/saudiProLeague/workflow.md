@@ -53,6 +53,9 @@ npx cross-env CUP_ANALYZER_CUP=saudiProLeague node processors/squadFinalInitiali
 # 人工审核 saudiProLeague/squad-final/{队名}.md
 npx cross-env CUP_ANALYZER_CUP=saudiProLeague node processors/teamProfileGenerator.js --team <序号>
 npx cross-env CUP_ANALYZER_CUP=saudiProLeague node processors/preMatchReportGenerator.js --season <赛季目录> --round <轮次> --home-profile <主队画像相对路径> --away-profile <客队画像相对路径> --update <home|away|both>
+npx cross-env CUP_ANALYZER_CUP=saudiProLeague node processors/asianOddsReportGenerator.js --team <球队序号> --time "<北京时间 YYYY-MM-DD HH:mm:ss>"
+npx cross-env CUP_ANALYZER_CUP=saudiProLeague node processors/oneXTwoOddsReportGenerator.js --team <球队序号> --time "<北京时间 YYYY-MM-DD HH:mm:ss>"
+npx cross-env CUP_ANALYZER_CUP=saudiProLeague node processors/overUnderReportGenerator.js --team <球队序号> --match-time "<北京时间 YYYY-MM-DD HH:mm:ss>"
 npx cross-env CUP_ANALYZER_CUP=saudiProLeague node processors/lateGoalRanking.js
 # 默认不显示趋势图；需要时在命令末尾追加 --trend。
 npx cross-env CUP_ANALYZER_CUP=saudiProLeague node processors/asianHandicapRanking.js --round 6

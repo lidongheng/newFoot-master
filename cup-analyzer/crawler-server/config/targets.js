@@ -63,8 +63,8 @@ const targets = {
       `https://zq.titan007.com/analysis/${matchSerial}cn.htm`,
 
     vip: {
-      asianOddsUrl: (matchSerial) =>
-        `https://vip.titan007.com/AsianOdds_n.aspx?id=${matchSerial}`,
+      asianOddsCompanyUrl: (matchSerial, companyId) =>
+        `https://vip.titan007.com/changeDetail/handicap.aspx?id=${matchSerial}&companyID=${companyId}&l=0`,
       asianOddsHeaders: (referer) => ({
         Accept: 'text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7',
         'Accept-Language': 'zh-CN,zh;q=0.9',

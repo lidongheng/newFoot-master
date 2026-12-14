@@ -1,5 +1,6 @@
 const fs = require('node:fs');
 const path = require('node:path');
+const axios = require('axios');
 const cheerio = require('cheerio');
 const iconv = require('iconv-lite');
 
@@ -23,16 +24,22 @@ async function requestTitan(url, { cookie, referer, timeout }) {
     throw new Error('球探凯利请求地址无效');
   }
   // 禁止自动重定向，避免登录 Cookie 被转发到其他站点。
-  const response = await fetch(url, { redirect: 'error', signal: AbortSignal.timeout(timeout), headers: {
-    Cookie: cookie,
-    Referer: referer,
-    'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36',
-    Accept: 'text/html,application/xhtml+xml,application/javascript,*/*;q=0.8',
-    'Accept-Language': 'zh-CN,zh;q=0.9',
-  } });
-  if (!response.ok) throw new Error(`球探凯利 HTTP ${response.status}`);
-  const buffer = Buffer.from(await response.arrayBuffer());
-  const declared = response.headers.get('content-type');
+  const response = await axios.get(url, {
+    maxRedirects: 0,
+    timeout,
+    responseType: 'arraybuffer',
+    validateStatus: () => true,
+    headers: {
+      Cookie: cookie,
+      Referer: referer,
+      'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36',
+      Accept: 'text/html,application/xhtml+xml,application/javascript,*/*;q=0.8',
+      'Accept-Language': 'zh-CN,zh;q=0.9',
+    },
+  });
+  if (response.status < 200 || response.status >= 300) throw new Error(`球探凯利 HTTP ${response.status}`);
+  const buffer = Buffer.from(response.data);
+  const declared = response.headers['content-type'];
   const headerCharset = declared && declared.match(/charset\s*=\s*["']?([\w-]+)/i);
   const metaCharset = buffer.toString('ascii').match(/<meta\b[^>]*charset\s*=\s*["']?([\w-]+)/i);
   let charset = 'utf8';

@@ -174,7 +174,7 @@ function parseHistory(html, match) {
   const rows = table.find('tr').toArray().slice(1).map((row) =>
     $(row).children('td').toArray().map((cell) => $(cell).text().trim()));
   if (rows.length === 0) throw new Error('胜平负历史表格没有变化记录');
-  const records = rows.map((cells) => {
+  const records = rows.map((cells, sourceIndex) => {
     if (cells.length !== 11) throw new Error(`胜平负历史记录列数异常：${cells.length}`);
     const values = [cells[0], cells[1], cells[2], cells[7], cells[8], cells[9]];
     if (values.some((value) => !/^\d+\.\d{2}$/.test(value) || Number(value) <= 0)) {
@@ -182,6 +182,7 @@ function parseHistory(html, match) {
     }
     const time = parseHistoryTime(cells[10], match);
     return {
+      sourceIndex,
       timestamp: time.timestamp,
       time: time.display,
       homeOdds: values[0],
@@ -191,11 +192,16 @@ function parseHistory(html, match) {
       drawKelly: values[4],
       awayKelly: values[5],
     };
-  }).sort((left, right) => left.timestamp - right.timestamp);
-  if (new Set(records.map((record) => record.timestamp)).size !== records.length) {
-    throw new Error('胜平负历史存在相同变化时间，无法唯一确定初盘和即时盘');
-  }
-  return { initial: records[0], current: records[records.length - 1] };
+  }).sort((left, right) => {
+    if (left.timestamp !== right.timestamp) return left.timestamp - right.timestamp;
+    // 同一变化时间按页面顺序判定：末行作初盘，首行作即时盘。
+    return right.sourceIndex - left.sourceIndex;
+  });
+  const initial = { ...records[0] };
+  const current = { ...records[records.length - 1] };
+  delete initial.sourceIndex;
+  delete current.sourceIndex;
+  return { initial, current };
 }
 
 function companyIssues(message) {
