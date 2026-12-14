@@ -62,6 +62,27 @@ const targets = {
     matchStatisticsUrl: (matchSerial) =>
       `https://zq.titan007.com/analysis/${matchSerial}cn.htm`,
 
+    vip: {
+      asianOddsUrl: (matchSerial) =>
+        `https://vip.titan007.com/AsianOdds_n.aspx?id=${matchSerial}`,
+      asianOddsHeaders: (referer) => ({
+        Accept: 'text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7',
+        'Accept-Language': 'zh-CN,zh;q=0.9',
+        'Cache-Control': 'max-age=0',
+        Priority: 'u=0, i',
+        Referer: referer,
+        'Sec-CH-UA': '"Chromium";v="158", "Not.A/Brand";v="24", "Google Chrome";v="158"',
+        'Sec-CH-UA-Mobile': '?0',
+        'Sec-CH-UA-Platform': '"Windows"',
+        'Sec-Fetch-Dest': 'document',
+        'Sec-Fetch-Mode': 'navigate',
+        'Sec-Fetch-Site': 'same-site',
+        'Sec-Fetch-User': '?1',
+        'Upgrade-Insecure-Requests': '1',
+        'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36',
+      }),
+    },
+
     postMatchSummaryApi: (matchSerial) =>
       `https://m.titan007.com/Common/CommonInterface.ashx?type=18&scheid=${matchSerial}&lang=`,
 
