@@ -55,6 +55,9 @@ npx cross-env CUP_ANALYZER_CUP=eliteSerien node processors/preMatchReportGenerat
 npx cross-env CUP_ANALYZER_CUP=eliteSerien node processors/asianOddsReportGenerator.js --team <球队序号> --time "<北京时间 YYYY-MM-DD HH:mm:ss>"
 npx cross-env CUP_ANALYZER_CUP=eliteSerien node processors/oneXTwoOddsReportGenerator.js --team <球队序号> --time "<北京时间 YYYY-MM-DD HH:mm:ss>"
 npx cross-env CUP_ANALYZER_CUP=eliteSerien node processors/overUnderReportGenerator.js --team <球队序号> --match-time "<北京时间 YYYY-MM-DD HH:mm:ss>"
+npx cross-env CUP_ANALYZER_CUP=eliteSerien node processors/marketRankingsReportGenerator.js --team <球队序号> --match-time "<北京时间 YYYY-MM-DD HH:mm:ss>"
+npx cross-env CUP_ANALYZER_CUP=eliteSerien node processors/matchStatisticsProcessor.js --team <球队序号> --match-time "<北京时间 YYYY-MM-DD HH:mm:ss>"
+npx cross-env CUP_ANALYZER_CUP=eliteSerien node processors/leaguePointsRanking.js --team <球队序号> --match-time "<北京时间 YYYY-MM-DD HH:mm:ss>" # 联赛积分排名
 npx cross-env CUP_ANALYZER_CUP=eliteSerien node processors/lateGoalRanking.js
 ```
 

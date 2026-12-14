@@ -8,7 +8,7 @@ const iconv = require('iconv-lite');
 const config = require('../config');
 const targets = require('../config/targets');
 const { readCookie } = require('../utils/jingcaiKelly');
-const { renderMarkdown } = require('./preMatchReportGenerator');
+const { renderMarkdown, renderOverUnder } = require('./preMatchReportGenerator');
 const { readSchedule, seasonFolder } = require('../utils/teamAgent');
 
 const COMPANIES = [
@@ -359,37 +359,8 @@ async function fetchOverUnder(matchId) {
   return buildOverUnder(matchId, companies);
 }
 
-function formatQuote(quote, rowFound) {
-  if (!quote) {
-    if (!rowFound) return '缺项（公司数据缺失）';
-    return '缺项（盘口组缺失）';
-  }
-
-  return [quote.bigWater, quote.handicap, quote.smallWater]
-    .map((value) => value === null ? '缺项' : value)
-    .join(' ');
-}
-
-function renderOverUnder(report) {
-  const odds = report.overUnder;
-  if (!odds || !Array.isArray(odds.companies)) throw new Error('JSON 缺少大小球报告数据');
-
-  const lines = [
-    '## 大小球',
-    '',
-    '| 公司 | 初（大球水位 盘口 小球水位） | 即（大球水位 盘口 小球水位） |',
-    '| --- | --- | --- |',
-  ];
-  for (const company of odds.companies) {
-    lines.push(`| ${company.name} | ${formatQuote(company.initial, company.rowFound)} | ${formatQuote(company.current, company.rowFound)} |`);
-  }
-  if (odds.missingItems.length > 0) lines.push('', `缺项：${odds.missingItems.join('、')}`);
-  lines.push('', `Crown盘口分析：${odds.crownAnalysis.summary}`);
-  return lines.join('\n');
-}
-
 function renderReport(report) {
-  return `${renderMarkdown(report).trimEnd()}\n\n${renderOverUnder(report)}\n`;
+  return renderMarkdown(report);
 }
 
 function writeReport(paths, expected, overUnder) {

@@ -54,6 +54,11 @@ npx cross-env CUP_ANALYZER_CUP=epl node processors/preMatchReportGenerator.js --
 npx cross-env CUP_ANALYZER_CUP=epl node processors/asianOddsReportGenerator.js --team <球队序号> --time "<北京时间 YYYY-MM-DD HH:mm:ss>"
 npx cross-env CUP_ANALYZER_CUP=epl node processors/oneXTwoOddsReportGenerator.js --team <球队序号> --time "<北京时间 YYYY-MM-DD HH:mm:ss>"
 npx cross-env CUP_ANALYZER_CUP=epl node processors/overUnderReportGenerator.js --team <球队序号> --match-time "<北京时间 YYYY-MM-DD HH:mm:ss>"
+npx cross-env CUP_ANALYZER_CUP=epl node processors/marketRankingsReportGenerator.js --team <球队序号> --match-time "<北京时间 YYYY-MM-DD HH:mm:ss>"
+npx cross-env CUP_ANALYZER_CUP=epl node processors/matchStatisticsProcessor.js --team <球队序号> --match-time "<北京时间 YYYY-MM-DD HH:mm:ss>"
+npx cross-env CUP_ANALYZER_CUP=epl node processors/leaguePointsRanking.js --team <球队序号> --match-time "<北京时间 YYYY-MM-DD HH:mm:ss>" # 联赛积分排名
+npx cross-env CUP_ANALYZER_CUP=epl node processors/sameTierOpponents.js --team <球队序号> --match-time "<北京时间 YYYY-MM-DD HH:mm:ss>" # 本赛季同档次对手较量
+# 主队和客队分别运行时会合并写入同一 JSON，Markdown 始终按主队、客队顺序展示。
 npx cross-env CUP_ANALYZER_CUP=epl node processors/lateGoalRanking.js
 # 默认不显示趋势图；需要时在命令末尾追加 --trend。
 npx cross-env CUP_ANALYZER_CUP=epl node processors/asianHandicapRanking.js --round 6

@@ -146,8 +146,149 @@ function renderMarkdown(report) {
   renderSection(lines, '主队预测首发', report.homeTeam.sections, predictionSections);
   renderSection(lines, '客队预测首发', report.awayTeam.sections, predictionSections);
   renderAsianOdds(lines, report.asianOdds);
+  if (report.overUnder) lines.push(renderOverUnder(report), '');
   renderOneXTwoOdds(lines, report.oneXTwoOdds);
+  renderMarketRankings(lines, report.marketRankings);
+  renderLeaguePointsRanking(lines, report.homeTeam, report.awayTeam);
+  renderSameTierOpponents(lines, report.homeTeam, report.awayTeam);
+  renderMatchStatistics(lines, report.matchStatistics);
   return `${lines.join('\n').trimEnd()}\n`;
+}
+
+function renderMarketRankings(lines, marketRankings) {
+  if (!marketRankings) return;
+
+  lines.push('## 亚盘盘路榜：', '');
+  for (const team of [marketRankings.homeTeam, marketRankings.awayTeam]) {
+    const { total, home, away } = team.asianHandicap;
+    lines.push(
+      `${team.name}: 总盘净${total.net}，赢盘率${total.winRate}%，排第${total.rank}；` +
+      `主场净${home.net}，赢盘率${home.winRate}%，排第${home.rank}；` +
+      `客场净${away.net}，赢盘率${away.winRate}%，排第${away.rank}`,
+      ''
+    );
+  }
+
+  lines.push('', '## 大小盘路榜：', '');
+  for (const team of [marketRankings.homeTeam, marketRankings.awayTeam]) {
+    const { total, home, away } = team.overUnder;
+    lines.push(
+      `${team.name}: 总盘大球率${total.overRate}%，排第${total.rank}；` +
+      `主场大球率${home.overRate}%，排第${home.rank}；` +
+      `客场大球率${away.overRate}%，排第${away.rank}`,
+      ''
+    );
+  }
+  lines.push('');
+}
+
+function formatMatchStatistics(data) {
+  const lines = [];
+  function matches(title, rows) {
+    lines.push(title);
+    for (const row of rows.slice(0, 10)) {
+      lines.push(`${row.date} ${row.league} ${row.homeTeam} ${row.score} ${row.awayTeam} ${row.handicapDisplay} ${row.totalDisplay}`.trim());
+    }
+    lines.push('');
+  }
+  matches('对赛往绩（盘路按本场主队视角）', data.headToHead);
+  matches(`主队近期战绩（${data.pageHomeTeam}，盘路按该队视角）`, data.homeTeamMatches);
+  matches(`客队近期战绩（${data.pageAwayTeam}，盘路按该队视角）`, data.awayTeamMatches);
+  lines.push('未来比赛');
+  for (const [side, name] of [['home', data.pageHomeTeam], ['away', data.pageAwayTeam]]) {
+    lines.push(name);
+    for (const row of data.futureMatches[side].slice(0, 5)) {
+      lines.push(`${row.dateLine} ${row.league} ${row.teams} ${row.interval}`);
+    }
+  }
+  return lines.join('\n');
+}
+
+function renderMatchStatistics(lines, statistics) {
+  if (!statistics) return;
+
+  lines.push('## 比赛统计', '', '```text', formatMatchStatistics(statistics), '```', '');
+}
+
+function renderLeaguePointsRanking(lines, homeTeam, awayTeam) {
+  const teams = [homeTeam, awayTeam].filter((team) => team.leaguePointsRanking);
+  if (teams.length === 0) return;
+
+  const headers = ['类型', '赛', '胜', '平', '负', '得', '失', '积分', '排名', '胜率'];
+  lines.push('## 联赛积分排名', '');
+  for (const team of teams) {
+    if (!Array.isArray(team.leaguePointsRanking) || team.leaguePointsRanking.length !== 3) {
+      throw new Error(`报告中的 ${team.name} 联赛积分排名格式无效`);
+    }
+
+    lines.push(
+      `### ${team.name}`,
+      '',
+      `| ${headers.join(' | ')} |`,
+      `| ${headers.map(() => '---').join(' | ')} |`
+    );
+    for (const record of team.leaguePointsRanking) {
+      lines.push(
+        `| ${record.label} | ${record.played} | ${record.won} | ${record.drawn} | ${record.lost} | ` +
+        `${record.goalsFor} | ${record.goalsAgainst} | ${record.points} | ${record.rank} | ${record.winRate} |`
+      );
+    }
+    lines.push('');
+  }
+}
+
+function renderSameTierOpponents(lines, homeTeam, awayTeam) {
+  const teams = [homeTeam, awayTeam].filter((team) => team.sameTierOpponents);
+  if (teams.length === 0) return;
+
+  lines.push('## 本赛季同档次对手较量', '');
+  for (const team of teams) {
+    const comparison = team.sameTierOpponents;
+    if (
+      !comparison ||
+      comparison.bookmaker !== '澳彩' ||
+      !comparison.initialHandicap ||
+      typeof comparison.initialHandicap.label !== 'string' ||
+      !comparison.initialHandicap.label.trim() ||
+      typeof comparison.initialHandicap.line !== 'number' ||
+      !Number.isFinite(comparison.initialHandicap.line) ||
+      !Number.isSafeInteger(comparison.initialHandicap.line * 4) ||
+      (comparison.historicalLineSource !== undefined && typeof comparison.historicalLineSource !== 'string') ||
+      !['主场', '客场'].includes(comparison.venue) ||
+      !Array.isArray(comparison.matches)
+    ) {
+      throw new Error(`报告中的 ${team.name} 本赛季同档次对手较量格式无效`);
+    }
+
+    lines.push(
+      `### ${team.name}`,
+      '',
+      `澳彩亚盘初盘：${comparison.initialHandicap.label}（${comparison.initialHandicap.line}）；本场${comparison.venue}。`,
+      ''
+    );
+    if (comparison.historicalLineSource) {
+      lines.push(`历史比赛按 ${comparison.historicalLineSource} 同盘口、同主客及开球前已完赛条件筛选。`, '');
+    }
+    if (comparison.matches.length === 0) {
+      lines.push('无符合条件的已完赛比赛。', '');
+      continue;
+    }
+
+    for (const match of comparison.matches) {
+      if (
+        !Number.isInteger(match.round) ||
+        match.round < 1 ||
+        typeof match.opponent !== 'string' ||
+        typeof match.score !== 'string' ||
+        !/^\d+-\d+$/.test(match.score) ||
+        !['赢盘', '赢半', '走盘', '输半', '输盘'].includes(match.outcome)
+      ) {
+        throw new Error(`报告中的 ${team.name} 同档次比赛明细格式无效`);
+      }
+      lines.push(`第${match.round}轮 ${match.opponent} ${match.score}（主队在前） ${match.outcome}。`);
+    }
+    lines.push('');
+  }
 }
 
 function renderAsianOdds(lines, asianOdds) {
@@ -165,6 +306,35 @@ function renderAsianOdds(lines, asianOdds) {
   }
   if (asianOdds.crownAnalysis) lines.push('', asianOdds.crownAnalysis);
   lines.push('');
+}
+
+function formatOverUnderQuote(quote, rowFound) {
+  if (!quote) {
+    if (!rowFound) return '缺项（公司数据缺失）';
+    return '缺项（盘口组缺失）';
+  }
+
+  return [quote.bigWater, quote.handicap, quote.smallWater]
+    .map((value) => value === null ? '缺项' : value)
+    .join(' ');
+}
+
+function renderOverUnder(report) {
+  const odds = report.overUnder;
+  if (!odds || !Array.isArray(odds.companies)) throw new Error('JSON 缺少大小球报告数据');
+
+  const lines = [
+    '## 大小球',
+    '',
+    '| 公司 | 初（大球水位 盘口 小球水位） | 即（大球水位 盘口 小球水位） |',
+    '| --- | --- | --- |',
+  ];
+  for (const company of odds.companies) {
+    lines.push(`| ${company.name} | ${formatOverUnderQuote(company.initial, company.rowFound)} | ${formatOverUnderQuote(company.current, company.rowFound)} |`);
+  }
+  if (odds.missingItems.length > 0) lines.push('', `缺项：${odds.missingItems.join('、')}`);
+  lines.push('', `Crown盘口分析：${odds.crownAnalysis.summary}`);
+  return lines.join('\n');
 }
 
 function renderOneXTwoOdds(lines, oneXTwoOdds) {
@@ -418,11 +588,17 @@ if (require.main === module) {
 
 module.exports = {
   extractTeamSections,
+  formatMatchStatistics,
   parseArgs,
   readProfileHeading,
   rebuildMarkdownFromJson,
   renderAsianOdds,
   renderMarkdown,
+  renderMarketRankings,
+  renderMatchStatistics,
+  renderLeaguePointsRanking,
+  renderSameTierOpponents,
+  renderOverUnder,
   writeOneXTwoOddsReport,
   writeAsianOddsReport,
   writeReport,

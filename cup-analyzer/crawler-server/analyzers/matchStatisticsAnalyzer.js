@@ -4,6 +4,7 @@
  * - 未来赛程、伤病
  */
 
+const { Agent } = require('node:https');
 const cheerio = require('cheerio');
 const iconv = require('iconv-lite');
 
@@ -755,6 +756,8 @@ function parseMatchStatistics(html) {
 async function fetchMatchStatistics(matchSerial) {
   const url = targets.titan007.matchStatisticsUrl(matchSerial);
   const res = await service({
+    // 分析页会重置共享 TLS 1.2 配置的连接，仅在这里使用 X25519。
+    httpsAgent: new Agent({ ecdhCurve: 'X25519' }),
     method: 'GET',
     url,
     headers: {
