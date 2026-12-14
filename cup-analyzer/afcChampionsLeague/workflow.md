@@ -21,6 +21,7 @@ npx cross-env CUP_ANALYZER_CUP=afcChampionsLeague node processors/teamSchedulePr
 npx cross-env CUP_ANALYZER_CUP=afcChampionsLeague node processors/squadFinalInitializer.js --team 43
 # 人工核对squad-final中的阵容，并维护伤停、伤疑；再生成画像
 npx cross-env CUP_ANALYZER_CUP=afcChampionsLeague node processors/teamProfileGenerator.js --team 43
+npx cross-env CUP_ANALYZER_CUP=afcChampionsLeague node processors/preMatchReportGenerator.js --season <赛季目录> --round <轮次> --home-profile <主队画像相对路径> --away-profile <客队画像相对路径> --update <home|away|both>
 ```
 
 不要自动覆盖用户维护的伤停备注，也不要用国内联赛统计代替本杯赛basicData。画像中的未来赛程以生成时matchTime为基准；更新后再运行球队赛程报告。

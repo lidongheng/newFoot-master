@@ -120,6 +120,7 @@ npx cross-env CUP_ANALYZER_CUP=InternationalFriendship node processors/teamSched
 npx cross-env CUP_ANALYZER_CUP=InternationalFriendship node processors/squadFinalInitializer.js --team <序号>
 # 人工审核 InternationalFriendship/squad-final/{队名}.md。
 npx cross-env CUP_ANALYZER_CUP=InternationalFriendship node processors/teamProfileGenerator.js --team <序号>
+npx cross-env CUP_ANALYZER_CUP=InternationalFriendship node processors/preMatchReportGenerator.js --season <赛季目录> --round <轮次> --home-profile <主队画像相对路径> --away-profile <客队画像相对路径> --update <home|away|both>
 ```
 
 输出路径：`squad/{队名}.md` → `squad-final/{队名}.md` → `teamProfile/{队名}.md`。按本次征召审核名单、主教练和阵型，并填写 `## 伤停` / `## 伤疑`（每行 `球衣号-姓名`）。已有最终名单应先人工核对，避免重新初始化覆盖手工内容。

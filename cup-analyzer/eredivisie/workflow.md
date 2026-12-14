@@ -60,6 +60,7 @@ npx cross-env CUP_ANALYZER_CUP=eredivisie node processors/teamScheduleProcessor.
 npx cross-env CUP_ANALYZER_CUP=eredivisie node processors/squadFinalInitializer.js --team <序号>
 # 人工审核 eredivisie/squad-final/{队名}.md
 npx cross-env CUP_ANALYZER_CUP=eredivisie node processors/teamProfileGenerator.js --team <序号>
+npx cross-env CUP_ANALYZER_CUP=eredivisie node processors/preMatchReportGenerator.js --season <赛季目录> --round <轮次> --home-profile <主队画像相对路径> --away-profile <客队画像相对路径> --update <home|away|both>
 npx cross-env CUP_ANALYZER_CUP=eredivisie node processors/lateGoalRanking.js
 # 默认不显示趋势图；需要时在命令末尾追加 --trend。
 npx cross-env CUP_ANALYZER_CUP=eredivisie node processors/asianHandicapRanking.js --round 6
