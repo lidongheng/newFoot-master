@@ -2,6 +2,7 @@ const fs = require('fs');
 const path = require('path');
 
 const config = require('../config');
+const { profilePath, resolveMatchInLeague } = require('../utils/reportMatchResolver');
 
 const SECTION_HEADINGS = {
   roster: /^###\s*阵型[：:].*$/,
@@ -10,10 +11,12 @@ const SECTION_HEADINGS = {
   injury: /^###\s*伤停\s*$/,
   doubtful: /^###\s*伤疑\s*$/,
 };
+const BROAD_TIER_NAMES = ['第一档次', '第二档次', '第三档次', '第四档次', '第五档次'];
+const BLACK_HORSE_COLUMNS = ['黑马指数排名', '球队', '已赛', '实际积分', '全季预期积分', '当前预期积分', '黑马指数'];
 
 function parseArgs(argv) {
   const options = {};
-  const allowed = new Set(['season', 'round', 'match-id', 'home-profile', 'away-profile', 'update']);
+  const allowed = new Set(['team', 'time']);
 
   for (let index = 0; index < argv.length; index += 1) {
     const argument = argv[index];
@@ -150,9 +153,22 @@ function renderMarkdown(report) {
   renderOneXTwoOdds(lines, report.oneXTwoOdds);
   renderMarketRankings(lines, report.marketRankings);
   renderLeaguePointsRanking(lines, report.homeTeam, report.awayTeam);
+  renderBlackHorseIndexes(lines, report.homeTeam, report.awayTeam);
   renderSameTierOpponents(lines, report.homeTeam, report.awayTeam);
+  renderLeagueBroadStrengthRanking(lines, report.leagueBroadStrengthRanking);
+  renderTeamOverview(lines, '主队概览', report.homeTeam);
+  renderTeamOverview(lines, '客队概览', report.awayTeam);
   renderMatchStatistics(lines, report.matchStatistics);
   return `${lines.join('\n').trimEnd()}\n`;
+}
+
+function renderTeamOverview(lines, title, team) {
+  if (team.teamOverview === undefined) return;
+  if (typeof team.teamOverview !== 'string' || !team.teamOverview.trim()) {
+    throw new Error(`报告中的 ${team.name} 球队概览格式无效`);
+  }
+
+  lines.push(`## ${title}`, '', team.teamOverview, '');
 }
 
 function renderMarketRankings(lines, marketRankings) {
@@ -237,6 +253,51 @@ function renderLeaguePointsRanking(lines, homeTeam, awayTeam) {
   }
 }
 
+function formatBlackHorseCell(value, column) {
+  if (value === null) return '缺失';
+  if (column === '全季预期积分') return Number.isInteger(value) ? String(value) : value.toFixed(1);
+  if (column === '当前预期积分') return value.toFixed(2);
+  if (column === '黑马指数') return `${value >= 0 ? '+' : ''}${(value * 100).toFixed(1)}%`;
+  return String(value);
+}
+
+function renderBlackHorseIndexes(lines, homeTeam, awayTeam) {
+  const teams = [homeTeam, awayTeam].filter((team) => team.blackHorseIndex);
+  if (teams.length === 0) return;
+
+  lines.push('## 联赛黑马指数', '');
+  for (const team of teams) {
+    const index = team.blackHorseIndex;
+    if (
+      index.title !== '黑马指数' ||
+      !Array.isArray(index.columns) ||
+      index.columns.length !== BLACK_HORSE_COLUMNS.length ||
+      index.columns.some((column, position) => column !== BLACK_HORSE_COLUMNS[position]) ||
+      !index.row ||
+      index.row['球队'] !== team.name ||
+      !Number.isInteger(index.row['黑马指数排名']) ||
+      !Number.isInteger(index.row['已赛']) ||
+      !Number.isInteger(index.row['实际积分']) ||
+      typeof index.row['全季预期积分'] !== 'number' ||
+      !Number.isFinite(index.row['全季预期积分']) ||
+      typeof index.row['当前预期积分'] !== 'number' ||
+      !Number.isFinite(index.row['当前预期积分']) ||
+      (index.row['黑马指数'] !== null && (typeof index.row['黑马指数'] !== 'number' || !Number.isFinite(index.row['黑马指数'])))
+    ) {
+      throw new Error(`报告中的 ${team.name} 黑马指数格式无效`);
+    }
+
+    lines.push(
+      `### ${team.name}`,
+      '',
+      `| ${index.columns.join(' | ')} |`,
+      `| ${index.columns.map(() => '---').join(' | ')} |`,
+      `| ${index.columns.map((column) => formatBlackHorseCell(index.row[column], column)).join(' | ')} |`,
+      ''
+    );
+  }
+}
+
 function renderSameTierOpponents(lines, homeTeam, awayTeam) {
   const teams = [homeTeam, awayTeam].filter((team) => team.sameTierOpponents);
   if (teams.length === 0) return;
@@ -289,6 +350,26 @@ function renderSameTierOpponents(lines, homeTeam, awayTeam) {
     }
     lines.push('');
   }
+}
+
+function renderLeagueBroadStrengthRanking(lines, ranking) {
+  if (!ranking) return;
+  if (ranking.title !== '联赛广实排行榜' || !Array.isArray(ranking.tiers) || ranking.tiers.length < 1 || ranking.tiers.length > BROAD_TIER_NAMES.length) {
+    throw new Error('报告中的联赛广实排行榜格式无效');
+  }
+
+  lines.push('## 联赛广实排行榜', '');
+  ranking.tiers.forEach((tier, index) => {
+    if (tier.name !== BROAD_TIER_NAMES[index] || !Array.isArray(tier.teams) || tier.teams.length === 0) {
+      throw new Error('报告中的联赛广实排行榜档次格式无效');
+    }
+    for (const team of tier.teams) {
+      if (typeof team.name !== 'string' || !team.name.trim() || typeof team.score !== 'number' || !Number.isFinite(team.score)) {
+        throw new Error('报告中的联赛广实排行榜球队格式无效');
+      }
+    }
+    lines.push(`${tier.name}：${tier.teams.map((team) => `${team.name}（${team.score.toFixed(2)}）`).join('、')}`, '');
+  });
 }
 
 function renderAsianOdds(lines, asianOdds) {
@@ -564,8 +645,7 @@ function writeOneXTwoOddsReport(options) {
 
 function printUsage() {
   console.log(
-    '用法：node processors/preMatchReportGenerator.js --season 26-27 --round 16\n' +
-      '--match-id <球探比赛 ID> --home-profile <主队画像相对路径> --away-profile <客队画像相对路径> --update <home|away|both>'
+    '用法：npx cross-env CUP_ANALYZER_CUP=<联赛> node processors/preMatchReportGenerator.js --team <球队序号> --time "<北京时间 YYYY-MM-DD HH:mm:ss>"'
   );
 }
 
@@ -576,10 +656,21 @@ if (require.main === module) {
       printUsage();
       return;
     }
-    for (const name of ['season', 'round', 'match-id', 'home-profile', 'away-profile', 'update']) {
+    for (const name of ['team', 'time']) {
       if (!options[name]) throw new Error(`缺少必需参数：--${name}`);
     }
-    writeReport(options);
+    const league = config.cups[config.activeCupKey];
+    if (!league || league.type !== 'league') throw new Error(`当前赛事不是已配置的联赛：${config.activeCupKey}`);
+    const match = resolveMatchInLeague(config.activeCupKey, options.team, options.time);
+    // 赛季、轮次和两队画像从当前联赛的 s 开头赛程中解析，主客队一并更新。
+    writeReport({
+      season: match.season,
+      round: match.roundSerial,
+      'match-id': String(match.matchId),
+      'home-profile': profilePath(league, match.schedule, match.homeId),
+      'away-profile': profilePath(league, match.schedule, match.awayId),
+      update: 'both',
+    });
   })().catch((error) => {
     console.error(`生成赛前报告失败：${error.message}`);
     process.exitCode = 1;
@@ -597,7 +688,9 @@ module.exports = {
   renderMarketRankings,
   renderMatchStatistics,
   renderLeaguePointsRanking,
+  renderBlackHorseIndexes,
   renderSameTierOpponents,
+  renderLeagueBroadStrengthRanking,
   renderOverUnder,
   writeOneXTwoOddsReport,
   writeAsianOddsReport,

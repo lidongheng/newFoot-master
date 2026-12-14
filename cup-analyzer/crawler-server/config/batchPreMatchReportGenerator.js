@@ -1,8 +1,8 @@
 const path = require('path');
 const { spawnSync } = require('child_process');
 const { cups } = require('./index');
-const { targets } = require('./batchSquadFinalUpdater');
-const { profilePath, resolveMatchInLeague } = require('../utils/reportMatchResolver');
+const { targets } = require('./batchTeamProfileUpdater');
+const { resolveMatchInLeague } = require('../utils/reportMatchResolver');
 
 const crawlerRoot = path.resolve(__dirname, '..');
 
@@ -21,41 +21,41 @@ function resolveMatch(target, schedules) {
   return match;
 }
 
-function generateReport(match) {
-  const { leagueSlug, season, roundSerial, schedule, matchId, homeId, awayId } = match;
-  const league = cups[leagueSlug];
-  const homeProfile = profilePath(league, schedule, homeId);
-  const awayProfile = profilePath(league, schedule, awayId);
+function runProcessor(match, scriptName, timeArgument) {
   const child = spawnSync(process.execPath, [
-    'processors/preMatchReportGenerator.js',
-    '--season', season,
-    '--round', roundSerial,
-    '--match-id', String(matchId),
-    '--home-profile', homeProfile,
-    '--away-profile', awayProfile,
-    '--update', 'both',
+    `processors/${scriptName}`,
+    '--team', match.teamSerial,
+    timeArgument, match.matchTime,
   ], {
     cwd: crawlerRoot,
-    env: { ...process.env, CUP_ANALYZER_CUP: leagueSlug },
+    env: { ...process.env, CUP_ANALYZER_CUP: match.leagueSlug },
     stdio: 'inherit',
     windowsHide: true,
   });
   if (child.error) throw child.error;
-  if (child.status !== 0) throw new Error(`报告命令失败，退出码：${child.status}，信号：${child.signal}`);
+  if (child.status !== 0) {
+    throw new Error(`${scriptName} 执行失败，退出码：${child.status}，信号：${child.signal}`);
+  }
+}
 
-  const asianOddsChild = spawnSync(process.execPath, [
-    'processors/asianOddsReportGenerator.js',
-    '--team', match.teamSerial,
-    '--time', match.matchTime,
-  ], {
-    cwd: crawlerRoot,
-    env: { ...process.env, CUP_ANALYZER_CUP: leagueSlug },
-    stdio: 'inherit',
-    windowsHide: true,
-  });
-  if (asianOddsChild.error) throw asianOddsChild.error;
-  if (asianOddsChild.status !== 0) {
-    throw new Error(`亚盘报告命令失败，退出码：${asianOddsChild.status}，信号：${asianOddsChild.signal}`);
+function generateReport(match) {
+  const processors = [
+    ['preMatchReportGenerator.js', '--time'],
+    ['asianOddsReportGenerator.js', '--time'],
+    ['oneXTwoOddsReportGenerator.js', '--time'],
+    ['overUnderReportGenerator.js', '--match-time'],
+    ['marketRankingsReportGenerator.js', '--match-time'],
+    ['matchStatisticsProcessor.js', '--match-time'],
+    ['leaguePointsRanking.js', '--match-time'],
+    ['sameTierOpponents.js', '--match-time'],
+    ['leagueBroadStrengthRanking.js', '--match-time'],
+    ['leagueTeamOverview.js', '--match-time'],
+    ['leagueBlackHorseIndex.js', '--match-time'],
+  ];
+
+  // 每个球队目标按清单顺序串行执行，任一步失败就停止该目标的后续命令。
+  for (const [scriptName, timeArgument] of processors) {
+    runProcessor(match, scriptName, timeArgument);
   }
 }
 
@@ -66,12 +66,12 @@ function generateBatch(items) {
   const matches = new Map();
   const results = [];
 
-  // 先按比赛 ID 汇总主客两条配置，避免同一场报告被重复生成。
+  // 合并完全重复的球队目标，但保留同一场比赛的主客队目标。
   for (const target of items) {
     const { leagueSlug, teamSerial, matchTime } = target;
     try {
       const match = resolveMatch(target, schedules);
-      const key = `${leagueSlug}:${match.matchId}`;
+      const key = `${leagueSlug}:${match.matchId}:${teamSerial}`;
       const previous = matches.get(key);
       if (!previous) matches.set(key, { match, rounds: new Set([match.roundSerial]) });
       else previous.rounds.add(match.roundSerial);
@@ -82,7 +82,7 @@ function generateBatch(items) {
 
   for (const { match, rounds } of matches.values()) {
     const { leagueSlug, matchId, roundSerial, homeId, awayId } = match;
-    const result = { leagueSlug, matchId, roundSerial, homeId, awayId };
+    const result = { leagueSlug, matchId, roundSerial, teamSerial: match.teamSerial, homeId, awayId };
     try {
       if (rounds.size !== 1) throw new Error(`同场比赛的 roundSerial 不一致：${[...rounds].join('、')}`);
       generateReport(match);

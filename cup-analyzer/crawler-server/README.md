@@ -227,6 +227,13 @@ node processors/teamProfileGenerator.js --source raw
 node processors/teamProfileGenerator.js --team 744
 ```
 
+单独直接重生成画像时，先用同一球队目标刷新赛程，再运行画像命令；英超示例：
+
+```bash
+npx cross-env CUP_ANALYZER_CUP=epl node processors/teamScheduleProcessor.js
+npx cross-env CUP_ANALYZER_CUP=epl node processors/teamProfileGenerator.js --team 744
+```
+
 npm：`npm run process:profile` / `npm run process:profile:one -- 744`
 
 ### 8a. `historyMatchGenerator.js` — 历史比赛画像
@@ -308,7 +315,7 @@ npm：`npm run analyze:club-domestic`
 3. `npm run process:league-squad`（需先在本终端设置 `CUP_ANALYZER_CUP`；Windows 见上文「Windows 与手动设置环境变量」）
 4. `npm run process:squad-final:init:one -- <序号>`
 5. 人工审核 `squad-final/{队名}.md`（维护 `## 伤停` / `## 伤疑`）
-6. 设置 `CUP_ANALYZER_CUP` 后：`npm run process:profile:one -- <序号>`（Windows：英超使用 `npx cross-env CUP_ANALYZER_CUP=epl npm run process:profile:one -- <序号>`，法甲使用 `npx cross-env CUP_ANALYZER_CUP=ligue1 npm run process:profile:one -- <序号>`）
+6. 设置 `CUP_ANALYZER_CUP` 后，先运行 `node processors/teamScheduleProcessor.js` 刷新当前球队赛程，再运行 `npm run process:profile:one -- <序号>`（Windows：英超两步都使用 `npx cross-env CUP_ANALYZER_CUP=epl`，法甲两步都使用 `npx cross-env CUP_ANALYZER_CUP=ligue1`）
 
 **单场赛前大名单块（可选）**：设置 `CUP_ANALYZER_CUP` 后执行 `npm run generate:match-squad -- --home <序号> --away <序号>`（Windows 可用 `npx cross-env CUP_ANALYZER_CUP=epl npm run generate:match-squad -- --home <序号> --away <序号>`）
 

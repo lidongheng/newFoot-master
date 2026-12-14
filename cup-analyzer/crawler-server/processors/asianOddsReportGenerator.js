@@ -65,15 +65,11 @@ function getReportPaths(match, profiles) {
   };
 }
 
-function runMainReport(match, profiles) {
+function runMainReport(match) {
   const child = spawnSync(process.execPath, [
     'processors/preMatchReportGenerator.js',
-    '--season', match.season,
-    '--round', match.roundSerial,
-    '--match-id', String(match.matchId),
-    '--home-profile', profiles.home,
-    '--away-profile', profiles.away,
-    '--update', 'both',
+    '--team', match.teamSerial,
+    '--time', match.matchTime,
   ], {
     cwd: crawlerRoot,
     env: { ...process.env, CUP_ANALYZER_CUP: match.leagueSlug },
@@ -102,7 +98,7 @@ function ensureMainReport(match, profiles, paths) {
   }
 
   // 只含赔率数据的 JSON 不是完整主报告，需先补齐球队画像内容。
-  if (!hasMainReport) runMainReport(match, profiles);
+  if (!hasMainReport) runMainReport(match);
 
   if (!fs.existsSync(paths.jsonPath)) throw new Error(`主报告生成后仍缺少 JSON：${paths.jsonPath}`);
   const report = JSON.parse(fs.readFileSync(paths.jsonPath, 'utf8'));
