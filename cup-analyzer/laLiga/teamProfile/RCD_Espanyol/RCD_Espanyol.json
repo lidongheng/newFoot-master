@@ -663,7 +663,7 @@
       "currentClub": "西班牙人",
       "age": 25,
       "height": 175,
-      "position": "RM",
+      "position": "LM",
       "nationality": "西班牙",
       "marketValue": 300,
       "ability": "74",
@@ -679,7 +679,7 @@
         "俱乐部": "西班牙人",
         "年龄": "25",
         "身高": "175cm",
-        "位置": "RM",
+        "位置": "LM",
         "身价(万)": "300",
         "能力": "74",
         "国籍": "西班牙",
@@ -964,6 +964,55 @@
       }
     ]
   },
+  "injured": [
+    {
+      "number": "22",
+      "name": "卡拉特拉瓦",
+      "reason": "受伤",
+      "reasonClass": "reason_injured",
+      "personId": "570364",
+      "status": "injured",
+      "source": "dongqiudi"
+    },
+    {
+      "number": "9",
+      "name": "罗伯托-费尔南德斯",
+      "reason": "受伤",
+      "reasonClass": "reason_injured",
+      "personId": "639264",
+      "status": "injured",
+      "source": "dongqiudi"
+    },
+    {
+      "number": "20",
+      "name": "加布里埃尔-莫斯卡多",
+      "reason": "受伤",
+      "reasonClass": "reason_injured",
+      "personId": "883119",
+      "status": "injured",
+      "source": "dongqiudi"
+    },
+    {
+      "number": "23",
+      "name": "奥马尔-希拉利",
+      "reason": "停赛",
+      "reasonClass": "reason_suspended",
+      "personId": "609417",
+      "status": "injured",
+      "source": "dongqiudi"
+    }
+  ],
+  "doubtful": [
+    {
+      "number": "21",
+      "name": "罗赫尔-伊诺霍",
+      "reason": "待定",
+      "reasonClass": "reason_doubtful",
+      "personId": "956774",
+      "status": "doubtful",
+      "source": "dongqiudi"
+    }
+  ],
   "sourceFiles": {
     "squad": "C:\\www\\newFoot-master\\cup-analyzer\\laLiga\\squad-final\\西班牙人.md",
     "rawPlayers": "C:\\www\\newFoot-master\\cup-analyzer\\crawler-server\\output\\player_center\\100.json",

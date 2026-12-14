@@ -506,7 +506,7 @@
       "number": 8,
       "name": "翁多阿",
       "currentClub": "蒙扎",
-      "age": 20,
+      "age": 21,
       "height": 183,
       "position": "CDM",
       "nationality": "法国",
@@ -522,7 +522,7 @@
         "球衣号": "8",
         "姓名": "翁多阿",
         "俱乐部": "蒙扎",
-        "年龄": "20",
+        "年龄": "21",
         "身高": "183cm",
         "位置": "CDM",
         "身价(万)": "150",
@@ -904,35 +904,6 @@
       "assists": null
     },
     {
-      "number": 17,
-      "name": "凯塔-巴尔德",
-      "currentClub": "蒙扎",
-      "age": 31,
-      "height": 181,
-      "position": "CAM",
-      "nationality": "塞内加尔",
-      "marketValue": 80,
-      "ability": "74",
-      "transferSummary": "-",
-      "positionGroup": "MF",
-      "sourceColumns": {
-        "球衣号": "17",
-        "姓名": "凯塔-巴尔德",
-        "俱乐部": "蒙扎",
-        "年龄": "31",
-        "身高": "181cm",
-        "位置": "CAM",
-        "身价(万)": "80",
-        "能力": "74",
-        "国籍": "塞内加尔",
-        "转会记录": "-"
-      },
-      "appearances": null,
-      "starts": null,
-      "goals": null,
-      "assists": null
-    },
-    {
       "number": 9,
       "name": "古斯塔沃-瓦雷拉",
       "currentClub": "蒙扎",
@@ -962,6 +933,35 @@
       },
       "appearances": 13,
       "starts": 13
+    },
+    {
+      "number": 17,
+      "name": "凯塔-巴尔德",
+      "currentClub": "蒙扎",
+      "age": 31,
+      "height": 181,
+      "position": "ST",
+      "nationality": "塞内加尔",
+      "marketValue": 80,
+      "ability": "74",
+      "transferSummary": "-",
+      "positionGroup": "FW",
+      "sourceColumns": {
+        "球衣号": "17",
+        "姓名": "凯塔-巴尔德",
+        "俱乐部": "蒙扎",
+        "年龄": "31",
+        "身高": "181cm",
+        "位置": "ST",
+        "身价(万)": "80",
+        "能力": "74",
+        "国籍": "塞内加尔",
+        "转会记录": "-"
+      },
+      "appearances": null,
+      "starts": null,
+      "goals": null,
+      "assists": null
     }
   ],
   "futureSchedule": {
@@ -1137,6 +1137,27 @@
       }
     ]
   },
+  "injured": [
+    {
+      "number": "19",
+      "name": "比林代利",
+      "reason": "受伤",
+      "reasonClass": "reason_injured",
+      "personId": "272867",
+      "status": "injured",
+      "source": "dongqiudi"
+    },
+    {
+      "number": "3",
+      "name": "洛伦佐-卢凯西",
+      "reason": "受伤",
+      "reasonClass": "reason_injured",
+      "personId": "640366",
+      "status": "injured",
+      "source": "dongqiudi"
+    }
+  ],
+  "doubtful": [],
   "sourceFiles": {
     "squad": "C:\\www\\newFoot-master\\cup-analyzer\\serieA\\squad-final\\蒙扎.md",
     "rawPlayers": "C:\\www\\newFoot-master\\cup-analyzer\\crawler-server\\output\\player_center\\2667.json",

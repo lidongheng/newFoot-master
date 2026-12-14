@@ -537,7 +537,7 @@
       "number": 7,
       "name": "弗朗西斯科-孔塞桑",
       "currentClub": "尤文图斯",
-      "age": 23,
+      "age": 24,
       "height": 170,
       "position": "RM",
       "nationality": "葡萄牙",
@@ -553,7 +553,7 @@
         "球衣号": "7",
         "姓名": "弗朗西斯科-孔塞桑",
         "俱乐部": "尤文图斯",
-        "年龄": "23",
+        "年龄": "24",
         "身高": "170cm",
         "位置": "RM",
         "身价(万)": "3000",
@@ -1014,6 +1014,26 @@
         "opponentPenaltyScore": "",
         "startTime": "2026-12-07 01:00:00",
         "status": "Played"
+      },
+      {
+        "matchId": "54579503",
+        "competitionId": "14",
+        "competitionName": "欧联",
+        "gameweek": "6",
+        "matchTitle": "欧联 联赛阶段",
+        "homeTeamId": "50001012",
+        "homeTeamName": "贝尔谢巴工人",
+        "awayTeamId": "50001040",
+        "awayTeamName": "尤文图斯",
+        "opponentId": "50001012",
+        "opponentName": "贝尔谢巴工人",
+        "venue": "away",
+        "teamScore": "5",
+        "opponentScore": "1",
+        "teamPenaltyScore": "",
+        "opponentPenaltyScore": "",
+        "startTime": "2026-12-11 01:45:00",
+        "status": "Played"
       }
     ],
     "currentMatch": {
@@ -1119,6 +1139,54 @@
       }
     ]
   },
+  "injured": [
+    {
+      "number": "5",
+      "name": "洛卡特利",
+      "reason": "受伤",
+      "reasonClass": "reason_injured",
+      "personId": "204544",
+      "status": "injured",
+      "source": "dongqiudi"
+    },
+    {
+      "number": "1",
+      "name": "格拉巴拉",
+      "reason": "受伤",
+      "reasonClass": "reason_injured",
+      "personId": "251859",
+      "status": "injured",
+      "source": "dongqiudi"
+    },
+    {
+      "number": "19",
+      "name": "凯夫伦-图拉姆",
+      "reason": "受伤",
+      "reasonClass": "reason_injured",
+      "personId": "458082",
+      "status": "injured",
+      "source": "dongqiudi"
+    },
+    {
+      "number": "32",
+      "name": "卡瓦尔",
+      "reason": "受伤",
+      "reasonClass": "reason_injured",
+      "personId": "506834",
+      "status": "injured",
+      "source": "dongqiudi"
+    },
+    {
+      "number": "9",
+      "name": "穆阿尼",
+      "reason": "停赛",
+      "reasonClass": "reason_suspended",
+      "personId": "280440",
+      "status": "injured",
+      "source": "dongqiudi"
+    }
+  ],
+  "doubtful": [],
   "sourceFiles": {
     "squad": "C:\\www\\newFoot-master\\cup-analyzer\\serieA\\squad-final\\尤文图斯.md",
     "rawPlayers": "C:\\www\\newFoot-master\\cup-analyzer\\crawler-server\\output\\player_center\\166.json",

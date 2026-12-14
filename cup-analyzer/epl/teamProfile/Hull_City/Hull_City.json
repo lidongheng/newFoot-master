@@ -545,7 +545,7 @@
       "ability": "75",
       "transferSummary": "26-27 斯托克城->赫尔城",
       "positionGroup": "MF",
-      "caps": 7,
+      "caps": 8,
       "lineups": 6,
       "goals": 1,
       "assists": 1,
@@ -561,7 +561,7 @@
         "国籍": "威尔士",
         "转会记录": "26-27 斯托克城->赫尔城"
       },
-      "appearances": 7,
+      "appearances": 8,
       "starts": 6
     },
     {
@@ -756,7 +756,7 @@
       "currentClub": "赫尔城",
       "age": 19,
       "height": 175,
-      "position": "CM",
+      "position": "CAM",
       "nationality": "希腊",
       "marketValue": 2000,
       "ability": "73",
@@ -772,7 +772,7 @@
         "俱乐部": "赫尔城",
         "年龄": "19",
         "身高": "175cm",
-        "位置": "CM",
+        "位置": "CAM",
         "身价(万)": "2000",
         "能力": "73",
         "国籍": "希腊",
@@ -874,7 +874,7 @@
       "currentClub": "赫尔城",
       "age": 27,
       "height": 168,
-      "position": "RM",
+      "position": "CM",
       "nationality": "土耳其",
       "marketValue": 150,
       "ability": "71",
@@ -886,7 +886,7 @@
         "俱乐部": "赫尔城",
         "年龄": "27",
         "身高": "168cm",
-        "位置": "RM",
+        "位置": "CM",
         "身价(万)": "150",
         "能力": "71",
         "国籍": "土耳其",
@@ -1255,6 +1255,54 @@
       }
     ]
   },
+  "injured": [
+    {
+      "number": "23",
+      "name": "塔加特",
+      "reason": "受伤",
+      "reasonClass": "reason_injured",
+      "personId": "201943",
+      "status": "injured",
+      "source": "dongqiudi"
+    },
+    {
+      "number": "5",
+      "name": "守田英正",
+      "reason": "受伤",
+      "reasonClass": "reason_injured",
+      "personId": "435546",
+      "status": "injured",
+      "source": "dongqiudi"
+    },
+    {
+      "number": "8",
+      "name": "马塔佐",
+      "reason": "受伤",
+      "reasonClass": "reason_injured",
+      "personId": "457814",
+      "status": "injured",
+      "source": "dongqiudi"
+    },
+    {
+      "number": "21",
+      "name": "埃利奥特-斯特劳德",
+      "reason": "受伤",
+      "reasonClass": "reason_injured",
+      "personId": "505386",
+      "status": "injured",
+      "source": "dongqiudi"
+    },
+    {
+      "number": "42",
+      "name": "伊罗格布南",
+      "reason": "受伤",
+      "reasonClass": "reason_injured",
+      "personId": "583529",
+      "status": "injured",
+      "source": "dongqiudi"
+    }
+  ],
+  "doubtful": [],
   "sourceFiles": {
     "squad": "C:\\www\\newFoot-master\\cup-analyzer\\epl\\squad-final\\赫尔城.md",
     "rawPlayers": "C:\\www\\newFoot-master\\cup-analyzer\\crawler-server\\output\\player_center\\384.json",

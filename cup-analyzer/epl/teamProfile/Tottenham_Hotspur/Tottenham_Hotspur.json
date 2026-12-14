@@ -841,7 +841,7 @@
       "currentClub": "托特纳姆热刺",
       "age": 22,
       "height": 182,
-      "position": "LM",
+      "position": "RM",
       "nationality": "法国",
       "marketValue": 1800,
       "ability": "79",
@@ -853,7 +853,7 @@
         "俱乐部": "托特纳姆热刺",
         "年龄": "22",
         "身高": "182cm",
-        "位置": "LM",
+        "位置": "RM",
         "身价(万)": "1800",
         "能力": "79",
         "国籍": "法国",
@@ -1186,11 +1186,50 @@
         "opponentScore": "",
         "teamPenaltyScore": "",
         "opponentPenaltyScore": "",
-        "startTime": "2027-01-09 23:00:00",
+        "startTime": "2027-01-10 21:30:00",
         "status": "Fixture"
       }
     ]
   },
+  "injured": [
+    {
+      "number": "27",
+      "name": "穆德里克",
+      "reason": "受伤",
+      "reasonClass": "reason_injured",
+      "personId": "469136",
+      "status": "injured",
+      "source": "dongqiudi"
+    },
+    {
+      "number": "7",
+      "name": "哈维-西蒙斯",
+      "reason": "受伤",
+      "reasonClass": "reason_injured",
+      "personId": "528031",
+      "status": "injured",
+      "source": "dongqiudi"
+    },
+    {
+      "number": "17",
+      "name": "萨维奥",
+      "reason": "受伤",
+      "reasonClass": "reason_injured",
+      "personId": "562854",
+      "status": "injured",
+      "source": "dongqiudi"
+    },
+    {
+      "number": "28",
+      "name": "奥多贝尔",
+      "reason": "受伤",
+      "reasonClass": "reason_injured",
+      "personId": "665266",
+      "status": "injured",
+      "source": "dongqiudi"
+    }
+  ],
+  "doubtful": [],
   "sourceFiles": {
     "squad": "C:\\www\\newFoot-master\\cup-analyzer\\epl\\squad-final\\托特纳姆热刺.md",
     "rawPlayers": "C:\\www\\newFoot-master\\cup-analyzer\\crawler-server\\output\\player_center\\33.json",

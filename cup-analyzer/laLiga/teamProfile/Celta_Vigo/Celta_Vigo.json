@@ -921,6 +921,26 @@
         "opponentPenaltyScore": "",
         "startTime": "2026-12-06 04:00:00",
         "status": "Played"
+      },
+      {
+        "matchId": "54579551",
+        "competitionId": "14",
+        "competitionName": "欧联",
+        "gameweek": "6",
+        "matchTitle": "欧联 联赛阶段",
+        "homeTeamId": "50000735",
+        "homeTeamName": "马赛",
+        "awayTeamId": "50001772",
+        "awayTeamName": "塞尔塔",
+        "opponentId": "50000735",
+        "opponentName": "马赛",
+        "venue": "away",
+        "teamScore": "1",
+        "opponentScore": "1",
+        "teamPenaltyScore": "",
+        "opponentPenaltyScore": "",
+        "startTime": "2026-12-11 01:45:00",
+        "status": "Played"
       }
     ],
     "currentMatch": {
@@ -1006,6 +1026,36 @@
       }
     ]
   },
+  "injured": [
+    {
+      "number": "10",
+      "name": "阿斯帕斯",
+      "reason": "受伤",
+      "reasonClass": "reason_injured",
+      "personId": "44324",
+      "status": "injured",
+      "source": "dongqiudi"
+    },
+    {
+      "number": "21",
+      "name": "塞瓦斯蒂安-卡塞雷斯",
+      "reason": "受伤",
+      "reasonClass": "reason_injured",
+      "personId": "412124",
+      "status": "injured",
+      "source": "dongqiudi"
+    },
+    {
+      "number": "15",
+      "name": "阿尔瓦罗-努涅斯",
+      "reason": "受伤",
+      "reasonClass": "reason_injured",
+      "personId": "478977",
+      "status": "injured",
+      "source": "dongqiudi"
+    }
+  ],
+  "doubtful": [],
   "sourceFiles": {
     "squad": "C:\\www\\newFoot-master\\cup-analyzer\\laLiga\\squad-final\\塞尔塔.md",
     "rawPlayers": "C:\\www\\newFoot-master\\cup-analyzer\\crawler-server\\output\\player_center\\114.json",

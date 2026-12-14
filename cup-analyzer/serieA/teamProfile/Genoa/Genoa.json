@@ -816,7 +816,7 @@
       "currentClub": "热那亚",
       "age": 21,
       "height": 186,
-      "position": "CAM",
+      "position": "CM",
       "nationality": "瑞士",
       "marketValue": 500,
       "ability": "71",
@@ -832,7 +832,7 @@
         "俱乐部": "热那亚",
         "年龄": "21",
         "身高": "186cm",
-        "位置": "CAM",
+        "位置": "CM",
         "身价(万)": "500",
         "能力": "71",
         "国籍": "瑞士",
@@ -847,7 +847,7 @@
       "currentClub": "热那亚",
       "age": 20,
       "height": 169,
-      "position": "RM",
+      "position": "LM",
       "nationality": "意大利",
       "marketValue": 500,
       "ability": "67",
@@ -863,7 +863,7 @@
         "俱乐部": "热那亚",
         "年龄": "20",
         "身高": "169cm",
-        "位置": "RM",
+        "位置": "LM",
         "身价(万)": "500",
         "能力": "67",
         "国籍": "意大利",
@@ -1219,6 +1219,18 @@
       }
     ]
   },
+  "injured": [
+    {
+      "number": "29",
+      "name": "洛伦佐-科隆博",
+      "reason": "受伤",
+      "reasonClass": "reason_injured",
+      "personId": "460961",
+      "status": "injured",
+      "source": "dongqiudi"
+    }
+  ],
+  "doubtful": [],
   "sourceFiles": {
     "squad": "C:\\www\\newFoot-master\\cup-analyzer\\serieA\\squad-final\\热那亚.md",
     "rawPlayers": "C:\\www\\newFoot-master\\cup-analyzer\\crawler-server\\output\\player_center\\552.json",

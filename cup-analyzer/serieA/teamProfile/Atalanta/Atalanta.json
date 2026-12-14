@@ -72,7 +72,7 @@
       "number": 42,
       "name": "斯卡尔维尼",
       "currentClub": "亚特兰大",
-      "age": 22,
+      "age": 23,
       "height": 194,
       "position": "CB",
       "nationality": "意大利",
@@ -88,7 +88,7 @@
         "球衣号": "42",
         "姓名": "斯卡尔维尼",
         "俱乐部": "亚特兰大",
-        "年龄": "22",
+        "年龄": "23",
         "身高": "194cm",
         "位置": "CB",
         "身价(万)": "3800",
@@ -630,7 +630,7 @@
       "currentClub": "亚特兰大",
       "age": 24,
       "height": 175,
-      "position": "CAM",
+      "position": "LM",
       "nationality": "加纳",
       "marketValue": 1700,
       "ability": "75",
@@ -646,7 +646,7 @@
         "俱乐部": "亚特兰大",
         "年龄": "24",
         "身高": "175cm",
-        "位置": "CAM",
+        "位置": "LM",
         "身价(万)": "1700",
         "能力": "75",
         "国籍": "加纳",
@@ -868,6 +868,26 @@
         "opponentPenaltyScore": "",
         "startTime": "2026-12-06 22:00:00",
         "status": "Played"
+      },
+      {
+        "matchId": "54579579",
+        "competitionId": "3904",
+        "competitionName": "欧协联",
+        "gameweek": "5",
+        "matchTitle": "欧协联 联赛阶段",
+        "homeTeamId": "50015743",
+        "homeTeamName": "里加",
+        "awayTeamId": "50001053",
+        "awayTeamName": "亚特兰大",
+        "opponentId": "50015743",
+        "opponentName": "里加",
+        "venue": "away",
+        "teamScore": "6",
+        "opponentScore": "1",
+        "teamPenaltyScore": "",
+        "opponentPenaltyScore": "",
+        "startTime": "2026-12-11 01:45:00",
+        "status": "Played"
       }
     ],
     "currentMatch": {
@@ -993,6 +1013,36 @@
       }
     ]
   },
+  "injured": [
+    {
+      "number": "29",
+      "name": "卡尔内塞基",
+      "reason": "受伤",
+      "reasonClass": "reason_injured",
+      "personId": "273879",
+      "status": "injured",
+      "source": "dongqiudi"
+    },
+    {
+      "number": "18",
+      "name": "拉斯帕多里",
+      "reason": "受伤",
+      "reasonClass": "reason_injured",
+      "personId": "273904",
+      "status": "injured",
+      "source": "dongqiudi"
+    },
+    {
+      "number": "59",
+      "name": "扎莱夫斯基",
+      "reason": "停赛",
+      "reasonClass": "reason_suspended",
+      "personId": "469822",
+      "status": "injured",
+      "source": "dongqiudi"
+    }
+  ],
+  "doubtful": [],
   "sourceFiles": {
     "squad": "C:\\www\\newFoot-master\\cup-analyzer\\serieA\\squad-final\\亚特兰大.md",
     "rawPlayers": "C:\\www\\newFoot-master\\cup-analyzer\\crawler-server\\output\\player_center\\154.json",
