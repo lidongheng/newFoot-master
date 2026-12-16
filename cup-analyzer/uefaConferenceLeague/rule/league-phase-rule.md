@@ -5,7 +5,7 @@
 ## 参赛规模
 
 - **36 支球队**参加单一联赛阶段（League Phase），不再设传统小组赛（每组 4 队）。
-- 每支球队进行 **8 场比赛**（4 个主场、4 个客场）。
+- 每支球队进行 **6 场比赛**（3 个主场、3 个客场）。[欧足联 2026/27 欧会杯章程第 17 条](https://documents.uefa.com/r/Regulations-of-the-UEFA-Conference-League-2026/27/Article-17-Match-system-league-phase-Online?contentId=FsFck2Sze2lGSiFd4DxVdQ)
 - 对手由抽签与档位规则产生（**瑞士制**思路：成绩相近者更易相遇，具体抽签细则以当届为准）。
 
 ## 积分与排名

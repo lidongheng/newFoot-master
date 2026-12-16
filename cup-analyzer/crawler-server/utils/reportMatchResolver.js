@@ -3,6 +3,7 @@ const path = require('path');
 const config = require('../config');
 const { readSchedule, seasonFolder } = require('./teamAgent');
 const { teamDirectory } = require('./teamProfileData');
+const { scheduleRows } = require('../../analysis-cli/src/scheduleRows');
 
 function validateMatchLookup(teamSerial, matchTime) {
   if (typeof teamSerial !== 'string' || !/^[1-9]\d*$/.test(teamSerial) ||
@@ -74,6 +75,33 @@ function resolveMatchInLeague(leagueSlug, teamSerial, matchTime, schedules = new
   return createResolvedMatch(leagueSlug, league, schedule, teamSerial, matchTime, matches[0]);
 }
 
+function resolveMatchInCompetition(leagueSlug, teamSerial, matchTime) {
+  if (!Object.hasOwn(config.cups, leagueSlug)) throw new Error(`未知赛事：${leagueSlug}`);
+  const league = config.cups[leagueSlug];
+  if (league.type === 'league') return resolveMatchInLeague(leagueSlug, teamSerial, matchTime);
+
+  validateMatchLookup(teamSerial, matchTime);
+  if (league.type !== 'cup' || !path.basename(league.paths.cupScheduleData).startsWith('c')) {
+    throw new Error(`赛事 ${leagueSlug} 没有可用的 c 开头杯赛赛程`);
+  }
+  const schedule = readSchedule({ ...league, mainStageOnly: false });
+  const matches = [];
+  for (const [stage, games] of Object.entries(schedule.rounds)) {
+    if (!/^G\d+[A-Z]*$/.test(stage)) continue;
+    // 两回合容器按阶段展开，保留每场比赛原有的 jh 键。
+    const rows = [...scheduleRows({ jh: { [stage]: games } }, 'cup').values()].map(({ row }) => row);
+    for (const row of findMatchRows(rows, Number(teamSerial), matchTime)) {
+      const match = createResolvedMatch(leagueSlug, league, schedule, teamSerial, matchTime, { roundSerial: stage, row });
+      if (rows.filter((fixture) => fixture[4] === match.homeId && fixture[5] === match.awayId).length > 1) {
+        match.reportFileMatchId = String(match.matchId);
+      }
+      matches.push(match);
+    }
+  }
+  if (matches.length !== 1) throw new Error(`赛事 ${leagueSlug} 按球队序号和开球时间匹配到 ${matches.length} 场杯赛，要求唯一`);
+  return matches[0];
+}
+
 function resolveMatchByTeamAndTime(teamSerial, matchTime) {
   validateMatchLookup(teamSerial, matchTime);
   const schedules = new Map();
@@ -115,4 +143,4 @@ function profilePath(league, schedule, teamId) {
   return files[0];
 }
 
-module.exports = { findMatchRows, profilePath, resolveMatchByTeamAndTime, resolveMatchInLeague };
+module.exports = { findMatchRows, profilePath, resolveMatchByTeamAndTime, resolveMatchInCompetition, resolveMatchInLeague };

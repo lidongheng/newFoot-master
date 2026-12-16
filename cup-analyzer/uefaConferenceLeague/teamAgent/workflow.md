@@ -181,19 +181,23 @@ node bin/teamOverview.js --league uefaConferenceLeague --season 2026-2027
 
 命令仅接受 `--league`、`--season`，不接受轮次、日期及阶段筛选。输入来源、现有范围说明及逐队生成/失败结果写入 `analysis-cli/output/team-overview-summary.json`，不插入概览正文；有失败时退出码非零。
 
+### 查看 TeamAgent 网页
+
+在 `uefaConferenceLeague/teamAgent` 按 [TeamAgent 前端说明](APP.md) 启动应用。网页直接读取生成后的 xG 和战力报告。重跑报告后重新启动开发服务，或重新构建预览以加载新数据。
+
 ## 四、基于basicData进行本场赛后复盘
 
-先确认双方至少一方已有本场完整资料；缺少时只执行目标球队的单队采集。选取本地正赛的真实比赛ID，以下示例只代表赛程中存在该比赛，不保证已采集：
+先确认双方至少一方已有本场完整资料；缺少时只执行目标球队的单队采集。以下示例使用现有本地样本，巴尼亚卢卡战士对亚特兰大：
 
 ```bash
-node bin/matchReview.js --league uefaConferenceLeague --season 2026-2027 --match 3073841
+node bin/matchReview.js --league uefaConferenceLeague --season 2026-2027 --match 3073829
 ```
 
 命令校验双方身份、赛程与终场事件比分、实际11人首发及阵型，输出中文复盘资料，含数据源摘要、全场技术统计、实际首发/替补、原始事件时间线、来源与缺口。不自动编造战术因果或伤停；不能校验核心资料时在写入前报错。已有摘要为空会如实说明，百分比超出0–100的技术字段不用于比较。
 
 随后可在Codex中使用以下请求，按仓库dh-post-match-analysis技能完成有证据的战术复盘：
 
-> 根据 uefaConferenceLeague/teamAgent 中比赛 3073841 的basicData和复盘资料，核对实际首发及阵型、关键球员角色、事件转折、换人和机会质量，生成中文赛后复盘。事实、计算和推断分开；注明缺项，不用预测首发替代实际阵容。
+> 根据 uefaConferenceLeague/teamAgent 中比赛 3073829 的basicData和复盘资料，核对实际首发及阵型、关键球员角色、事件转折、换人和机会质量，生成中文赛后复盘。事实、计算和推断分开；注明缺项，不用预测首发替代实际阵容。
 
 复盘覆盖：实际阵型与11人名单、关键球员作用、进球/罚牌/换人时间线、比分与机会质量、已证实的盘口及90分钟结算背景、后续跟踪点和单场样本限制。原始事件可能缺类型；不擅自把未标注事件归为进球或换人。加时与点球大战分开写，两回合累计不等于本场比分。
 

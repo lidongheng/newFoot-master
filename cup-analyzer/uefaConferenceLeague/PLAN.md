@@ -4,7 +4,7 @@
 
 ## 一、项目全景
 
-在 `cup-analyzer/uefaConferenceLeague/` 分析欧足联欧洲协会联赛（UEFA Conference League，球探常称欧会杯），与 `championsLeague/` 同级。赛制与欧冠 **联赛阶段（瑞士制 · 36 队 · 8 轮）** 及 **两回合淘汰赛** 对齐。
+在 `cup-analyzer/uefaConferenceLeague/` 分析欧足联欧洲协会联赛（UEFA Conference League，球探常称欧会杯），与 `championsLeague/` 同级。欧会杯联赛阶段为 **36 队、每队 6 场**，之后进入淘汰阶段。
 
 ## 二、实施进度
 

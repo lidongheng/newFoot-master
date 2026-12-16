@@ -2,7 +2,8 @@ const fs = require('fs');
 const path = require('path');
 
 const config = require('../config');
-const { profilePath, resolveMatchInLeague } = require('../utils/reportMatchResolver');
+const { profilePath, resolveMatchInCompetition } = require('../utils/reportMatchResolver');
+const { fetchDongqiudiMatchReport } = require('../utils/dongqiudiMatchReport');
 
 const SECTION_HEADINGS = {
   roster: /^###\s*阵型[：:].*$/,
@@ -141,6 +142,18 @@ function renderSection(lines, title, sections, sectionNames) {
 
 function renderMarkdown(report) {
   const lines = [];
+  if (report.time !== undefined) {
+    lines.push(
+      '## 比赛基本信息', '',
+      `- 联赛：${report.leagueName}`,
+      `- 轮次：${report.round}`,
+      `- 开球时间（北京时间）：${report.time}`,
+      `- 主队：${report.homeTeam.name}`,
+      `- 客队：${report.awayTeam.name}`,
+      `- 体育场：${report.stadium === undefined ? '未获取' : report.stadium}`,
+      `- 天气：${report.weather === undefined ? '未获取' : report.weather}`, '',
+    );
+  }
   renderSection(lines, '主队大名单', report.homeTeam.sections, ['roster']);
   renderSection(lines, '客队大名单', report.awayTeam.sections, ['roster']);
   renderSection(lines, '主队伤病', report.homeTeam.sections, ['injury', 'doubtful']);
@@ -447,9 +460,11 @@ function escapeMarkdownCell(value) {
   return String(value).replace(/\r?\n/g, ' ').replace(/\|/g, '\\|');
 }
 
-function reportPaths(leagueRoot, season, round, homeTeamName, awayTeamName) {
-  const outputDirectory = path.join(leagueRoot, 'report', season, `round-${round}`);
-  const baseName = `${homeTeamName}vs${awayTeamName}`;
+function reportPaths(leagueRoot, season, round, homeTeamName, awayTeamName, fileMatchId) {
+  const directory = /^G\d+[A-Z]*$/.test(round) ? round : `round-${round}`;
+  const outputDirectory = path.join(leagueRoot, 'report', season, directory);
+  let baseName = `${homeTeamName}vs${awayTeamName}`;
+  if (fileMatchId !== undefined) baseName += `-${fileMatchId}`;
   fs.mkdirSync(outputDirectory, { recursive: true });
   return {
     jsonPath: path.join(outputDirectory, `${baseName}.json`),
@@ -490,10 +505,15 @@ function rebuildMarkdownFromJson(jsonPath, markdownPath) {
 }
 
 function writeReport(options) {
-  if (!config.cups[config.activeCupKey]) throw new Error(`未知赛事：${config.activeCupKey}`);
+  const league = config.cups[config.activeCupKey];
+  if (!league) throw new Error(`未知赛事：${config.activeCupKey}`);
   if (!/^(?:\d{2}-\d{2}|\d{4})$/.test(options.season)) throw new Error(`赛季格式无效：${options.season}`);
-  if (!/^\d+$/.test(options.round)) throw new Error(`轮次格式无效：${options.round}`);
+  const roundPattern = league.type === 'cup' ? /^G\d+[A-Z]*$/ : /^\d+$/;
+  if (!roundPattern.test(options.round)) throw new Error(`轮次格式无效：${options.round}`);
   if (!/^[1-9]\d*$/.test(options['match-id'])) throw new Error(`球探比赛 ID 无效：${options['match-id']}`);
+  if (options.reportFileMatchId !== undefined && options.reportFileMatchId !== options['match-id']) {
+    throw new Error('报告文件名中的比赛 ID 与本场比赛不一致');
+  }
   if (options.asianOdds && options.asianOdds.matchId !== options['match-id']) throw new Error('亚盘数据与本场比赛 ID 不一致');
   if (!['home', 'away', 'both'].includes(options.update)) {
     throw new Error(`--update 只接受 home、away 或 both：${options.update}`);
@@ -509,12 +529,13 @@ function writeReport(options) {
   const awayProfile = extractTeamSections(awayMarkdown, awayPath);
   if (homeProfile.teamName === awayProfile.teamName) throw new Error('主队与客队画像指向同一支球队');
 
-  const { jsonPath, markdownPath } = reportPaths(leagueRoot, options.season, options.round, homeProfile.teamName, awayProfile.teamName);
+  const { jsonPath, markdownPath } = reportPaths(leagueRoot, options.season, options.round,
+    homeProfile.teamName, awayProfile.teamName, options.reportFileMatchId);
 
   const expected = {
     leagueSlug: config.activeCupKey,
     season: options.season,
-    round: Number(options.round),
+    round: league.type === 'cup' ? options.round : Number(options.round),
     matchId: options['match-id'],
     homeTeam: createTeamRecord(homeProfile.teamName, homePath, profileRoot),
     awayTeam: createTeamRecord(awayProfile.teamName, awayPath, profileRoot),
@@ -542,6 +563,19 @@ function writeReport(options) {
     report.homeTeam.profile = expected.homeTeam.profile;
     report.awayTeam.name = expected.awayTeam.name;
     report.awayTeam.profile = expected.awayTeam.profile;
+
+    if (options.matchDetails) {
+      const { leagueName, time, homeId, awayId, stadium, weather, dongqiudiMatchId, homeInjuries, awayInjuries } = options.matchDetails;
+      report.leagueName = leagueName;
+      report.time = time;
+      report.stadium = stadium;
+      report.weather = weather;
+      report.dongqiudiMatchId = dongqiudiMatchId;
+      report.homeTeam.id = homeId;
+      report.awayTeam.id = awayId;
+      report.homeTeam.injuries = homeInjuries;
+      report.awayTeam.injuries = awayInjuries;
+    }
 
     if (options.update === 'home' || options.update === 'both') report.homeTeam.sections = homeProfile.sections;
     if (options.update === 'away' || options.update === 'both') report.awayTeam.sections = awayProfile.sections;
@@ -645,8 +679,41 @@ function writeOneXTwoOddsReport(options) {
 
 function printUsage() {
   console.log(
-    '用法：npx cross-env CUP_ANALYZER_CUP=<联赛> node processors/preMatchReportGenerator.js --team <球队序号> --time "<北京时间 YYYY-MM-DD HH:mm:ss>"'
+    '用法：npx cross-env CUP_ANALYZER_CUP=<赛事> node processors/preMatchReportGenerator.js --team <球队序号> --time "<北京时间 YYYY-MM-DD HH:mm:ss>"'
   );
+}
+
+async function generateMatchReport(match) {
+  const { league, schedule, homeId, awayId } = match;
+  const profileRoot = path.resolve(league.paths.cupAnalyzer, 'teamProfile');
+  const homeProfile = profilePath(league, schedule, homeId);
+  const awayProfile = profilePath(league, schedule, awayId);
+  const homeMarkdown = fs.readFileSync(resolveProfilePath(profileRoot, homeProfile), 'utf8');
+  const awayMarkdown = fs.readFileSync(resolveProfilePath(profileRoot, awayProfile), 'utf8');
+  const matchDetails = { leagueName: league.chineseName, time: match.matchTime, homeId, awayId };
+  try {
+    const data = await fetchDongqiudiMatchReport(match, homeMarkdown, awayMarkdown);
+    matchDetails.dongqiudiMatchId = data.matchId;
+    matchDetails.stadium = data.stadium;
+    matchDetails.weather = data.weather;
+    matchDetails.homeInjuries = data.homeInjuries;
+    matchDetails.awayInjuries = data.awayInjuries;
+    for (const issue of data.issues) console.warn(`懂球帝赛前数据缺失：${issue}`);
+  } catch (error) {
+    // 接口失败仍生成赛前报告，JSON 保留伤停数据缺失状态。
+    console.warn(`懂球帝赛前数据未获取：${error.cause?.code ?? error.message}`);
+  }
+
+  return writeReport({
+    season: match.season,
+    round: match.roundSerial,
+    'match-id': String(match.matchId),
+    reportFileMatchId: match.reportFileMatchId,
+    'home-profile': homeProfile,
+    'away-profile': awayProfile,
+    update: 'both',
+    matchDetails,
+  });
 }
 
 if (require.main === module) {
@@ -659,18 +726,9 @@ if (require.main === module) {
     for (const name of ['team', 'time']) {
       if (!options[name]) throw new Error(`缺少必需参数：--${name}`);
     }
-    const league = config.cups[config.activeCupKey];
-    if (!league || league.type !== 'league') throw new Error(`当前赛事不是已配置的联赛：${config.activeCupKey}`);
-    const match = resolveMatchInLeague(config.activeCupKey, options.team, options.time);
-    // 赛季、轮次和两队画像从当前联赛的 s 开头赛程中解析，主客队一并更新。
-    writeReport({
-      season: match.season,
-      round: match.roundSerial,
-      'match-id': String(match.matchId),
-      'home-profile': profilePath(league, match.schedule, match.homeId),
-      'away-profile': profilePath(league, match.schedule, match.awayId),
-      update: 'both',
-    });
+    const match = resolveMatchInCompetition(config.activeCupKey, options.team, options.time);
+    // 轮次由本地赛程确定，联赛使用数字轮次，杯赛使用 G 阶段键。
+    await generateMatchReport(match);
   })().catch((error) => {
     console.error(`生成赛前报告失败：${error.message}`);
     process.exitCode = 1;
@@ -680,6 +738,7 @@ if (require.main === module) {
 module.exports = {
   extractTeamSections,
   formatMatchStatistics,
+  generateMatchReport,
   parseArgs,
   readProfileHeading,
   rebuildMarkdownFromJson,

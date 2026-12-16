@@ -52,7 +52,7 @@ Accept-Language: zh-CN,zh;q=0.9,en-US;q=0.8,en;q=0.7
 | 球员赛季统计 | `GET https://sport-data.dongqiudi.com/soccer/biz/dqd/person/statistic_new/{personId}?lang=zh-cn` | `league[]`、`cup[]`、`international[]` | 已核验，HTTP 200 |
 | 球员能力值 | `GET https://sport-data.dongqiudi.com/soccer/data/sofifa/v1/player_ability/{abilityId}?player_type=` | `errno`、`data.fields[]` 的 `name/lv/val` | 已核验，HTTP 200 |
 | 球员资料 | `GET https://api.dongqiudi.com/data/v1/detail/person/{personId}?app=dqd&lang=zh-cn` | `base_info`、`transfer_info`；响应另含 `injury_records` | 已核验，HTTP 200 |
-| 比赛阵容及伤停 | `GET https://sport-data.dongqiudi.com/soccer/biz/dqd/v1/match/lineup/{matchId}?app=dqd&lang=zh-cn` | `sideline.team_A[]`、`sideline.team_B[]` 中的 `shirtnumber`、`name`、`person_id`、`reason`、`reason_class` | 抓包样本 `54483728` 返回 HTTP 200，球队为赫尔城和托特纳姆热刺 |
+| 比赛阵容、伤停及场地天气 | `GET https://sport-data.dongqiudi.com/soccer/biz/dqd/v1/match/lineup/{matchId}?app=dqd&lang=zh-cn` | `base.field` 为体育场，`base.weather` 为天气。`sideline.team_A[]`、`sideline.team_B[]` 分别为主客队的记录，含 `shirtnumber`、`name`、`person_id`、`reason` 和 `reason_class` | 比赛 `54483728` 返回 HTTP 200，球队为赫尔城和托特纳姆热刺，体育场为 MKM 体育场 |
 
 ### 比赛阵容及伤停
 
