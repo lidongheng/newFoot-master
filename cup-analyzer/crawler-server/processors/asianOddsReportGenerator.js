@@ -3,7 +3,7 @@ const path = require('path');
 const { spawnSync } = require('child_process');
 const config = require('../config');
 const { fetchAsianOdds } = require('../utils/asianOdds');
-const { profilePath, resolveMatchByTeamAndTime } = require('../utils/reportMatchResolver');
+const { profilePath, reportPaths, resolveMatchByTeamAndTime, resolveMatchInCompetition } = require('../utils/reportMatchResolver');
 const {
   readProfileHeading,
   rebuildMarkdownFromJson,
@@ -55,16 +55,6 @@ function resolveProfiles(match) {
   return { home, away, homeTeamName, awayTeamName };
 }
 
-function getReportPaths(match, profiles) {
-  const league = config.cups[match.leagueSlug];
-  const outputDirectory = path.join(league.paths.cupAnalyzer, 'report', match.season, `round-${match.roundSerial}`);
-  const baseName = `${profiles.homeTeamName}vs${profiles.awayTeamName}`;
-  return {
-    jsonPath: path.join(outputDirectory, `${baseName}.json`),
-    markdownPath: path.join(outputDirectory, `${baseName}.md`),
-  };
-}
-
 function runMainReport(match) {
   const child = spawnSync(process.execPath, [
     'processors/preMatchReportGenerator.js',
@@ -84,7 +74,7 @@ function ensureMainReport(match, profiles, paths) {
   const expected = {
     leagueSlug: match.leagueSlug,
     season: match.season,
-    round: Number(match.roundSerial),
+    round: match.round,
     matchId: String(match.matchId),
     homeTeam: { name: profiles.homeTeamName },
     awayTeam: { name: profiles.awayTeamName },
@@ -108,25 +98,29 @@ function ensureMainReport(match, profiles, paths) {
 }
 
 async function generateReport(options) {
-  const match = resolveMatchByTeamAndTime(options.team, options.time);
+  const match = process.env.CUP_ANALYZER_CUP
+    ? resolveMatchInCompetition(config.activeCupKey, options.team, options.time)
+    : resolveMatchByTeamAndTime(options.team, options.time);
   const profiles = resolveProfiles(match);
-  const paths = getReportPaths(match, profiles);
+  const paths = reportPaths(match.league.paths.cupAnalyzer, match.season, match.round,
+    profiles.homeTeamName, profiles.awayTeamName, match.reportFileMatchId);
   ensureMainReport(match, profiles, paths);
 
   const asianOdds = await fetchAsianOdds(String(match.matchId), match.leagueSlug);
-  const reportPaths = writeAsianOddsReport({
+  const writtenPaths = writeAsianOddsReport({
     leagueSlug: match.leagueSlug,
     season: match.season,
     round: match.roundSerial,
+    reportFileMatchId: match.reportFileMatchId,
     'match-id': String(match.matchId),
     'home-profile': profiles.home,
     'away-profile': profiles.away,
     asianOdds,
   });
 
-  console.log(`已生成亚盘报告：${reportPaths.markdownPath}`);
-  console.log(`排版数据：${reportPaths.jsonPath}`);
-  return { ...match, ...reportPaths };
+  console.log(`已生成亚盘报告：${writtenPaths.markdownPath}`);
+  console.log(`排版数据：${writtenPaths.jsonPath}`);
+  return { ...match, ...writtenPaths };
 }
 
 if (require.main === module) {

@@ -4,7 +4,8 @@
 const fs = require('fs');
 const path = require('path');
 const config = require('../config');
-const { resolveMatchInLeague } = require('../utils/reportMatchResolver');
+const { resolveMatchInCompetition } = require('../utils/reportMatchResolver');
+const { updateCupDomesticSection } = require('../utils/cupDomesticLeagueReport');
 const { renderMarkdown } = require('./preMatchReportGenerator');
 
 const OUTCOMES = new Map([[1, '赢盘'], [0.5, '赢半'], [0, '走盘'], [-0.5, '输半'], [-1, '输盘']]);
@@ -221,26 +222,34 @@ function writeReport(context, teamSerial, comparison) {
   }
 }
 
+function createComparison(source, report, teamSerial, matchTime, venue) {
+  const initialHandicap = getMacauInitialHandicap(report);
+  return {
+    bookmaker: '澳彩',
+    initialHandicap,
+    historicalLineSource: `data/${path.basename(source.league.paths.cupScheduleData)}[10]`,
+    venue,
+    matches: collectSameTierMatches({ schedule: source.schedule, matchTime }, teamSerial, venue, initialHandicap),
+  };
+}
+
 function main(args) {
   const options = parseArgs(args);
-  const match = resolveMatchInLeague(config.activeCupKey, options.team, options['match-time']);
+  const match = resolveMatchInCompetition(config.activeCupKey, options.team, options['match-time']);
+  const teamIsHome = String(match.homeId) === options.team;
+  const venue = teamIsHome ? '主场' : '客场';
+  if (match.league.type === 'cup') {
+    return updateCupDomesticSection(match, 'sameTierOpponents', (domestic, report) =>
+      createComparison(domestic, report, options.team, match.matchTime, venue));
+  }
   const context = getReportContext(match);
   if (!fs.existsSync(context.jsonPath)) throw new Error(`主报告 JSON 不存在：${context.jsonPath}`);
   const report = JSON.parse(fs.readFileSync(context.jsonPath, 'utf8'));
   validateReport(report, context.expected);
-
-  const teamIsHome = String(match.homeId) === String(options.team);
-  const venue = teamIsHome ? '主场' : '客场';
-  const initialHandicap = getMacauInitialHandicap(report);
-  const comparison = {
-    bookmaker: '澳彩',
-    initialHandicap,
-    historicalLineSource: `data/${path.basename(match.league.paths.cupScheduleData)}[10]`,
-    venue,
-    matches: collectSameTierMatches(match, options.team, venue, initialHandicap),
-  };
+  const comparison = createComparison(match, report, options.team, match.matchTime, venue);
   writeReport(context, options.team, comparison);
 
+  const { initialHandicap } = comparison;
   console.log(`${report[teamIsHome ? 'homeTeam' : 'awayTeam'].name} · 澳彩初盘 ${initialHandicap.label}（${initialHandicap.line}）· ${venue}`);
   for (const item of comparison.matches) {
     console.log(`第${item.round}轮 ${item.opponent} ${item.score}（主队在前） ${item.outcome}。`);

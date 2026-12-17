@@ -10,12 +10,11 @@
  * 核验本轮本队比赛且状态未开打；球队配置的身份字段用于核验赛事、赛季、球队。
  */
 const fs = require('fs');
-const path = require('path');
 const config = require('../config');
 const squadTarget = require('../config/squadTarget');
 const { fetchMatchStatistics } = require('../analyzers/matchStatisticsAnalyzer');
 const { resolveProcessorTarget, validateUpcomingMatch } = require('../utils/processorTarget');
-const { resolveMatchInLeague } = require('../utils/reportMatchResolver');
+const { reportContext, resolveMatchInCompetition } = require('../utils/reportMatchResolver');
 const { formatMatchStatistics, renderMarkdown } = require('./preMatchReportGenerator');
 const { renderReport } = require('./overUnderReportGenerator');
 
@@ -42,35 +41,6 @@ function parseReportArgs(args) {
   }
 
   return options;
-}
-
-function createReportContext(match) {
-  const homeTeam = match.schedule.arrTeam.find((team) => String(team[0]) === String(match.homeId));
-  const awayTeam = match.schedule.arrTeam.find((team) => String(team[0]) === String(match.awayId));
-  if (!homeTeam || !awayTeam) throw new Error('本地赛程缺少本场主队或客队');
-
-  const reportDirectory = path.join(
-    match.league.paths.cupAnalyzer,
-    'report',
-    match.season,
-    `round-${match.roundSerial}`
-  );
-  const baseName = `${homeTeam[1]}vs${awayTeam[1]}`;
-
-  return {
-    homeTeam,
-    awayTeam,
-    jsonPath: path.join(reportDirectory, `${baseName}.json`),
-    markdownPath: path.join(reportDirectory, `${baseName}.md`),
-    expected: {
-      leagueSlug: match.leagueSlug,
-      season: match.season,
-      round: Number(match.roundSerial),
-      matchId: String(match.matchId),
-      homeTeam: homeTeam[1],
-      awayTeam: awayTeam[1],
-    },
-  };
 }
 
 function validateStatisticsMatch(data, match) {
@@ -129,8 +99,8 @@ async function updatePreMatchReport(args, fetcher) {
   if (!options['match-time']) throw new Error('缺少必需参数：--match-time');
   if (!/^[1-9]\d*$/.test(options.team)) throw new Error(`球队序号无效：${options.team}`);
 
-  const match = resolveMatchInLeague(config.activeCupKey, options.team, options['match-time']);
-  const context = createReportContext(match);
+  const match = resolveMatchInCompetition(config.activeCupKey, options.team, options['match-time']);
+  const context = reportContext(match);
   const data = await fetcher(String(match.matchId));
   validateStatisticsMatch(data, match);
 

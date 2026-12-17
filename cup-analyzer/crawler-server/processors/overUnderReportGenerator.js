@@ -9,6 +9,7 @@ const config = require('../config');
 const targets = require('../config/targets');
 const { readCookie } = require('../utils/jingcaiKelly');
 const { renderMarkdown, renderOverUnder } = require('./preMatchReportGenerator');
+const { reportContext, resolveMatchInCompetition } = require('../utils/reportMatchResolver');
 const { readSchedule, seasonFolder } = require('../utils/teamAgent');
 
 const COMPANIES = [
@@ -394,6 +395,11 @@ function writeReport(paths, expected, overUnder) {
 function resolveMatch(teamSerial, matchTime) {
   if (!config.cups[config.activeCupKey]) throw new Error(`未知赛事：${config.activeCupKey}`);
   const league = config.cups[config.activeCupKey];
+  if (league.type === 'cup') {
+    const match = resolveMatchInCompetition(config.activeCupKey, teamSerial, normalizeMatchTime(matchTime, '开球时间'));
+    const paths = reportContext(match);
+    return { league, expected: paths.expected, paths };
+  }
   if (league.type !== 'league' || !path.basename(league.paths.cupScheduleData).startsWith('s')) {
     throw new Error('大小球报告要求当前赛事使用 s 开头的联赛赛程');
   }
@@ -417,7 +423,7 @@ function resolveMatch(teamSerial, matchTime) {
 function printUsage() {
   console.log(
     '用法：node processors/overUnderReportGenerator.js --team <球队序号> --match-time "YYYY-MM-DD HH:mm:ss"\n' +
-      '运行前需设置 CUP_ANALYZER_CUP 为当前联赛标识，且该赛事使用 s 开头的赛程文件。\n' +
+      '运行前需设置 CUP_ANALYZER_CUP 为当前赛事标识。\n' +
       '示例：node processors/overUnderReportGenerator.js --team 384 --match-time "2026-12-15 04:00:00"'
   );
 }

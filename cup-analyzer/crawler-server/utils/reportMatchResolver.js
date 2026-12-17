@@ -49,12 +49,46 @@ function createResolvedMatch(leagueSlug, league, schedule, teamSerial, matchTime
     season: seasonFolder(schedule.season),
     scheduleSeason: schedule.season,
     roundSerial: match.roundSerial,
+    round: league.type === 'cup' ? match.roundSerial : Number(match.roundSerial),
     schedule,
     matchId: match.row[0],
     homeId: match.row[4],
     awayId: match.row[5],
     teamSerial,
     matchTime,
+  };
+}
+
+function reportPaths(leagueRoot, season, round, homeName, awayName, fileMatchId) {
+  const stage = /^G\d+[A-Z]*$/.test(round) ? round : `round-${round}`;
+  const directory = path.join(leagueRoot, 'report', season, stage);
+  let name = `${homeName}vs${awayName}`;
+  if (fileMatchId !== undefined) name += `-${fileMatchId}`;
+  return {
+    directory,
+    jsonPath: path.join(directory, `${name}.json`),
+    markdownPath: path.join(directory, `${name}.md`),
+  };
+}
+
+function reportContext(match) {
+  const homeTeam = match.schedule.arrTeam.find((team) => team[0] === match.homeId);
+  const awayTeam = match.schedule.arrTeam.find((team) => team[0] === match.awayId);
+  if (!homeTeam || !awayTeam) throw new Error('本地赛程缺少本场主队或客队');
+  const paths = reportPaths(match.league.paths.cupAnalyzer, match.season, match.round,
+    homeTeam[1], awayTeam[1], match.reportFileMatchId);
+  return {
+    ...paths,
+    homeTeam,
+    awayTeam,
+    expected: {
+      leagueSlug: match.leagueSlug,
+      season: match.season,
+      round: match.round,
+      matchId: String(match.matchId),
+      homeTeam: homeTeam[1],
+      awayTeam: awayTeam[1],
+    },
   };
 }
 
@@ -143,4 +177,4 @@ function profilePath(league, schedule, teamId) {
   return files[0];
 }
 
-module.exports = { findMatchRows, profilePath, resolveMatchByTeamAndTime, resolveMatchInCompetition, resolveMatchInLeague };
+module.exports = { findMatchRows, profilePath, reportContext, reportPaths, resolveMatchByTeamAndTime, resolveMatchInCompetition, resolveMatchInLeague };

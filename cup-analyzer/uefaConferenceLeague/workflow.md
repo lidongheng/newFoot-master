@@ -21,7 +21,41 @@ npx cross-env CUP_ANALYZER_CUP=uefaConferenceLeague node processors/teamSchedule
 npx cross-env CUP_ANALYZER_CUP=uefaConferenceLeague node processors/squadFinalInitializer.js --team 60
 # 人工核对squad-final中的阵容，并维护伤停、伤疑；再生成画像
 npx cross-env CUP_ANALYZER_CUP=uefaConferenceLeague node processors/teamProfileGenerator.js --team 60
-npx cross-env CUP_ANALYZER_CUP=uefaConferenceLeague node processors/preMatchReportGenerator.js --season <赛季目录> --round <轮次> --home-profile <主队画像相对路径> --away-profile <客队画像相对路径> --update <home|away|both>
 ```
 
 不要自动覆盖用户维护的伤停备注，也不要用国内联赛统计代替本杯赛basicData。画像中的未来赛程以生成时matchTime为基准；更新后再运行球队赛程报告。
+
+## 七、按比赛生成赛前报告
+
+在 `crawler-server` 目录执行。各命令使用本场任意一方的球探球队序号和赛程中的北京时间。先生成主报告，再按顺序追加各节。生成球队侧的报告节时，分别传入主队和客队的序号。
+
+```bash
+npx cross-env CUP_ANALYZER_CUP=uefaConferenceLeague node processors/preMatchReportGenerator.js --team <球队序号> --time "<北京时间 YYYY-MM-DD HH:mm:ss>"
+npx cross-env CUP_ANALYZER_CUP=uefaConferenceLeague node processors/asianOddsReportGenerator.js --team <球队序号> --time "<北京时间 YYYY-MM-DD HH:mm:ss>"
+npx cross-env CUP_ANALYZER_CUP=uefaConferenceLeague node processors/oneXTwoOddsReportGenerator.js --team <球队序号> --time "<北京时间 YYYY-MM-DD HH:mm:ss>"
+npx cross-env CUP_ANALYZER_CUP=uefaConferenceLeague node processors/overUnderReportGenerator.js --team <球队序号> --match-time "<北京时间 YYYY-MM-DD HH:mm:ss>"
+npx cross-env CUP_ANALYZER_CUP=uefaConferenceLeague node processors/marketRankingsReportGenerator.js --team <球队序号> --match-time "<北京时间 YYYY-MM-DD HH:mm:ss>"
+npx cross-env CUP_ANALYZER_CUP=uefaConferenceLeague node processors/matchStatisticsProcessor.js --team <球队序号> --match-time "<北京时间 YYYY-MM-DD HH:mm:ss>"
+npx cross-env CUP_ANALYZER_CUP=uefaConferenceLeague node processors/leaguePointsRanking.js --team <球队序号> --match-time "<北京时间 YYYY-MM-DD HH:mm:ss>" # 杯赛积分比较榜（联赛阶段）
+npx cross-env CUP_ANALYZER_CUP=uefaConferenceLeague node processors/sameTierOpponents.js --team <球队序号> --match-time "<北京时间 YYYY-MM-DD HH:mm:ss>" # 本队国内联赛同档次对手
+npx cross-env CUP_ANALYZER_CUP=uefaConferenceLeague node processors/leagueBroadStrengthRanking.js --team <球队序号> --match-time "<北京时间 YYYY-MM-DD HH:mm:ss>" # 本队国内联赛广实
+npx cross-env CUP_ANALYZER_CUP=uefaConferenceLeague node processors/leagueTeamOverview.js --team <球队序号> --match-time "<北京时间 YYYY-MM-DD HH:mm:ss>" # 本队国内联赛球队概览
+```
+
+命令从 `data/c2187.js` 确定比赛及阶段。主客队写入 `report/<短赛季>/<G阶段键>/<主队>vs<客队>.json`，并从 JSON 重建同名 Markdown。同阶段出现同一主客队组合时，文件名加球探比赛 ID。
+
+- 主报告读取本场两队的画像。亚盘、胜平负、大小球和比赛统计需要访问球探。盘路榜读取本地 `data/l2187.js` 和 `data/bs2187.js`。
+- 积分比较榜只用本地赛程标记为联赛阶段的已完赛比赛，生成总榜、主场榜和客场榜。欧会杯当前统计阶段为 `G29095A`。资格赛、附加赛和淘汰赛均不计入。对淘汰赛场次生成报告时也沿用联赛阶段数据。旧赛前报告的积分节需分别为主客队重跑一次。
+- 同档次、广实和球队概览按本场主客队各自的球探球队 ID 查找国内联赛来源。每条命令只更新 `--team` 对应的一侧，主客队都要生成时分别执行。各节注明来源联赛及赛季。找不到唯一联赛、赛季无法核实或缺少该项资料时，报告标为「缺失」并写明原因。
+- 跨年国内联赛要求与杯赛赛季一致。按自然年举办的联赛按本场杯赛开球年份定位来源赛季。
+- 同档次用本场杯赛澳彩初盘和主客场条件，筛选本队在杯赛开球前已完赛的国内联赛比赛。广实只引用本队在所属联赛的广实分、排名和档次。球队概览原文引用本队国内联赛概览。
+
+### 批量生成杯赛赛前报告
+
+在 `crawler-server` 目录运行：
+
+```bash
+node config/batchCupPreMatchReportGenerator.js
+```
+
+脚本从 `config/batchTeamProfileUpdater.js` 的 `targets` 读取杯赛球队。它用赛事、赛季、球队序号和开球时间核对本地赛程，并自动取得实际的 `G` 阶段键。每场比赛的主报告、赔率和比赛统计只执行一次，积分和国内联赛资料按已配置的主客队分别更新。失败会列在汇总中，其他比赛和可独立执行的球队继续处理。

@@ -1,5 +1,5 @@
 const config = require('../config');
-const { readSchedule, seasonFolder } = require('../utils/teamAgent');
+const { reportContext, resolveMatchInCompetition } = require('../utils/reportMatchResolver');
 const { readCookie, requestTitan, dataUrl } = require('../utils/jingcaiKelly');
 const { writeOneXTwoOddsReport } = require('./preMatchReportGenerator');
 
@@ -36,19 +36,6 @@ function toUtcEpoch(time) {
   return Date.UTC(time.year, time.month - 1, time.day, time.hour, time.minute, time.second) - 8 * 60 * 60 * 1000;
 }
 
-function normalizedScheduleTime(value) {
-  return formatTime(parseTime(value.length === 16 ? `${value}:00` : value, '赛程开球时间'));
-}
-
-function visitMatchRows(value, visit) {
-  if (!Array.isArray(value)) return;
-  if (Number.isInteger(value[0]) && Number.isInteger(value[4]) && Number.isInteger(value[5])) {
-    visit(value);
-    return;
-  }
-  for (const child of value) visitMatchRows(child, visit);
-}
-
 function safeTeamName(name) {
   if (typeof name !== 'string' || !name.trim() || /[<>:"\/\\|?*\x00-\x1f]/.test(name) || /[ .]$/.test(name)) {
     throw new Error(`球队名称不能用于报告文件名：${name}`);
@@ -59,44 +46,20 @@ function safeTeamName(name) {
 function resolveMatch(teamSerial, matchTime) {
   if (!/^[1-9]\d*$/.test(teamSerial)) throw new Error(`球队序号无效：${teamSerial}`);
   const requestedTime = formatTime(parseTime(matchTime, '比赛开始时间'));
-  const league = config.cups[config.activeCupKey];
-  if (!league || league.type !== 'league') throw new Error(`当前赛事不是已配置的联赛：${config.activeCupKey}`);
-
-  const schedule = readSchedule(league);
-  const matches = [];
-  for (const [roundKey, games] of Object.entries(schedule.rounds)) {
-    const round = roundKey.match(/^R_(\d+)$/);
-    if (!round || !Array.isArray(games)) continue;
-    visitMatchRows(games, (row) => {
-      if (![row[4], row[5]].includes(Number(teamSerial))) return;
-      if (normalizedScheduleTime(row[3]) !== requestedTime) return;
-      matches.push({ row, round: round[1] });
-    });
-  }
-  const uniqueMatches = new Map(matches.map(({ row, round }) => [
-    JSON.stringify([row[0], row[4], row[5], round]),
-    { row, round },
-  ]));
-  if (uniqueMatches.size !== 1) {
-    throw new Error(`按球队序号和开球时间匹配到 ${uniqueMatches.size} 场比赛，要求唯一`);
-  }
-
-  const [{ row, round }] = uniqueMatches.values();
-  const homeTeam = schedule.arrTeam.find((team) => team[0] === row[4]);
-  const awayTeam = schedule.arrTeam.find((team) => team[0] === row[5]);
-  if (!homeTeam || !awayTeam) throw new Error('本地赛程缺少比赛主队或客队信息');
-  const startTime = normalizedScheduleTime(row[3]);
-  const parsedTime = parseTime(startTime, '赛程开球时间');
+  const match = resolveMatchInCompetition(config.activeCupKey, teamSerial, requestedTime);
+  const { homeTeam, awayTeam } = reportContext(match);
+  const parsedTime = parseTime(requestedTime, '赛程开球时间');
   return {
     leagueSlug: config.activeCupKey,
-    season: seasonFolder(schedule.season),
-    round,
-    matchId: String(row[0]),
-    homeId: String(row[4]),
-    awayId: String(row[5]),
+    season: match.season,
+    round: match.roundSerial,
+    reportFileMatchId: match.reportFileMatchId,
+    matchId: String(match.matchId),
+    homeId: String(match.homeId),
+    awayId: String(match.awayId),
     home: safeTeamName(homeTeam[1]),
     away: safeTeamName(awayTeam[1]),
-    startTime,
+    startTime: requestedTime,
     time: toUtcEpoch(parsedTime),
     localTime: Date.UTC(parsedTime.year, parsedTime.month - 1, parsedTime.day,
       parsedTime.hour, parsedTime.minute, parsedTime.second),
@@ -291,6 +254,7 @@ async function main(argv) {
     leagueSlug: match.leagueSlug,
     season: match.season,
     round: match.round,
+    reportFileMatchId: match.reportFileMatchId,
     matchId: match.matchId,
     home: match.home,
     away: match.away,

@@ -79,8 +79,9 @@ test('四大联赛78条名称完整、唯一，与赛程球队一一对应', () 
   assert.equal(loadLeague('laLiga').byName.get('赫塔费'), '98');
 });
 
-test('默认包含欧冠，支持欧冠单独或与联赛组合运行', () => {
-  assert.deepEqual(parseOptions([]).leagues, ['epl', 'bundesliga', 'laLiga', 'serieA', 'championsLeague']);
+test('默认包含欧冠和欧协联，支持杯赛单独或与联赛组合运行', () => {
+  assert.deepEqual(parseOptions([]).leagues, ['epl', 'bundesliga', 'laLiga', 'serieA', 'championsLeague', 'uefaConferenceLeague']);
+  assert.deepEqual(parseOptions(['--leagues', 'uefaConferenceLeague']).leagues, ['uefaConferenceLeague']);
   assert.deepEqual(parseOptions(['--leagues', 'championsLeague']).leagues, ['championsLeague']);
   assert.deepEqual(parseOptions(['--leagues', 'epl,championsLeague']).leagues, ['epl', 'championsLeague']);
 });

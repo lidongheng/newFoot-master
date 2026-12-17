@@ -2,7 +2,7 @@ const fs = require('fs');
 const path = require('path');
 
 const config = require('../config');
-const { profilePath, resolveMatchInCompetition } = require('../utils/reportMatchResolver');
+const { profilePath, reportPaths, resolveMatchInCompetition } = require('../utils/reportMatchResolver');
 const { fetchDongqiudiMatchReport } = require('../utils/dongqiudiMatchReport');
 
 const SECTION_HEADINGS = {
@@ -141,12 +141,13 @@ function renderSection(lines, title, sections, sectionNames) {
 }
 
 function renderMarkdown(report) {
+  const isCup = typeof report.round === 'string' && /^G\d+[A-Z]*$/.test(report.round);
   const lines = [];
   if (report.time !== undefined) {
     lines.push(
       '## 比赛基本信息', '',
-      `- 联赛：${report.leagueName}`,
-      `- 轮次：${report.round}`,
+      `- ${isCup ? '赛事' : '联赛'}：${report.leagueName}`,
+      `- ${isCup ? '阶段' : '轮次'}：${report.round}`,
       `- 开球时间（北京时间）：${report.time}`,
       `- 主队：${report.homeTeam.name}`,
       `- 客队：${report.awayTeam.name}`,
@@ -165,14 +166,48 @@ function renderMarkdown(report) {
   if (report.overUnder) lines.push(renderOverUnder(report), '');
   renderOneXTwoOdds(lines, report.oneXTwoOdds);
   renderMarketRankings(lines, report.marketRankings);
-  renderLeaguePointsRanking(lines, report.homeTeam, report.awayTeam);
-  renderBlackHorseIndexes(lines, report.homeTeam, report.awayTeam);
-  renderSameTierOpponents(lines, report.homeTeam, report.awayTeam);
-  renderLeagueBroadStrengthRanking(lines, report.leagueBroadStrengthRanking);
-  renderTeamOverview(lines, '主队概览', report.homeTeam);
-  renderTeamOverview(lines, '客队概览', report.awayTeam);
+  renderLeaguePointsRanking(lines, report.homeTeam, report.awayTeam, isCup);
+  if (isCup) {
+    renderCupDomesticLeague(lines, report.homeTeam, report.awayTeam);
+  } else {
+    renderBlackHorseIndexes(lines, report.homeTeam, report.awayTeam);
+    renderSameTierOpponents(lines, report.homeTeam, report.awayTeam);
+    renderLeagueBroadStrengthRanking(lines, report.leagueBroadStrengthRanking);
+    renderTeamOverview(lines, '主队概览', report.homeTeam);
+    renderTeamOverview(lines, '客队概览', report.awayTeam);
+  }
   renderMatchStatistics(lines, report.matchStatistics);
   return `${lines.join('\n').trimEnd()}\n`;
+}
+
+function renderCupDomesticLeague(lines, homeTeam, awayTeam) {
+  const sections = [
+    ['sameTierOpponents', '国内联赛同档次对手'],
+    ['broadStrength', '国内联赛广实'],
+    ['teamOverview', '国内联赛球队概览'],
+  ];
+  for (const [key, title] of sections) {
+    const sides = [['主队', homeTeam], ['客队', awayTeam]].filter(([, team]) => team.domesticLeague?.[key]);
+    if (sides.length === 0) continue;
+    lines.push(`## ${title}`, '');
+    for (const [side, team] of sides) {
+      const entry = team.domesticLeague[key];
+      lines.push(`### ${side} · ${team.name}`, '');
+      if (entry.source) lines.push(`来源：${entry.source.name} · ${entry.source.season}`, '');
+      if (entry.missing) {
+        lines.push(`缺失：${entry.missing}`, '');
+        continue;
+      }
+      if (key === 'sameTierOpponents') {
+        renderSameTierComparison(lines, team.name, entry.data);
+      } else if (key === 'broadStrength') {
+        const { rank, score, tier } = entry.data;
+        lines.push(`广实排名第${rank}，广实分 ${score}，${tier}。`, '');
+      } else {
+        lines.push(entry.data, '');
+      }
+    }
+  }
 }
 
 function renderTeamOverview(lines, title, team) {
@@ -239,20 +274,21 @@ function renderMatchStatistics(lines, statistics) {
   lines.push('## 比赛统计', '', '```text', formatMatchStatistics(statistics), '```', '');
 }
 
-function renderLeaguePointsRanking(lines, homeTeam, awayTeam) {
-  const teams = [homeTeam, awayTeam].filter((team) => team.leaguePointsRanking);
+function renderLeaguePointsRanking(lines, homeTeam, awayTeam, isCup) {
+  const teams = [homeTeam, awayTeam].filter((team) => team.leaguePointsRanking &&
+    (!isCup || Array.isArray(team.leaguePointsRankingStages) && team.leaguePointsRankingStages.length > 0));
   if (teams.length === 0) return;
 
   const headers = ['类型', '赛', '胜', '平', '负', '得', '失', '积分', '排名', '胜率'];
-  lines.push('## 联赛积分排名', '');
+  lines.push(isCup ? '## 杯赛积分比较榜（联赛阶段）' : '## 联赛积分排名', '');
   for (const team of teams) {
     if (!Array.isArray(team.leaguePointsRanking) || team.leaguePointsRanking.length !== 3) {
       throw new Error(`报告中的 ${team.name} 联赛积分排名格式无效`);
     }
 
+    lines.push(`### ${team.name}`, '');
+    if (isCup) lines.push(`统计阶段：${team.leaguePointsRankingStages.join('、')}`, '');
     lines.push(
-      `### ${team.name}`,
-      '',
       `| ${headers.join(' | ')} |`,
       `| ${headers.map(() => '---').join(' | ')} |`
     );
@@ -317,52 +353,54 @@ function renderSameTierOpponents(lines, homeTeam, awayTeam) {
 
   lines.push('## 本赛季同档次对手较量', '');
   for (const team of teams) {
-    const comparison = team.sameTierOpponents;
-    if (
-      !comparison ||
-      comparison.bookmaker !== '澳彩' ||
-      !comparison.initialHandicap ||
-      typeof comparison.initialHandicap.label !== 'string' ||
-      !comparison.initialHandicap.label.trim() ||
-      typeof comparison.initialHandicap.line !== 'number' ||
-      !Number.isFinite(comparison.initialHandicap.line) ||
-      !Number.isSafeInteger(comparison.initialHandicap.line * 4) ||
-      (comparison.historicalLineSource !== undefined && typeof comparison.historicalLineSource !== 'string') ||
-      !['主场', '客场'].includes(comparison.venue) ||
-      !Array.isArray(comparison.matches)
-    ) {
-      throw new Error(`报告中的 ${team.name} 本赛季同档次对手较量格式无效`);
-    }
-
-    lines.push(
-      `### ${team.name}`,
-      '',
-      `澳彩亚盘初盘：${comparison.initialHandicap.label}（${comparison.initialHandicap.line}）；本场${comparison.venue}。`,
-      ''
-    );
-    if (comparison.historicalLineSource) {
-      lines.push(`历史比赛按 ${comparison.historicalLineSource} 同盘口、同主客及开球前已完赛条件筛选。`, '');
-    }
-    if (comparison.matches.length === 0) {
-      lines.push('无符合条件的已完赛比赛。', '');
-      continue;
-    }
-
-    for (const match of comparison.matches) {
-      if (
-        !Number.isInteger(match.round) ||
-        match.round < 1 ||
-        typeof match.opponent !== 'string' ||
-        typeof match.score !== 'string' ||
-        !/^\d+-\d+$/.test(match.score) ||
-        !['赢盘', '赢半', '走盘', '输半', '输盘'].includes(match.outcome)
-      ) {
-        throw new Error(`报告中的 ${team.name} 同档次比赛明细格式无效`);
-      }
-      lines.push(`第${match.round}轮 ${match.opponent} ${match.score}（主队在前） ${match.outcome}。`);
-    }
-    lines.push('');
+    lines.push(`### ${team.name}`, '');
+    renderSameTierComparison(lines, team.name, team.sameTierOpponents);
   }
+}
+
+function renderSameTierComparison(lines, teamName, comparison) {
+  if (
+    !comparison ||
+    comparison.bookmaker !== '澳彩' ||
+    !comparison.initialHandicap ||
+    typeof comparison.initialHandicap.label !== 'string' ||
+    !comparison.initialHandicap.label.trim() ||
+    typeof comparison.initialHandicap.line !== 'number' ||
+    !Number.isFinite(comparison.initialHandicap.line) ||
+    !Number.isSafeInteger(comparison.initialHandicap.line * 4) ||
+    (comparison.historicalLineSource !== undefined && typeof comparison.historicalLineSource !== 'string') ||
+    !['主场', '客场'].includes(comparison.venue) ||
+    !Array.isArray(comparison.matches)
+  ) {
+    throw new Error(`报告中的 ${teamName} 本赛季同档次对手较量格式无效`);
+  }
+
+  lines.push(
+    `澳彩亚盘初盘：${comparison.initialHandicap.label}（${comparison.initialHandicap.line}）；本场${comparison.venue}。`,
+    ''
+  );
+  if (comparison.historicalLineSource) {
+    lines.push(`历史比赛按 ${comparison.historicalLineSource} 同盘口、同主客及开球前已完赛条件筛选。`, '');
+  }
+  if (comparison.matches.length === 0) {
+    lines.push('无符合条件的已完赛比赛。', '');
+    return;
+  }
+
+  for (const match of comparison.matches) {
+    if (
+      !Number.isInteger(match.round) ||
+      match.round < 1 ||
+      typeof match.opponent !== 'string' ||
+      typeof match.score !== 'string' ||
+      !/^\d+-\d+$/.test(match.score) ||
+      !['赢盘', '赢半', '走盘', '输半', '输盘'].includes(match.outcome)
+    ) {
+      throw new Error(`报告中的 ${teamName} 同档次比赛明细格式无效`);
+    }
+    lines.push(`第${match.round}轮 ${match.opponent} ${match.score}（主队在前） ${match.outcome}。`);
+  }
+  lines.push('');
 }
 
 function renderLeagueBroadStrengthRanking(lines, ranking) {
@@ -460,18 +498,6 @@ function escapeMarkdownCell(value) {
   return String(value).replace(/\r?\n/g, ' ').replace(/\|/g, '\\|');
 }
 
-function reportPaths(leagueRoot, season, round, homeTeamName, awayTeamName, fileMatchId) {
-  const directory = /^G\d+[A-Z]*$/.test(round) ? round : `round-${round}`;
-  const outputDirectory = path.join(leagueRoot, 'report', season, directory);
-  let baseName = `${homeTeamName}vs${awayTeamName}`;
-  if (fileMatchId !== undefined) baseName += `-${fileMatchId}`;
-  fs.mkdirSync(outputDirectory, { recursive: true });
-  return {
-    jsonPath: path.join(outputDirectory, `${baseName}.json`),
-    markdownPath: path.join(outputDirectory, `${baseName}.md`),
-  };
-}
-
 function withReportLock(jsonPath, callback) {
   const lockPath = `${jsonPath}.lock`;
   const lockDescriptor = fs.openSync(lockPath, 'wx');
@@ -529,8 +555,9 @@ function writeReport(options) {
   const awayProfile = extractTeamSections(awayMarkdown, awayPath);
   if (homeProfile.teamName === awayProfile.teamName) throw new Error('主队与客队画像指向同一支球队');
 
-  const { jsonPath, markdownPath } = reportPaths(leagueRoot, options.season, options.round,
+  const { directory, jsonPath, markdownPath } = reportPaths(leagueRoot, options.season, options.round,
     homeProfile.teamName, awayProfile.teamName, options.reportFileMatchId);
+  fs.mkdirSync(directory, { recursive: true });
 
   const expected = {
     leagueSlug: config.activeCupKey,
@@ -595,11 +622,15 @@ function writeReport(options) {
 
 function writeAsianOddsReport(options) {
   const league = config.cups[options.leagueSlug];
-  if (!league || league.type !== 'league') throw new Error(`未知联赛：${options.leagueSlug}`);
+  if (!league) throw new Error(`未知赛事：${options.leagueSlug}`);
   if (!/^(?:\d{2}-\d{2}|\d{4})$/.test(options.season)) throw new Error(`赛季格式无效：${options.season}`);
-  if (!/^\d+$/.test(options.round)) throw new Error(`轮次格式无效：${options.round}`);
+  const roundPattern = league.type === 'cup' ? /^G\d+[A-Z]*$/ : /^\d+$/;
+  if (!roundPattern.test(options.round)) throw new Error(`轮次格式无效：${options.round}`);
   if (!/^[1-9]\d*$/.test(options['match-id'])) throw new Error(`球探比赛 ID 无效：${options['match-id']}`);
   if (!options.asianOdds || options.asianOdds.matchId !== options['match-id']) throw new Error('缺少与本场比赛 ID 一致的亚盘数据');
+  if (options.reportFileMatchId !== undefined && options.reportFileMatchId !== options['match-id']) {
+    throw new Error('报告文件名中的比赛 ID 与本场比赛不一致');
+  }
 
   const leagueRoot = league.paths.cupAnalyzer;
   const profileRoot = path.resolve(leagueRoot, 'teamProfile');
@@ -609,11 +640,11 @@ function writeAsianOddsReport(options) {
   const awayTeamName = readProfileHeading(fs.readFileSync(awayPath, 'utf8'), awayPath);
   if (homeTeamName === awayTeamName) throw new Error('主队与客队画像指向同一支球队');
 
-  const { jsonPath, markdownPath } = reportPaths(leagueRoot, options.season, options.round, homeTeamName, awayTeamName);
+  const { jsonPath, markdownPath } = reportPaths(leagueRoot, options.season, options.round, homeTeamName, awayTeamName, options.reportFileMatchId);
   const expected = {
     leagueSlug: options.leagueSlug,
     season: options.season,
-    round: Number(options.round),
+    round: league.type === 'cup' ? options.round : Number(options.round),
     matchId: options['match-id'],
     homeTeam: { name: homeTeamName },
     awayTeam: { name: awayTeamName },
@@ -634,23 +665,28 @@ function writeAsianOddsReport(options) {
 
 function writeOneXTwoOddsReport(options) {
   const league = config.cups[options.leagueSlug];
-  if (!league || league.type !== 'league' || options.leagueSlug !== config.activeCupKey) {
+  if (!league || options.leagueSlug !== config.activeCupKey) {
     throw new Error(`当前赛事配置与目标赛事不一致：${options.leagueSlug}`);
   }
   if (!/^(?:\d{2}-\d{2}|\d{4})$/.test(options.season)) throw new Error(`赛季格式无效：${options.season}`);
-  if (!/^\d+$/.test(options.round)) throw new Error(`轮次格式无效：${options.round}`);
+  const roundPattern = league.type === 'cup' ? /^G\d+[A-Z]*$/ : /^\d+$/;
+  if (!roundPattern.test(options.round)) throw new Error(`轮次格式无效：${options.round}`);
   if (!/^[1-9]\d*$/.test(options.matchId)) throw new Error(`球探比赛 ID 无效：${options.matchId}`);
+  if (options.reportFileMatchId !== undefined && options.reportFileMatchId !== options.matchId) {
+    throw new Error('报告文件名中的比赛 ID 与本场比赛不一致');
+  }
   if (!options.oneXTwoOdds || !Array.isArray(options.oneXTwoOdds.companies) ||
       !Array.isArray(options.oneXTwoOdds.issues)) {
     throw new Error('胜平负数据结构无效');
   }
 
-  const { jsonPath, markdownPath } = reportPaths(league.paths.cupAnalyzer, options.season,
-    options.round, options.home, options.away);
+  const { directory, jsonPath, markdownPath } = reportPaths(league.paths.cupAnalyzer, options.season,
+    options.round, options.home, options.away, options.reportFileMatchId);
+  fs.mkdirSync(directory, { recursive: true });
   const expected = {
     leagueSlug: options.leagueSlug,
     season: options.season,
-    round: Number(options.round),
+    round: league.type === 'cup' ? options.round : Number(options.round),
     matchId: options.matchId,
     homeTeam: { name: options.home },
     awayTeam: { name: options.away },
@@ -754,5 +790,6 @@ module.exports = {
   writeOneXTwoOddsReport,
   writeAsianOddsReport,
   writeReport,
+  withReportLock,
   validateExistingReport,
 };

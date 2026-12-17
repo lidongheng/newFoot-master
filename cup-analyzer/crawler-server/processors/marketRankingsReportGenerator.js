@@ -3,7 +3,7 @@ const path = require('path');
 const vm = require('vm');
 
 const config = require('../config');
-const { resolveMatchInLeague } = require('../utils/reportMatchResolver');
+const { reportContext, resolveMatchInCompetition } = require('../utils/reportMatchResolver');
 const { renderMarkdown } = require('./preMatchReportGenerator');
 const { renderReport } = require('./overUnderReportGenerator');
 
@@ -123,21 +123,6 @@ function createTeamRanking(team, asianSource, overUnderSource, asianPath, overUn
   };
 }
 
-function reportPaths(match, homeTeam, awayTeam) {
-  const reportDirectory = path.join(
-    match.league.paths.cupAnalyzer,
-    'report',
-    match.season,
-    `round-${match.roundSerial}`
-  );
-  const baseName = `${homeTeam.name}vs${awayTeam.name}`;
-
-  return {
-    jsonPath: path.join(reportDirectory, `${baseName}.json`),
-    markdownPath: path.join(reportDirectory, `${baseName}.md`),
-  };
-}
-
 function validateReport(report, expected) {
   if (!report || typeof report !== 'object' || !report.homeTeam || !report.awayTeam) {
     throw new Error('已有 JSON 不是有效的赛前报告');
@@ -161,12 +146,16 @@ function createMarketRankings(match, homeTeam, awayTeam) {
   const overUnderPath = path.join(dataDirectory, `bs${leagueSerial}.js`);
   const asianSource = loadRankingFile(asianPath, leagueSerial);
   const overUnderSource = loadRankingFile(overUnderPath, leagueSerial);
+  if (match.league.type === 'cup' &&
+      [asianSource, overUnderSource].some((source) => source.arrLeague[4] !== match.scheduleSeason)) {
+    throw new Error('杯赛盘路榜文件赛季与本场赛程不一致');
+  }
 
   return {
     match: {
       leagueSlug: match.leagueSlug,
       season: match.season,
-      round: Number(match.roundSerial),
+      round: match.round,
       matchId: String(match.matchId),
       kickoffTime: match.matchTime,
     },
@@ -215,27 +204,19 @@ function writeReport(paths, expected, marketRankings) {
 function printUsage() {
   console.log(
     '用法：npx cross-env CUP_ANALYZER_CUP=<leagueSlug> node processors/marketRankingsReportGenerator.js --team <球队序号> --match-time "YYYY-MM-DD HH:mm:ss"\n' +
-      '按本地联赛赛程定位比赛，更新赛前报告 JSON 并重建 Markdown。'
+      '按本地赛事赛程定位比赛，更新赛前报告 JSON 并重建 Markdown。'
   );
 }
 
 function generateReport(options) {
   if (!/^[1-9]\d*$/.test(options.team)) throw new Error(`球队序号无效：${options.team}`);
-  const match = resolveMatchInLeague(config.activeCupKey, options.team, options['match-time']);
+  const match = resolveMatchInCompetition(config.activeCupKey, options.team, options['match-time']);
   const homeTeam = scheduleTeam(match.schedule, match.homeId);
   const awayTeam = scheduleTeam(match.schedule, match.awayId);
-  const paths = reportPaths(match, homeTeam, awayTeam);
-  const expected = {
-    leagueSlug: match.leagueSlug,
-    season: match.season,
-    round: Number(match.roundSerial),
-    matchId: String(match.matchId),
-    homeTeam: homeTeam.name,
-    awayTeam: awayTeam.name,
-  };
+  const paths = reportContext(match);
   const marketRankings = createMarketRankings(match, homeTeam, awayTeam);
 
-  writeReport(paths, expected, marketRankings);
+  writeReport(paths, paths.expected, marketRankings);
   console.log(`已更新球队亚盘与大球排名：${paths.markdownPath}`);
   console.log(`排版数据：${paths.jsonPath}`);
   console.log(JSON.stringify(marketRankings, null, 2));

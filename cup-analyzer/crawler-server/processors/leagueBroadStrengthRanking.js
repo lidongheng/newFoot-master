@@ -4,7 +4,8 @@
 const fs = require('fs');
 const path = require('path');
 const config = require('../config');
-const { resolveMatchInLeague } = require('../utils/reportMatchResolver');
+const { resolveMatchInCompetition } = require('../utils/reportMatchResolver');
+const { updateCupDomesticSection } = require('../utils/cupDomesticLeagueReport');
 const { renderMarkdown } = require('./preMatchReportGenerator');
 
 const TITLE = '联赛广实排行榜';
@@ -150,7 +151,7 @@ function displayName(name) {
   return name;
 }
 
-function createRanking(match) {
+function readRanking(match) {
   const rankingPath = path.join(match.league.paths.cupAnalyzer, 'teamAgent', '球队广实排行榜.json');
   if (!fs.existsSync(rankingPath)) throw new Error(`球队广实排行榜 JSON 不存在：${rankingPath}`);
   const source = JSON.parse(fs.readFileSync(rankingPath, 'utf8'));
@@ -179,6 +180,22 @@ function createRanking(match) {
 
   const tiers = buildStrengthTiers(source.rows);
   if (tiers.length === 0) throw new Error('球队广实排行榜无法按页面规则自动分档');
+  return { source, tiers };
+}
+
+function createDomesticTeamRanking(domestic) {
+  const { tiers } = readRanking(domestic);
+  const teamName = domestic.teamRow[1];
+  const tierIndex = tiers.findIndex((teams) => teams.some((row) => row['球队'] === teamName));
+  if (tierIndex < 0) throw new Error(`广实排行榜缺少球队 ${teamName}`);
+  const row = tiers[tierIndex].find((team) => team['球队'] === teamName);
+  const rank = row['广实排名'];
+  if (!Number.isInteger(rank) || rank < 1) throw new Error(`球队 ${teamName} 的广实名次缺失或无效`);
+  return { rank, score: row['广实排名分'], tier: TIER_NAMES[tierIndex] };
+}
+
+function createRanking(match) {
+  const { source, tiers } = readRanking(match);
   return {
     title: TITLE,
     league: match.leagueSlug,
@@ -223,7 +240,8 @@ function writeReport(context, ranking) {
 
 function main(args) {
   const options = parseArgs(args);
-  const match = resolveMatchInLeague(config.activeCupKey, options.team, options['match-time']);
+  const match = resolveMatchInCompetition(config.activeCupKey, options.team, options['match-time']);
+  if (match.league.type === 'cup') return updateCupDomesticSection(match, 'broadStrength', createDomesticTeamRanking);
   const context = getReportContext(match);
   const ranking = createRanking(match);
   writeReport(context, ranking);

@@ -2,8 +2,11 @@
 'use strict';
 
 const { parseArgs } = require('node:util');
+const path = require('node:path');
 const { cups } = require('../../crawler-server/config');
 const { rankInjuries } = require('../src/injuries');
+const { renderInjuries } = require('../src/renderInjuries');
+const { writeAnalysisReport } = require('../src/writeAnalysisReport');
 
 const usage = "用法：report-helper injuries --rounds 'epl:16,uefaConferenceLeague:G29095A'";
 
@@ -46,8 +49,15 @@ function main(args) {
 
 if (require.main === module) {
   try {
-    const result = main(process.argv.slice(2));
-    console.log(typeof result === 'string' ? result : JSON.stringify(result, null, 2));
+    const args = process.argv.slice(2);
+    const result = main(args);
+    if (typeof result === 'string') {
+      console.log(result);
+    } else {
+      const directory = path.resolve(__dirname, '../../crawler-server/analyzers');
+      const file = writeAnalysisReport(directory, args[0], renderInjuries(result), new Date());
+      console.log(file);
+    }
   } catch (error) {
     console.error(error.message);
     process.exitCode = 1;

@@ -4,7 +4,8 @@
 const fs = require('fs');
 const path = require('path');
 const config = require('../config');
-const { resolveMatchInLeague } = require('../utils/reportMatchResolver');
+const { resolveMatchInCompetition } = require('../utils/reportMatchResolver');
+const { updateCupDomesticSection } = require('../utils/cupDomesticLeagueReport');
 const { teamDirectory } = require('../utils/teamProfileData');
 const { renderMarkdown } = require('./preMatchReportGenerator');
 
@@ -78,7 +79,7 @@ function validateReport(report, expected) {
   }
 }
 
-function createOverview(match, teamRow) {
+function createOverview(match, teamRow, includeMonthlySchedule = false) {
   const [teamId, teamName, , englishName] = teamRow;
   const root = match.league.paths.cupAnalyzer;
   const directoryName = teamDirectory(root, { id: teamId, englishName });
@@ -98,11 +99,13 @@ function createOverview(match, teamRow) {
 
   const overviewPath = path.join(directory, '球队概览.md');
   if (!fs.existsSync(overviewPath)) throw new Error(`球队概览文件不存在：${overviewPath}`);
-  const paragraphs = fs.readFileSync(overviewPath, 'utf8').trim().split(/\r?\n\r?\n/);
-  if (paragraphs.length !== 6 || !paragraphs[0].startsWith(`${teamName}，联赛排名第`) || !paragraphs[5].startsWith('球队未来一个月赛程：\n')) {
+  const content = fs.readFileSync(overviewPath, 'utf8');
+  const paragraphs = content.trim().split(/\r?\n\r?\n/);
+  if (paragraphs.length !== 6 || !paragraphs[0].startsWith(`${teamName}，联赛排名第`) || !/^球队未来一个月赛程：\r?\n/.test(paragraphs[5])) {
     throw new Error(`球队概览正文结构或球队身份无效：${overviewPath}`);
   }
 
+  if (includeMonthlySchedule) return content.trimEnd();
   // 赛前报告采用球队表现、战力、赔率、未来5轮和关键球员五段，不包含月度赛程。
   return paragraphs.slice(0, 5).join('\n\n');
 }
@@ -140,7 +143,11 @@ function writeReport(context, teamSerial, overview) {
 
 function main(args) {
   const options = parseArgs(args);
-  const match = resolveMatchInLeague(config.activeCupKey, options.team, options['match-time']);
+  const match = resolveMatchInCompetition(config.activeCupKey, options.team, options['match-time']);
+  if (match.league.type === 'cup') {
+    return updateCupDomesticSection(match, 'teamOverview', (domestic) =>
+      createOverview(domestic, domestic.teamRow, true));
+  }
   const context = getReportContext(match);
   const teamRow = String(context.homeTeam[0]) === options.team ? context.homeTeam : context.awayTeam;
   const overview = createOverview(match, teamRow);

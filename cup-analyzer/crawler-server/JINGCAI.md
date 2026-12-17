@@ -7,15 +7,18 @@ node crawler-server/processors/jingcai.js
 node crawler-server/processors/jingcai.js --date 20261206
 node crawler-server/processors/jingcai.js --date 20261206 --leagues epl,serieA
 node crawler-server/processors/jingcai.js --date 20261208 --leagues championsLeague
+node crawler-server/processors/jingcai.js --leagues uefaConferenceLeague
 ```
 
-默认四大联赛加欧冠：`epl,bundesliga,laLiga,serieA,championsLeague`。日期参数为 `YYYYMMDD`，窗口为北京时间指定日11:00至次日11:00，左闭右开。不指定日期时，11点前属于前一天窗口。
+默认四大联赛、欧冠和欧协联：`epl,bundesliga,laLiga,serieA,championsLeague,uefaConferenceLeague`。日期参数为 `YYYYMMDD`，窗口为北京时间指定日11:00至次日11:00，左闭右开。不指定日期时，11点前属于前一天窗口。
 
 报告生成于 `analyzers/YYYY-MM-DD-jingcai.md`。同日期再次运行会在成功生成后替换报告，文件名不区分所选联赛。结果反映抓取时的销售状态；官方当前销售列表未覆盖指定日期时直接报错，不还原历史销售。
 
 `config/jingcaiMap.js` 对应竞彩网 `leagueId` 与本地文件夹。球队配置使用各联赛 `data/config.json` 的 `team.*.jingcaiName`，对应官方完整队名，经 `qiutanSerial` 对接本地赛程。缺失名称不会自动使用其他名称匹配。
 
 欧冠使用 `championsLeague/data/c103.js`，中国竞彩网编号69、澳客编号7。依照 `mainStageOnly` 配置，使用现有 `mainStageSchedule` 筛选正赛球队及阶段，再校验36支球队名称映射。排除资格赛，包含正赛联赛阶段及后续淘汰赛；两回合比赛递归读取并按比赛ID去重，不读取积分统计数组。欧冠参与全部开售、单关和异常让球检查。
+
+欧协联使用 `uefaConferenceLeague/data/c2187.js`，中国竞彩网编号1033103、澳客编号2598。与欧冠使用同一套正赛阶段筛选逻辑，包含联赛阶段和后续淘汰赛。已配置2026-2027赛季36支正赛球队的官方队名。
 
 胜平负使用 `HAD`，让球胜平负使用 `HHAD`。结合赛事 `sellStatus` 和玩法 `cbtValue`、`cbtSingle`、`cbtAllUp` 分别判断未开售、暂停销售、待开售、单关和仅过关开售。比赛未出现在官方列表、玩法未开放分开标明。
 
