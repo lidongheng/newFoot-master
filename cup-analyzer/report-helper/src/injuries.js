@@ -68,14 +68,12 @@ function countPlayers(players) {
 
 function recordTeam(team, context, ranking, missing) {
   const injuryCount = countPlayers(team.section?.injuries?.injured);
-  const doubtfulCount = countPlayers(team.section?.injuries?.doubtful);
   const details = { ...context, teamId: team.id, team: team.name };
   if (injuryCount === undefined) {
     missing.push({ ...details, reason: '缺少有效的结构化伤停数据' });
     return;
   }
-  if (doubtfulCount === undefined) missing.push({ ...details, reason: '缺少有效的结构化伤疑数据' });
-  ranking.push({ ...details, injuryCount, doubtfulCount: doubtfulCount === undefined ? null : doubtfulCount });
+  ranking.push({ ...details, injuryCount });
 }
 
 function addTeamMatch(teams, team, context) {

@@ -305,7 +305,7 @@ function generateLeague(context, season) {
   try {
     const root = path.join(context.directory, 'teamAgent');
     const playerLinksFile = path.join(context.directory, 'data', '球队概览球员关联.json');
-    if (context.league === 'eredivisie' && fs.existsSync(playerLinksFile)) {
+    if (['eredivisie', 'bundesliga'].includes(context.league) && fs.existsSync(playerLinksFile)) {
       const data = JSON.parse(fs.readFileSync(playerLinksFile, 'utf8'));
       if (data.season === season) {
         playerLinks = data.teams;

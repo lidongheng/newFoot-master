@@ -1169,8 +1169,28 @@
       }
     ]
   },
-  "injured": [],
-  "doubtful": [],
+  "injured": [
+    {
+      "number": "8",
+      "name": "格尔吉奇",
+      "reason": "受伤",
+      "reasonClass": "reason_injured",
+      "personId": "185630",
+      "status": "injured",
+      "source": "dongqiudi"
+    }
+  ],
+  "doubtful": [
+    {
+      "number": "16",
+      "name": "冯鲍尔莫斯",
+      "reason": "待定",
+      "reasonClass": "reason_doubtful",
+      "personId": "193402",
+      "status": "doubtful",
+      "source": "dongqiudi"
+    }
+  ],
   "sourceFiles": {
     "squad": "C:\\www\\newFoot-master\\cup-analyzer\\uefaConferenceLeague\\squad-final\\卢加诺.md",
     "rawPlayers": "C:\\www\\newFoot-master\\cup-analyzer\\crawler-server\\output\\player_center\\1229.json",

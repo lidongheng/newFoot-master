@@ -1,0 +1,3241 @@
+
+[1/18] 更新 bundesliga 球队 88
+[球探] 已存在 C:\www\newFoot-master\cup-analyzer\crawler-server\output\player_center\88.json，跳过抓取
+[执行] npm run crawl:player-list:club -- -w dqd
+
+> cup-analyzer-crawler-server@1.0.0 crawl:player-list:club
+> node crawlers/playerListCrawler.js --with-club -w dqd
+
+[playerListCrawler] 数据源: 懂球帝
+[playerListCrawler] 分析赛季: 2026-2027；名单与联赛统计赛季: 2026/2027（ID 27622）
+[playerListCrawler] 已写入懂球帝赛程 C:\www\newFoot-master\cup-analyzer\crawler-server\output\88-schedule.json
+[playerListCrawler] 懂球帝 1/27: 孔帕尼
+[playerListCrawler] 懂球帝 2/27: 乌尔比希
+[playerListCrawler] 懂球帝 3/27: 诺伊尔
+[playerListCrawler] 懂球帝 4/27: 乌尔赖希
+[playerListCrawler] 懂球帝 5/27: 纳撒尼尔-布朗
+[playerListCrawler] 懂球帝 6/27: 于帕梅卡诺
+[playerListCrawler] 懂球帝 7/27: 阿方索-戴维斯
+[playerListCrawler] 懂球帝 8/27: 莱默尔
+[playerListCrawler] 懂球帝 9/27: 伊藤洋辉
+[playerListCrawler] 懂球帝 10/27: 斯塔尼希奇
+[playerListCrawler] 懂球帝 11/27: 约纳坦-塔
+[playerListCrawler] 懂球帝 12/27: 金玟哉
+[playerListCrawler] 懂球帝 13/27: 博埃
+[playerListCrawler] 懂球帝 14/27: 帕夫洛维奇
+[playerListCrawler] 懂球帝 15/27: 伦纳特-卡尔
+[playerListCrawler] 懂球帝 16/27: 赛巴里
+[playerListCrawler] 懂球帝 17/27: 基米希
+[playerListCrawler] 懂球帝 18/27: 穆西亚拉
+[playerListCrawler] 懂球帝 19/27: 比朔夫
+[playerListCrawler] 懂球帝 20/27: 桑托斯-戴贝尔
+[playerListCrawler] 桑托斯-戴贝尔没有赛事赛季 27622 的统计记录，保留统计字段为空
+[playerListCrawler] 懂球帝 21/27: 巴拉-恩迪亚耶
+[playerListCrawler] 懂球帝 22/27: 奥利塞
+[playerListCrawler] 懂球帝 23/27: 哈里-凯恩
+[playerListCrawler] 懂球帝 24/27: 路易斯-迪亚斯
+[playerListCrawler] 懂球帝 25/27: 格纳布里
+[playerListCrawler] 懂球帝 26/27: 埃沃拉
+[playerListCrawler] 埃沃拉没有ability_url，跳过能力值请求并继续处理名单
+[playerListCrawler] 懂球帝 27/27: 蒂姆-宾德
+[playerListCrawler] 蒂姆-宾德没有ability_url，跳过能力值请求并继续处理名单
+主教练: 孔帕尼
+
+所有上场球员信息:
+45-帕夫洛维奇 12场12首发 2球1助 CDM 德国 22 188cm 10000万欧元
+2-于帕梅卡诺 11场11首发 3球0助 CB 法国 28 186cm 7500万欧元
+17-奥利塞 11场10首发 7球3助 RM 法国 25 180cm 20000万欧元
+11-纳撒尼尔-布朗 13场9首发 3球2助 LM 德国 23 176cm 5000万欧元
+44-斯塔尼希奇 12场9首发 0球0助 CB 克罗地亚 26 187cm 4000万欧元
+4-约纳坦-塔 10场9首发 0球0助 CB 德国 30 195cm 2200万欧元
+6-基米希 10场9首发 1球3助 CM 德国 31 177cm 3000万欧元
+9-哈里-凯恩 10场9首发 4球8助 ST 英格兰 33 188cm 6000万欧元
+42-伦纳特-卡尔 12场8首发 2球2助 RM 德国 18 168cm 6000万欧元
+27-莱默尔 8场7首发 1球0助 RM 奥地利 29 180cm 3200万欧元
+14-路易斯-迪亚斯 9场6首发 4球1助 ST 哥伦比亚 29 180cm 6500万欧元
+3-金玟哉 8场6首发 0球0助 CB 韩国 30 190cm 1800万欧元
+40-乌尔比希 7场6首发 0球0助 GK 德国 23 189cm 2200万欧元
+8-比朔夫 12场5首发 0球3助 CM 德国 21 180cm 6000万欧元
+19-阿方索-戴维斯 9场5首发 0球2助 LM 加拿大 26 185cm 4500万欧元
+34-赛巴里 8场5首发 2球2助 ST 摩洛哥 25 185cm 5500万欧元
+1-诺伊尔 5场5首发 0球0助 GK 德国 40 193cm 400万欧元
+36-埃沃拉 4场3首发 0球0助  法国 19 195cm 200万欧元
+23-博埃 6场2首发 0球0助 RB 法国 26 178cm 700万欧元
+7-格纳布里 6场2首发 1球0助 ST 德国 31 176cm 1500万欧元
+26-乌尔赖希 2场2首发 0球0助 GK 德国 38 192cm 50万欧元
+21-伊藤洋辉 4场1首发 0球0助 LB 日本 27 188cm 1500万欧元
+10-穆西亚拉 4场1首发 1球1助 CAM 德国 23 184cm 5000万欧元
+39-巴拉-恩迪亚耶 2场1首发 0球0助 CM 塞内加尔 18 180cm 800万欧元
+46-蒂姆-宾德 2场0首发 0球0助  德国 19 178cm 400万欧元
+
+[playerListCrawler] 已写入 C:\www\newFoot-master\cup-analyzer\crawler-server\output\player_center\88.json（共 27 人）
+[缓冲] 等待 0.5 秒后执行下一条命令
+[执行] npm run analyze:club-domestic
+
+> cup-analyzer-crawler-server@1.0.0 analyze:club-domestic
+> node analyzers/clubMatchAnalyzer.js
+
+开始分析联赛格式(s/R_*)比赛数据（球员匹配：球衣号）...
+开始分析球队数据...
+分析模式: 联赛赛程(s/R_*) | 球员匹配: 球衣号
+球队序号: 88
+联赛/赛事ID: 8
+开始分析联赛格式(s/R_*)比赛数据（球员匹配：球衣号）...
+球队序号: 88
+读取联赛数据文件: C:\www\newFoot-master\cup-analyzer\bundesliga\data\s8.js
+成功读取联赛数据文件，共有 34 个分组/轮次
+成功读取球队数据，共有 0 支球队
+成功读取联赛赛程数据
+成功读取球队数据，共有 27 名球员
+成功读取球队数据，共有 27 名球员
+共找到 13 场需要分析的比赛
+找到 13 场比赛需要分析
+分析比赛 1/13: 3018786
+找不到匹配的球员: 阿里容·伊布拉希莫维奇 (#22), 接下来找名字包含的
+找不到匹配的球员: 阿里容·伊布拉希莫维奇 (#22)
+分析比赛 2/13: 3018801
+分析比赛 3/13: 3018806
+分析比赛 4/13: 3018814
+分析比赛 5/13: 3018822
+分析比赛 6/13: 3018832
+分析比赛 7/13: 3018843
+找不到匹配的球员: 巴特尔 (#35), 接下来找名字包含的
+找不到匹配的球员: 巴特尔 (#35)
+找不到匹配的球员: 基亚拉 (#30), 接下来找名字包含的
+找不到匹配的球员: 基亚拉 (#30)
+分析比赛 8/13: 3018851
+分析比赛 9/13: 3018863
+分析比赛 10/13: 3018869
+分析比赛 11/13: 3018879
+找不到匹配的球员: 卡多佐 (#49), 接下来找名字包含的
+找不到匹配的球员: 卡多佐 (#49)
+找不到匹配的球员: B·阿索莫 (#33), 接下来找名字包含的
+找不到匹配的球员: B·阿索莫 (#33)
+分析比赛 12/13: 3018887
+找不到匹配的球员: 斯蒂乌贝 (#38), 接下来找名字包含的
+找不到匹配的球员: 斯蒂乌贝 (#38)
+找不到匹配的球员: 巴特尔 (#35), 接下来找名字包含的
+找不到匹配的球员: 巴特尔 (#35)
+找不到匹配的球员: 卡多佐 (#49), 接下来找名字包含的
+找不到匹配的球员: 卡多佐 (#49)
+找不到匹配的球员: B·阿索莫 (#33), 接下来找名字包含的
+找不到匹配的球员: B·阿索莫 (#33)
+分析比赛 13/13: 3018898
+找不到匹配的球员: 斯蒂乌贝 (#38), 接下来找名字包含的
+找不到匹配的球员: 斯蒂乌贝 (#38)
+找不到匹配的球员: 基亚拉 (#30), 接下来找名字包含的
+找不到匹配的球员: 基亚拉 (#30)
+找不到匹配的球员: 卡多佐 (#49), 接下来找名字包含的
+找不到匹配的球员: 卡多佐 (#49)
+成功从JSON文件获取球员信息
+分析结果已保存至 C:\www\newFoot-master\cup-analyzer\crawler-server\output\player_center\88-new.json
+分析完成!
+球队: 拜仁慕尼黑 (序号:88)
+最常用阵型: 4231
+分析球员数量: 26
+
+所有上场球员信息:
+45-帕夫洛维奇 12场12首发 2球1助 {"CDM":12} 德国 22 188cm 10000万欧元
+2-于帕梅卡诺(乌帕梅卡诺) 11场11首发 3球0助 {"CB":11} 法国 28 186cm 7500万欧元
+17-奥利塞 11场10首发 7球3助 {"RM":9,"CAM":1} 法国 25 180cm 20000万欧元
+11-纳撒尼尔-布朗(布朗) 13场9首发 3球2助 {"CAM":3,"LB":3,"LM":3} 德国 23 176cm 5000万欧元
+44-斯塔尼希奇(J·斯塔尼希奇) 12场9首发 0球0助 {"RB":5,"LB":4} 克罗地亚 26 187cm 4000万欧元
+4-约纳坦-塔(塔) 10场9首发 0球0助 {"CB":9} 德国 30 195cm 2200万欧元
+6-基米希 10场9首发 1球3助 {"CDM":9} 德国 31 177cm 3000万欧元
+9-哈里-凯恩(凯恩) 10场9首发 4球8助 {"ST":9} 英格兰 33 188cm 6000万欧元
+42-伦纳特-卡尔(卡尔) 12场8首发 2球2助 {"RM":4,"CAM":4} 德国 18 168cm 6000万欧元
+27-莱默尔(莱默) 8场7首发 1球0助 {"RB":6,"CDM":1} 奥地利 29 180cm 3200万欧元
+14-路易斯-迪亚斯(迪亚兹) 9场6首发 4球1助 {"LM":6} 哥伦比亚 29 180cm 6500万欧元
+3-金玟哉 8场6首发 0球0助 {"CB":6} 韩国 30 190cm 1800万欧元
+40-乌尔比希(J·乌尔比格) 7场6首发 0球0助 {"GK":6} 德国 23 189cm 2200万欧元
+8-比朔夫(比斯乔夫) 12场5首发 1球3助 {"CDM":4,"CAM":1} 德国 21 180cm 6000万欧元
+19-阿方索-戴维斯(戴维斯) 9场5首发 0球2助 {"LB":5} 加拿大 26 185cm 4500万欧元
+34-赛巴里(塞巴里) 8场5首发 2球2助 {"CAM":3,"ST":1,"LM":1} 摩洛哥 25 185cm 5500万欧元
+1-诺伊尔 5场5首发 0球0助 {"GK":5} 德国 40 193cm 400万欧元
+36-埃沃拉(埃武拉) 4场3首发 0球0助 {"ST":3} 法国 19 195cm 200万欧元
+7-格纳布里 6场2首发 1球0助 {"LM":2} 德国 31 176cm 1500万欧元
+23-博埃(S·博伊) 6场2首发 0球0助 {"RB":2} 法国 26 178cm 700万欧元
+26-乌尔赖希 2场2首发 0球0助 {"GK":2} 德国 38 192cm 50万欧元
+10-穆西亚拉 4场1首发 1球1助 {"CAM":1} 德国 23 184cm 5000万欧元
+21-伊藤洋辉 4场1首发 0球0助 {"LB":1} 日本 27 188cm 1500万欧元
+39-巴拉-恩迪亚耶(恩迪亚耶) 2场1首发 0球0助 {"LM":1} 塞内加尔 18 180cm 800万欧元
+46-蒂姆-宾德(宾德) 2场0首发 0球0助 {} 德国 19 178cm 400万欧元
+
+推荐首发阵容: 40-乌尔比希(J·乌尔比格)/44-斯塔尼希奇(J·斯塔尼希奇)，2-于帕梅卡诺(乌帕梅卡诺)，4-约纳坦-塔(塔)，27-莱默尔(莱默)/45-帕夫洛维奇，6-基米希，11-纳撒尼尔-布朗(布朗)，42-伦纳特-卡尔(卡尔)，17-奥利塞/9-哈里-凯恩(凯恩)
+[缓冲] 等待 0.5 秒后执行下一条命令
+[执行] npx cross-env CUP_ANALYZER_CUP=bundesliga node processors/leagueSquadProcessor.js
+  [写入] C:\www\newFoot-master\cup-analyzer\bundesliga\squad\拜仁慕尼黑.md
+[LeagueSquadProcessor] 已写入: C:\www\newFoot-master\cup-analyzer\bundesliga\squad\拜仁慕尼黑.md
+[缓冲] 等待 0.5 秒后执行下一条命令
+[执行] npx cross-env CUP_ANALYZER_CUP=bundesliga node processors/teamScheduleProcessor.js
+[TeamScheduleProcessor] 正在请求懂球帝最新球队赛程...
+[playerListCrawler] 已写入懂球帝赛程 C:\www\newFoot-master\cup-analyzer\crawler-server\output\88-schedule.json
+  [写入] C:\www\newFoot-master\cup-analyzer\bundesliga\squad\拜仁慕尼黑.md
+[TeamScheduleProcessor] 已写入赛程区块: C:\www\newFoot-master\cup-analyzer\bundesliga\squad\拜仁慕尼黑.md
+  [写入] C:\www\newFoot-master\cup-analyzer\bundesliga\squad-final\拜仁慕尼黑.md
+[TeamScheduleProcessor] 已同步赛程区块至最终名单: C:\www\newFoot-master\cup-analyzer\bundesliga\squad-final\拜仁慕尼黑.md
+  [写入] C:\www\newFoot-master\cup-analyzer\bundesliga\teamProfile\Bayern_Munchen\拜仁慕尼黑.md
+[TeamScheduleProcessor] 已同步赛程区块至球队画像: C:\www\newFoot-master\cup-analyzer\bundesliga\teamProfile\Bayern_Munchen\拜仁慕尼黑.md
+[TeamScheduleProcessor] 已同步未来赛程至球队画像JSON: C:\www\newFoot-master\cup-analyzer\bundesliga\teamProfile\Bayern_Munchen\Bayern_Munchen.json
+[缓冲] 等待 0.5 秒后执行下一条命令
+[执行] npx cross-env CUP_ANALYZER_CUP=bundesliga node processors/squadFinalInitializer.js --team 88
+  [写入] C:\www\newFoot-master\cup-analyzer\bundesliga\squad-final\拜仁慕尼黑.md
+[SquadFinalInitializer] 单队初始化完成: 拜仁慕尼黑 → C:\www\newFoot-master\cup-analyzer\bundesliga\squad-final\拜仁慕尼黑.md
+
+[2/18] 更新 bundesliga 球队 132
+[球探] 已存在 C:\www\newFoot-master\cup-analyzer\crawler-server\output\player_center\132.json，跳过抓取
+[缓冲] 等待 0.5 秒后执行下一条命令
+[执行] npm run crawl:player-list:club -- -w dqd
+
+> cup-analyzer-crawler-server@1.0.0 crawl:player-list:club
+> node crawlers/playerListCrawler.js --with-club -w dqd
+
+[playerListCrawler] 数据源: 懂球帝
+[playerListCrawler] 分析赛季: 2026-2027；名单与联赛统计赛季: 2026/2027（ID 27622）
+[playerListCrawler] 已写入懂球帝赛程 C:\www\newFoot-master\cup-analyzer\crawler-server\output\132-schedule.json
+[playerListCrawler] 懂球帝 1/32: 蒂奥纳
+[playerListCrawler] 懂球帝 2/32: 卡尔-海因
+[playerListCrawler] 懂球帝 3/32: 施拉格尔
+[playerListCrawler] 施拉格尔没有赛事赛季 27622 的统计记录，保留统计字段为空
+[playerListCrawler] 懂球帝 4/32: 斯马尔卡列夫
+[playerListCrawler] 斯马尔卡列夫没有赛事赛季 27622 的统计记录，保留统计字段为空
+[playerListCrawler] 懂球帝 5/32: 科洛克
+[playerListCrawler] 科洛克没有赛事赛季 27622 的统计记录，保留统计字段为空
+[playerListCrawler] 懂球帝 6/32: 马尔科-弗里德尔
+[playerListCrawler] 懂球帝 7/32: 施梅特根斯
+[playerListCrawler] 懂球帝 8/32: 德曼
+[playerListCrawler] 懂球帝 9/32: 武伊齐克
+[playerListCrawler] 懂球帝 10/32: 皮珀
+[playerListCrawler] 懂球帝 11/32: 阿图尔
+[playerListCrawler] 懂球帝 12/32: 尼克拉斯-施塔克
+[playerListCrawler] 尼克拉斯-施塔克没有赛事赛季 27622 的统计记录，保留统计字段为空
+[playerListCrawler] 懂球帝 13/32: 穆萨-恩迪亚耶
+[playerListCrawler] 穆萨-恩迪亚耶没有赛事赛季 27622 的统计记录，保留统计字段为空
+[playerListCrawler] 懂球帝 14/32: 阿古
+[playerListCrawler] 阿古没有赛事赛季 27622 的统计记录，保留统计字段为空
+[playerListCrawler] 懂球帝 15/32: 卢多维特-赖斯
+[playerListCrawler] 懂球帝 16/32: 米切尔-魏泽
+[playerListCrawler] 懂球帝 17/32: 斯塔尔马赫
+[playerListCrawler] 懂球帝 18/32: 斯特奇
+[playerListCrawler] 斯特奇没有赛事赛季 27622 的统计记录，保留统计字段为空
+[playerListCrawler] 懂球帝 19/32: 丘基
+[playerListCrawler] 懂球帝 20/32: 雷格尔
+[playerListCrawler] 懂球帝 21/32: 吕嫩
+[playerListCrawler] 懂球帝 22/32: 达尔文-索伊卢
+[playerListCrawler] 达尔文-索伊卢没有赛事赛季 27622 的统计记录，保留统计字段为空
+[playerListCrawler] 懂球帝 23/32: 阿尔韦罗
+[playerListCrawler] 阿尔韦罗没有赛事赛季 27622 的统计记录，保留统计字段为空
+[playerListCrawler] 懂球帝 24/32: 菲尔克鲁格
+[playerListCrawler] 懂球帝 25/32: 迪恩克吉
+[playerListCrawler] 懂球帝 26/32: 格吕尔
+[playerListCrawler] 懂球帝 27/32: 恩金马
+[playerListCrawler] 懂球帝 28/32: 埃雷夫贝纳吉
+[playerListCrawler] 懂球帝 29/32: 伊滕
+[playerListCrawler] 懂球帝 30/32: 萨利姆-穆萨
+[playerListCrawler] 懂球帝 31/32: 肯尼-奎坦特
+[playerListCrawler] 肯尼-奎坦特没有赛事赛季 27622 的统计记录，保留统计字段为空
+[playerListCrawler] 懂球帝 32/32: 科克-托普
+[playerListCrawler] 科克-托普没有赛事赛季 27622 的统计记录，保留统计字段为空
+主教练: 蒂奥纳
+
+所有上场球员信息:
+1-卡尔-海因 13场13首发 0球1助 GK 爱沙尼亚 24 193cm 600万欧元
+32-马尔科-弗里德尔 13场13首发 1球0助 CB 奥地利 28 187cm 1000万欧元
+5-皮珀 13场13首发 0球0助 CB 德国 28 192cm 500万欧元
+15-卢多维特-赖斯 13场13首发 2球1助 CM 斯洛伐克 26 178cm 700万欧元
+10-菲尔克鲁格 13场13首发 11球1助 ST 德国 33 188cm 450万欧元
+20-丘基 13场12首发 0球3助 ST 西班牙 22 172cm 1000万欧元
+2-德曼 12场12首发 0球0助 LM 比利时 26 181cm 500万欧元
+44-雷格尔 12场12首发 0球0助 RB 荷兰 23 177cm 900万欧元
+13-阿图尔 11场11首发 0球0助 RM 巴西 23 174cm 1000万欧元
+18-迪恩克吉 13场10首发 4球1助 CM 土耳其 25 188cm 600万欧元
+17-格吕尔 11场10首发 2球7助 ST 奥地利 28 182cm 700万欧元
+33-施梅特根斯 11场3首发 1球0助 CB 德国 19 190cm 500万欧元
+8-米切尔-魏泽 8场3首发 1球0助 RW 德国 32 177cm 250万欧元
+14-吕嫩 6场2首发 0球0助 CB 比利时 27 185cm 800万欧元
+11-恩金马 4场2首发 2球0助 ST 德国 26 184cm 500万欧元
+38-埃雷夫贝纳吉 7场1首发 0球1助 LM 德国 19 181cm 250万欧元
+26-伊滕 10场0首发 0球0助 ST 瑞士 29 190cm 180万欧元
+23-斯塔尔马赫 8场0首发 1球0助 CM 波兰 21 182cm 300万欧元
+3-武伊齐克 6场0首发 0球1助 CB 波兰 23 191cm 500万欧元
+29-萨利姆-穆萨 3场0首发 0球0助 ST 德国 20 198cm 200万欧元
+
+[playerListCrawler] 已写入 C:\www\newFoot-master\cup-analyzer\crawler-server\output\player_center\132.json（共 32 人）
+[缓冲] 等待 0.5 秒后执行下一条命令
+[执行] npm run analyze:club-domestic
+
+> cup-analyzer-crawler-server@1.0.0 analyze:club-domestic
+> node analyzers/clubMatchAnalyzer.js
+
+开始分析联赛格式(s/R_*)比赛数据（球员匹配：球衣号）...
+开始分析球队数据...
+分析模式: 联赛赛程(s/R_*) | 球员匹配: 球衣号
+球队序号: 132
+联赛/赛事ID: 8
+开始分析联赛格式(s/R_*)比赛数据（球员匹配：球衣号）...
+球队序号: 132
+读取联赛数据文件: C:\www\newFoot-master\cup-analyzer\bundesliga\data\s8.js
+成功读取联赛数据文件，共有 34 个分组/轮次
+成功读取球队数据，共有 0 支球队
+成功读取联赛赛程数据
+成功读取球队数据，共有 32 名球员
+成功读取球队数据，共有 32 名球员
+共找到 13 场需要分析的比赛
+找到 13 场比赛需要分析
+分析比赛 1/13: 3018791
+找不到匹配的球员: 帕特里斯.科维克 (#24), 接下来找名字包含的
+找不到匹配的球员: 帕特里斯.科维克 (#24)
+找不到匹配的球员: 马拉蒂尼 (#22), 接下来找名字包含的
+找不到匹配的球员: 马拉蒂尼 (#22)
+找不到匹配的球员: 姆班古拉 (#7), 接下来找名字包含的
+找不到匹配的球员: 姆班古拉 (#7)
+分析比赛 2/13: 3018803
+分析比赛 3/13: 3018807
+分析比赛 4/13: 3018821
+分析比赛 5/13: 3018823
+分析比赛 6/13: 3018839
+分析比赛 7/13: 3018845
+分析比赛 8/13: 3018857
+分析比赛 9/13: 3018866
+分析比赛 10/13: 3018875
+分析比赛 11/13: 3018884
+分析比赛 12/13: 3018888
+分析比赛 13/13: 3018901
+成功从JSON文件获取球员信息
+分析结果已保存至 C:\www\newFoot-master\cup-analyzer\crawler-server\output\player_center\132-new.json
+分析完成!
+球队: 云达不莱梅 (序号:132)
+最常用阵型: 4231
+分析球员数量: 26
+
+所有上场球员信息:
+1-卡尔-海因(K.海因) 13场13首发 0球1助 {"GK":13} 爱沙尼亚 24 193cm 600万欧元
+5-皮珀(A.皮埃佩) 13场13首发 0球0助 {"CB":12,"RCB":1} 德国 28 192cm 500万欧元
+10-菲尔克鲁格 13场13首发 11球1助 {"ST":13} 德国 33 188cm 450万欧元
+15-卢多维特-赖斯(雷斯) 13场13首发 2球1助 {"CDM":11,"LDM":1,"CAM":1} 斯洛伐克 26 178cm 700万欧元
+32-马尔科-弗里德尔(马可芬德) 13场13首发 2球0助 {"CB":13} 奥地利 28 187cm 1000万欧元
+20-丘基 13场12首发 0球3助 {"CAM":10,"RDM":1,"LW":1} 西班牙 22 172cm 1000万欧元
+2-德曼(奥利维尔·德曼) 12场12首发 0球0助 {"LB":11,"LCB":1} 比利时 26 181cm 500万欧元
+44-雷格尔(里基尔) 12场12首发 0球0助 {"CDM":12} 荷兰 23 177cm 900万欧元
+13-阿图尔(奥古斯托) 11场11首发 0球0助 {"RB":11} 巴西 23 174cm 1000万欧元
+18-迪恩克吉(E.丁克奇) 13场10首发 4球1助 {"RM":9,"RW":1} 土耳其 25 188cm 600万欧元
+17-格吕尔(M·格鲁尔) 11场10首发 2球6助 {"LM":8,"LW":1,"LB":1} 奥地利 28 182cm 700万欧元
+33-施梅特根斯(施梅根斯) 11场3首发 1球0助 {"RB":2,"LB":1} 德国 19 190cm 500万欧元
+8-米切尔-魏泽(维泽尔) 8场3首发 1球0助 {"RM":2,"LM":1} 德国 32 177cm 250万欧元
+14-吕嫩(莱宁) 6场2首发 0球0助 {"CDM":2} 比利时 27 185cm 800万欧元
+11-恩金马(奈玛) 4场2首发 2球0助 {"RW":1,"LM":1} 德国 26 184cm 500万欧元
+38-埃雷夫贝纳吉 7场1首发 0球0助 {"LM":1} 德国 19 181cm 250万欧元
+26-伊滕 10场0首发 0球0助 {} 瑞士 29 190cm 180万欧元
+23-斯塔尔马赫 8场0首发 1球0助 {} 波兰 21 182cm 300万欧元
+3-武伊齐克(奥斯卡·沃西克) 6场0首发 0球1助 {} 波兰 23 191cm 500万欧元
+29-萨利姆-穆萨(穆萨) 3场0首发 0球0助 {} 德国 20 198cm 200万欧元
+
+推荐首发阵容: 1-卡尔-海因(K.海因)/2-德曼(奥利维尔·德曼)，32-马尔科-弗里德尔(马可芬德)，5-皮珀(A.皮埃佩)，13-阿图尔(奥古斯托)/44-雷格尔(里基尔)，15-卢多维特-赖斯(雷斯)，17-格吕尔(M·格鲁尔)，20-丘基，18-迪恩克吉(E.丁克奇)/10-菲尔克鲁格
+[缓冲] 等待 0.5 秒后执行下一条命令
+[执行] npx cross-env CUP_ANALYZER_CUP=bundesliga node processors/leagueSquadProcessor.js
+  [写入] C:\www\newFoot-master\cup-analyzer\bundesliga\squad\云达不莱梅.md
+[LeagueSquadProcessor] 已写入: C:\www\newFoot-master\cup-analyzer\bundesliga\squad\云达不莱梅.md
+[缓冲] 等待 0.5 秒后执行下一条命令
+[执行] npx cross-env CUP_ANALYZER_CUP=bundesliga node processors/teamScheduleProcessor.js
+[TeamScheduleProcessor] 正在请求懂球帝最新球队赛程...
+[playerListCrawler] 已写入懂球帝赛程 C:\www\newFoot-master\cup-analyzer\crawler-server\output\132-schedule.json
+  [写入] C:\www\newFoot-master\cup-analyzer\bundesliga\squad\云达不莱梅.md
+[TeamScheduleProcessor] 已写入赛程区块: C:\www\newFoot-master\cup-analyzer\bundesliga\squad\云达不莱梅.md
+  [写入] C:\www\newFoot-master\cup-analyzer\bundesliga\squad-final\云达不莱梅.md
+[TeamScheduleProcessor] 已同步赛程区块至最终名单: C:\www\newFoot-master\cup-analyzer\bundesliga\squad-final\云达不莱梅.md
+  [写入] C:\www\newFoot-master\cup-analyzer\bundesliga\teamProfile\Werder_Bremen\云达不莱梅.md
+[TeamScheduleProcessor] 已同步赛程区块至球队画像: C:\www\newFoot-master\cup-analyzer\bundesliga\teamProfile\Werder_Bremen\云达不莱梅.md
+[TeamScheduleProcessor] 已同步未来赛程至球队画像JSON: C:\www\newFoot-master\cup-analyzer\bundesliga\teamProfile\Werder_Bremen\Werder_Bremen.json
+[缓冲] 等待 0.5 秒后执行下一条命令
+[执行] npx cross-env CUP_ANALYZER_CUP=bundesliga node processors/squadFinalInitializer.js --team 132
+  [写入] C:\www\newFoot-master\cup-analyzer\bundesliga\squad-final\云达不莱梅.md
+[SquadFinalInitializer] 单队初始化完成: 云达不莱梅 → C:\www\newFoot-master\cup-analyzer\bundesliga\squad-final\云达不莱梅.md
+
+[3/18] 更新 bundesliga 球队 1076
+[球探] 已存在 C:\www\newFoot-master\cup-analyzer\crawler-server\output\player_center\1076.json，跳过抓取
+[缓冲] 等待 0.5 秒后执行下一条命令
+[执行] npm run crawl:player-list:club -- -w dqd
+
+> cup-analyzer-crawler-server@1.0.0 crawl:player-list:club
+> node crawlers/playerListCrawler.js --with-club -w dqd
+
+[playerListCrawler] 数据源: 懂球帝
+[playerListCrawler] 分析赛季: 2026-2027；名单与联赛统计赛季: 2026/2027（ID 27622）
+[playerListCrawler] 已写入懂球帝赛程 C:\www\newFoot-master\cup-analyzer\crawler-server\output\1076-schedule.json
+[playerListCrawler] 懂球帝 1/28: 文森特-瓦格纳
+[playerListCrawler] 懂球帝 2/28: 尼古拉斯-克里斯托夫
+[playerListCrawler] 懂球帝 3/28: 蒂姆-博斯
+[playerListCrawler] 蒂姆-博斯没有赛事赛季 27622 的统计记录，保留统计字段为空
+[playerListCrawler] 懂球帝 4/28: 埃利亚斯-埃特林格
+[playerListCrawler] 埃利亚斯-埃特林格没有赛事赛季 27622 的统计记录，保留统计字段为空
+[playerListCrawler] 懂球帝 5/28: 弗兰克-莱曼
+[playerListCrawler] 弗兰克-莱曼没有赛事赛季 27622 的统计记录，保留统计字段为空
+[playerListCrawler] 懂球帝 6/28: 金特
+[playerListCrawler] 懂球帝 7/28: 罗尔
+[playerListCrawler] 懂球帝 8/28: 卢卡斯-平克特
+[playerListCrawler] 懂球帝 9/28: 米克尔森
+[playerListCrawler] 懂球帝 10/28: 勒容库尔
+[playerListCrawler] 懂球帝 11/28: 卢卡-西尔希
+[playerListCrawler] 懂球帝 12/28: 格亚梅拉
+[playerListCrawler] 懂球帝 13/28: 塞弗特
+[playerListCrawler] 塞弗特没有赛事赛季 27622 的统计记录，保留统计字段为空
+[playerListCrawler] 懂球帝 14/28: 弗朗西斯-奥涅卡
+[playerListCrawler] 懂球帝 15/28: 凯德尔
+[playerListCrawler] 懂球帝 16/28: 施马尔
+[playerListCrawler] 懂球帝 17/28: 达尔维奇
+[playerListCrawler] 懂球帝 18/28: 波伦巴
+[playerListCrawler] 懂球帝 19/28: 孔戴
+[playerListCrawler] 懂球帝 20/28: 克拉滕马赫
+[playerListCrawler] 懂球帝 21/28: 富特科伊
+[playerListCrawler] 懂球帝 22/28: 佩特科夫
+[playerListCrawler] 懂球帝 23/28: 莫夸
+[playerListCrawler] 懂球帝 24/28: 科尔-坎贝尔
+[playerListCrawler] 懂球帝 25/28: 施奈尔巴赫
+[playerListCrawler] 懂球帝 26/28: 拉伊夫-阿达姆
+[playerListCrawler] 懂球帝 27/28: 齐默希德
+[playerListCrawler] 懂球帝 28/28: 普法伊费尔
+[playerListCrawler] 普法伊费尔没有赛事赛季 27622 的统计记录，保留统计字段为空
+主教练: 文森特-瓦格纳
+
+所有上场球员信息:
+20-尼古拉斯-克里斯托夫 13场13首发 0球0助 GK 奥地利 26 185cm 350万欧元
+21-金特 13场13首发 2球0助 LM 德国 23 183cm 500万欧元
+31-罗尔 13场13首发 1球0助 CB 德国 31 193cm 100万欧元
+19-卢卡斯-平克特 13场13首发 0球1助 CB 德国 26 185cm 300万欧元
+43-凯德尔 13场13首发 2球1助 LM 德国 23 178cm 700万欧元
+8-波伦巴 13场13首发 0球0助 CDM 波兰 26 179cm 500万欧元
+25-佩特科夫 13场13首发 3球4助 RM 保加利亚 26 183cm 500万欧元
+42-莫夸 13场10首发 2球1助 ST 法国 22 180cm 700万欧元
+40-弗朗西斯-奥涅卡 11场9首发 4球1助 CM 德国 19 186cm 1200万欧元
+30-格亚梅拉 8场8首发 0球0助 RM 加纳 31 184cm 90万欧元
+7-克拉滕马赫 13场5首发 5球2助 ST 德国 21 180cm 750万欧元
+26-卢卡-西尔希 12场5首发 0球0助 CB 德国 27 186cm 220万欧元
+39-科尔-坎贝尔 10场5首发 2球0助 RM 美国 20 170cm 600万欧元
+9-富特科伊 10场3首发 4球3助 ST 德国 24 183cm 500万欧元
+10-达尔维奇 7场3首发 0球1助 ST 德国 20 184cm 500万欧元
+29-齐默希德 4场3首发 0球0助 LW 德国 28 180cm 150万欧元
+17-施马尔 5场1首发 1球0助 CM 德国 23 183cm 90万欧元
+15-拉伊夫-阿达姆 8场0首发 0球0助 LM 德国 21 188cm 80万欧元
+6-孔戴 6场0首发 0球0助 CDM 德国 29 173cm 80万欧元
+2-米克尔森 5场0首发 0球1助 RB 泰国 27 185cm 100万欧元
+24-施奈尔巴赫 3场0首发 0球0助 ST 德国 32 180cm 40万欧元
+3-勒容库尔 2场0首发 0球1助 CB 法国 31 193cm 50万欧元
+
+[playerListCrawler] 已写入 C:\www\newFoot-master\cup-analyzer\crawler-server\output\player_center\1076.json（共 28 人）
+[缓冲] 等待 0.5 秒后执行下一条命令
+[执行] npm run analyze:club-domestic
+
+> cup-analyzer-crawler-server@1.0.0 analyze:club-domestic
+> node analyzers/clubMatchAnalyzer.js
+
+开始分析联赛格式(s/R_*)比赛数据（球员匹配：球衣号）...
+开始分析球队数据...
+分析模式: 联赛赛程(s/R_*) | 球员匹配: 球衣号
+球队序号: 1076
+联赛/赛事ID: 8
+开始分析联赛格式(s/R_*)比赛数据（球员匹配：球衣号）...
+球队序号: 1076
+读取联赛数据文件: C:\www\newFoot-master\cup-analyzer\bundesliga\data\s8.js
+成功读取联赛数据文件，共有 34 个分组/轮次
+成功读取球队数据，共有 0 支球队
+成功读取联赛赛程数据
+成功读取球队数据，共有 28 名球员
+成功读取球队数据，共有 28 名球员
+共找到 13 场需要分析的比赛
+找到 13 场比赛需要分析
+分析比赛 1/13: 3018789
+分析比赛 2/13: 3018796
+分析比赛 3/13: 3018806
+分析比赛 4/13: 3018819
+分析比赛 5/13: 3018830
+分析比赛 6/13: 3018835
+分析比赛 7/13: 3018847
+分析比赛 8/13: 3018854
+分析比赛 9/13: 3018858
+分析比赛 10/13: 3018872
+分析比赛 11/13: 3018877
+分析比赛 12/13: 3018889
+分析比赛 13/13: 3018899
+成功从JSON文件获取球员信息
+分析结果已保存至 C:\www\newFoot-master\cup-analyzer\crawler-server\output\player_center\1076-new.json
+分析完成!
+球队: 埃尔沃斯贝格 (序号:1076)
+最常用阵型: 4231
+分析球员数量: 23
+
+所有上场球员信息:
+8-波伦巴(波雷巴) 13场13首发 0球0助 {"CDM":13} 波兰 26 179cm 500万欧元
+19-卢卡斯-平克特(卢卡斯·平克特) 13场13首发 0球1助 {"CB":13} 德国 26 185cm 300万欧元
+20-尼古拉斯-克里斯托夫(尼古拉斯·克里斯托夫) 13场13首发 0球0助 {"GK":13} 奥地利 26 185cm 350万欧元
+21-金特(L.根达) 13场13首发 2球0助 {"LB":13} 德国 23 183cm 500万欧元
+25-佩特科夫(佩克夫) 13场13首发 3球4助 {"RM":13} 保加利亚 26 183cm 500万欧元
+31-罗尔(马克西米利安·罗尔) 13场13首发 1球0助 {"CB":13} 德国 31 193cm 100万欧元
+43-凯德尔 13场13首发 2球1助 {"CDM":13} 德国 23 178cm 700万欧元
+42-莫夸(恩图苏) 13场10首发 2球1助 {"ST":10} 法国 22 180cm 700万欧元
+40-弗朗西斯-奥涅卡(奥涅卡) 11场9首发 4球1助 {"CAM":9} 德国 19 186cm 1200万欧元
+30-格亚梅拉(J.吉亚梅拉赫) 8场8首发 0球0助 {"RB":8} 加纳 31 184cm 90万欧元
+7-克拉滕马赫(M.克拉滕马赫) 13场5首发 5球2助 {"LM":5} 德国 21 180cm 750万欧元
+26-卢卡-西尔希(L·西尔奇) 12场5首发 0球0助 {"RB":5} 德国 27 186cm 220万欧元
+39-科尔-坎贝尔(C.坎贝尔) 10场5首发 2球0助 {"LM":5} 美国 20 170cm 600万欧元
+9-富特科伊(诺埃尔·富特库) 10场3首发 4球3助 {"ST":3} 德国 24 183cm 500万欧元
+10-达尔维奇(N·达尔维奇) 7场3首发 0球1助 {"CAM":3} 德国 20 184cm 500万欧元
+29-齐默希德(汤姆·齐默希德) 4场3首发 0球0助 {"LM":3} 德国 28 180cm 150万欧元
+17-施马尔(F·施马尔) 5场1首发 1球0助 {"CAM":1} 德国 23 183cm 90万欧元
+15-拉伊夫-阿达姆(亚当) 8场0首发 0球0助 {} 德国 21 188cm 80万欧元
+6-孔戴(孔德) 6场0首发 0球0助 {} 德国 29 173cm 80万欧元
+2-米克尔森(米科尔森) 5场0首发 0球1助 {} 泰国 27 185cm 100万欧元
+24-施奈尔巴赫(L.施内尔巴赫) 3场0首发 0球0助 {} 德国 32 180cm 40万欧元
+3-勒容库尔 2场0首发 0球1助 {} 法国 31 193cm 50万欧元
+
+推荐首发阵容: 20-尼古拉斯-克里斯托夫(尼古拉斯·克里斯托夫)/21-金特(L.根达)，19-卢卡斯-平克特(卢卡斯·平克特)，31-罗尔(马克西米利安·罗尔)，30-格亚梅拉(J.吉亚梅拉赫)/8-波伦巴(波雷巴)，43-凯德尔，7-克拉滕马赫(M.克拉滕马赫)，40-弗朗西斯-奥涅卡(奥涅卡)，25-佩特科夫(佩克夫)/42-莫夸(恩图苏)
+[缓冲] 等待 0.5 秒后执行下一条命令
+[执行] npx cross-env CUP_ANALYZER_CUP=bundesliga node processors/leagueSquadProcessor.js
+  [写入] C:\www\newFoot-master\cup-analyzer\bundesliga\squad\埃尔沃斯贝格.md
+[LeagueSquadProcessor] 已写入: C:\www\newFoot-master\cup-analyzer\bundesliga\squad\埃尔沃斯贝格.md
+[缓冲] 等待 0.5 秒后执行下一条命令
+[执行] npx cross-env CUP_ANALYZER_CUP=bundesliga node processors/teamScheduleProcessor.js
+[TeamScheduleProcessor] 正在请求懂球帝最新球队赛程...
+[playerListCrawler] 已写入懂球帝赛程 C:\www\newFoot-master\cup-analyzer\crawler-server\output\1076-schedule.json
+  [写入] C:\www\newFoot-master\cup-analyzer\bundesliga\squad\埃尔沃斯贝格.md
+[TeamScheduleProcessor] 已写入赛程区块: C:\www\newFoot-master\cup-analyzer\bundesliga\squad\埃尔沃斯贝格.md
+  [写入] C:\www\newFoot-master\cup-analyzer\bundesliga\squad-final\埃尔沃斯贝格.md
+[TeamScheduleProcessor] 已同步赛程区块至最终名单: C:\www\newFoot-master\cup-analyzer\bundesliga\squad-final\埃尔沃斯贝格.md
+  [写入] C:\www\newFoot-master\cup-analyzer\bundesliga\teamProfile\SV_Elversberg\埃尔沃斯贝格.md
+[TeamScheduleProcessor] 已同步赛程区块至球队画像: C:\www\newFoot-master\cup-analyzer\bundesliga\teamProfile\SV_Elversberg\埃尔沃斯贝格.md
+[TeamScheduleProcessor] 已同步未来赛程至球队画像JSON: C:\www\newFoot-master\cup-analyzer\bundesliga\teamProfile\SV_Elversberg\SV_Elversberg.json
+[缓冲] 等待 0.5 秒后执行下一条命令
+[执行] npx cross-env CUP_ANALYZER_CUP=bundesliga node processors/squadFinalInitializer.js --team 1076
+  [写入] C:\www\newFoot-master\cup-analyzer\bundesliga\squad-final\埃尔沃斯贝格.md
+[SquadFinalInitializer] 单队初始化完成: 埃尔沃斯贝格 → C:\www\newFoot-master\cup-analyzer\bundesliga\squad-final\埃尔沃斯贝格.md
+
+[4/18] 更新 bundesliga 球队 160
+[球探] 已存在 C:\www\newFoot-master\cup-analyzer\crawler-server\output\player_center\160.json，跳过抓取
+[缓冲] 等待 0.5 秒后执行下一条命令
+[执行] npm run crawl:player-list:club -- -w dqd
+
+> cup-analyzer-crawler-server@1.0.0 crawl:player-list:club
+> node crawlers/playerListCrawler.js --with-club -w dqd
+
+[playerListCrawler] 数据源: 懂球帝
+[playerListCrawler] 分析赛季: 2026-2027；名单与联赛统计赛季: 2026/2027（ID 27622）
+[playerListCrawler] 已写入懂球帝赛程 C:\www\newFoot-master\cup-analyzer\crawler-server\output\160-schedule.json
+[playerListCrawler] 懂球帝 1/30: 波尔津
+[playerListCrawler] 懂球帝 2/30: 霍伊尔-费尔南德斯
+[playerListCrawler] 懂球帝 3/30: 唐维克
+[playerListCrawler] 唐维克没有赛事赛季 27622 的统计记录，保留统计字段为空
+[playerListCrawler] 懂球帝 4/30: 费尔南多-迪克斯
+[playerListCrawler] 费尔南多-迪克斯没有赛事赛季 27622 的统计记录，保留统计字段为空
+[playerListCrawler] 懂球帝 5/30: 埃利亚斯-拉赫蒂
+[playerListCrawler] 埃利亚斯-拉赫蒂没有赛事赛季 27622 的统计记录，保留统计字段为空
+[playerListCrawler] 懂球帝 6/30: 穆海姆
+[playerListCrawler] 懂球帝 7/30: 卡帕尔多
+[playerListCrawler] 懂球帝 8/30: 路易斯-莱姆克
+[playerListCrawler] 路易斯-莱姆克没有ability_url，跳过能力值请求并继续处理名单
+[playerListCrawler] 懂球帝 9/30: 博尔瑙
+[playerListCrawler] 懂球帝 10/30: 沙菲克-南贾
+[playerListCrawler] 懂球帝 11/30: 扎卡里亚-瓦赫迪
+[playerListCrawler] 懂球帝 12/30: 戴维-沃尔费
+[playerListCrawler] 懂球帝 13/30: 奥马里
+[playerListCrawler] 懂球帝 14/30: 约尔丹-托鲁纳里格哈
+[playerListCrawler] 懂球帝 15/30: 贾森-比西
+[playerListCrawler] 懂球帝 16/30: 马里奥-武什科维奇
+[playerListCrawler] 懂球帝 17/30: 格伦贝克
+[playerListCrawler] 懂球帝 18/30: 法比奥-维埃拉
+[playerListCrawler] 懂球帝 19/30: 洛孔加
+[playerListCrawler] 懂球帝 20/30: 伦贝格
+[playerListCrawler] 懂球帝 21/30: 阿德林
+[playerListCrawler] 懂球帝 22/30: 科菲-阿莫阿科
+[playerListCrawler] 懂球帝 23/30: 巴卡里-贾塔
+[playerListCrawler] 懂球帝 24/30: 比拉勒-纳迪尔
+[playerListCrawler] 懂球帝 25/30: 菲拉伊
+[playerListCrawler] 菲拉伊没有赛事赛季 27622 的统计记录，保留统计字段为空
+[playerListCrawler] 懂球帝 26/30: 莫菲
+[playerListCrawler] 懂球帝 27/30: 波尔森
+[playerListCrawler] 懂球帝 28/30: 帕森-达卡
+[playerListCrawler] 懂球帝 29/30: 奥托-施坦格
+[playerListCrawler] 懂球帝 30/30: 罗辛-莱莱西特
+主教练: 波尔津
+
+所有上场球员信息:
+1-霍伊尔-费尔南德斯 13场13首发 0球0助 GK 葡萄牙 34 188cm 120万欧元
+3-戴维-沃尔费 12场12首发 0球0助 LM 挪威 24 185cm 1200万欧元
+5-阿德林 12场11首发 0球0助 CM 法国 23 180cm 800万欧元
+11-格伦贝克 12场10首发 1球5助 LM 丹麦 25 181cm 800万欧元
+33-博尔瑙 10场10首发 1球0助 CB 比利时 27 191cm 600万欧元
+7-扎卡里亚-瓦赫迪 11场9首发 0球1助 RM 摩洛哥 24 172cm 1000万欧元
+17-奥马里 10场9首发 0球0助 CB 科摩罗 26 188cm 400万欧元
+24-卡帕尔多 9场8首发 2球0助 RB 阿根廷 28 177cm 800万欧元
+20-法比奥-维埃拉 10场6首发 1球1助 RM 葡萄牙 26 176cm 1500万欧元
+27-帕森-达卡 10场6首发 0球0助 ST 赞比亚 28 185cm 300万欧元
+6-洛孔加 8场6首发 0球1助 CDM 比利时 27 183cm 1000万欧元
+37-路易斯-莱姆克 7场5首发 0球0助  德国 17 182cm 1000万欧元
+28-穆海姆 6场5首发 3球1助 LM 瑞士 28 182cm 500万欧元
+23-约尔丹-托鲁纳里格哈 6场5首发 0球0助 CB 尼日利亚 29 191cm 300万欧元
+21-伦贝格 5场5首发 0球0助 CDM 德国 26 187cm 900万欧元
+38-罗辛-莱莱西特 8场4首发 0球0助 RM 挪威 19 184cm 500万欧元
+15-波尔森 7场4首发 2球0助 ST 丹麦 32 192cm 100万欧元
+43-沙菲克-南贾 5场4首发 1球0助 CB 德国 19 195cm 300万欧元
+9-莫菲 13场3首发 2球0助 ST 尼日利亚 27 188cm 400万欧元
+4-比拉勒-纳迪尔 4场3首发 0球0助 CAM 摩洛哥 23 181cm 800万欧元
+44-马里奥-武什科维奇 3场3首发 0球0助 CB 克罗地亚 25 189cm 50万欧元
+19-奥托-施坦格 10场1首发 0球0助 ST 德国 19 187cm 500万欧元
+18-巴卡里-贾塔 4场1首发 0球0助 RM 冈比亚 28 184cm 100万欧元
+22-科菲-阿莫阿科 5场0首发 0球0助 CDM 德国 21 186cm 350万欧元
+48-贾森-比西 1场0首发 0球0助 CB 德国 18 201cm 100万欧元
+
+[playerListCrawler] 已写入 C:\www\newFoot-master\cup-analyzer\crawler-server\output\player_center\160.json（共 30 人）
+[缓冲] 等待 0.5 秒后执行下一条命令
+[执行] npm run analyze:club-domestic
+
+> cup-analyzer-crawler-server@1.0.0 analyze:club-domestic
+> node analyzers/clubMatchAnalyzer.js
+
+开始分析联赛格式(s/R_*)比赛数据（球员匹配：球衣号）...
+开始分析球队数据...
+分析模式: 联赛赛程(s/R_*) | 球员匹配: 球衣号
+球队序号: 160
+联赛/赛事ID: 8
+开始分析联赛格式(s/R_*)比赛数据（球员匹配：球衣号）...
+球队序号: 160
+读取联赛数据文件: C:\www\newFoot-master\cup-analyzer\bundesliga\data\s8.js
+成功读取联赛数据文件，共有 34 个分组/轮次
+成功读取球队数据，共有 0 支球队
+成功读取联赛赛程数据
+成功读取球队数据，共有 30 名球员
+成功读取球队数据，共有 30 名球员
+共找到 13 场需要分析的比赛
+找到 13 场比赛需要分析
+分析比赛 1/13: 3018788
+找不到匹配的球员: 丹尼尔·埃尔法德利 (#8), 接下来找名字包含的
+找不到匹配的球员: 丹尼尔·埃尔法德利 (#8)
+找不到匹配的球员: 雷安·菲利普 (#14), 接下来找名字包含的
+找不到匹配的球员: 雷安·菲利普 (#14)
+分析比赛 2/13: 3018798
+分析比赛 3/13: 3018811
+分析比赛 4/13: 3018817
+分析比赛 5/13: 3018826
+分析比赛 6/13: 3018836
+分析比赛 7/13: 3018846
+分析比赛 8/13: 3018853
+分析比赛 9/13: 3018861
+分析比赛 10/13: 3018875
+分析比赛 11/13: 3018879
+找不到匹配的球员: 迪策尔斯基 (#47), 接下来找名字包含的
+找不到匹配的球员: 迪策尔斯基 (#47)
+分析比赛 12/13: 3018893
+分析比赛 13/13: 3018897
+找不到匹配的球员: 迪策尔斯基 (#47), 接下来找名字包含的
+找不到匹配的球员: 迪策尔斯基 (#47)
+成功从JSON文件获取球员信息
+分析结果已保存至 C:\www\newFoot-master\cup-analyzer\crawler-server\output\player_center\160-new.json
+分析完成!
+球队: 汉堡 (序号:160)
+最常用阵型: 3421
+分析球员数量: 27
+
+所有上场球员信息:
+1-霍伊尔-费尔南德斯(D.费尔南德斯) 13场13首发 0球0助 {"GK":13} 葡萄牙 34 188cm 120万欧元
+3-戴维-沃尔费(D.沃尔夫) 12场12首发 0球0助 {"LB":8,"RB":3,"LM":1} 挪威 24 185cm 1200万欧元
+5-阿德林(阿德琳) 12场11首发 0球0助 {"CM":4,"CDM":4,"RM":3} 法国 23 180cm 800万欧元
+11-格伦贝克(格朗贝克) 12场10首发 1球5助 {"LM":5,"ST":2,"CM":1,"CDM":1,"CAM":1} 丹麦 25 181cm 800万欧元
+33-博尔瑙(波亚纳乌) 10场10首发 3球0助 {"CB":7,"RCB":2,"LCB":1} 比利时 27 191cm 600万欧元
+7-扎卡里亚-瓦赫迪(瓦赫迪) 11场9首发 0球1助 {"RB":8,"RM":1} 摩洛哥 24 172cm 1000万欧元
+17-奥马里 10场9首发 1球0助 {"LCB":9} 科摩罗 26 188cm 400万欧元
+24-卡帕尔多(卡帕多) 9场8首发 2球0助 {"RCB":7,"LCB":1} 阿根廷 28 177cm 800万欧元
+20-法比奥-维埃拉(F·维埃拉、法比奥·维埃拉) 10场6首发 1球1助 {"ST":3,"RM":1,"CF":1,"LM":1} 葡萄牙 26 176cm 1500万欧元
+27-帕森-达卡(达卡) 10场6首发 0球0助 {"ST":5,"RM":1} 赞比亚 28 185cm 300万欧元
+6-洛孔加(罗孔加) 8场6首发 0球1助 {"CDM":5,"CM":1} 比利时 27 183cm 1000万欧元
+37-路易斯-莱姆克(莱姆克) 7场5首发 0球0助 {"LB":4,"LM":1} 德国 17 182cm 1000万欧元
+23-约尔丹-托鲁纳里格哈(托鲁纳里加) 6场5首发 0球0助 {"CB":3,"LCB":2} 尼日利亚 29 191cm 300万欧元
+28-穆海姆 6场5首发 3球1助 {"CM":4,"CDM":1} 瑞士 28 182cm 500万欧元
+21-伦贝格(N.雷姆贝格) 5场5首发 0球0助 {"CDM":5} 德国 26 187cm 900万欧元
+38-罗辛-莱莱西特(莱莱西特) 8场4首发 0球0助 {"RM":2,"ST":1,"CAM":1} 挪威 19 184cm 500万欧元
+15-波尔森(鲍尔森) 7场4首发 2球0助 {"ST":4} 丹麦 32 192cm 100万欧元
+43-沙菲克-南贾(南贾) 5场4首发 1球0助 {"RCB":4} 德国 19 195cm 300万欧元
+9-莫菲 13场3首发 2球0助 {"ST":3} 尼日利亚 27 188cm 400万欧元
+4-比拉勒-纳迪尔(比拉尔) 4场3首发 0球0助 {"CDM":3} 摩洛哥 23 181cm 800万欧元
+44-马里奥-武什科维奇(沃斯科维奇) 3场3首发 0球0助 {"CB":3} 克罗地亚 25 189cm 50万欧元
+19-奥托-施坦格(奥托·斯坦格) 9场1首发 0球0助 {"ST":1} 德国 19 187cm 500万欧元
+18-巴卡里-贾塔(贾塔) 4场1首发 0球0助 {"RB":1} 冈比亚 28 184cm 100万欧元
+22-科菲-阿莫阿科(K·阿莫亚科) 6场0首发 0球0助 {} 德国 21 186cm 350万欧元
+48-贾森-比西(穆埃尔) 1场0首发 0球0助 {} 德国 18 201cm 100万欧元
+
+推荐首发阵容: 1-霍伊尔-费尔南德斯(D.费尔南德斯)/33-博尔瑙(波亚纳乌)，3-戴维-沃尔费(D.沃尔夫)，7-扎卡里亚-瓦赫迪(瓦赫迪)/6-洛孔加(罗孔加)，21-伦贝格(N.雷姆贝格)，11-格伦贝克(格朗贝克)，5-阿德林(阿德琳)/20-法比奥-维埃拉(F·维埃拉、法比奥·维埃拉)
+[缓冲] 等待 0.5 秒后执行下一条命令
+[执行] npx cross-env CUP_ANALYZER_CUP=bundesliga node processors/leagueSquadProcessor.js
+  [写入] C:\www\newFoot-master\cup-analyzer\bundesliga\squad\汉堡.md
+[LeagueSquadProcessor] 已写入: C:\www\newFoot-master\cup-analyzer\bundesliga\squad\汉堡.md
+[缓冲] 等待 0.5 秒后执行下一条命令
+[执行] npx cross-env CUP_ANALYZER_CUP=bundesliga node processors/teamScheduleProcessor.js
+[TeamScheduleProcessor] 正在请求懂球帝最新球队赛程...
+[playerListCrawler] 已写入懂球帝赛程 C:\www\newFoot-master\cup-analyzer\crawler-server\output\160-schedule.json
+  [写入] C:\www\newFoot-master\cup-analyzer\bundesliga\squad\汉堡.md
+[TeamScheduleProcessor] 已写入赛程区块: C:\www\newFoot-master\cup-analyzer\bundesliga\squad\汉堡.md
+  [写入] C:\www\newFoot-master\cup-analyzer\bundesliga\squad-final\汉堡.md
+[TeamScheduleProcessor] 已同步赛程区块至最终名单: C:\www\newFoot-master\cup-analyzer\bundesliga\squad-final\汉堡.md
+  [写入] C:\www\newFoot-master\cup-analyzer\bundesliga\teamProfile\Hamburger_SV\汉堡.md
+[TeamScheduleProcessor] 已同步赛程区块至球队画像: C:\www\newFoot-master\cup-analyzer\bundesliga\teamProfile\Hamburger_SV\汉堡.md
+[TeamScheduleProcessor] 已同步未来赛程至球队画像JSON: C:\www\newFoot-master\cup-analyzer\bundesliga\teamProfile\Hamburger_SV\Hamburger_SV.json
+[缓冲] 等待 0.5 秒后执行下一条命令
+[执行] npx cross-env CUP_ANALYZER_CUP=bundesliga node processors/squadFinalInitializer.js --team 160
+  [写入] C:\www\newFoot-master\cup-analyzer\bundesliga\squad-final\汉堡.md
+[SquadFinalInitializer] 单队初始化完成: 汉堡 → C:\www\newFoot-master\cup-analyzer\bundesliga\squad-final\汉堡.md
+
+[5/18] 更新 bundesliga 球队 162
+[球探] 已存在 C:\www\newFoot-master\cup-analyzer\crawler-server\output\player_center\162.json，跳过抓取
+[缓冲] 等待 0.5 秒后执行下一条命令
+[执行] npm run crawl:player-list:club -- -w dqd
+
+> cup-analyzer-crawler-server@1.0.0 crawl:player-list:club
+> node crawlers/playerListCrawler.js --with-club -w dqd
+
+[playerListCrawler] 数据源: 懂球帝
+[playerListCrawler] 分析赛季: 2026-2027；名单与联赛统计赛季: 2026/2027（ID 27622）
+[playerListCrawler] 已写入懂球帝赛程 C:\www\newFoot-master\cup-analyzer\crawler-server\output\162-schedule.json
+[playerListCrawler] 懂球帝 1/28: 菲舍尔
+[playerListCrawler] 懂球帝 2/28: 曾特纳
+[playerListCrawler] 懂球帝 3/28: 施沃洛夫
+[playerListCrawler] 懂球帝 4/28: 马克西米利安-金齐希
+[playerListCrawler] 马克西米利安-金齐希没有赛事赛季 27622 的统计记录，保留统计字段为空
+[playerListCrawler] 懂球帝 5/28: 卡奇
+[playerListCrawler] 懂球帝 6/28: 姆韦内
+[playerListCrawler] 懂球帝 7/28: 丹尼-达科斯塔
+[playerListCrawler] 懂球帝 8/28: 斯特凡-波施
+[playerListCrawler] 懂球帝 9/28: 多米尼克-科尔
+[playerListCrawler] 懂球帝 10/28: 波图尔斯基
+[playerListCrawler] 懂球帝 11/28: 西尔万-威德默
+[playerListCrawler] 懂球帝 12/28: 法比奥-格鲁伯
+[playerListCrawler] 懂球帝 13/28: 拉埃尔-纳库佐拉
+[playerListCrawler] 懂球帝 14/28: 斯特凡-贝尔
+[playerListCrawler] 斯特凡-贝尔没有赛事赛季 27622 的统计记录，保留统计字段为空
+[playerListCrawler] 懂球帝 15/28: 阿米里
+[playerListCrawler] 懂球帝 16/28: 李在城
+[playerListCrawler] 懂球帝 17/28: 马特尔
+[playerListCrawler] 懂球帝 18/28: 佐野海舟
+[playerListCrawler] 懂球帝 19/28: 奥托-罗皮
+[playerListCrawler] 懂球帝 20/28: 内贝尔
+[playerListCrawler] 懂球帝 21/28: 伦纳德-马洛尼
+[playerListCrawler] 懂球帝 22/28: 川崎飒太
+[playerListCrawler] 川崎飒太没有赛事赛季 27622 的统计记录，保留统计字段为空
+[playerListCrawler] 懂球帝 23/28: 蒂茨
+[playerListCrawler] 懂球帝 24/28: 柯尼希斯多费尔
+[playerListCrawler] 懂球帝 25/28: 贝克尔
+[playerListCrawler] 懂球帝 26/28: 霍勒巴赫
+[playerListCrawler] 懂球帝 27/28: 阿林霍-海达拉
+[playerListCrawler] 阿林霍-海达拉没有赛事赛季 27622 的统计记录，保留统计字段为空
+[playerListCrawler] 懂球帝 28/28: 姆武帕
+[playerListCrawler] 姆武帕没有赛事赛季 27622 的统计记录，保留统计字段为空
+主教练: 菲舍尔
+
+所有上场球员信息:
+19-卡奇 13场13首发 4球3助 RM 法国 29 185cm 700万欧元
+10-阿米里 13场13首发 0球3助 CM 德国 30 180cm 1500万欧元
+6-佐野海舟 13场13首发 0球2助 CDM 日本 25 177cm 3000万欧元
+9-蒂茨 13场11首发 8球0助 ST 德国 29 190cm 500万欧元
+23-贝克尔 13场11首发 2球4助 ST 苏里南 31 180cm 200万欧元
+4-斯特凡-波施 11场11首发 0球2助 CB 奥地利 29 189cm 600万欧元
+48-波图尔斯基 11场10首发 0球0助 CB 波兰 19 195cm 2000万欧元
+2-姆韦内 11场9首发 1球1助 LM 奥地利 32 172cm 150万欧元
+3-法比奥-格鲁伯 9场9首发 0球0助 CB 秘鲁 24 188cm 500万欧元
+21-丹尼-达科斯塔 13场8首发 1球1助 CB 德国 33 187cm 120万欧元
+27-曾特纳 8场8首发 0球0助 GK 德国 32 194cm 200万欧元
+7-李在城 11场7首发 2球1助 CM 韩国 34 181cm 180万欧元
+1-施沃洛夫 5场5首发 0球0助 GK 德国 34 190cm 45万欧元
+11-柯尼希斯多费尔 13场4首发 3球0助 ST 加纳 25 182cm 500万欧元
+5-马特尔 10场4首发 1球0助 CB 德国 24 186cm 600万欧元
+30-西尔万-威德默 9场4首发 0球0助 RB 瑞士 33 183cm 80万欧元
+8-内贝尔 7场2首发 0球0助 CAM 德国 24 169cm 1500万欧元
+31-多米尼克-科尔 1场1首发 0球0助 CB 德国 32 183cm 180万欧元
+17-霍勒巴赫 9场0首发 2球1助 ST 德国 25 181cm 700万欧元
+15-伦纳德-马洛尼 6场0首发 0球0助 CB 美国 27 188cm 200万欧元
+47-拉埃尔-纳库佐拉 4场0首发 0球0助 LB 德国 19 191cm 100万欧元
+20-奥托-罗皮 3场0首发 0球1助 RM 芬兰 20 180cm 200万欧元
+
+[playerListCrawler] 已写入 C:\www\newFoot-master\cup-analyzer\crawler-server\output\player_center\162.json（共 28 人）
+[缓冲] 等待 0.5 秒后执行下一条命令
+[执行] npm run analyze:club-domestic
+
+> cup-analyzer-crawler-server@1.0.0 analyze:club-domestic
+> node analyzers/clubMatchAnalyzer.js
+
+开始分析联赛格式(s/R_*)比赛数据（球员匹配：球衣号）...
+开始分析球队数据...
+分析模式: 联赛赛程(s/R_*) | 球员匹配: 球衣号
+球队序号: 162
+联赛/赛事ID: 8
+开始分析联赛格式(s/R_*)比赛数据（球员匹配：球衣号）...
+球队序号: 162
+读取联赛数据文件: C:\www\newFoot-master\cup-analyzer\bundesliga\data\s8.js
+成功读取联赛数据文件，共有 34 个分组/轮次
+成功读取球队数据，共有 0 支球队
+成功读取联赛赛程数据
+成功读取球队数据，共有 28 名球员
+成功读取球队数据，共有 28 名球员
+共找到 13 场需要分析的比赛
+找到 13 场比赛需要分析
+分析比赛 1/13: 3018792
+分析比赛 2/13: 3018798
+分析比赛 3/13: 3018810
+分析比赛 4/13: 3018815
+分析比赛 5/13: 3018827
+分析比赛 6/13: 3018837
+分析比赛 7/13: 3018845
+分析比赛 8/13: 3018854
+分析比赛 9/13: 3018863
+分析比赛 10/13: 3018867
+分析比赛 11/13: 3018881
+分析比赛 12/13: 3018891
+分析比赛 13/13: 3018902
+成功从JSON文件获取球员信息
+分析结果已保存至 C:\www\newFoot-master\cup-analyzer\crawler-server\output\player_center\162-new.json
+分析完成!
+球队: 美因茨 (序号:162)
+最常用阵型: 352
+分析球员数量: 25
+
+所有上场球员信息:
+6-佐野海舟 13场13首发 0球2助 {"CDM":12,"CM":1} 日本 25 177cm 3000万欧元
+10-阿米里 13场13首发 0球3助 {"CM":9,"CAM":4} 德国 30 180cm 1500万欧元
+19-卡奇(卡西) 13场13首发 4球3助 {"RB":8,"RM":3,"LM":1,"LB":1} 法国 29 185cm 700万欧元
+9-蒂茨(菲利普.蒂茨) 13场11首发 8球0助 {"ST":11} 德国 29 190cm 500万欧元
+23-贝克尔(贝克) 13场11首发 2球4助 {"ST":11} 苏里南 31 180cm 200万欧元
+4-斯特凡-波施(波施) 11场11首发 0球2助 {"RCB":5,"CB":4,"LCB":2} 奥地利 29 189cm 600万欧元
+48-波图尔斯基 11场10首发 0球0助 {"LCB":10} 波兰 19 195cm 2000万欧元
+2-姆韦内 11场9首发 1球1助 {"LB":6,"LM":3} 奥地利 32 172cm 150万欧元
+3-法比奥-格鲁伯(格鲁伯) 9场9首发 0球0助 {"CB":9} 秘鲁 24 188cm 500万欧元
+21-丹尼-达科斯塔(达科斯塔) 13场8首发 1球1助 {"RCB":8} 德国 33 187cm 120万欧元
+27-曾特纳(R.泽特拿) 8场8首发 0球0助 {"GK":8} 德国 32 194cm 200万欧元
+7-李在城 10场7首发 2球1助 {"CM":5,"CAM":2} 韩国 34 181cm 180万欧元
+1-施沃洛夫(施沃洛) 5场5首发 0球0助 {"GK":5} 德国 34 190cm 45万欧元
+11-柯尼希斯多费尔(约博阿·科尼格斯多弗) 13场4首发 3球0助 {"ST":4} 加纳 25 182cm 500万欧元
+5-马特尔(E·马特尔) 10场4首发 1球0助 {"CM":2,"CDM":1,"CAM":1} 德国 24 186cm 600万欧元
+30-西尔万-威德默(威德默) 9场4首发 0球0助 {"LB":2,"RM":1,"RB":1} 瑞士 33 183cm 80万欧元
+8-内贝尔(P.内贝尔) 7场2首发 0球0助 {"CM":1,"CAM":1} 德国 24 169cm 1500万欧元
+31-多米尼克-科尔(科尔) 1场1首发 0球0助 {"LCB":1} 德国 32 183cm 180万欧元
+17-霍勒巴赫(本尼迪克特) 8场0首发 2球1助 {} 德国 25 181cm 700万欧元
+15-伦纳德-马洛尼(马洛尼.伦纳德) 6场0首发 0球0助 {} 美国 27 188cm 200万欧元
+47-拉埃尔-纳库佐拉(纳库佐拉) 4场0首发 0球0助 {} 德国 19 191cm 100万欧元
+20-奥托-罗皮(奥托·鲁皮) 3场0首发 0球1助 {} 芬兰 20 180cm 200万欧元
+
+推荐首发阵容: 27-曾特纳(R.泽特拿)/3-法比奥-格鲁伯(格鲁伯)，2-姆韦内，19-卡奇(卡西)/10-阿米里，6-佐野海舟，7-李在城/9-蒂茨(菲利普.蒂茨)，23-贝克尔(贝克)
+[缓冲] 等待 0.5 秒后执行下一条命令
+[执行] npx cross-env CUP_ANALYZER_CUP=bundesliga node processors/leagueSquadProcessor.js
+  [写入] C:\www\newFoot-master\cup-analyzer\bundesliga\squad\美因茨.md
+[LeagueSquadProcessor] 已写入: C:\www\newFoot-master\cup-analyzer\bundesliga\squad\美因茨.md
+[缓冲] 等待 0.5 秒后执行下一条命令
+[执行] npx cross-env CUP_ANALYZER_CUP=bundesliga node processors/teamScheduleProcessor.js
+[TeamScheduleProcessor] 正在请求懂球帝最新球队赛程...
+[playerListCrawler] 已写入懂球帝赛程 C:\www\newFoot-master\cup-analyzer\crawler-server\output\162-schedule.json
+  [写入] C:\www\newFoot-master\cup-analyzer\bundesliga\squad\美因茨.md
+[TeamScheduleProcessor] 已写入赛程区块: C:\www\newFoot-master\cup-analyzer\bundesliga\squad\美因茨.md
+  [写入] C:\www\newFoot-master\cup-analyzer\bundesliga\squad-final\美因茨.md
+[TeamScheduleProcessor] 已同步赛程区块至最终名单: C:\www\newFoot-master\cup-analyzer\bundesliga\squad-final\美因茨.md
+  [写入] C:\www\newFoot-master\cup-analyzer\bundesliga\teamProfile\FSV_Mainz_05\美因茨.md
+[TeamScheduleProcessor] 已同步赛程区块至球队画像: C:\www\newFoot-master\cup-analyzer\bundesliga\teamProfile\FSV_Mainz_05\美因茨.md
+[TeamScheduleProcessor] 已同步未来赛程至球队画像JSON: C:\www\newFoot-master\cup-analyzer\bundesliga\teamProfile\FSV_Mainz_05\FSV_Mainz_05.json
+[缓冲] 等待 0.5 秒后执行下一条命令
+[执行] npx cross-env CUP_ANALYZER_CUP=bundesliga node processors/squadFinalInitializer.js --team 162
+  [写入] C:\www\newFoot-master\cup-analyzer\bundesliga\squad-final\美因茨.md
+[SquadFinalInitializer] 单队初始化完成: 美因茨 → C:\www\newFoot-master\cup-analyzer\bundesliga\squad-final\美因茨.md
+
+[6/18] 更新 bundesliga 球队 490
+[球探] 已存在 C:\www\newFoot-master\cup-analyzer\crawler-server\output\player_center\490.json，跳过抓取
+[缓冲] 等待 0.5 秒后执行下一条命令
+[执行] npm run crawl:player-list:club -- -w dqd
+
+> cup-analyzer-crawler-server@1.0.0 crawl:player-list:club
+> node crawlers/playerListCrawler.js --with-club -w dqd
+
+[playerListCrawler] 数据源: 懂球帝
+[playerListCrawler] 分析赛季: 2026-2027；名单与联赛统计赛季: 2026/2027（ID 27622）
+[playerListCrawler] 已写入懂球帝赛程 C:\www\newFoot-master\cup-analyzer\crawler-server\output\490-schedule.json
+[playerListCrawler] 懂球帝当前名单没有主教练
+[playerListCrawler] 懂球帝 1/30: 
+[playerListCrawler] 懂球帝 2/30: 施瓦伯
+[playerListCrawler] 懂球帝 3/30: 齐勒
+[playerListCrawler] 懂球帝 4/30: 科宾
+[playerListCrawler] 科宾没有赛事赛季 27622 的统计记录，保留统计字段为空
+[playerListCrawler] 懂球帝 5/30: 马丁-詹姆斯
+[playerListCrawler] 马丁-詹姆斯没有赛事赛季 27622 的统计记录，保留统计字段为空
+[playerListCrawler] 懂球帝 6/30: 塞布隆森
+[playerListCrawler] 懂球帝 7/30: 索萨
+[playerListCrawler] 懂球帝 8/30: 施米德
+[playerListCrawler] 懂球帝 9/30: 卡斯特罗-蒙泰斯
+[playerListCrawler] 懂球帝 10/30: 辛普森-普西
+[playerListCrawler] 懂球帝 11/30: 洛乔什维利
+[playerListCrawler] 懂球帝 12/30: 吉迪恩-门萨
+[playerListCrawler] 懂球帝 13/30: 拉夫-范登贝尔赫
+[playerListCrawler] 拉夫-范登贝尔赫没有赛事赛季 27622 的统计记录，保留统计字段为空
+[playerListCrawler] 懂球帝 14/30: 许伯斯
+[playerListCrawler] 许伯斯没有赛事赛季 27622 的统计记录，保留统计字段为空
+[playerListCrawler] 懂球帝 15/30: 约翰内松
+[playerListCrawler] 懂球帝 16/30: 斯希里
+[playerListCrawler] 懂球帝 17/30: 克劳斯
+[playerListCrawler] 懂球帝 18/30: 奥孔-恩斯特勒
+[playerListCrawler] 懂球帝 19/30: 吉尔-内维斯
+[playerListCrawler] 吉尔-内维斯没有赛事赛季 27622 的统计记录，保留统计字段为空
+[playerListCrawler] 懂球帝 20/30: 赛义德-马拉
+[playerListCrawler] 懂球帝 21/30: 马伊纳
+[playerListCrawler] 懂球帝 22/30: 比尔特
+[playerListCrawler] 懂球帝 23/30: 米凯伊-穆尔
+[playerListCrawler] 懂球帝 24/30: 阿赫
+[playerListCrawler] 懂球帝 25/30: 达林加
+[playerListCrawler] 懂球帝 26/30: 马利克-马拉
+[playerListCrawler] 懂球帝 27/30: 雷甘-赫斯基
+[playerListCrawler] 懂球帝 28/30: 蒂尔曼
+[playerListCrawler] 懂球帝 29/30: 瓦尔德施密特
+[playerListCrawler] 懂球帝 30/30: 龙迪奇
+主教练: 
+
+所有上场球员信息:
+22-辛普森-普西 13场13首发 0球0助 CB 英格兰 21 187cm 1000万欧元
+1-施瓦伯 12场12首发 0球0助 GK 德国 31 190cm 300万欧元
+5-克劳斯 13场11首发 0球0助 CDM 德国 25 182cm 500万欧元
+37-马伊纳 13场11首发 1球2助 LM 德国 27 173cm 300万欧元
+10-赛义德-马拉 12场11首发 6球3助 ST 德国 20 187cm 5500万欧元
+24-洛乔什维利 11场10首发 0球0助 CB 格鲁吉亚 28 191cm 450万欧元
+47-米凯伊-穆尔 12场9首发 3球1助 LM 英格兰 19 180cm 1800万欧元
+28-塞布隆森 10场9首发 0球0助 CB 挪威 26 187cm 550万欧元
+3-索萨 10场9首发 0球3助 LM 克罗地亚 28 186cm 300万欧元
+8-约翰内松 13场8首发 1球0助 CM 冰岛 23 180cm 800万欧元
+30-比尔特 12场8首发 3球0助 ST 德国 33 188cm 180万欧元
+23-奥孔-恩斯特勒 11场8首发 0球0助 CDM 澳大利亚 21 183cm 400万欧元
+2-施米德 8场5首发 0球1助 CB 瑞士 28 188cm 300万欧元
+17-卡斯特罗-蒙泰斯 8场4首发 0球1助 LM 比利时 29 175cm 250万欧元
+14-吉迪恩-门萨 5场4首发 0球0助 LM 加纳 28 178cm 300万欧元
+29-蒂尔曼 8场3首发 0球0助 RM 德国 24 178cm 300万欧元
+6-斯希里 5场3首发 0球2助 CDM 突尼斯 31 185cm 200万欧元
+9-阿赫 7场2首发 2球0助 ST 德国 28 183cm 750万欧元
+27-达林加 3场2首发 2球0助 ST 荷兰 26 190cm 800万欧元
+20-齐勒 1场1首发 0球0助 GK 德国 37 187cm 50万欧元
+11-雷甘-赫斯基 6场0首发 0球0助 LM 英格兰 18 184cm 300万欧元
+7-瓦尔德施密特 6场0首发 0球0助 ST 德国 30 181cm 180万欧元
+19-马利克-马拉 4场0首发 1球1助 ST 德国 21 193cm 150万欧元
+15-龙迪奇 2场0首发 0球0助 ST 波黑 27 190cm 75万欧元
+
+[playerListCrawler] 已写入 C:\www\newFoot-master\cup-analyzer\crawler-server\output\player_center\490.json（共 30 人）
+[缓冲] 等待 0.5 秒后执行下一条命令
+[执行] npm run analyze:club-domestic
+
+> cup-analyzer-crawler-server@1.0.0 analyze:club-domestic
+> node analyzers/clubMatchAnalyzer.js
+
+开始分析联赛格式(s/R_*)比赛数据（球员匹配：球衣号）...
+开始分析球队数据...
+分析模式: 联赛赛程(s/R_*) | 球员匹配: 球衣号
+球队序号: 490
+联赛/赛事ID: 8
+开始分析联赛格式(s/R_*)比赛数据（球员匹配：球衣号）...
+球队序号: 490
+读取联赛数据文件: C:\www\newFoot-master\cup-analyzer\bundesliga\data\s8.js
+成功读取联赛数据文件，共有 34 个分组/轮次
+成功读取球队数据，共有 0 支球队
+成功读取联赛赛程数据
+成功读取球队数据，共有 30 名球员
+成功读取球队数据，共有 30 名球员
+共找到 13 场需要分析的比赛
+找到 13 场比赛需要分析
+分析比赛 1/13: 3018790
+找不到匹配的球员: 弗里梅尔 (#39), 接下来找名字包含的
+找不到匹配的球员: 弗里梅尔 (#39)
+分析比赛 2/13: 3018802
+分析比赛 3/13: 3018807
+分析比赛 4/13: 3018817
+分析比赛 5/13: 3018824
+分析比赛 6/13: 3018834
+找不到匹配的球员: 福法纳 (#46), 接下来找名字包含的
+找不到匹配的球员: 福法纳 (#46)
+分析比赛 7/13: 3018842
+分析比赛 8/13: 3018856
+分析比赛 9/13: 3018859
+分析比赛 10/13: 3018869
+分析比赛 11/13: 3018877
+分析比赛 12/13: 3018885
+找不到匹配的球员: 斯塔佩尔曼 (#38), 接下来找名字包含的
+找不到匹配的球员: 斯塔佩尔曼 (#38)
+分析比赛 13/13: 3018896
+找不到匹配的球员: 雅科比 (#36), 接下来找名字包含的
+找不到匹配的球员: 雅科比 (#36)
+成功从JSON文件获取球员信息
+分析结果已保存至 C:\www\newFoot-master\cup-analyzer\crawler-server\output\player_center\490-new.json
+分析完成!
+球队: 科隆 (序号:490)
+最常用阵型: 442
+分析球员数量: 26
+
+所有上场球员信息:
+22-辛普森-普西(普西) 13场13首发 1球0助 {"CB":13} 英格兰 21 187cm 1000万欧元
+1-施瓦伯(M·施瓦贝) 12场12首发 0球0助 {"GK":12} 德国 31 190cm 300万欧元
+5-克劳斯 13场11首发 0球0助 {"CDM":8,"LCB":2,"CM":1} 德国 25 182cm 500万欧元
+37-马伊纳(L·马伊纳) 13场11首发 1球2助 {"RM":4,"LM":3,"LW":1,"CM":1,"CF":1,"CAM":1} 德国 27 173cm 300万欧元
+10-赛义德-马拉(埃尔马拉) 12场11首发 6球3助 {"ST":8,"LM":2,"LW":1} 德国 20 187cm 5500万欧元
+24-洛乔什维利(L.罗乔什维利) 11场10首发 0球0助 {"CB":8,"LCB":2} 格鲁吉亚 28 191cm 450万欧元
+47-米凯伊-穆尔(M.摩尔) 12场9首发 3球1助 {"CAM":5,"CM":2,"LM":1,"ST":1} 英格兰 19 180cm 1800万欧元
+3-索萨(苏沙) 10场9首发 1球3助 {"LB":8,"LM":1} 克罗地亚 28 186cm 300万欧元
+28-塞布隆森(塞巴斯蒂安·索拉斯) 10场9首发 0球0助 {"RB":8,"RM":1} 挪威 26 187cm 550万欧元
+8-约翰内松 13场8首发 1球0助 {"CDM":3,"RDM":2,"RM":2,"LM":1} 冰岛 23 180cm 800万欧元
+30-比尔特(巴特勒) 12场8首发 4球0助 {"ST":7,"LM":1} 德国 33 188cm 180万欧元
+23-奥孔-恩斯特勒(恩斯特勒) 11场8首发 0球0助 {"CDM":6,"LDM":2} 澳大利亚 21 183cm 400万欧元
+2-施米德 8场5首发 0球1助 {"RCB":4,"CB":1} 瑞士 28 188cm 300万欧元
+17-卡斯特罗-蒙泰斯(蒙特斯) 8场4首发 0球1助 {"RB":4} 比利时 29 175cm 250万欧元
+14-吉迪恩-门萨(门萨) 5场4首发 0球0助 {"LB":4} 加纳 28 178cm 300万欧元
+29-蒂尔曼(J·蒂尔曼) 8场3首发 0球0助 {"RW":2,"RM":1} 德国 24 178cm 300万欧元
+6-斯希里 5场3首发 0球2助 {"CDM":2,"RM":1} 突尼斯 31 185cm 200万欧元
+9-阿赫(朗纳阿赫) 7场2首发 2球0助 {"ST":2} 德国 28 183cm 750万欧元
+27-达林加(T·达林加) 3场2首发 2球0助 {"ST":2} 荷兰 26 190cm 800万欧元
+20-齐勒(R.齐勒) 1场1首发 0球0助 {"GK":1} 德国 37 187cm 50万欧元
+7-瓦尔德施密特(L·瓦尔德施密特) 6场0首发 0球0助 {} 德国 30 181cm 180万欧元
+11-雷甘-赫斯基(赫斯基) 6场0首发 0球0助 {} 英格兰 18 184cm 300万欧元
+19-马利克-马拉(埃尔马拉) 4场0首发 1球1助 {} 德国 21 193cm 150万欧元
+15-龙迪奇(隆迪克) 2场0首发 0球0助 {} 波黑 27 190cm 75万欧元
+
+推荐首发阵容: 1-施瓦伯(M·施瓦贝)/3-索萨(苏沙)，22-辛普森-普西(普西)，24-洛乔什维利(L.罗乔什维利)，28-塞布隆森(塞巴斯蒂安·索拉斯)/37-马伊纳(L·马伊纳)，5-克劳斯，8-约翰内松，47-米凯伊-穆尔(M.摩尔)/10-赛义德-马拉(埃尔马拉)，30-比尔特(巴特勒)
+[缓冲] 等待 0.5 秒后执行下一条命令
+[执行] npx cross-env CUP_ANALYZER_CUP=bundesliga node processors/leagueSquadProcessor.js
+  [写入] C:\www\newFoot-master\cup-analyzer\bundesliga\squad\科隆.md
+[LeagueSquadProcessor] 已写入: C:\www\newFoot-master\cup-analyzer\bundesliga\squad\科隆.md
+[缓冲] 等待 0.5 秒后执行下一条命令
+[执行] npx cross-env CUP_ANALYZER_CUP=bundesliga node processors/teamScheduleProcessor.js
+[TeamScheduleProcessor] 正在请求懂球帝最新球队赛程...
+[playerListCrawler] 已写入懂球帝赛程 C:\www\newFoot-master\cup-analyzer\crawler-server\output\490-schedule.json
+  [写入] C:\www\newFoot-master\cup-analyzer\bundesliga\squad\科隆.md
+[TeamScheduleProcessor] 已写入赛程区块: C:\www\newFoot-master\cup-analyzer\bundesliga\squad\科隆.md
+  [写入] C:\www\newFoot-master\cup-analyzer\bundesliga\squad-final\科隆.md
+[TeamScheduleProcessor] 已同步赛程区块至最终名单: C:\www\newFoot-master\cup-analyzer\bundesliga\squad-final\科隆.md
+  [写入] C:\www\newFoot-master\cup-analyzer\bundesliga\teamProfile\FC_Koln\科隆.md
+[TeamScheduleProcessor] 已同步赛程区块至球队画像: C:\www\newFoot-master\cup-analyzer\bundesliga\teamProfile\FC_Koln\科隆.md
+[TeamScheduleProcessor] 已同步未来赛程至球队画像JSON: C:\www\newFoot-master\cup-analyzer\bundesliga\teamProfile\FC_Koln\FC_Koln.json
+[缓冲] 等待 0.5 秒后执行下一条命令
+[执行] npx cross-env CUP_ANALYZER_CUP=bundesliga node processors/squadFinalInitializer.js --team 490
+  [写入] C:\www\newFoot-master\cup-analyzer\bundesliga\squad-final\科隆.md
+[SquadFinalInitializer] 单队初始化完成: 科隆 → C:\www\newFoot-master\cup-analyzer\bundesliga\squad-final\科隆.md
+
+[7/18] 更新 bundesliga 球队 1135
+[球探] 已存在 C:\www\newFoot-master\cup-analyzer\crawler-server\output\player_center\1135.json，跳过抓取
+[缓冲] 等待 0.5 秒后执行下一条命令
+[执行] npm run crawl:player-list:club -- -w dqd
+
+> cup-analyzer-crawler-server@1.0.0 crawl:player-list:club
+> node crawlers/playerListCrawler.js --with-club -w dqd
+
+[playerListCrawler] 数据源: 懂球帝
+[playerListCrawler] 分析赛季: 2026-2027；名单与联赛统计赛季: 2026/2027（ID 27622）
+[playerListCrawler] 已写入懂球帝赛程 C:\www\newFoot-master\cup-analyzer\crawler-server\output\1135-schedule.json
+[playerListCrawler] 懂球帝 1/29: 鲍姆
+[playerListCrawler] 懂球帝 2/29: 达门
+[playerListCrawler] 懂球帝 3/29: 威斯贝赖特
+[playerListCrawler] 威斯贝赖特没有赛事赛季 27622 的统计记录，保留统计字段为空
+[playerListCrawler] 懂球帝 4/29: 拉布罗维奇
+[playerListCrawler] 拉布罗维奇没有赛事赛季 27622 的统计记录，保留统计字段为空
+[playerListCrawler] 懂球帝 5/29: 阿卜杜拉-朱马-巴
+[playerListCrawler] 懂球帝 6/29: 马里乌斯-沃尔夫
+[playerListCrawler] 懂球帝 7/29: 布拉克尔曼
+[playerListCrawler] 懂球帝 8/29: 亨内斯-贝伦斯
+[playerListCrawler] 懂球帝 9/29: 薛英佑
+[playerListCrawler] 懂球帝 10/29: 马齐马
+[playerListCrawler] 懂球帝 11/29: 赫维勒乌
+[playerListCrawler] 懂球帝 12/29: 班克斯
+[playerListCrawler] 懂球帝 13/29: 法比安-里德
+[playerListCrawler] 懂球帝 14/29: 安东-卡德
+[playerListCrawler] 懂球帝 15/29: 罗宾-菲尔豪尔
+[playerListCrawler] 懂球帝 16/29: 柯米尔
+[playerListCrawler] 懂球帝 17/29: 克劳德-毛里斯
+[playerListCrawler] 懂球帝 18/29: 马森戈
+[playerListCrawler] 懂球帝 19/29: 阿尔扬-伊布拉希莫维奇
+[playerListCrawler] 懂球帝 20/29: 凯特尔
+[playerListCrawler] 懂球帝 21/29: 蒂姆-施尼策
+[playerListCrawler] 懂球帝 22/29: 胡西奇
+[playerListCrawler] 胡西奇没有ability_url，跳过能力值请求并继续处理名单
+[playerListCrawler] 懂球帝 23/29: 西马-苏索
+[playerListCrawler] 西马-苏索没有赛事赛季 27622 的统计记录，保留统计字段为空
+[playerListCrawler] 懂球帝 24/29: 布赖特豪普特
+[playerListCrawler] 布赖特豪普特没有赛事赛季 27622 的统计记录，保留统计字段为空
+[playerListCrawler] 懂球帝 25/29: 格雷戈里奇
+[playerListCrawler] 懂球帝 26/29: 罗德里戈-里贝罗
+[playerListCrawler] 懂球帝 27/29: 乌切纳-奥贡杜‌
+[playerListCrawler] 懂球帝 28/29: 法伊克-萨卡尔
+[playerListCrawler] 法伊克-萨卡尔没有赛事赛季 27622 的统计记录，保留统计字段为空
+[playerListCrawler] 懂球帝 29/29: 穆涅
+[playerListCrawler] 穆涅没有赛事赛季 27622 的统计记录，保留统计字段为空
+主教练: 鲍姆
+
+所有上场球员信息:
+1-达门 13场13首发 0球0助 GK 德国 28 186cm 1200万欧元
+16-亨内斯-贝伦斯 13场13首发 0球2助 LM 德国 21 175cm 1000万欧元
+32-法比安-里德 13场13首发 4球6助 CM 瑞士 24 181cm 1800万欧元
+19-罗宾-菲尔豪尔 13场12首发 3球1助 RM 德国 28 182cm 500万欧元
+27-马里乌斯-沃尔夫 11场10首发 1球0助 RM 德国 31 188cm 200万欧元
+2-布拉克尔曼 10场10首发 1球0助 CB 德国 27 196cm 500万欧元
+5-马齐马 10场10首发 0球0助 CB 法国 24 193cm 2500万欧元
+4-马森戈 10场9首发 1球1助 CDM 法国 25 176cm 1000万欧元
+11-格雷戈里奇 12场8首发 7球0助 ST 奥地利 32 193cm 150万欧元
+30-安东-卡德 10场8首发 3球1助 RM 德国 22 185cm 1500万欧元
+21-阿尔扬-伊布拉希莫维奇 9场7首发 0球1助 RM 德国 21 176cm 1000万欧元
+35-阿卜杜拉-朱马-巴 7场7首发 2球1助 CB 塞拉利昂 20 195cm 1000万欧元
+9-罗德里戈-里贝罗 12场5首发 2球0助 ST 葡萄牙 21 185cm 500万欧元
+14-凯特尔 8场5首发 1球0助 CDM 德国 26 184cm 200万欧元
+40-班克斯 4场4首发 0球0助 CB 德国 20 193cm 2500万欧元
+20-克劳德-毛里斯 9场3首发 1球2助 CAM 法国 28 175cm 800万欧元
+10-柯米尔 12场2首发 2球0助 CM 德国 21 183cm 1200万欧元
+6-赫维勒乌 8场2首发 0球0助 CB 荷兰 35 188cm 100万欧元
+7-薛英佑 10场1首发 0球1助 LM 韩国 28 183cm 500万欧元
+37-蒂姆-施尼策 5场1首发 0球0助 CDM 德国 18 182cm 250万欧元
+39-乌切纳-奥贡杜‌ 5场0首发 1球0助 ST 尼日利亚 20 188cm 400万欧元
+38-胡西奇 1场0首发 0球0助  奥地利 18 188cm 100万欧元
+
+[playerListCrawler] 已写入 C:\www\newFoot-master\cup-analyzer\crawler-server\output\player_center\1135.json（共 29 人）
+[缓冲] 等待 0.5 秒后执行下一条命令
+[执行] npm run analyze:club-domestic
+
+> cup-analyzer-crawler-server@1.0.0 analyze:club-domestic
+> node analyzers/clubMatchAnalyzer.js
+
+开始分析联赛格式(s/R_*)比赛数据（球员匹配：球衣号）...
+开始分析球队数据...
+分析模式: 联赛赛程(s/R_*) | 球员匹配: 球衣号
+球队序号: 1135
+联赛/赛事ID: 8
+开始分析联赛格式(s/R_*)比赛数据（球员匹配：球衣号）...
+球队序号: 1135
+读取联赛数据文件: C:\www\newFoot-master\cup-analyzer\bundesliga\data\s8.js
+成功读取联赛数据文件，共有 34 个分组/轮次
+成功读取球队数据，共有 0 支球队
+成功读取联赛赛程数据
+成功读取球队数据，共有 29 名球员
+成功读取球队数据，共有 29 名球员
+共找到 13 场需要分析的比赛
+找到 13 场比赛需要分析
+分析比赛 1/13: 3018787
+找不到匹配的球员: 纳撒尼尔·姆布库 (#34), 接下来找名字包含的
+找不到匹配的球员: 纳撒尼尔·姆布库 (#34)
+分析比赛 2/13: 3018797
+分析比赛 3/13: 3018804
+分析比赛 4/13: 3018821
+分析比赛 5/13: 3018822
+分析比赛 6/13: 3018835
+分析比赛 7/13: 3018840
+分析比赛 8/13: 3018849
+分析比赛 9/13: 3018865
+分析比赛 10/13: 3018867
+分析比赛 11/13: 3018880
+分析比赛 12/13: 3018885
+分析比赛 13/13: 3018895
+成功从JSON文件获取球员信息
+分析结果已保存至 C:\www\newFoot-master\cup-analyzer\crawler-server\output\player_center\1135-new.json
+分析完成!
+球队: 奥格斯堡 (序号:1135)
+最常用阵型: 3421
+分析球员数量: 25
+
+所有上场球员信息:
+1-达门(芬恩达门) 13场13首发 0球0助 {"GK":13} 德国 28 186cm 1200万欧元
+16-亨内斯-贝伦斯(贝伦斯) 13场13首发 0球2助 {"LB":13} 德国 21 175cm 1000万欧元
+32-法比安-里德(里德) 13场13首发 4球6助 {"CDM":13} 瑞士 24 181cm 1800万欧元
+19-罗宾-菲尔豪尔(罗宾·费尔豪尔) 13场12首发 3球1助 {"RM":4,"CDM":4,"LM":2,"RB":2} 德国 28 182cm 500万欧元
+27-马里乌斯-沃尔夫(沃尔夫) 11场10首发 1球0助 {"RB":10} 德国 31 188cm 200万欧元
+2-布拉克尔曼(C·布莱克曼) 10场10首发 1球0助 {"LCB":10} 德国 27 196cm 500万欧元
+5-马齐马(玛斯玛) 10场10首发 0球0助 {"CB":8,"LCB":2} 法国 24 193cm 2500万欧元
+4-马森戈(汉诺亚马森哥) 10场9首发 1球1助 {"CDM":8,"RM":1} 法国 25 176cm 1000万欧元
+11-格雷戈里奇 12场8首发 7球0助 {"ST":8} 奥地利 32 193cm 150万欧元
+30-安东-卡德(卡德) 10场8首发 3球1助 {"RM":8} 德国 22 185cm 1500万欧元
+21-阿尔扬-伊布拉希莫维奇(阿里容·伊布拉希莫维奇) 9场7首发 0球1助 {"LM":6,"ST":1} 德国 21 176cm 1000万欧元
+35-阿卜杜拉-朱马-巴(阿卜杜拉伊·朱玛) 7场7首发 3球0助 {"RCB":7} 塞拉利昂 20 195cm 1000万欧元
+9-罗德里戈-里贝罗(里贝罗) 12场5首发 2球0助 {"ST":5} 葡萄牙 21 185cm 500万欧元
+14-凯特尔 8场5首发 1球0助 {"CB":3,"RCB":2} 德国 26 184cm 200万欧元
+40-班克斯(N·班克斯) 4场4首发 0球0助 {"RCB":4} 德国 20 193cm 2500万欧元
+20-克劳德-毛里斯(马乌赖斯) 9场3首发 1球2助 {"LM":3} 法国 28 175cm 800万欧元
+10-柯米尔(默特.科摩) 12场2首发 1球0助 {"LM":2} 德国 21 183cm 1200万欧元
+6-赫维勒乌(古维勒乌) 8场2首发 0球0助 {"CB":2} 荷兰 35 188cm 100万欧元
+7-薛英佑 10场1首发 0球1助 {"RB":1} 韩国 28 183cm 500万欧元
+37-蒂姆-施尼策(施尼策) 5场1首发 0球0助 {"LCB":1} 德国 18 182cm 250万欧元
+39-乌切纳-奥贡杜‌(奥贡杜) 5场0首发 1球0助 {} 尼日利亚 20 188cm 400万欧元
+38-胡西奇 1场0首发 0球0助 {} 奥地利 18 188cm 100万欧元
+
+推荐首发阵容: 1-达门(芬恩达门)/5-马齐马(玛斯玛)，16-亨内斯-贝伦斯(贝伦斯)，27-马里乌斯-沃尔夫(沃尔夫)/32-法比安-里德(里德)，4-马森戈(汉诺亚马森哥)，19-罗宾-菲尔豪尔(罗宾·费尔豪尔)，30-安东-卡德(卡德)/11-格雷戈里奇
+[缓冲] 等待 0.5 秒后执行下一条命令
+[执行] npx cross-env CUP_ANALYZER_CUP=bundesliga node processors/leagueSquadProcessor.js
+  [写入] C:\www\newFoot-master\cup-analyzer\bundesliga\squad\奥格斯堡.md
+[LeagueSquadProcessor] 已写入: C:\www\newFoot-master\cup-analyzer\bundesliga\squad\奥格斯堡.md
+[缓冲] 等待 0.5 秒后执行下一条命令
+[执行] npx cross-env CUP_ANALYZER_CUP=bundesliga node processors/teamScheduleProcessor.js
+[TeamScheduleProcessor] 正在请求懂球帝最新球队赛程...
+[playerListCrawler] 已写入懂球帝赛程 C:\www\newFoot-master\cup-analyzer\crawler-server\output\1135-schedule.json
+  [写入] C:\www\newFoot-master\cup-analyzer\bundesliga\squad\奥格斯堡.md
+[TeamScheduleProcessor] 已写入赛程区块: C:\www\newFoot-master\cup-analyzer\bundesliga\squad\奥格斯堡.md
+  [写入] C:\www\newFoot-master\cup-analyzer\bundesliga\squad-final\奥格斯堡.md
+[TeamScheduleProcessor] 已同步赛程区块至最终名单: C:\www\newFoot-master\cup-analyzer\bundesliga\squad-final\奥格斯堡.md
+  [写入] C:\www\newFoot-master\cup-analyzer\bundesliga\teamProfile\Augsburg\奥格斯堡.md
+[TeamScheduleProcessor] 已同步赛程区块至球队画像: C:\www\newFoot-master\cup-analyzer\bundesliga\teamProfile\Augsburg\奥格斯堡.md
+[TeamScheduleProcessor] 已同步未来赛程至球队画像JSON: C:\www\newFoot-master\cup-analyzer\bundesliga\teamProfile\Augsburg\Augsburg.json
+[缓冲] 等待 0.5 秒后执行下一条命令
+[执行] npx cross-env CUP_ANALYZER_CUP=bundesliga node processors/squadFinalInitializer.js --team 1135
+  [写入] C:\www\newFoot-master\cup-analyzer\bundesliga\squad-final\奥格斯堡.md
+[SquadFinalInitializer] 单队初始化完成: 奥格斯堡 → C:\www\newFoot-master\cup-analyzer\bundesliga\squad-final\奥格斯堡.md
+
+[8/18] 更新 bundesliga 球队 1720
+[球探] 已存在 C:\www\newFoot-master\cup-analyzer\crawler-server\output\player_center\1720.json，跳过抓取
+[缓冲] 等待 0.5 秒后执行下一条命令
+[执行] npm run crawl:player-list:club -- -w dqd
+
+> cup-analyzer-crawler-server@1.0.0 crawl:player-list:club
+> node crawlers/playerListCrawler.js --with-club -w dqd
+
+[playerListCrawler] 数据源: 懂球帝
+[playerListCrawler] 分析赛季: 2026-2027；名单与联赛统计赛季: 2026/2027（ID 27622）
+[playerListCrawler] 已写入懂球帝赛程 C:\www\newFoot-master\cup-analyzer\crawler-server\output\1720-schedule.json
+[playerListCrawler] 懂球帝 1/33: 拉尔夫-凯特曼
+[playerListCrawler] 懂球帝 2/33: 诺尔
+[playerListCrawler] 懂球帝 3/33: 舒伯特
+[playerListCrawler] 舒伯特没有赛事赛季 27622 的统计记录，保留统计字段为空
+[playerListCrawler] 懂球帝 4/33: 普吕斯
+[playerListCrawler] 普吕斯没有赛事赛季 27622 的统计记录，保留统计字段为空
+[playerListCrawler] 懂球帝 5/33: 特尔霍斯特
+[playerListCrawler] 懂球帝 6/33: 费利克斯-格策
+[playerListCrawler] 懂球帝 7/33: 舍勒
+[playerListCrawler] 懂球帝 8/33: 马特斯-汉森
+[playerListCrawler] 懂球帝 9/33: 乔纳-施蒂克
+[playerListCrawler] 懂球帝 10/33: 马塞尔-霍夫迈尔
+[playerListCrawler] 马塞尔-霍夫迈尔没有赛事赛季 27622 的统计记录，保留统计字段为空
+[playerListCrawler] 懂球帝 11/33: 阿沃特维-格兰特
+[playerListCrawler] 阿沃特维-格兰特没有赛事赛季 27622 的统计记录，保留统计字段为空
+[playerListCrawler] 懂球帝 12/33: 特里斯坦-措贝尔
+[playerListCrawler] 特里斯坦-措贝尔没有赛事赛季 27622 的统计记录，保留统计字段为空
+[playerListCrawler] 懂球帝 13/33: 圣地亚哥-卡斯塔涅达
+[playerListCrawler] 懂球帝 14/33: 奥伯迈尔
+[playerListCrawler] 懂球帝 15/33: 劳林-库尔达
+[playerListCrawler] 懂球帝 16/33: 鲁本-米勒
+[playerListCrawler] 懂球帝 17/33: 劳伦-乌尔里希
+[playerListCrawler] 懂球帝 18/33: 巴克
+[playerListCrawler] 懂球帝 19/33: 奥利弗-迈尔
+[playerListCrawler] 懂球帝 20/33: 克莱门斯-李普曼
+[playerListCrawler] 懂球帝 21/33: 尼克拉斯-莫尔
+[playerListCrawler] 懂球帝 22/33: 卢卡-久里奇
+[playerListCrawler] 懂球帝 23/33: 蒂穆尔-盖雷特
+[playerListCrawler] 蒂穆尔-盖雷特没有赛事赛季 27622 的统计记录，保留统计字段为空
+[playerListCrawler] 懂球帝 24/33: 克拉斯
+[playerListCrawler] 克拉斯没有赛事赛季 27622 的统计记录，保留统计字段为空
+[playerListCrawler] 懂球帝 25/33: 斯特凡诺-马里诺
+[playerListCrawler] 懂球帝 26/33: 蒂格斯
+[playerListCrawler] 懂球帝 27/33: 维多维奇
+[playerListCrawler] 懂球帝 28/33: 蔡特勒
+[playerListCrawler] 懂球帝 29/33: 派林格
+[playerListCrawler] 懂球帝 30/33: 拉扬-菲利佩
+[playerListCrawler] 懂球帝 31/33: 米歇尔
+[playerListCrawler] 懂球帝 32/33: 阿尔贝特-米尔格拉姆
+[playerListCrawler] 阿尔贝特-米尔格拉姆没有赛事赛季 27622 的统计记录，保留统计字段为空
+[playerListCrawler] 懂球帝 33/33: 拉塞-艾克尔
+[playerListCrawler] 拉塞-艾克尔没有赛事赛季 27622 的统计记录，保留统计字段为空
+主教练: 拉尔夫-凯特曼
+
+所有上场球员信息:
+15-诺尔 13场13首发 0球0助 GK 德国 23 191cm 500万欧元
+25-舍勒 13场13首发 0球1助 CB 德国 24 192cm 300万欧元
+22-马特斯-汉森 13场13首发 0球0助 CB 德国 22 183cm 400万欧元
+5-圣地亚哥-卡斯塔涅达 13场13首发 1球0助 CDM 美国 22 188cm 1000万欧元
+30-斯特凡诺-马里诺 13场12首发 5球0助 ST 德国 22 186cm 400万欧元
+21-特尔霍斯特 12场12首发 1球1助 CB 德国 24 181cm 300万欧元
+17-劳林-库尔达 12场12首发 0球2助 RB 德国 25 185cm 600万欧元
+23-奥伯迈尔 12场11首发 1球0助 RM 菲律宾 30 182cm 120万欧元
+40-维多维奇 12场10首发 1球1助 CAM 克罗地亚 23 180cm 400万欧元
+28-劳伦-乌尔里希 11场7首发 0球0助 CM 德国 21 180cm 400万欧元
+18-派林格 11场6首发 1球0助 ST 德国 27 191cm 300万欧元
+6-巴克 10场6首发 0球1助 CB 德国 27 183cm 100万欧元
+2-鲁本-米勒 6场5首发 0球2助 LM 德国 21 179cm 150万欧元
+27-蒂格斯 12场4首发 3球2助 ST 德国 28 193cm 100万欧元
+20-费利克斯-格策 8场2首发 1球1助 CB 德国 28 185cm 180万欧元
+29-克莱门斯-李普曼 5场2首发 0球0助 RM 德国 20 183cm 100万欧元
+9-拉扬-菲利佩 10场1首发 1球0助 ST 法国 26 182cm 300万欧元
+38-蔡特勒 5场1首发 2球0助 ST 德国 20 180cm 400万欧元
+3-乔纳-施蒂克 7场0首发 0球1助 CDM 德国 22 180cm 75万欧元
+7-奥利弗-迈尔 4场0首发 0球0助 CAM 德国 25 180cm 100万欧元
+24-尼克拉斯-莫尔 2场0首发 0球0助 LB 德国 22 179cm 50万欧元
+11-米歇尔 2场0首发 0球0助 ST 德国 36 177cm 30万欧元
+8-卢卡-久里奇 1场0首发 0球0助 CAM 波黑 23 180cm 80万欧元
+
+[playerListCrawler] 已写入 C:\www\newFoot-master\cup-analyzer\crawler-server\output\player_center\1720.json（共 33 人）
+[缓冲] 等待 0.5 秒后执行下一条命令
+[执行] npm run analyze:club-domestic
+
+> cup-analyzer-crawler-server@1.0.0 analyze:club-domestic
+> node analyzers/clubMatchAnalyzer.js
+
+开始分析联赛格式(s/R_*)比赛数据（球员匹配：球衣号）...
+开始分析球队数据...
+分析模式: 联赛赛程(s/R_*) | 球员匹配: 球衣号
+球队序号: 1720
+联赛/赛事ID: 8
+开始分析联赛格式(s/R_*)比赛数据（球员匹配：球衣号）...
+球队序号: 1720
+读取联赛数据文件: C:\www\newFoot-master\cup-analyzer\bundesliga\data\s8.js
+成功读取联赛数据文件，共有 34 个分组/轮次
+成功读取球队数据，共有 0 支球队
+成功读取联赛赛程数据
+成功读取球队数据，共有 33 名球员
+成功读取球队数据，共有 33 名球员
+共找到 13 场需要分析的比赛
+找到 13 场比赛需要分析
+分析比赛 1/13: 3018792
+分析比赛 2/13: 3018800
+分析比赛 3/13: 3018805
+分析比赛 4/13: 3018818
+分析比赛 5/13: 3018828
+分析比赛 6/13: 3018839
+分析比赛 7/13: 3018846
+分析比赛 8/13: 3018852
+分析比赛 9/13: 3018864
+分析比赛 10/13: 3018868
+分析比赛 11/13: 3018882
+分析比赛 12/13: 3018887
+分析比赛 13/13: 3018899
+成功从JSON文件获取球员信息
+分析结果已保存至 C:\www\newFoot-master\cup-analyzer\crawler-server\output\player_center\1720-new.json
+分析完成!
+球队: 帕德博恩 (序号:1720)
+最常用阵型: 3142
+分析球员数量: 25
+
+所有上场球员信息:
+5-圣地亚哥-卡斯塔涅达(卡斯塔内达) 13场13首发 1球0助 {"CDM":13} 美国 22 188cm 1000万欧元
+15-诺尔(纳胡尔·诺尔) 13场13首发 0球0助 {"GK":13} 德国 23 191cm 500万欧元
+22-马特斯-汉森(马特斯·汉森) 13场13首发 0球0助 {"LCB":13} 德国 22 183cm 400万欧元
+25-舍勒(T.舍勒) 13场13首发 0球1助 {"CB":13} 德国 24 192cm 300万欧元
+30-斯特凡诺-马里诺(马里诺) 13场12首发 5球0助 {"ST":11,"LM":1} 德国 22 186cm 400万欧元
+17-劳林-库尔达(劳林·库达) 12场12首发 0球2助 {"RB":8,"RM":4} 德国 25 185cm 600万欧元
+21-特尔霍斯特(J·特尔霍斯特) 12场12首发 1球1助 {"RCB":11,"RM":1} 德国 24 181cm 300万欧元
+23-奥伯迈尔(R.奥贝马尔) 12场11首发 1球0助 {"LB":7,"LM":4} 菲律宾 30 182cm 120万欧元
+40-维多维奇(G·维多维奇) 12场10首发 1球1助 {"CAM":4,"CM":4,"LW":1,"LM":1} 克罗地亚 23 180cm 400万欧元
+28-劳伦-乌尔里希(劳林·乌尔里希) 11场7首发 0球0助 {"CAM":3,"CM":3,"CDM":1} 德国 21 180cm 400万欧元
+18-派林格(马文·皮林格) 11场6首发 1球0助 {"ST":5,"RW":1} 德国 27 191cm 300万欧元
+6-巴克(汤姆·贝克) 10场6首发 0球1助 {"CDM":3,"CAM":2,"CM":1} 德国 27 183cm 100万欧元
+2-鲁本-米勒(穆勒) 6场5首发 0球2助 {"RM":3,"ST":1,"CAM":1} 德国 21 179cm 150万欧元
+27-蒂格斯(S·蒂格斯) 12场4首发 3球2助 {"ST":4} 德国 28 193cm 100万欧元
+20-费利克斯-格策(格策) 8场2首发 1球1助 {"RCB":2} 德国 28 185cm 180万欧元
+29-克莱门斯-李普曼(李普曼) 5场2首发 0球0助 {"LB":1,"LM":1} 德国 20 183cm 100万欧元
+9-拉扬-菲利佩(雷安·菲利普) 9场1首发 1球0助 {"ST":1} 法国 26 182cm 300万欧元
+38-蔡特勒(丹尼斯·泽特勒) 5场1首发 2球0助 {"LM":1} 德国 20 180cm 400万欧元
+3-乔纳-施蒂克(J·斯蒂克) 7场0首发 0球1助 {} 德国 22 180cm 75万欧元
+7-奥利弗-迈尔(迈尔) 4场0首发 0球0助 {} 德国 25 180cm 100万欧元
+11-米歇尔(斯文·米歇尔) 2场0首发 0球0助 {} 德国 36 177cm 30万欧元
+24-尼克拉斯-莫尔(N·莫尔) 2场0首发 0球0助 {} 德国 22 179cm 50万欧元
+8-卢卡-久里奇(L.朱里奇) 1场0首发 0球0助 {} 波黑 23 180cm 80万欧元
+
+推荐首发阵容: 15-诺尔(纳胡尔·诺尔)/25-舍勒(T.舍勒)/5-圣地亚哥-卡斯塔涅达(卡斯塔内达)，40-维多维奇(G·维多维奇)，28-劳伦-乌尔里希(劳林·乌尔里希)，6-巴克(汤姆·贝克)，2-鲁本-米勒(穆勒)/30-斯特凡诺-马里诺(马里诺)，18-派林格(马文·皮林格)
+[缓冲] 等待 0.5 秒后执行下一条命令
+[执行] npx cross-env CUP_ANALYZER_CUP=bundesliga node processors/leagueSquadProcessor.js
+  [写入] C:\www\newFoot-master\cup-analyzer\bundesliga\squad\帕德博恩.md
+[LeagueSquadProcessor] 已写入: C:\www\newFoot-master\cup-analyzer\bundesliga\squad\帕德博恩.md
+[缓冲] 等待 0.5 秒后执行下一条命令
+[执行] npx cross-env CUP_ANALYZER_CUP=bundesliga node processors/teamScheduleProcessor.js
+[TeamScheduleProcessor] 正在请求懂球帝最新球队赛程...
+[playerListCrawler] 已写入懂球帝赛程 C:\www\newFoot-master\cup-analyzer\crawler-server\output\1720-schedule.json
+  [写入] C:\www\newFoot-master\cup-analyzer\bundesliga\squad\帕德博恩.md
+[TeamScheduleProcessor] 已写入赛程区块: C:\www\newFoot-master\cup-analyzer\bundesliga\squad\帕德博恩.md
+  [写入] C:\www\newFoot-master\cup-analyzer\bundesliga\squad-final\帕德博恩.md
+[TeamScheduleProcessor] 已同步赛程区块至最终名单: C:\www\newFoot-master\cup-analyzer\bundesliga\squad-final\帕德博恩.md
+  [写入] C:\www\newFoot-master\cup-analyzer\bundesliga\teamProfile\SC_Paderborn_07\帕德博恩.md
+[TeamScheduleProcessor] 已同步赛程区块至球队画像: C:\www\newFoot-master\cup-analyzer\bundesliga\teamProfile\SC_Paderborn_07\帕德博恩.md
+[TeamScheduleProcessor] 已同步未来赛程至球队画像JSON: C:\www\newFoot-master\cup-analyzer\bundesliga\teamProfile\SC_Paderborn_07\SC_Paderborn_07.json
+[缓冲] 等待 0.5 秒后执行下一条命令
+[执行] npx cross-env CUP_ANALYZER_CUP=bundesliga node processors/squadFinalInitializer.js --team 1720
+  [写入] C:\www\newFoot-master\cup-analyzer\bundesliga\squad-final\帕德博恩.md
+[SquadFinalInitializer] 单队初始化完成: 帕德博恩 → C:\www\newFoot-master\cup-analyzer\bundesliga\squad-final\帕德博恩.md
+
+[9/18] 更新 bundesliga 球队 165
+[球探] 已存在 C:\www\newFoot-master\cup-analyzer\crawler-server\output\player_center\165.json，跳过抓取
+[缓冲] 等待 0.5 秒后执行下一条命令
+[执行] npm run crawl:player-list:club -- -w dqd
+
+> cup-analyzer-crawler-server@1.0.0 crawl:player-list:club
+> node crawlers/playerListCrawler.js --with-club -w dqd
+
+[playerListCrawler] 数据源: 懂球帝
+[playerListCrawler] 分析赛季: 2026-2027；名单与联赛统计赛季: 2026/2027（ID 27622）
+[playerListCrawler] 已写入懂球帝赛程 C:\www\newFoot-master\cup-analyzer\crawler-server\output\165-schedule.json
+[playerListCrawler] 懂球帝 1/29: 卡莱斯-马丁内斯
+[playerListCrawler] 懂球帝 2/29: 弗莱肯
+[playerListCrawler] 懂球帝 3/29: 布拉斯维奇
+[playerListCrawler] 布拉斯维奇没有赛事赛季 27622 的统计记录，保留统计字段为空
+[playerListCrawler] 懂球帝 4/29: 伦布
+[playerListCrawler] 伦布没有赛事赛季 27622 的统计记录，保留统计字段为空
+[playerListCrawler] 懂球帝 5/29: 夸安萨
+[playerListCrawler] 懂球帝 6/29: 塔普索巴
+[playerListCrawler] 懂球帝 7/29: 法昆多-梅迪纳
+[playerListCrawler] 懂球帝 8/29: 巴斯克斯
+[playerListCrawler] 懂球帝 9/29: 米格尔-古铁雷斯
+[playerListCrawler] 懂球帝 10/29: 盖拉-杜埃
+[playerListCrawler] 懂球帝 11/29: 巴代
+[playerListCrawler] 懂球帝 12/29: 厄尔曼
+[playerListCrawler] 懂球帝 13/29: 易卜拉欣-马扎
+[playerListCrawler] 懂球帝 14/29: 马里克-蒂尔曼
+[playerListCrawler] 懂球帝 15/29: 埃塞基耶尔-费尔南德斯
+[playerListCrawler] 懂球帝 16/29: 霍夫曼
+[playerListCrawler] 懂球帝 17/29: 阿莱士-加西亚
+[playerListCrawler] 懂球帝 18/29: 安德里希
+[playerListCrawler] 懂球帝 19/29: 肯尼特-艾希霍恩
+[playerListCrawler] 肯尼特-艾希霍恩没有赛事赛季 27622 的统计记录，保留统计字段为空
+[playerListCrawler] 懂球帝 20/29: 希克
+[playerListCrawler] 懂球帝 21/29: 科法内
+[playerListCrawler] 懂球帝 22/29: 阿丰索-莫雷拉
+[playerListCrawler] 懂球帝 23/29: 穆萨-迪亚比
+[playerListCrawler] 懂球帝 24/29: 内森-特拉
+[playerListCrawler] 懂球帝 25/29: 泰里耶
+[playerListCrawler] 懂球帝 26/29: 卡尔布雷思
+[playerListCrawler] 懂球帝 27/29: 博尼费斯
+[playerListCrawler] 懂球帝 28/29: 本-萨吉尔
+[playerListCrawler] 本-萨吉尔没有赛事赛季 27622 的统计记录，保留统计字段为空
+[playerListCrawler] 懂球帝 29/29: 恩吉库拉-邦巴
+[playerListCrawler] 恩吉库拉-邦巴没有ability_url，跳过能力值请求并继续处理名单
+[playerListCrawler] 恩吉库拉-邦巴没有赛事赛季 27622 的统计记录，保留统计字段为空
+主教练: 卡莱斯-马丁内斯
+
+所有上场球员信息:
+1-弗莱肯 13场13首发 0球0助 GK 荷兰 33 195cm 400万欧元
+12-塔普索巴 13场13首发 0球1助 CB 布基纳法索 27 190cm 3000万欧元
+3-米格尔-古铁雷斯 13场13首发 1球4助 LM 西班牙 25 180cm 2700万欧元
+24-阿莱士-加西亚 13场13首发 1球4助 CAM 西班牙 29 173cm 2000万欧元
+4-夸安萨 13场12首发 1球1助 CB 英格兰 23 190cm 6000万欧元
+9-阿丰索-莫雷拉 13场12首发 3球2助 LM 葡萄牙 21 176cm 3000万欧元
+30-易卜拉欣-马扎 12场12首发 3球4助 CM 阿尔及利亚 21 180cm 6500万欧元
+6-埃塞基耶尔-费尔南德斯 13场11首发 3球0助 CDM 阿根廷 24 178cm 2500万欧元
+14-希克 12场10首发 13球2助 ST 捷克 30 191cm 1800万欧元
+2-法昆多-梅迪纳 10场9首发 1球0助 CB 阿根廷 27 184cm 2200万欧元
+19-穆萨-迪亚比 10场7首发 1球1助 LM 法国 27 170cm 2500万欧元
+10-马里克-蒂尔曼 12场5首发 1球2助 CAM 美国 24 187cm 3000万欧元
+5-巴代 7场4首发 0球0助 CB 法国 26 191cm 1700万欧元
+35-科法内 8场3首发 3球0助 ST 喀麦隆 20 189cm 4000万欧元
+23-内森-特拉 7场3首发 0球2助 RM 尼日利亚 27 173cm 1500万欧元
+17-巴斯克斯 5场2首发 0球0助 RM 西班牙 35 173cm 150万欧元
+8-安德里希 7场1首发 1球0助 CB 德国 32 186cm 400万欧元
+7-霍夫曼 8场0首发 0球1助 CM 德国 34 176cm 150万欧元
+20-盖拉-杜埃 4场0首发 0球0助 RB 科特迪瓦 24 187cm 3000万欧元
+11-泰里耶 2场0首发 0球0助 ST 法国 29 184cm 700万欧元
+22-博尼费斯 2场0首发 0球0助 ST 尼日利亚 25 189cm 500万欧元
+15-厄尔曼 1场0首发 0球0助 CB 德国 23 187cm 400万欧元
+42-卡尔布雷思 1场0首发 0球0助 RM 德国 19 172cm 1500万欧元
+
+[playerListCrawler] 已写入 C:\www\newFoot-master\cup-analyzer\crawler-server\output\player_center\165.json（共 29 人）
+[缓冲] 等待 0.5 秒后执行下一条命令
+[执行] npm run analyze:club-domestic
+
+> cup-analyzer-crawler-server@1.0.0 analyze:club-domestic
+> node analyzers/clubMatchAnalyzer.js
+
+开始分析联赛格式(s/R_*)比赛数据（球员匹配：球衣号）...
+开始分析球队数据...
+分析模式: 联赛赛程(s/R_*) | 球员匹配: 球衣号
+球队序号: 165
+联赛/赛事ID: 8
+开始分析联赛格式(s/R_*)比赛数据（球员匹配：球衣号）...
+球队序号: 165
+读取联赛数据文件: C:\www\newFoot-master\cup-analyzer\bundesliga\data\s8.js
+成功读取联赛数据文件，共有 34 个分组/轮次
+成功读取球队数据，共有 0 支球队
+成功读取联赛赛程数据
+成功读取球队数据，共有 29 名球员
+成功读取球队数据，共有 29 名球员
+共找到 13 场需要分析的比赛
+找到 13 场比赛需要分析
+分析比赛 1/13: 3018789
+找不到匹配的球员: 奥古斯托 (#13), 接下来找名字包含的
+找不到匹配的球员: 奥古斯托 (#13)
+找不到匹配的球员: 贝洛西安 (#44), 接下来找名字包含的
+找不到匹配的球员: 贝洛西安 (#44)
+分析比赛 2/13: 3018795
+分析比赛 3/13: 3018804
+分析比赛 4/13: 3018813
+分析比赛 5/13: 3018827
+分析比赛 6/13: 3018831
+分析比赛 7/13: 3018844
+分析比赛 8/13: 3018850
+找不到匹配的球员: 巴克 (#37), 接下来找名字包含的
+找不到匹配的球员: 巴克 (#37)
+找不到匹配的球员: 多加奈 (#39), 接下来找名字包含的
+找不到匹配的球员: 多加奈 (#39)
+分析比赛 9/13: 3018859
+分析比赛 10/13: 3018868
+分析比赛 11/13: 3018876
+分析比赛 12/13: 3018886
+分析比赛 13/13: 3018901
+成功从JSON文件获取球员信息
+分析结果已保存至 C:\www\newFoot-master\cup-analyzer\crawler-server\output\player_center\165-new.json
+分析完成!
+球队: 勒沃库森 (序号:165)
+最常用阵型: 4231
+分析球员数量: 25
+
+所有上场球员信息:
+1-弗莱肯 13场13首发 0球0助 {"GK":13} 荷兰 33 195cm 400万欧元
+3-米格尔-古铁雷斯(米盖尔.奥尔特加) 13场13首发 1球4助 {"LB":13} 西班牙 25 180cm 2700万欧元
+12-塔普索巴 13场13首发 0球1助 {"CB":13} 布基纳法索 27 190cm 3000万欧元
+24-阿莱士-加西亚(A·加西亚) 13场13首发 1球4助 {"CDM":13} 西班牙 29 173cm 2000万欧元
+4-夸安萨(宽萨) 13场12首发 1球1助 {"RB":12} 英格兰 23 190cm 6000万欧元
+9-阿丰索-莫雷拉(A.莫雷拉) 13场12首发 3球2助 {"LM":10,"RM":2} 葡萄牙 21 176cm 3000万欧元
+30-易卜拉欣-马扎(马扎) 12场12首发 3球4助 {"CAM":9,"LM":2,"RM":1} 阿尔及利亚 21 180cm 6500万欧元
+6-埃塞基耶尔-费尔南德斯(南德斯) 13场11首发 3球0助 {"CDM":11} 阿根廷 24 178cm 2500万欧元
+14-希克 12场10首发 13球2助 {"ST":10} 捷克 30 191cm 1800万欧元
+2-法昆多-梅迪纳(梅迪纳) 10场9首发 1球0助 {"CB":9} 阿根廷 27 184cm 2200万欧元
+19-穆萨-迪亚比(迪亚比) 10场7首发 1球1助 {"RM":7} 法国 27 170cm 2500万欧元
+10-马里克-蒂尔曼(M·迪尔文) 12场5首发 1球2助 {"CAM":4,"CDM":1} 美国 24 187cm 3000万欧元
+5-巴代(L·巴德) 7场4首发 0球0助 {"CB":4} 法国 26 191cm 1700万欧元
+35-科法内(C.科法内) 8场3首发 3球0助 {"ST":3} 喀麦隆 20 189cm 4000万欧元
+23-内森-特拉(N.泰拉) 7场3首发 0球2助 {"RM":2,"LM":1} 尼日利亚 27 173cm 1500万欧元
+17-巴斯克斯 5场2首发 0球0助 {"RB":1,"RM":1} 西班牙 35 173cm 150万欧元
+8-安德里希(安德里奇) 7场1首发 1球0助 {"CDM":1} 德国 32 186cm 400万欧元
+7-霍夫曼 8场0首发 0球1助 {} 德国 34 176cm 150万欧元
+20-盖拉-杜埃(杜埃) 4场0首发 0球0助 {} 科特迪瓦 24 187cm 3000万欧元
+11-泰里耶(特雷尔) 2场0首发 0球0助 {} 法国 29 184cm 700万欧元
+22-博尼费斯(博尼法斯) 2场0首发 0球0助 {} 尼日利亚 25 189cm 500万欧元
+15-厄尔曼(T·奥尔曼) 1场0首发 0球0助 {} 德国 23 187cm 400万欧元
+42-卡尔布雷思(卡尔布雷斯) 1场0首发 0球0助 {} 德国 19 172cm 1500万欧元
+
+推荐首发阵容: 1-弗莱肯/3-米格尔-古铁雷斯(米盖尔.奥尔特加)，12-塔普索巴，2-法昆多-梅迪纳(梅迪纳)，4-夸安萨(宽萨)/24-阿莱士-加西亚(A·加西亚)，6-埃塞基耶尔-费尔南德斯(南德斯)，9-阿丰索-莫雷拉(A.莫雷拉)，30-易卜拉欣-马扎(马扎)，19-穆萨-迪亚比(迪亚比)/14-希克
+[缓冲] 等待 0.5 秒后执行下一条命令
+[执行] npx cross-env CUP_ANALYZER_CUP=bundesliga node processors/leagueSquadProcessor.js
+  [写入] C:\www\newFoot-master\cup-analyzer\bundesliga\squad\勒沃库森.md
+[LeagueSquadProcessor] 已写入: C:\www\newFoot-master\cup-analyzer\bundesliga\squad\勒沃库森.md
+[缓冲] 等待 0.5 秒后执行下一条命令
+[执行] npx cross-env CUP_ANALYZER_CUP=bundesliga node processors/teamScheduleProcessor.js
+[TeamScheduleProcessor] 正在请求懂球帝最新球队赛程...
+[playerListCrawler] 已写入懂球帝赛程 C:\www\newFoot-master\cup-analyzer\crawler-server\output\165-schedule.json
+  [写入] C:\www\newFoot-master\cup-analyzer\bundesliga\squad\勒沃库森.md
+[TeamScheduleProcessor] 已写入赛程区块: C:\www\newFoot-master\cup-analyzer\bundesliga\squad\勒沃库森.md
+  [写入] C:\www\newFoot-master\cup-analyzer\bundesliga\squad-final\勒沃库森.md
+[TeamScheduleProcessor] 已同步赛程区块至最终名单: C:\www\newFoot-master\cup-analyzer\bundesliga\squad-final\勒沃库森.md
+  [写入] C:\www\newFoot-master\cup-analyzer\bundesliga\teamProfile\Bayer_Leverkusen\勒沃库森.md
+[TeamScheduleProcessor] 已同步赛程区块至球队画像: C:\www\newFoot-master\cup-analyzer\bundesliga\teamProfile\Bayer_Leverkusen\勒沃库森.md
+[TeamScheduleProcessor] 已同步未来赛程至球队画像JSON: C:\www\newFoot-master\cup-analyzer\bundesliga\teamProfile\Bayer_Leverkusen\Bayer_Leverkusen.json
+[缓冲] 等待 0.5 秒后执行下一条命令
+[执行] npx cross-env CUP_ANALYZER_CUP=bundesliga node processors/squadFinalInitializer.js --team 165
+  [写入] C:\www\newFoot-master\cup-analyzer\bundesliga\squad-final\勒沃库森.md
+[SquadFinalInitializer] 单队初始化完成: 勒沃库森 → C:\www\newFoot-master\cup-analyzer\bundesliga\squad-final\勒沃库森.md
+
+[10/18] 更新 bundesliga 球队 423
+[球探] 已存在 C:\www\newFoot-master\cup-analyzer\crawler-server\output\player_center\423.json，跳过抓取
+[缓冲] 等待 0.5 秒后执行下一条命令
+[执行] npm run crawl:player-list:club -- -w dqd
+
+> cup-analyzer-crawler-server@1.0.0 crawl:player-list:club
+> node crawlers/playerListCrawler.js --with-club -w dqd
+
+[playerListCrawler] 数据源: 懂球帝
+[playerListCrawler] 分析赛季: 2026-2027；名单与联赛统计赛季: 2026/2027（ID 27622）
+[playerListCrawler] 已写入懂球帝赛程 C:\www\newFoot-master\cup-analyzer\crawler-server\output\423-schedule.json
+[playerListCrawler] 懂球帝 1/28: 许特尔
+[playerListCrawler] 懂球帝 2/28: 阿图博卢
+[playerListCrawler] 懂球帝 3/28: 考昂-桑托斯
+[playerListCrawler] 考昂-桑托斯没有赛事赛季 27622 的统计记录，保留统计字段为空
+[playerListCrawler] 懂球帝 4/28: 希列维奇
+[playerListCrawler] 希列维奇没有赛事赛季 27622 的统计记录，保留统计字段为空
+[playerListCrawler] 懂球帝 5/28: 格拉尔
+[playerListCrawler] 格拉尔没有赛事赛季 27622 的统计记录，保留统计字段为空
+[playerListCrawler] 懂球帝 6/28: 科赫
+[playerListCrawler] 懂球帝 7/28: 埃利亚斯-鲍姆
+[playerListCrawler] 懂球帝 8/28: 耶雷米亚-马卢泽
+[playerListCrawler] 懂球帝 9/28: 小杉启太
+[playerListCrawler] 懂球帝 10/28: 布拉西耶
+[playerListCrawler] 懂球帝 11/28: 科林斯
+[playerListCrawler] 懂球帝 12/28: 钱德勒
+[playerListCrawler] 懂球帝 13/28: 奥塔维奥
+[playerListCrawler] 懂球帝 14/28: 詹-乌尊
+[playerListCrawler] 懂球帝 15/28: 沙伊比
+[playerListCrawler] 懂球帝 16/28: 格策
+[playerListCrawler] 懂球帝 17/28: 奥涅迪卡
+[playerListCrawler] 懂球帝 18/28: 阿塞科
+[playerListCrawler] 懂球帝 19/28: 阿尔霍夫
+[playerListCrawler] 懂球帝 20/28: 尼科-伊利切维奇
+[playerListCrawler] 尼科-伊利切维奇没有ability_url，跳过能力值请求并继续处理名单
+[playerListCrawler] 懂球帝 21/28: 奥斯卡-霍伊伦
+[playerListCrawler] 懂球帝 22/28: 埃布努塔利布
+[playerListCrawler] 懂球帝 23/28: 伯卡特
+[playerListCrawler] 懂球帝 24/28: 克瑙夫
+[playerListCrawler] 懂球帝 25/28: 阿迈穆尼-埃奇古亚布
+[playerListCrawler] 懂球帝 26/28: 堂安律
+[playerListCrawler] 懂球帝 27/28: 马利克-平彭
+[playerListCrawler] 懂球帝 28/28: 恩甘卡姆
+[playerListCrawler] 恩甘卡姆没有赛事赛季 27622 的统计记录，保留统计字段为空
+主教练: 许特尔
+
+所有上场球员信息:
+1-阿图博卢 13场13首发 0球1助 GK 德国 24 189cm 1800万欧元
+25-奥涅迪卡 13场13首发 1球0助 CDM 尼日利亚 25 184cm 1700万欧元
+9-伯卡特 13场12首发 6球2助 ST 德国 26 181cm 3000万欧元
+4-科赫 12场12首发 0球2助 CB 德国 30 192cm 800万欧元
+3-布拉西耶 12场12首发 0球0助 CB 多哥 27 186cm 1000万欧元
+11-埃布努塔利布 13场10首发 8球2助 ST 德国 23 191cm 2800万欧元
+2-埃利亚斯-鲍姆 12场10首发 0球1助 RM 德国 21 180cm 1000万欧元
+20-堂安律 11场10首发 0球1助 CM 日本 28 172cm 1500万欧元
+8-沙伊比 11场9首发 1球1助 LM 阿尔及利亚 24 183cm 1500万欧元
+42-詹-乌尊 10场9首发 2球2助 ST 土耳其 21 186cm 4500万欧元
+15-阿塞科 11场8首发 0球1助 CM 德国 21 178cm 1500万欧元
+26-小杉启太 8场8首发 0球0助 LM 日本 20 172cm 700万欧元
+7-克瑙夫 10场6首发 1球1助 RM 德国 24 180cm 1500万欧元
+27-格策 9场4首发 0球1助 RM 德国 34 176cm 300万欧元
+34-科林斯 6场3首发 0球0助 CB 德国 22 188cm 1700万欧元
+37-耶雷米亚-马卢泽 4场3首发 1球1助 CB 德国 22 193cm 250万欧元
+29-阿迈穆尼-埃奇古亚布 7场1首发 0球0助 RM 摩洛哥 22 179cm 800万欧元
+23-尼科-伊利切维奇 5场0首发 0球0助  德国 16 175cm 1000万欧元
+31-阿尔霍夫 4场0首发 0球0助 CM 瑞典 18 178cm 500万欧元
+6-奥斯卡-霍伊伦 4场0首发 0球0助 CM 丹麦 21 184cm 1200万欧元
+35-马利克-平彭 4场0首发 0球0助 ST 丹麦 18 190cm 400万欧元
+22-钱德勒 2场0首发 0球0助 RB 美国 36 187cm 35万欧元
+5-奥塔维奥 1场0首发 0球0助 CDM 巴西 21 193cm 300万欧元
+
+[playerListCrawler] 已写入 C:\www\newFoot-master\cup-analyzer\crawler-server\output\player_center\423.json（共 28 人）
+[缓冲] 等待 0.5 秒后执行下一条命令
+[执行] npm run analyze:club-domestic
+
+> cup-analyzer-crawler-server@1.0.0 analyze:club-domestic
+> node analyzers/clubMatchAnalyzer.js
+
+开始分析联赛格式(s/R_*)比赛数据（球员匹配：球衣号）...
+开始分析球队数据...
+分析模式: 联赛赛程(s/R_*) | 球员匹配: 球衣号
+球队序号: 423
+联赛/赛事ID: 8
+开始分析联赛格式(s/R_*)比赛数据（球员匹配：球衣号）...
+球队序号: 423
+读取联赛数据文件: C:\www\newFoot-master\cup-analyzer\bundesliga\data\s8.js
+成功读取联赛数据文件，共有 34 个分组/轮次
+成功读取球队数据，共有 0 支球队
+成功读取联赛赛程数据
+成功读取球队数据，共有 28 名球员
+成功读取球队数据，共有 28 名球员
+共找到 13 场需要分析的比赛
+找到 13 场比赛需要分析
+分析比赛 1/13: 3018794
+找不到匹配的球员: J·巴霍亚 (#19), 接下来找名字包含的
+找不到匹配的球员: J·巴霍亚 (#19)
+分析比赛 2/13: 3018797
+分析比赛 3/13: 3018810
+分析比赛 4/13: 3018816
+分析比赛 5/13: 3018829
+分析比赛 6/13: 3018834
+分析比赛 7/13: 3018841
+分析比赛 8/13: 3018853
+分析比赛 9/13: 3018864
+分析比赛 10/13: 3018871
+分析比赛 11/13: 3018883
+分析比赛 12/13: 3018888
+分析比赛 13/13: 3018894
+成功从JSON文件获取球员信息
+分析结果已保存至 C:\www\newFoot-master\cup-analyzer\crawler-server\output\player_center\423-new.json
+分析完成!
+球队: 法兰克福 (序号:423)
+最常用阵型: 442
+分析球员数量: 24
+
+所有上场球员信息:
+1-阿图博卢 13场13首发 0球0助 {"GK":13} 德国 24 189cm 1800万欧元
+25-奥涅迪卡 13场13首发 1球0助 {"CDM":13} 尼日利亚 25 184cm 1700万欧元
+9-伯卡特 13场12首发 6球2助 {"ST":12} 德国 26 181cm 3000万欧元
+3-布拉西耶(布拉西尔) 12场12首发 0球0助 {"CB":10,"LCB":2} 多哥 27 186cm 1000万欧元
+4-科赫 12场12首发 0球2助 {"CB":12} 德国 30 192cm 800万欧元
+11-埃布努塔利布 13场10首发 8球2助 {"ST":10} 德国 23 191cm 2800万欧元
+2-埃利亚斯-鲍姆(E·鲍姆) 12场10首发 1球1助 {"RB":5,"LB":5} 德国 21 180cm 1000万欧元
+20-堂安律 11场10首发 0球1助 {"RM":10} 日本 28 172cm 1500万欧元
+8-沙伊比 11场9首发 1球1助 {"LM":6,"RM":2,"CDM":1} 阿尔及利亚 24 183cm 1500万欧元
+42-詹-乌尊(乌尊) 10场9首发 2球2助 {"LM":7,"CAM":2} 土耳其 21 186cm 4500万欧元
+15-阿塞科 11场8首发 0球1助 {"CDM":8} 德国 21 178cm 1500万欧元
+26-小杉启太 8场8首发 0球0助 {"LB":8} 日本 20 172cm 700万欧元
+7-克瑙夫(卡纳福) 10场6首发 1球1助 {"RB":6} 德国 24 180cm 1500万欧元
+27-格策 9场4首发 0球1助 {"CDM":4} 德国 34 176cm 300万欧元
+34-科林斯(纳曼迪柯林斯) 6场3首发 0球0助 {"RB":2,"RCB":1} 德国 22 188cm 1700万欧元
+37-耶雷米亚-马卢泽(马鲁兹) 4场3首发 1球1助 {"CB":2,"RCB":1} 德国 22 193cm 250万欧元
+29-阿迈穆尼-埃奇古亚布(阿迈莫尼) 7场1首发 0球0助 {"RM":1} 摩洛哥 22 179cm 800万欧元
+23-尼科-伊利切维奇(伊利切维奇) 5场0首发 0球0助 {} 德国 16 175cm 1000万欧元
+6-奥斯卡-霍伊伦(O·霍兰德) 4场0首发 0球0助 {} 丹麦 21 184cm 1200万欧元
+31-阿尔霍夫 4场0首发 0球0助 {} 瑞典 18 178cm 500万欧元
+35-马利克-平彭(平蓬) 4场0首发 0球0助 {} 丹麦 18 190cm 400万欧元
+22-钱德勒 2场0首发 0球0助 {} 美国 36 187cm 35万欧元
+5-奥塔维奥 1场0首发 0球0助 {} 巴西 21 193cm 300万欧元
+
+推荐首发阵容: 1-阿图博卢/26-小杉启太，4-科赫，3-布拉西耶(布拉西尔)，2-埃利亚斯-鲍姆(E·鲍姆)/42-詹-乌尊(乌尊)，25-奥涅迪卡，8-沙伊比，20-堂安律/9-伯卡特，11-埃布努塔利布
+[缓冲] 等待 0.5 秒后执行下一条命令
+[执行] npx cross-env CUP_ANALYZER_CUP=bundesliga node processors/leagueSquadProcessor.js
+  [写入] C:\www\newFoot-master\cup-analyzer\bundesliga\squad\法兰克福.md
+[LeagueSquadProcessor] 已写入: C:\www\newFoot-master\cup-analyzer\bundesliga\squad\法兰克福.md
+[缓冲] 等待 0.5 秒后执行下一条命令
+[执行] npx cross-env CUP_ANALYZER_CUP=bundesliga node processors/teamScheduleProcessor.js
+[TeamScheduleProcessor] 正在请求懂球帝最新球队赛程...
+[playerListCrawler] 已写入懂球帝赛程 C:\www\newFoot-master\cup-analyzer\crawler-server\output\423-schedule.json
+  [写入] C:\www\newFoot-master\cup-analyzer\bundesliga\squad\法兰克福.md
+[TeamScheduleProcessor] 已写入赛程区块: C:\www\newFoot-master\cup-analyzer\bundesliga\squad\法兰克福.md
+  [写入] C:\www\newFoot-master\cup-analyzer\bundesliga\squad-final\法兰克福.md
+[TeamScheduleProcessor] 已同步赛程区块至最终名单: C:\www\newFoot-master\cup-analyzer\bundesliga\squad-final\法兰克福.md
+  [写入] C:\www\newFoot-master\cup-analyzer\bundesliga\teamProfile\Eintracht_Frankfurt\法兰克福.md
+[TeamScheduleProcessor] 已同步赛程区块至球队画像: C:\www\newFoot-master\cup-analyzer\bundesliga\teamProfile\Eintracht_Frankfurt\法兰克福.md
+[TeamScheduleProcessor] 已同步未来赛程至球队画像JSON: C:\www\newFoot-master\cup-analyzer\bundesliga\teamProfile\Eintracht_Frankfurt\Eintracht_Frankfurt.json
+[缓冲] 等待 0.5 秒后执行下一条命令
+[执行] npx cross-env CUP_ANALYZER_CUP=bundesliga node processors/squadFinalInitializer.js --team 423
+  [写入] C:\www\newFoot-master\cup-analyzer\bundesliga\squad-final\法兰克福.md
+[SquadFinalInitializer] 单队初始化完成: 法兰克福 → C:\www\newFoot-master\cup-analyzer\bundesliga\squad-final\法兰克福.md
+
+[11/18] 更新 bundesliga 球队 13201
+[球探] 已存在 C:\www\newFoot-master\cup-analyzer\crawler-server\output\player_center\13201.json，跳过抓取
+[缓冲] 等待 0.5 秒后执行下一条命令
+[执行] npm run crawl:player-list:club -- -w dqd
+
+> cup-analyzer-crawler-server@1.0.0 crawl:player-list:club
+> node crawlers/playerListCrawler.js --with-club -w dqd
+
+[playerListCrawler] 数据源: 懂球帝
+[playerListCrawler] 分析赛季: 2026-2027；名单与联赛统计赛季: 2026/2027（ID 27622）
+[playerListCrawler] 已写入懂球帝赛程 C:\www\newFoot-master\cup-analyzer\crawler-server\output\13201-schedule.json
+[playerListCrawler] 懂球帝 1/30: 德米凯利斯
+[playerListCrawler] 懂球帝 2/30: 范德沃特
+[playerListCrawler] 懂球帝 3/30: 尼兰德
+[playerListCrawler] 懂球帝 4/30: 齐格勒
+[playerListCrawler] 齐格勒没有赛事赛季 27622 的统计记录，保留统计字段为空
+[playerListCrawler] 懂球帝 5/30: 巴库
+[playerListCrawler] 懂球帝 6/30: 劳姆
+[playerListCrawler] 懂球帝 7/30: 威利-奥尔班
+[playerListCrawler] 懂球帝 8/30: 亨里希斯
+[playerListCrawler] 懂球帝 9/30: 阿卜杜勒-科内
+[playerListCrawler] 懂球帝 10/30: 卢克巴
+[playerListCrawler] 懂球帝 11/30: 埃斯泰夫
+[playerListCrawler] 懂球帝 12/30: 芬克格拉夫
+[playerListCrawler] 懂球帝 13/30: 克洛斯特曼
+[playerListCrawler] 懂球帝 14/30: 鲍姆加特纳
+[playerListCrawler] 懂球帝 15/30: 班祖齐
+[playerListCrawler] 懂球帝 16/30: 赖茨
+[playerListCrawler] 懂球帝 17/30: 安德里亚-马克西莫维奇
+[playerListCrawler] 懂球帝 18/30: 艾纳维
+[playerListCrawler] 懂球帝 19/30: 赛瓦尔德
+[playerListCrawler] 懂球帝 20/30: 阿桑-韦德拉奥果
+[playerListCrawler] 懂球帝 21/30: 本诺-卡尔特弗莱特
+[playerListCrawler] 本诺-卡尔特弗莱特没有赛事赛季 27622 的统计记录，保留统计字段为空
+[playerListCrawler] 懂球帝 22/30: 格贝尔
+[playerListCrawler] 格贝尔没有赛事赛季 27622 的统计记录，保留统计字段为空
+[playerListCrawler] 懂球帝 23/30: 努萨
+[playerListCrawler] 懂球帝 24/30: 恩昆库
+[playerListCrawler] 懂球帝 25/30: 罗慕洛
+[playerListCrawler] 懂球帝 26/30: 蒂迪亚姆-戈米
+[playerListCrawler] 懂球帝 27/30: 格鲁达
+[playerListCrawler] 懂球帝 28/30: 若昂-巴卡约科
+[playerListCrawler] 懂球帝 29/30: 桑巴-科纳特
+[playerListCrawler] 懂球帝 30/30: 吉乌
+主教练: 德米凯利斯
+
+所有上场球员信息:
+4-威利-奥尔班 13场13首发 1球0助 CB 匈牙利 34 186cm 400万欧元
+6-班祖齐 12场12首发 2球2助 CDM 刚果民主共和国 21 192cm 3000万欧元
+7-努萨 13场11首发 5球7助 LM 挪威 21 183cm 7000万欧元
+21-艾纳维 12场11首发 0球1助 CDM 摩洛哥 25 185cm 3000万欧元
+26-范德沃特 11场11首发 0球0助 GK 比利时 24 187cm 1500万欧元
+22-劳姆 11场11首发 1球1助 LW 德国 28 181cm 2200万欧元
+10-格鲁达 11场9首发 1球5助 RM 德国 22 178cm 4000万欧元
+40-罗慕洛 11场8首发 6球0助 ST 巴西 24 193cm 3500万欧元
+28-恩昆库 11场7首发 6球3助 ST 法国 29 177cm 2500万欧元
+17-巴库 10场7首发 3球0助 CM 德国 28 176cm 1200万欧元
+23-卢克巴 8场7首发 0球0助 CB 法国 24 183cm 5000万欧元
+27-蒂迪亚姆-戈米 13场5首发 3球4助 RM 法国 20 183cm 2500万欧元
+39-亨里希斯 10场5首发 0球1助 RM 德国 29 185cm 600万欧元
+20-赖茨 9场5首发 3球0助 CM 德国 24 178cm 2000万欧元
+3-埃斯泰夫 7场5首发 0球0助 CB 法国 24 193cm 2800万欧元
+13-赛瓦尔德 10场3首发 0球0助 CDM 奥地利 25 179cm 2200万欧元
+30-安德里亚-马克西莫维奇 7场3首发 1球2助 CAM 塞尔维亚 19 182cm 900万欧元
+14-鲍姆加特纳 7场2首发 4球0助 CM 奥地利 27 180cm 4000万欧元
+35-芬克格拉夫 4场2首发 0球0助 LM 德国 22 183cm 400万欧元
+1-尼兰德 2场2首发 0球0助 GK 挪威 36 192cm 60万欧元
+2-阿卜杜勒-科内 3场1首发 0球1助 CB 法国 21 192cm 1500万欧元
+11-若昂-巴卡约科 3场1首发 0球0助 RM 比利时 23 179cm 1500万欧元
+16-克洛斯特曼 1场1首发 0球0助 CB 德国 30 189cm 250万欧元
+8-阿桑-韦德拉奥果 1场1首发 0球0助 CM 德国 20 191cm 1800万欧元
+45-桑巴-科纳特 2场0首发 0球0助 ST 法国 17 190cm 500万欧元
+9-吉乌 1场0首发 0球0助 ST 西班牙 20 187cm 1200万欧元
+
+[playerListCrawler] 已写入 C:\www\newFoot-master\cup-analyzer\crawler-server\output\player_center\13201.json（共 30 人）
+[缓冲] 等待 0.5 秒后执行下一条命令
+[执行] npm run analyze:club-domestic
+
+> cup-analyzer-crawler-server@1.0.0 analyze:club-domestic
+> node analyzers/clubMatchAnalyzer.js
+
+开始分析联赛格式(s/R_*)比赛数据（球员匹配：球衣号）...
+开始分析球队数据...
+分析模式: 联赛赛程(s/R_*) | 球员匹配: 球衣号
+球队序号: 13201
+联赛/赛事ID: 8
+开始分析联赛格式(s/R_*)比赛数据（球员匹配：球衣号）...
+球队序号: 13201
+读取联赛数据文件: C:\www\newFoot-master\cup-analyzer\bundesliga\data\s8.js
+成功读取联赛数据文件，共有 34 个分组/轮次
+成功读取球队数据，共有 0 支球队
+成功读取联赛赛程数据
+成功读取球队数据，共有 30 名球员
+成功读取球队数据，共有 30 名球员
+共找到 13 场需要分析的比赛
+找到 13 场比赛需要分析
+分析比赛 1/13: 3018793
+找不到匹配的球员: 亚瑟·弗米伦 (#48), 接下来找名字包含的
+找不到匹配的球员: 亚瑟·弗米伦 (#48)
+分析比赛 2/13: 3018803
+分析比赛 3/13: 3018811
+分析比赛 4/13: 3018813
+分析比赛 5/13: 3018829
+分析比赛 6/13: 3018832
+分析比赛 7/13: 3018847
+分析比赛 8/13: 3018855
+分析比赛 9/13: 3018865
+分析比赛 10/13: 3018874
+分析比赛 11/13: 3018878
+分析比赛 12/13: 3018891
+分析比赛 13/13: 3018896
+成功从JSON文件获取球员信息
+分析结果已保存至 C:\www\newFoot-master\cup-analyzer\crawler-server\output\player_center\13201-new.json
+分析完成!
+球队: RB莱比锡 (序号:13201)
+最常用阵型: 4231
+分析球员数量: 27
+
+所有上场球员信息:
+4-威利-奥尔班(奥尔班) 13场13首发 1球0助 {"CB":13} 匈牙利 34 186cm 400万欧元
+6-班祖齐(班祖茨) 12场12首发 2球2助 {"CDM":5,"CM":3,"LDM":2,"RDM":2} 刚果民主共和国 21 192cm 3000万欧元
+7-努萨(A·努萨) 13场11首发 5球7助 {"LM":7,"LW":4} 挪威 21 183cm 7000万欧元
+21-艾纳维 12场11首发 0球1助 {"CDM":10,"RDM":1} 摩洛哥 25 185cm 3000万欧元
+22-劳姆 11场11首发 1球1助 {"LB":11} 德国 28 181cm 2200万欧元
+26-范德沃特(马腾范德沃罗特) 11场11首发 0球0助 {"GK":11} 比利时 24 187cm 1500万欧元
+10-格鲁达 11场9首发 1球5助 {"RM":6,"RW":3} 德国 22 178cm 4000万欧元
+40-罗慕洛(R·达克鲁斯) 11场8首发 6球0助 {"ST":8} 巴西 24 193cm 3500万欧元
+28-恩昆库 11场7首发 6球3助 {"CAM":5,"ST":2} 法国 29 177cm 2500万欧元
+17-巴库(波特巴库) 10场7首发 3球0助 {"RB":7} 德国 28 176cm 1200万欧元
+23-卢克巴(卢科巴) 8场7首发 0球0助 {"CB":5,"LCB":2} 法国 24 183cm 5000万欧元
+27-蒂迪亚姆-戈米(戈米斯) 13场5首发 3球4助 {"ST":3,"LM":2} 法国 20 183cm 2500万欧元
+39-亨里希斯 10场5首发 0球1助 {"RB":3,"RCB":2} 德国 29 185cm 600万欧元
+20-赖茨(R·赖茨) 9场5首发 3球0助 {"CM":3,"RDM":1,"CDM":1} 德国 24 178cm 2000万欧元
+3-埃斯泰夫(埃斯特维) 7场5首发 0球0助 {"CB":4,"LCB":1} 法国 24 193cm 2800万欧元
+13-赛瓦尔德(赛沃尔德) 10场3首发 0球0助 {"CDM":3} 奥地利 25 179cm 2200万欧元
+30-安德里亚-马克西莫维奇(A·马克西莫维奇) 7场3首发 1球2助 {"RM":3} 塞尔维亚 19 182cm 900万欧元
+14-鲍姆加特纳 7场2首发 4球0助 {"CAM":1,"LDM":1} 奥地利 27 180cm 4000万欧元
+35-芬克格拉夫(M·芬克格拉夫) 4场2首发 1球0助 {"LB":2} 德国 22 183cm 400万欧元
+1-尼兰德 2场2首发 0球0助 {"GK":2} 挪威 36 192cm 60万欧元
+2-阿卜杜勒-科内(阿卜杜勒·科内) 3场1首发 0球1助 {"CB":1} 法国 21 192cm 1500万欧元
+11-若昂-巴卡约科(巴卡约科) 3场1首发 0球0助 {"RW":1} 比利时 23 179cm 1500万欧元
+8-阿桑-韦德拉奥果(奥德拉奥戈) 1场1首发 0球0助 {"LDM":1} 德国 20 191cm 1800万欧元
+16-克洛斯特曼(克劳斯特曼) 1场1首发 0球0助 {"RCB":1} 德国 30 189cm 250万欧元
+9-吉乌(C·哈德) 2场0首发 0球0助 {} 西班牙 20 187cm 1200万欧元
+45-桑巴-科纳特(S·科纳特) 2场0首发 0球0助 {} 法国 17 190cm 500万欧元
+
+推荐首发阵容: 26-范德沃特(马腾范德沃罗特)/22-劳姆，4-威利-奥尔班(奥尔班)，23-卢克巴(卢科巴)，17-巴库(波特巴库)/21-艾纳维，6-班祖齐(班祖茨)，7-努萨(A·努萨)，28-恩昆库，10-格鲁达/40-罗慕洛(R·达克鲁斯)
+[缓冲] 等待 0.5 秒后执行下一条命令
+[执行] npx cross-env CUP_ANALYZER_CUP=bundesliga node processors/leagueSquadProcessor.js
+  [写入] C:\www\newFoot-master\cup-analyzer\bundesliga\squad\RB莱比锡.md
+[LeagueSquadProcessor] 已写入: C:\www\newFoot-master\cup-analyzer\bundesliga\squad\RB莱比锡.md
+[缓冲] 等待 0.5 秒后执行下一条命令
+[执行] npx cross-env CUP_ANALYZER_CUP=bundesliga node processors/teamScheduleProcessor.js
+[TeamScheduleProcessor] 正在请求懂球帝最新球队赛程...
+[playerListCrawler] 已写入懂球帝赛程 C:\www\newFoot-master\cup-analyzer\crawler-server\output\13201-schedule.json
+  [写入] C:\www\newFoot-master\cup-analyzer\bundesliga\squad\RB莱比锡.md
+[TeamScheduleProcessor] 已写入赛程区块: C:\www\newFoot-master\cup-analyzer\bundesliga\squad\RB莱比锡.md
+  [写入] C:\www\newFoot-master\cup-analyzer\bundesliga\squad-final\RB莱比锡.md
+[TeamScheduleProcessor] 已同步赛程区块至最终名单: C:\www\newFoot-master\cup-analyzer\bundesliga\squad-final\RB莱比锡.md
+  [写入] C:\www\newFoot-master\cup-analyzer\bundesliga\teamProfile\RB_Leipzig\RB莱比锡.md
+[TeamScheduleProcessor] 已同步赛程区块至球队画像: C:\www\newFoot-master\cup-analyzer\bundesliga\teamProfile\RB_Leipzig\RB莱比锡.md
+[TeamScheduleProcessor] 已同步未来赛程至球队画像JSON: C:\www\newFoot-master\cup-analyzer\bundesliga\teamProfile\RB_Leipzig\RB_Leipzig.json
+[缓冲] 等待 0.5 秒后执行下一条命令
+[执行] npx cross-env CUP_ANALYZER_CUP=bundesliga node processors/squadFinalInitializer.js --team 13201
+  [写入] C:\www\newFoot-master\cup-analyzer\bundesliga\squad-final\RB莱比锡.md
+[SquadFinalInitializer] 单队初始化完成: RB莱比锡 → C:\www\newFoot-master\cup-analyzer\bundesliga\squad-final\RB莱比锡.md
+
+[12/18] 更新 bundesliga 球队 99
+[球探] 已存在 C:\www\newFoot-master\cup-analyzer\crawler-server\output\player_center\99.json，跳过抓取
+[缓冲] 等待 0.5 秒后执行下一条命令
+[执行] npm run crawl:player-list:club -- -w dqd
+
+> cup-analyzer-crawler-server@1.0.0 crawl:player-list:club
+> node crawlers/playerListCrawler.js --with-club -w dqd
+
+[playerListCrawler] 数据源: 懂球帝
+[playerListCrawler] 分析赛季: 2026-2027；名单与联赛统计赛季: 2026/2027（ID 27622）
+[playerListCrawler] 已写入懂球帝赛程 C:\www\newFoot-master\cup-analyzer\crawler-server\output\99-schedule.json
+[playerListCrawler] 懂球帝 1/31: 尼科-科瓦奇
+[playerListCrawler] 懂球帝 2/31: 科贝尔
+[playerListCrawler] 懂球帝 3/31: 亚历山大-迈尔
+[playerListCrawler] 懂球帝 4/31: 奥斯特津斯基
+[playerListCrawler] 奥斯特津斯基没有赛事赛季 27622 的统计记录，保留统计字段为空
+[playerListCrawler] 懂球帝 5/31: 德雷维斯
+[playerListCrawler] 德雷维斯没有赛事赛季 27622 的统计记录，保留统计字段为空
+[playerListCrawler] 懂球帝 6/31: 丹尼尔-斯文松
+[playerListCrawler] 懂球帝 7/31: 施洛特贝克
+[playerListCrawler] 懂球帝 8/31: 瑞尔森
+[playerListCrawler] 懂球帝 9/31: 加杜
+[playerListCrawler] 懂球帝 10/31: 安东
+[playerListCrawler] 懂球帝 11/31: 本塞拜尼
+[playerListCrawler] 懂球帝 12/31: 菲利波-马内
+[playerListCrawler] 懂球帝 13/31: 考昂-普拉特斯
+[playerListCrawler] 懂球帝 14/31: 卢卡-雷贾尼
+[playerListCrawler] 懂球帝 15/31: 埃姆雷-詹
+[playerListCrawler] 埃姆雷-詹没有赛事赛季 27622 的统计记录，保留统计字段为空
+[playerListCrawler] 懂球帝 16/31: 费利克斯-恩梅加
+[playerListCrawler] 懂球帝 17/31: 卡雷察斯
+[playerListCrawler] 懂球帝 18/31: 萨比策
+[playerListCrawler] 懂球帝 19/31: 丘库埃梅卡
+[playerListCrawler] 懂球帝 20/31: 康斯坦泰利亚斯
+[playerListCrawler] 懂球帝 21/31: 乔伊-费尔曼
+[playerListCrawler] 懂球帝 22/31: 乔布-贝林厄姆
+[playerListCrawler] 懂球帝 23/31: 恩瓦内里
+[playerListCrawler] 懂球帝 24/31: 恩佐-杜阿尔特
+[playerListCrawler] 恩佐-杜阿尔特没有赛事赛季 27622 的统计记录，保留统计字段为空
+[playerListCrawler] 懂球帝 25/31: 胡斯廷-莱尔马
+[playerListCrawler] 胡斯廷-莱尔马没有赛事赛季 27622 的统计记录，保留统计字段为空
+[playerListCrawler] 懂球帝 26/31: 穆萨-卡巴
+[playerListCrawler] 穆萨-卡巴没有赛事赛季 27622 的统计记录，保留统计字段为空
+[playerListCrawler] 懂球帝 27/31: 吉拉西
+[playerListCrawler] 懂球帝 28/31: 法比奥-席尔瓦
+[playerListCrawler] 懂球帝 29/31: 拜尔
+[playerListCrawler] 懂球帝 30/31: 伊纳西奥
+[playerListCrawler] 懂球帝 31/31: 马蒂斯-阿尔伯特
+主教练: 尼科-科瓦奇
+
+所有上场球员信息:
+22-加杜 13场12首发 0球0助 CB 法国 19 195cm 4500万欧元
+8-费利克斯-恩梅加 13场12首发 7球0助 CDM 德国 26 190cm 7000万欧元
+1-科贝尔 12场12首发 0球0助 GK 瑞士 29 195cm 4000万欧元
+7-乔布-贝林厄姆 13场11首发 0球2助 CDM 英格兰 21 191cm 5500万欧元
+3-安东 12场11首发 0球1助 CB 德国 30 189cm 1800万欧元
+24-丹尼尔-斯文松 11场11首发 1球0助 LM 瑞典 24 183cm 2200万欧元
+4-施洛特贝克 11场11首发 1球0助 CB 德国 27 191cm 5500万欧元
+9-吉拉西 11场11首发 5球2助 ST 几内亚 30 187cm 2800万欧元
+14-拜尔 13场10首发 2球4助 ST 德国 24 183cm 3500万欧元
+25-乔伊-费尔曼 12场8首发 0球3助 CM 荷兰 28 185cm 2800万欧元
+26-瑞尔森 11场8首发 0球0助 LB 挪威 29 183cm 2200万欧元
+21-法比奥-席尔瓦 12场6首发 4球2助 CAM 葡萄牙 24 185cm 2800万欧元
+19-卡雷察斯 9场5首发 0球3助 CAM 希腊 19 171cm 3500万欧元
+18-恩瓦内里 10场4首发 0球0助 RM 英格兰 19 180cm 3000万欧元
+5-本塞拜尼 8场3首发 0球0助 LB 阿尔及利亚 31 187cm 600万欧元
+20-萨比策 10场2首发 0球1助 CAM 奥地利 32 178cm 500万欧元
+17-丘库埃梅卡 7场2首发 0球1助 CAM 奥地利 23 187cm 1700万欧元
+39-菲利波-马内 4场2首发 0球0助 CB 意大利 21 188cm 500万欧元
+33-亚历山大-迈尔 1场1首发 0球0助 GK 德国 35 195cm 50万欧元
+45-康斯坦泰利亚斯 1场1首发 1球0助 LM 希腊 23 178cm 2200万欧元
+41-马蒂斯-阿尔伯特 3场0首发 0球0助 CAM 美国 17 179cm 800万欧元
+36-考昂-普拉特斯 2场0首发 0球0助 LM 巴西 18 184cm 1000万欧元
+40-伊纳西奥 2场0首发 0球0助 CAM 意大利 18 176cm 2000万欧元
+49-卢卡-雷贾尼 1场0首发 0球0助 CB 意大利 18 194cm 800万欧元
+
+[playerListCrawler] 已写入 C:\www\newFoot-master\cup-analyzer\crawler-server\output\player_center\99.json（共 31 人）
+[缓冲] 等待 0.5 秒后执行下一条命令
+[执行] npm run analyze:club-domestic
+
+> cup-analyzer-crawler-server@1.0.0 analyze:club-domestic
+> node analyzers/clubMatchAnalyzer.js
+
+开始分析联赛格式(s/R_*)比赛数据（球员匹配：球衣号）...
+开始分析球队数据...
+分析模式: 联赛赛程(s/R_*) | 球员匹配: 球衣号
+球队序号: 99
+联赛/赛事ID: 8
+开始分析联赛格式(s/R_*)比赛数据（球员匹配：球衣号）...
+球队序号: 99
+读取联赛数据文件: C:\www\newFoot-master\cup-analyzer\bundesliga\data\s8.js
+成功读取联赛数据文件，共有 34 个分组/轮次
+成功读取球队数据，共有 0 支球队
+成功读取联赛赛程数据
+成功读取球队数据，共有 31 名球员
+成功读取球队数据，共有 31 名球员
+共找到 13 场需要分析的比赛
+找到 13 场比赛需要分析
+分析比赛 1/13: 3018788
+分析比赛 2/13: 3018799
+分析比赛 3/13: 3018805
+分析比赛 4/13: 3018820
+分析比赛 5/13: 3018823
+分析比赛 6/13: 3018838
+分析比赛 7/13: 3018841
+分析比赛 8/13: 3018851
+分析比赛 9/13: 3018858
+分析比赛 10/13: 3018870
+分析比赛 11/13: 3018876
+分析比赛 12/13: 3018892
+找不到匹配的球员: 里德尔 (#42), 接下来找名字包含的
+找不到匹配的球员: 里德尔 (#42)
+找不到匹配的球员: 山本 天翔 (#43), 接下来找名字包含的
+找不到匹配的球员: 山本 天翔 (#43)
+分析比赛 13/13: 3018895
+找不到匹配的球员: 里德尔 (#42), 接下来找名字包含的
+找不到匹配的球员: 里德尔 (#42)
+成功从JSON文件获取球员信息
+分析结果已保存至 C:\www\newFoot-master\cup-analyzer\crawler-server\output\player_center\99-new.json
+分析完成!
+球队: 多特蒙德 (序号:99)
+最常用阵型: 3421
+分析球员数量: 26
+
+所有上场球员信息:
+8-费利克斯-恩梅加(恩梅查) 13场12首发 7球0助 {"CDM":8,"CAM":2,"LDM":1,"CM":1} 德国 26 190cm 7000万欧元
+22-加杜 13场12首发 0球0助 {"RCB":11,"RB":1} 法国 19 195cm 4500万欧元
+1-科贝尔 12场12首发 0球0助 {"GK":12} 瑞士 29 195cm 4000万欧元
+7-乔布-贝林厄姆(J·贝林厄姆) 13场11首发 0球2助 {"CDM":6,"CAM":2,"RM":1,"RDM":1,"CM":1} 英格兰 21 191cm 5500万欧元
+3-安东(W·安东) 12场11首发 0球1助 {"CB":10,"RCB":1} 德国 30 189cm 1800万欧元
+4-施洛特贝克 11场11首发 1球0助 {"LCB":8,"CB":3} 德国 27 191cm 5500万欧元
+9-吉拉西 11场11首发 6球2助 {"ST":11} 几内亚 30 187cm 2800万欧元
+24-丹尼尔-斯文松(斯文松) 11场11首发 1球0助 {"LB":9,"LCB":1,"RM":1} 瑞典 24 183cm 2200万欧元
+14-拜尔 13场10首发 2球3助 {"LM":6,"RB":3,"LB":1} 德国 24 183cm 3500万欧元
+25-乔伊-费尔曼(维尔曼) 12场8首发 0球3助 {"CDM":8} 荷兰 28 185cm 2800万欧元
+26-瑞尔森(耶尔森) 11场8首发 0球0助 {"RB":7,"RM":1} 挪威 29 183cm 2200万欧元
+21-法比奥-席尔瓦(法比奥.席尔瓦) 12场6首发 4球2助 {"ST":4,"LM":2} 葡萄牙 24 185cm 2800万欧元
+19-卡雷察斯(卡雷萨斯) 9场5首发 0球3助 {"RW":2,"RM":2,"ST":1} 希腊 19 171cm 3500万欧元
+18-恩瓦内里 10场4首发 0球0助 {"RM":4} 英格兰 19 180cm 3000万欧元
+5-本塞拜尼 8场3首发 0球0助 {"LCB":2,"LB":1} 阿尔及利亚 31 187cm 600万欧元
+20-萨比策 10场2首发 0球1助 {"LM":1,"RM":1} 奥地利 32 178cm 500万欧元
+17-丘库埃梅卡(楚克乌梅卡) 7场2首发 0球1助 {"LM":1,"LW":1} 奥地利 23 187cm 1700万欧元
+39-菲利波-马内(马内) 4场2首发 0球0助 {"LCB":1,"CB":1} 意大利 21 188cm 500万欧元
+33-亚历山大-迈尔(梅耶) 1场1首发 0球0助 {"GK":1} 德国 35 195cm 50万欧元
+45-康斯坦泰利亚斯(基安尼斯) 1场1首发 0球0助 {"LW":1} 希腊 23 178cm 2200万欧元
+41-马蒂斯-阿尔伯特(阿尔伯特) 3场0首发 0球0助 {} 美国 17 179cm 800万欧元
+36-考昂-普拉特斯(K·普拉特) 2场0首发 0球0助 {} 巴西 18 184cm 1000万欧元
+40-伊纳西奥 2场0首发 0球0助 {} 意大利 18 176cm 2000万欧元
+49-卢卡-雷贾尼(雷吉亚尼) 1场0首发 0球0助 {} 意大利 18 194cm 800万欧元
+
+推荐首发阵容: 1-科贝尔/3-安东(W·安东)，24-丹尼尔-斯文松(斯文松)，26-瑞尔森(耶尔森)/8-费利克斯-恩梅加(恩梅查)，25-乔伊-费尔曼(维尔曼)，14-拜尔，7-乔布-贝林厄姆(J·贝林厄姆)/9-吉拉西
+[缓冲] 等待 0.5 秒后执行下一条命令
+[执行] npx cross-env CUP_ANALYZER_CUP=bundesliga node processors/leagueSquadProcessor.js
+  [写入] C:\www\newFoot-master\cup-analyzer\bundesliga\squad\多特蒙德.md
+[LeagueSquadProcessor] 已写入: C:\www\newFoot-master\cup-analyzer\bundesliga\squad\多特蒙德.md
+[缓冲] 等待 0.5 秒后执行下一条命令
+[执行] npx cross-env CUP_ANALYZER_CUP=bundesliga node processors/teamScheduleProcessor.js
+[TeamScheduleProcessor] 正在请求懂球帝最新球队赛程...
+[playerListCrawler] 已写入懂球帝赛程 C:\www\newFoot-master\cup-analyzer\crawler-server\output\99-schedule.json
+  [写入] C:\www\newFoot-master\cup-analyzer\bundesliga\squad\多特蒙德.md
+[TeamScheduleProcessor] 已写入赛程区块: C:\www\newFoot-master\cup-analyzer\bundesliga\squad\多特蒙德.md
+  [写入] C:\www\newFoot-master\cup-analyzer\bundesliga\squad-final\多特蒙德.md
+[TeamScheduleProcessor] 已同步赛程区块至最终名单: C:\www\newFoot-master\cup-analyzer\bundesliga\squad-final\多特蒙德.md
+  [写入] C:\www\newFoot-master\cup-analyzer\bundesliga\teamProfile\Borussia_Dortmund\多特蒙德.md
+[TeamScheduleProcessor] 已同步赛程区块至球队画像: C:\www\newFoot-master\cup-analyzer\bundesliga\teamProfile\Borussia_Dortmund\多特蒙德.md
+[TeamScheduleProcessor] 已同步未来赛程至球队画像JSON: C:\www\newFoot-master\cup-analyzer\bundesliga\teamProfile\Borussia_Dortmund\Borussia_Dortmund.json
+[缓冲] 等待 0.5 秒后执行下一条命令
+[执行] npx cross-env CUP_ANALYZER_CUP=bundesliga node processors/squadFinalInitializer.js --team 99
+  [写入] C:\www\newFoot-master\cup-analyzer\bundesliga\squad-final\多特蒙德.md
+[SquadFinalInitializer] 单队初始化完成: 多特蒙德 → C:\www\newFoot-master\cup-analyzer\bundesliga\squad-final\多特蒙德.md
+
+[13/18] 更新 bundesliga 球队 172
+[球探] 已存在 C:\www\newFoot-master\cup-analyzer\crawler-server\output\player_center\172.json，跳过抓取
+[缓冲] 等待 0.5 秒后执行下一条命令
+[执行] npm run crawl:player-list:club -- -w dqd
+
+> cup-analyzer-crawler-server@1.0.0 crawl:player-list:club
+> node crawlers/playerListCrawler.js --with-club -w dqd
+
+[playerListCrawler] 数据源: 懂球帝
+[playerListCrawler] 分析赛季: 2026-2027；名单与联赛统计赛季: 2026/2027（ID 27622）
+[playerListCrawler] 已写入懂球帝赛程 C:\www\newFoot-master\cup-analyzer\crawler-server\output\172-schedule.json
+[playerListCrawler] 懂球帝 1/28: 尤利安-舒斯特
+[playerListCrawler] 懂球帝 2/28: 巴克豪斯
+[playerListCrawler] 懂球帝 3/28: 弗洛里安-穆勒
+[playerListCrawler] 弗洛里安-穆勒没有赛事赛季 27622 的统计记录，保留统计字段为空
+[playerListCrawler] 懂球帝 4/28: 詹尼克-胡特
+[playerListCrawler] 詹尼克-胡特没有赛事赛季 27622 的统计记录，保留统计字段为空
+[playerListCrawler] 懂球帝 5/28: 金特尔
+[playerListCrawler] 懂球帝 6/28: 库布勒
+[playerListCrawler] 懂球帝 7/28: 马肯戈
+[playerListCrawler] 懂球帝 8/28: 马克斯-罗森费尔德
+[playerListCrawler] 懂球帝 9/28: 林哈特
+[playerListCrawler] 懂球帝 10/28: 菲利普-特罗伊
+[playerListCrawler] 懂球帝 11/28: 京特尔
+[playerListCrawler] 京特尔没有赛事赛季 27622 的统计记录，保留统计字段为空
+[playerListCrawler] 懂球帝 12/28: 贝尔卡伊-伊尔马兹
+[playerListCrawler] 懂球帝 13/28: 布鲁诺-奥布斯
+[playerListCrawler] 布鲁诺-奥布斯没有赛事赛季 27622 的统计记录，保留统计字段为空
+[playerListCrawler] 懂球帝 14/28: 安东尼-容
+[playerListCrawler] 安东尼-容没有赛事赛季 27622 的统计记录，保留统计字段为空
+[playerListCrawler] 懂球帝 15/28: 马克西米利安-埃格施泰因
+[playerListCrawler] 懂球帝 16/28: 恩格尔哈特
+[playerListCrawler] 懂球帝 17/28: 奥斯特哈格
+[playerListCrawler] 懂球帝 18/28: 山本理仁
+[playerListCrawler] 懂球帝 19/28: 塔努策尔
+[playerListCrawler] 塔努策尔没有赛事赛季 27622 的统计记录，保留统计字段为空
+[playerListCrawler] 懂球帝 20/28: 马塔诺维奇
+[playerListCrawler] 懂球帝 21/28: 铃木唯人
+[playerListCrawler] 懂球帝 22/28: 后藤启介
+[playerListCrawler] 懂球帝 23/28: 格里福
+[playerListCrawler] 懂球帝 24/28: 舍尔汉特
+[playerListCrawler] 懂球帝 25/28: 西里亚克-伊列
+[playerListCrawler] 懂球帝 26/28: 贝斯特
+[playerListCrawler] 懂球帝 27/28: 霍勒
+[playerListCrawler] 懂球帝 28/28: 穆斯利亚
+[playerListCrawler] 穆斯利亚没有赛事赛季 27622 的统计记录，保留统计字段为空
+主教练: 尤利安-舒斯特
+
+所有上场球员信息:
+1-巴克豪斯 13场13首发 0球0助 GK 德国 22 194cm 1500万欧元
+28-金特尔 13场13首发 0球3助 CB 德国 32 191cm 400万欧元
+3-林哈特 13场13首发 0球0助 CB 奥地利 30 189cm 900万欧元
+8-马克西米利安-埃格施泰因 13场13首发 4球0助 CDM 德国 30 183cm 900万欧元
+16-恩格尔哈特 12场12首发 2球1助 CDM 德国 25 184cm 1500万欧元
+19-贝斯特 12场12首发 1球3助 LM 德国 27 175cm 1000万欧元
+31-马塔诺维奇 13场11首发 8球1助 ST 克罗地亚 23 194cm 4000万欧元
+29-菲利普-特罗伊 12场11首发 0球1助 RM 德国 26 173cm 2000万欧元
+14-铃木唯人 12场11首发 6球0助 CAM 日本 25 175cm 2800万欧元
+33-马肯戈 11场11首发 0球2助 LB 刚果民主共和国 25 191cm 1200万欧元
+7-舍尔汉特 11场11首发 2球4助 CAM 德国 24 186cm 3000万欧元
+9-霍勒 12场4首发 0球0助 ST 德国 32 184cm 250万欧元
+17-库布勒 11场4首发 0球1助 CDM 德国 34 182cm 150万欧元
+42-后藤启介 12场1首发 1球0助 ST 日本 21 191cm 1000万欧元
+32-格里福 11场1首发 1球3助 LM 意大利 33 180cm 300万欧元
+22-西里亚克-伊列 10场1首发 1球1助 RM 布基纳法索 21 185cm 800万欧元
+6-奥斯特哈格 3场1首发 0球0助 CDM 德国 26 186cm 700万欧元
+37-马克斯-罗森费尔德 5场0首发 0球0助 CB 德国 23 186cm 800万欧元
+20-山本理仁 3场0首发 0球0助 CM 日本 25 179cm 600万欧元
+27-贝尔卡伊-伊尔马兹 2场0首发 0球0助 LM 土耳其 21 178cm 500万欧元
+
+[playerListCrawler] 已写入 C:\www\newFoot-master\cup-analyzer\crawler-server\output\player_center\172.json（共 28 人）
+[缓冲] 等待 0.5 秒后执行下一条命令
+[执行] npm run analyze:club-domestic
+
+> cup-analyzer-crawler-server@1.0.0 analyze:club-domestic
+> node analyzers/clubMatchAnalyzer.js
+
+开始分析联赛格式(s/R_*)比赛数据（球员匹配：球衣号）...
+开始分析球队数据...
+分析模式: 联赛赛程(s/R_*) | 球员匹配: 球衣号
+球队序号: 172
+联赛/赛事ID: 8
+开始分析联赛格式(s/R_*)比赛数据（球员匹配：球衣号）...
+球队序号: 172
+读取联赛数据文件: C:\www\newFoot-master\cup-analyzer\bundesliga\data\s8.js
+成功读取联赛数据文件，共有 34 个分组/轮次
+成功读取球队数据，共有 0 支球队
+成功读取联赛赛程数据
+成功读取球队数据，共有 28 名球员
+成功读取球队数据，共有 28 名球员
+共找到 13 场需要分析的比赛
+找到 13 场比赛需要分析
+分析比赛 1/13: 3018791
+分析比赛 2/13: 3018800
+分析比赛 3/13: 3018808
+分析比赛 4/13: 3018816
+分析比赛 5/13: 3018825
+分析比赛 6/13: 3018831
+分析比赛 7/13: 3018843
+分析比赛 8/13: 3018849
+分析比赛 9/13: 3018860
+分析比赛 10/13: 3018872
+分析比赛 11/13: 3018878
+分析比赛 12/13: 3018890
+分析比赛 13/13: 3018902
+成功从JSON文件获取球员信息
+分析结果已保存至 C:\www\newFoot-master\cup-analyzer\crawler-server\output\player_center\172-new.json
+分析完成!
+球队: 弗赖堡 (序号:172)
+最常用阵型: 4231
+分析球员数量: 25
+
+所有上场球员信息:
+1-巴克豪斯(米奥.巴克豪斯) 13场13首发 0球0助 {"GK":13} 德国 22 194cm 1500万欧元
+3-林哈特 13场13首发 0球0助 {"CB":13} 奥地利 30 189cm 900万欧元
+8-马克西米利安-埃格施泰因(埃格斯泰因) 13场13首发 4球0助 {"CDM":13} 德国 30 183cm 900万欧元
+28-金特尔 13场13首发 0球3助 {"CB":13} 德国 32 191cm 400万欧元
+16-恩格尔哈特(扬尼克·恩格尔哈特) 12场12首发 2球1助 {"CDM":12} 德国 25 184cm 1500万欧元
+19-贝斯特(J.尼可拉斯) 12场12首发 1球3助 {"RM":12} 德国 27 175cm 1000万欧元
+31-马塔诺维奇 13场11首发 8球1助 {"ST":11} 克罗地亚 23 194cm 4000万欧元
+14-铃木唯人 12场11首发 6球0助 {"CAM":11} 日本 25 175cm 2800万欧元
+29-菲利普-特罗伊(菲利普特鲁) 12场11首发 0球1助 {"RB":9,"LB":2} 德国 26 173cm 2000万欧元
+7-舍尔汉特(德里·舍汉特) 11场11首发 2球4助 {"LM":11} 德国 24 186cm 3000万欧元
+33-马肯戈(J·马肯戈) 11场11首发 0球2助 {"LB":11} 刚果民主共和国 25 191cm 1200万欧元
+9-霍勒 12场4首发 0球0助 {"ST":2,"CAM":1,"LM":1} 德国 32 184cm 250万欧元
+17-库布勒 11场4首发 0球1助 {"RB":4} 德国 34 182cm 150万欧元
+42-后藤启介 12场1首发 1球0助 {"CAM":1} 日本 21 191cm 1000万欧元
+32-格里福 10场1首发 1球3助 {"LM":1} 意大利 33 180cm 300万欧元
+22-西里亚克-伊列(C·伊里埃) 9场1首发 1球1助 {"RM":1} 布基纳法索 21 185cm 800万欧元
+6-奥斯特哈格(P·奥斯特豪奇) 3场1首发 0球0助 {"CDM":1} 德国 26 186cm 700万欧元
+37-马克斯-罗森费尔德(M·罗森菲尔德) 4场0首发 0球0助 {} 德国 23 186cm 800万欧元
+20-山本理仁(山本 理仁) 2场0首发 0球0助 {} 日本 25 179cm 600万欧元
+27-贝尔卡伊-伊尔马兹(B·伊尔马兹) 2场0首发 0球0助 {} 土耳其 21 178cm 500万欧元
+
+推荐首发阵容: 1-巴克豪斯(米奥.巴克豪斯)/33-马肯戈(J·马肯戈)，3-林哈特，28-金特尔，29-菲利普-特罗伊(菲利普特鲁)/8-马克西米利安-埃格施泰因(埃格斯泰因)，16-恩格尔哈特(扬尼克·恩格尔哈特)，7-舍尔汉特(德里·舍汉特)，14-铃木唯人，19-贝斯特(J.尼可拉斯)/31-马塔诺维奇
+[缓冲] 等待 0.5 秒后执行下一条命令
+[执行] npx cross-env CUP_ANALYZER_CUP=bundesliga node processors/leagueSquadProcessor.js
+  [写入] C:\www\newFoot-master\cup-analyzer\bundesliga\squad\弗赖堡.md
+[LeagueSquadProcessor] 已写入: C:\www\newFoot-master\cup-analyzer\bundesliga\squad\弗赖堡.md
+[缓冲] 等待 0.5 秒后执行下一条命令
+[执行] npx cross-env CUP_ANALYZER_CUP=bundesliga node processors/teamScheduleProcessor.js
+[TeamScheduleProcessor] 正在请求懂球帝最新球队赛程...
+[playerListCrawler] 已写入懂球帝赛程 C:\www\newFoot-master\cup-analyzer\crawler-server\output\172-schedule.json
+  [写入] C:\www\newFoot-master\cup-analyzer\bundesliga\squad\弗赖堡.md
+[TeamScheduleProcessor] 已写入赛程区块: C:\www\newFoot-master\cup-analyzer\bundesliga\squad\弗赖堡.md
+  [写入] C:\www\newFoot-master\cup-analyzer\bundesliga\squad-final\弗赖堡.md
+[TeamScheduleProcessor] 已同步赛程区块至最终名单: C:\www\newFoot-master\cup-analyzer\bundesliga\squad-final\弗赖堡.md
+  [写入] C:\www\newFoot-master\cup-analyzer\bundesliga\teamProfile\SC_Freiburg\弗赖堡.md
+[TeamScheduleProcessor] 已同步赛程区块至球队画像: C:\www\newFoot-master\cup-analyzer\bundesliga\teamProfile\SC_Freiburg\弗赖堡.md
+[TeamScheduleProcessor] 已同步未来赛程至球队画像JSON: C:\www\newFoot-master\cup-analyzer\bundesliga\teamProfile\SC_Freiburg\SC_Freiburg.json
+[缓冲] 等待 0.5 秒后执行下一条命令
+[执行] npx cross-env CUP_ANALYZER_CUP=bundesliga node processors/squadFinalInitializer.js --team 172
+  [写入] C:\www\newFoot-master\cup-analyzer\bundesliga\squad-final\弗赖堡.md
+[SquadFinalInitializer] 单队初始化完成: 弗赖堡 → C:\www\newFoot-master\cup-analyzer\bundesliga\squad-final\弗赖堡.md
+
+[14/18] 更新 bundesliga 球队 155
+[球探] 已存在 C:\www\newFoot-master\cup-analyzer\crawler-server\output\player_center\155.json，跳过抓取
+[缓冲] 等待 0.5 秒后执行下一条命令
+[执行] npm run crawl:player-list:club -- -w dqd
+
+> cup-analyzer-crawler-server@1.0.0 crawl:player-list:club
+> node crawlers/playerListCrawler.js --with-club -w dqd
+
+[playerListCrawler] 数据源: 懂球帝
+[playerListCrawler] 分析赛季: 2026-2027；名单与联赛统计赛季: 2026/2027（ID 27622）
+[playerListCrawler] 已写入懂球帝赛程 C:\www\newFoot-master\cup-analyzer\crawler-server\output\155-schedule.json
+[playerListCrawler] 懂球帝 1/31: 塞巴斯蒂安-赫内斯
+[playerListCrawler] 懂球帝 2/31: 丹尼斯-赛门
+[playerListCrawler] 懂球帝 3/31: 布雷德洛
+[playerListCrawler] 懂球帝 4/31: 德尔利亚查
+[playerListCrawler] 德尔利亚查没有赛事赛季 27622 的统计记录，保留统计字段为空
+[playerListCrawler] 懂球帝 5/31: 丰克
+[playerListCrawler] 丰克没有赛事赛季 27622 的统计记录，保留统计字段为空
+[playerListCrawler] 懂球帝 6/31: 瓦格诺曼
+[playerListCrawler] 懂球帝 7/31: 米特尔施泰特
+[playerListCrawler] 懂球帝 8/31: 沙博特
+[playerListCrawler] 懂球帝 9/31: 卢卡-雅克
+[playerListCrawler] 懂球帝 10/31: 耶尔奇
+[playerListCrawler] 懂球帝 11/31: 阿西尼翁
+[playerListCrawler] 懂球帝 12/31: 亨德里克斯
+[playerListCrawler] 懂球帝 13/31: 达希勒
+[playerListCrawler] 懂球帝 14/31: 扎加杜
+[playerListCrawler] 懂球帝 15/31: 施特尤
+[playerListCrawler] 懂球帝 16/31: 哈努斯
+[playerListCrawler] 懂球帝 17/31: 普罗梅尔
+[playerListCrawler] 懂球帝 18/31: 施蒂勒
+[playerListCrawler] 懂球帝 19/31: 纳尔泰
+[playerListCrawler] 懂球帝 20/31: 卡拉佐尔
+[playerListCrawler] 懂球帝 21/31: 施帕尔特
+[playerListCrawler] 懂球帝 22/31: 埃尔图鲁尔-伊伊特
+[playerListCrawler] 埃尔图鲁尔-伊伊特没有赛事赛季 27622 的统计记录，保留统计字段为空
+[playerListCrawler] 懂球帝 23/31: 马兰加
+[playerListCrawler] 马兰加没有赛事赛季 27622 的统计记录，保留统计字段为空
+[playerListCrawler] 懂球帝 24/31: 德米罗维奇
+[playerListCrawler] 懂球帝 25/31: 佩契诺维奇
+[playerListCrawler] 懂球帝 26/31: 昂达夫
+[playerListCrawler] 懂球帝 27/31: 菲里希
+[playerListCrawler] 懂球帝 28/31: 莱韦林
+[playerListCrawler] 懂球帝 29/31: 蒂亚戈-托马斯
+[playerListCrawler] 懂球帝 30/31: 莱奥-绍尔
+[playerListCrawler] 懂球帝 31/31: 迪尔
+[playerListCrawler] 迪尔没有赛事赛季 27622 的统计记录，保留统计字段为空
+主教练: 塞巴斯蒂安-赫内斯
+
+所有上场球员信息:
+10-菲里希 12场10首发 2球1助 CM 德国 28 181cm 1200万欧元
+24-沙博特 11场10首发 1球0助 CB 德国 28 195cm 1500万欧元
+3-亨德里克斯 11场10首发 0球0助 CB 荷兰 25 189cm 2500万欧元
+21-普罗梅尔 13场9首发 2球1助 CDM 德国 31 184cm 300万欧元
+9-德米罗维奇 13场9首发 5球1助 ST 波黑 28 185cm 2200万欧元
+26-昂达夫 12场9首发 1球2助 ST 德国 30 179cm 1700万欧元
+7-米特尔施泰特 11场9首发 2球1助 LM 德国 29 180cm 1800万欧元
+6-施蒂勒 10场9首发 0球2助 CDM 德国 25 183cm 3500万欧元
+29-耶尔奇 11场8首发 0球1助 CB 德国 20 187cm 3500万欧元
+41-丹尼斯-赛门 8场8首发 0球0助 GK 德国 21 192cm 1700万欧元
+11-哈努斯 13场7首发 3球1助 LM 摩洛哥 22 180cm 3500万欧元
+18-莱韦林 13场7首发 1球1助 LM 德国 25 185cm 3500万欧元
+16-卡拉佐尔 8场7首发 0球0助 CDM 土耳其 30 191cm 400万欧元
+4-瓦格诺曼 7场6首发 2球1助 RM 德国 26 190cm 1200万欧元
+17-佩契诺维奇 12场5首发 1球2助 ST 德国 21 188cm 2200万欧元
+1-布雷德洛 5场5首发 0球0助 GK 德国 31 191cm 100万欧元
+14-卢卡-雅克 5场4首发 1球0助 CB 瑞士 23 187cm 1000万欧元
+28-纳尔泰 7场2首发 0球0助 LM 丹麦 26 187cm 1000万欧元
+8-蒂亚戈-托马斯 6场2首发 0球0助 ST 葡萄牙 24 180cm 1200万欧元
+47-施帕尔特 4场2首发 0球0助 CM 奥地利 19 181cm 1000万欧元
+22-阿西尼翁 3场2首发 0球0助 RM 法国 26 181cm 600万欧元
+44-莱奥-绍尔 7场1首发 0球0助 LM 斯洛伐克 21 184cm 1200万欧元
+2-达希勒 2场1首发 0球0助 CB 比利时 24 188cm 300万欧元
+23-扎加杜 1场1首发 0球0助 CB 法国 27 196cm 200万欧元
+20-施特尤 1场0首发 0球0助 RB 瑞士 24 180cm 200万欧元
+
+[playerListCrawler] 已写入 C:\www\newFoot-master\cup-analyzer\crawler-server\output\player_center\155.json（共 31 人）
+[缓冲] 等待 0.5 秒后执行下一条命令
+[执行] npm run analyze:club-domestic
+
+> cup-analyzer-crawler-server@1.0.0 analyze:club-domestic
+> node analyzers/clubMatchAnalyzer.js
+
+开始分析联赛格式(s/R_*)比赛数据（球员匹配：球衣号）...
+开始分析球队数据...
+分析模式: 联赛赛程(s/R_*) | 球员匹配: 球衣号
+球队序号: 155
+联赛/赛事ID: 8
+开始分析联赛格式(s/R_*)比赛数据（球员匹配：球衣号）...
+球队序号: 155
+读取联赛数据文件: C:\www\newFoot-master\cup-analyzer\bundesliga\data\s8.js
+成功读取联赛数据文件，共有 34 个分组/轮次
+成功读取球队数据，共有 0 支球队
+成功读取联赛赛程数据
+成功读取球队数据，共有 31 名球员
+成功读取球队数据，共有 31 名球员
+共找到 13 场需要分析的比赛
+找到 13 场比赛需要分析
+分析比赛 1/13: 3018786
+找不到匹配的球员: C.安德烈斯 (#30), 接下来找名字包含的
+找不到匹配的球员: C.安德烈斯 (#30)
+找不到匹配的球员: 巴德雷丁·布阿纳尼 (#27), 接下来找名字包含的
+找不到匹配的球员: 巴德雷丁·布阿纳尼 (#27)
+分析比赛 2/13: 3018802
+分析比赛 3/13: 3018809
+找不到匹配的球员: M·赫沃斯 (#37), 接下来找名字包含的
+找不到匹配的球员: M·赫沃斯 (#37)
+分析比赛 4/13: 3018820
+分析比赛 5/13: 3018828
+分析比赛 6/13: 3018836
+分析比赛 7/13: 3018848
+分析比赛 8/13: 3018850
+分析比赛 9/13: 3018866
+分析比赛 10/13: 3018873
+分析比赛 11/13: 3018883
+分析比赛 12/13: 3018889
+分析比赛 13/13: 3018900
+成功从JSON文件获取球员信息
+分析结果已保存至 C:\www\newFoot-master\cup-analyzer\crawler-server\output\player_center\155-new.json
+分析完成!
+球队: 斯图加特 (序号:155)
+最常用阵型: 3421
+分析球员数量: 26
+
+所有上场球员信息:
+10-菲里希(弗赖奇) 12场10首发 2球1助 {"LM":6,"LB":4} 德国 28 181cm 1200万欧元
+3-亨德里克斯(雷蒙·亨德里克斯) 11场10首发 0球0助 {"LCB":5,"LB":2,"CB":2,"RCB":1} 荷兰 25 189cm 2500万欧元
+24-沙博特(查沃特) 11场10首发 1球0助 {"CB":10} 德国 28 195cm 1500万欧元
+9-德米罗维奇 12场9首发 5球1助 {"ST":7,"RM":1,"CAM":1} 波黑 28 185cm 2200万欧元
+21-普罗梅尔 12场9首发 2球1助 {"CDM":7,"CAM":1,"CM":1} 德国 31 184cm 300万欧元
+26-昂达夫(翁达夫) 12场9首发 1球2助 {"LM":3,"CAM":3,"ST":2,"RM":1} 德国 30 179cm 1700万欧元
+6-施蒂勒(A·斯蒂勒) 10场9首发 0球2助 {"CDM":8,"CM":1} 德国 25 183cm 3500万欧元
+7-米特尔施泰特(米特尔斯塔特) 10场9首发 2球1助 {"LB":6,"LCB":3} 德国 29 180cm 1800万欧元
+29-耶尔奇(杰尔奇) 11场8首发 0球1助 {"RCB":4,"CB":3,"RB":1} 德国 20 187cm 3500万欧元
+41-丹尼斯-赛门(塞曼) 8场8首发 0球0助 {"GK":8} 德国 21 192cm 1700万欧元
+11-哈努斯(汉努斯) 13场7首发 3球1助 {"RM":4,"LM":1,"ST":1,"CAM":1} 摩洛哥 22 180cm 3500万欧元
+18-莱韦林(J·莱韦林) 12场7首发 1球1助 {"RB":4,"RM":2,"LM":1} 德国 25 185cm 3500万欧元
+16-卡拉佐尔 8场7首发 0球0助 {"CDM":7} 土耳其 30 191cm 400万欧元
+4-瓦格诺曼 7场6首发 3球1助 {"RB":6} 德国 26 190cm 1200万欧元
+17-佩契诺维奇(佩奇诺维奇) 12场5首发 1球2助 {"ST":4,"RM":1} 德国 21 188cm 2200万欧元
+1-布雷德洛(法比安.布雷德洛) 5场5首发 0球0助 {"GK":5} 德国 31 191cm 100万欧元
+14-卢卡-雅克(雅克) 4场4首发 1球0助 {"RCB":3,"CB":1} 瑞士 23 187cm 1000万欧元
+28-纳尔泰(纳蒂) 7场2首发 0球0助 {"CDM":1,"LB":1} 丹麦 26 187cm 1000万欧元
+8-蒂亚戈-托马斯(T.托马斯) 6场2首发 0球0助 {"ST":1,"RM":1} 葡萄牙 24 180cm 1200万欧元
+47-施帕尔特(斯帕尔特) 4场2首发 0球0助 {"CDM":2} 奥地利 19 181cm 1000万欧元
+22-阿西尼翁(阿斯格昂) 3场2首发 0球0助 {"RB":2} 法国 26 181cm 600万欧元
+44-莱奥-绍尔(利奥·绍尔) 7场1首发 0球0助 {"RM":1} 斯洛伐克 21 184cm 1200万欧元
+2-达希勒(A.达希勒) 2场1首发 0球0助 {"CB":1} 比利时 24 188cm 300万欧元
+23-扎加杜 1场1首发 0球0助 {"CB":1} 法国 27 196cm 200万欧元
+20-施特尤(斯特吉奥) 1场0首发 0球0助 {} 瑞士 24 180cm 200万欧元
+
+推荐首发阵容: 41-丹尼斯-赛门(塞曼)/24-沙博特(查沃特)，7-米特尔施泰特(米特尔斯塔特)，18-莱韦林(J·莱韦林)/6-施蒂勒(A·斯蒂勒)，21-普罗梅尔，10-菲里希(弗赖奇)，26-昂达夫(翁达夫)/9-德米罗维奇
+[缓冲] 等待 0.5 秒后执行下一条命令
+[执行] npx cross-env CUP_ANALYZER_CUP=bundesliga node processors/leagueSquadProcessor.js
+  [写入] C:\www\newFoot-master\cup-analyzer\bundesliga\squad\斯图加特.md
+[LeagueSquadProcessor] 已写入: C:\www\newFoot-master\cup-analyzer\bundesliga\squad\斯图加特.md
+[缓冲] 等待 0.5 秒后执行下一条命令
+[执行] npx cross-env CUP_ANALYZER_CUP=bundesliga node processors/teamScheduleProcessor.js
+[TeamScheduleProcessor] 正在请求懂球帝最新球队赛程...
+[playerListCrawler] 已写入懂球帝赛程 C:\www\newFoot-master\cup-analyzer\crawler-server\output\155-schedule.json
+  [写入] C:\www\newFoot-master\cup-analyzer\bundesliga\squad\斯图加特.md
+[TeamScheduleProcessor] 已写入赛程区块: C:\www\newFoot-master\cup-analyzer\bundesliga\squad\斯图加特.md
+  [写入] C:\www\newFoot-master\cup-analyzer\bundesliga\squad-final\斯图加特.md
+[TeamScheduleProcessor] 已同步赛程区块至最终名单: C:\www\newFoot-master\cup-analyzer\bundesliga\squad-final\斯图加特.md
+  [写入] C:\www\newFoot-master\cup-analyzer\bundesliga\teamProfile\VfB_Stuttgart\斯图加特.md
+[TeamScheduleProcessor] 已同步赛程区块至球队画像: C:\www\newFoot-master\cup-analyzer\bundesliga\teamProfile\VfB_Stuttgart\斯图加特.md
+[TeamScheduleProcessor] 已同步未来赛程至球队画像JSON: C:\www\newFoot-master\cup-analyzer\bundesliga\teamProfile\VfB_Stuttgart\VfB_Stuttgart.json
+[缓冲] 等待 0.5 秒后执行下一条命令
+[执行] npx cross-env CUP_ANALYZER_CUP=bundesliga node processors/squadFinalInitializer.js --team 155
+  [写入] C:\www\newFoot-master\cup-analyzer\bundesliga\squad-final\斯图加特.md
+[SquadFinalInitializer] 单队初始化完成: 斯图加特 → C:\www\newFoot-master\cup-analyzer\bundesliga\squad-final\斯图加特.md
+
+[15/18] 更新 bundesliga 球队 1087
+[球探] 已存在 C:\www\newFoot-master\cup-analyzer\crawler-server\output\player_center\1087.json，跳过抓取
+[缓冲] 等待 0.5 秒后执行下一条命令
+[执行] npm run crawl:player-list:club -- -w dqd
+
+> cup-analyzer-crawler-server@1.0.0 crawl:player-list:club
+> node crawlers/playerListCrawler.js --with-club -w dqd
+
+[playerListCrawler] 数据源: 懂球帝
+[playerListCrawler] 分析赛季: 2026-2027；名单与联赛统计赛季: 2026/2027（ID 27622）
+[playerListCrawler] 已写入懂球帝赛程 C:\www\newFoot-master\cup-analyzer\crawler-server\output\1087-schedule.json
+[playerListCrawler] 懂球帝 1/31: 措鲁普
+[playerListCrawler] 懂球帝 2/31: 容诺夫
+[playerListCrawler] 懂球帝 3/31: 拉布
+[playerListCrawler] 懂球帝 4/31: 克劳斯
+[playerListCrawler] 克劳斯没有赛事赛季 27622 的统计记录，保留统计字段为空
+[playerListCrawler] 懂球帝 5/31: 汤姆-罗特
+[playerListCrawler] 懂球帝 6/31: 克尔费尔德
+[playerListCrawler] 懂球帝 7/31: 范登博斯
+[playerListCrawler] 懂球帝 8/31: 尤拉诺维奇
+[playerListCrawler] 懂球帝 9/31: 科恩
+[playerListCrawler] 懂球帝 10/31: 特里梅尔
+[playerListCrawler] 懂球帝 11/31: 乌多凯
+[playerListCrawler] 懂球帝 12/31: 马尔温-弗里德里希
+[playerListCrawler] 懂球帝 13/31: 安德里克-马克格拉夫
+[playerListCrawler] 安德里克-马克格拉夫没有赛事赛季 27622 的统计记录，保留统计字段为空
+[playerListCrawler] 懂球帝 14/31: 恩索基
+[playerListCrawler] 恩索基没有赛事赛季 27622 的统计记录，保留统计字段为空
+[playerListCrawler] 懂球帝 15/31: 哈勃勒
+[playerListCrawler] 懂球帝 16/31: 埃贝彻尔
+[playerListCrawler] 懂球帝 17/31: 伊梅里
+[playerListCrawler] 懂球帝 18/31: 舍费尔
+[playerListCrawler] 懂球帝 19/31: 郑优营
+[playerListCrawler] 懂球帝 20/31: 凯姆莱因
+[playerListCrawler] 懂球帝 21/31: 拉尼-赫迪拉
+[playerListCrawler] 懂球帝 22/31: 罗伯特-斯科夫
+[playerListCrawler] 懂球帝 23/31: 斯卡克
+[playerListCrawler] 懂球帝 24/31: 柳比契奇
+[playerListCrawler] 懂球帝 25/31: 拉特
+[playerListCrawler] 懂球帝 26/31: 布尔久
+[playerListCrawler] 懂球帝 27/31: 伊利奇
+[playerListCrawler] 懂球帝 28/31: 伯克
+[playerListCrawler] 懂球帝 29/31: 梅基-格雷
+[playerListCrawler] 懂球帝 30/31: 居特尔
+[playerListCrawler] 居特尔没有ability_url，跳过能力值请求并继续处理名单
+[playerListCrawler] 懂球帝 31/31: 朱利安-弗里德里希
+[playerListCrawler] 朱利安-弗里德里希没有赛事赛季 27622 的统计记录，保留统计字段为空
+主教练: 措鲁普
+
+所有上场球员信息:
+20-埃贝彻尔 13场13首发 1球0助 CDM 瑞士 29 183cm 350万欧元
+1-容诺夫 12场12首发 0球0助 GK 丹麦 34 190cm 200万欧元
+13-舍费尔 13场11首发 0球0助 CM 匈牙利 27 178cm 450万欧元
+19-哈勃勒 13场10首发 3球0助 CM 德国 32 186cm 180万欧元
+8-拉尼-赫迪拉 10场10首发 0球0助 CDM 突尼斯 32 189cm 150万欧元
+4-范登博斯 11场9首发 0球0助 CB 比利时 23 191cm 600万欧元
+15-汤姆-罗特 10场9首发 1球1助 LB 德国 22 193cm 800万欧元
+11-郑优营 13场8首发 0球0助 CAM 韩国 27 179cm 350万欧元
+17-科恩 8场6首发 0球0助 LM 加纳 27 180cm 400万欧元
+29-拉特 8场6首发 1球1助 ST 科特迪瓦 27 176cm 700万欧元
+14-克尔费尔德 7场6首发 1球1助 CB 奥地利 22 190cm 1200万欧元
+30-伊梅里 7场6首发 0球1助 CAM 瑞士 26 178cm 200万欧元
+2-乌多凯 6场6首发 0球0助 CB 德国 29 193cm 250万欧元
+21-斯卡克 12场5首发 2球1助 CAM 德国 30 181cm 150万欧元
+9-布尔久 10场5首发 1球0助 CAM 土耳其 22 178cm 400万欧元
+5-马尔温-弗里德里希 5场5首发 0球0助 CB 德国 31 193cm 150万欧元
+23-伊利奇 5场4首发 1球0助 ST 塞尔维亚 26 189cm 900万欧元
+6-凯姆莱因 11场3首发 0球0助 CDM 德国 22 185cm 900万欧元
+18-尤拉诺维奇 3场3首发 0球2助 LM 克罗地亚 31 173cm 180万欧元
+7-伯克 8场2首发 0球0助 ST 苏格兰 29 188cm 200万欧元
+27-柳比契奇 5场2首发 0球0助 ST 克罗地亚 24 183cm 180万欧元
+28-特里梅尔 7场1首发 0球0助 RB 奥地利 39 189cm 50万欧元
+31-拉布 1场1首发 0球0助 GK 德国 28 186cm 80万欧元
+32-梅基-格雷 5场0首发 0球0助 ST 牙买加 19 197cm 150万欧元
+49-居特尔 3场0首发 0球0助  德国 16 175cm 500万欧元
+24-罗伯特-斯科夫 1场0首发 0球0助 LM 丹麦 30 185cm 100万欧元
+
+[playerListCrawler] 已写入 C:\www\newFoot-master\cup-analyzer\crawler-server\output\player_center\1087.json（共 31 人）
+[缓冲] 等待 0.5 秒后执行下一条命令
+[执行] npm run analyze:club-domestic
+
+> cup-analyzer-crawler-server@1.0.0 analyze:club-domestic
+> node analyzers/clubMatchAnalyzer.js
+
+开始分析联赛格式(s/R_*)比赛数据（球员匹配：球衣号）...
+开始分析球队数据...
+分析模式: 联赛赛程(s/R_*) | 球员匹配: 球衣号
+球队序号: 1087
+联赛/赛事ID: 8
+开始分析联赛格式(s/R_*)比赛数据（球员匹配：球衣号）...
+球队序号: 1087
+读取联赛数据文件: C:\www\newFoot-master\cup-analyzer\bundesliga\data\s8.js
+成功读取联赛数据文件，共有 34 个分组/轮次
+成功读取球队数据，共有 0 支球队
+成功读取联赛赛程数据
+成功读取球队数据，共有 31 名球员
+成功读取球队数据，共有 31 名球员
+共找到 13 场需要分析的比赛
+找到 13 场比赛需要分析
+分析比赛 1/13: 3018794
+分析比赛 2/13: 3018795
+分析比赛 3/13: 3018812
+分析比赛 4/13: 3018814
+分析比赛 5/13: 3018830
+分析比赛 6/13: 3018838
+分析比赛 7/13: 3018840
+分析比赛 8/13: 3018856
+分析比赛 9/13: 3018860
+分析比赛 10/13: 3018874
+分析比赛 11/13: 3018881
+分析比赛 12/13: 3018893
+分析比赛 13/13: 3018900
+成功从JSON文件获取球员信息
+分析结果已保存至 C:\www\newFoot-master\cup-analyzer\crawler-server\output\player_center\1087-new.json
+分析完成!
+球队: 柏林联合 (序号:1087)
+最常用阵型: 4231
+分析球员数量: 27
+
+所有上场球员信息:
+20-埃贝彻尔(埃比舍尔) 13场13首发 1球0助 {"CDM":7,"RM":3,"CAM":2,"LM":1} 瑞士 29 183cm 350万欧元
+1-容诺夫(罗诺) 12场12首发 0球0助 {"GK":12} 丹麦 34 190cm 200万欧元
+13-舍费尔(沙费尔) 13场11首发 0球0助 {"CDM":6,"LM":2,"CAM":2,"CM":1} 匈牙利 27 178cm 450万欧元
+19-哈勃勒(哈贝勒) 13场10首发 3球0助 {"RB":7,"RCB":2,"RM":1} 德国 32 186cm 180万欧元
+8-拉尼-赫迪拉(赫迪拉) 10场10首发 1球0助 {"CDM":6,"RM":2,"CAM":1,"LCB":1} 突尼斯 32 189cm 150万欧元
+4-范登博斯(Z博什) 11场9首发 0球0助 {"CB":6,"RCB":2,"LCB":1} 比利时 23 191cm 600万欧元
+15-汤姆-罗特(汤姆·罗斯) 10场9首发 1球1助 {"LB":7,"LCB":2} 德国 22 193cm 800万欧元
+11-郑优营 13场8首发 0球0助 {"RM":3,"CAM":2,"ST":1,"LM":1,"CM":1} 韩国 27 179cm 350万欧元
+17-科恩(德里克· 科恩) 8场6首发 0球0助 {"LB":6} 加纳 27 180cm 400万欧元
+29-拉特(艾曼纽拿迪) 8场6首发 1球1助 {"ST":6} 科特迪瓦 27 176cm 700万欧元
+14-克尔费尔德(奎菲尔德) 7场6首发 1球1助 {"CB":6} 奥地利 22 190cm 1200万欧元
+30-伊梅里(埃梅里) 7场6首发 0球1助 {"LM":3,"RM":2,"CAM":1} 瑞士 26 178cm 200万欧元
+2-乌多凯 6场6首发 0球0助 {"CB":6} 德国 29 193cm 250万欧元
+21-斯卡克(S.提姆) 11场5首发 2球1助 {"ST":5} 德国 30 181cm 150万欧元
+9-布尔久(布尔库) 9场5首发 1球0助 {"CDM":2,"ST":2,"LM":1} 土耳其 22 178cm 400万欧元
+5-马尔温-弗里德里希(弗里德里希) 5场5首发 0球0助 {"CB":2,"LCB":2,"RCB":1} 德国 20 176cm 12万欧元
+23-伊利奇(A.伊里奇) 5场4首发 1球0助 {"ST":3,"LM":1} 塞尔维亚 26 189cm 900万欧元
+6-凯姆莱因(A·凯姆林) 10场3首发 0球0助 {"LM":2,"CDM":1} 德国 22 185cm 900万欧元
+18-尤拉诺维奇 3场3首发 0球2助 {"RB":2,"RCB":1} 克罗地亚 31 173cm 180万欧元
+7-伯克(布尔克) 7场2首发 0球0助 {"ST":2} 苏格兰 29 188cm 200万欧元
+27-柳比契奇(M·卢比西奇) 5场2首发 0球0助 {"ST":2} 克罗地亚 24 183cm 180万欧元
+28-特里梅尔 7场1首发 0球0助 {"RB":1} 奥地利 39 189cm 50万欧元
+31-拉布(马修·拉布) 1场1首发 0球0助 {"GK":1} 德国 28 186cm 80万欧元
+32-梅基-格雷(格雷) 5场0首发 0球0助 {} 牙买加 19 197cm 150万欧元
+49-居特尔(居特) 2场0首发 0球0助 {} 德国 16 175cm 500万欧元
+24-罗伯特-斯科夫(斯科夫) 1场0首发 0球0助 {} 丹麦 30 185cm 100万欧元
+
+推荐首发阵容: 1-容诺夫(罗诺)/15-汤姆-罗特(汤姆·罗斯)，4-范登博斯(Z博什)，2-乌多凯，19-哈勃勒(哈贝勒)/20-埃贝彻尔(埃比舍尔)，13-舍费尔(沙费尔)，30-伊梅里(埃梅里)，11-郑优营，8-拉尼-赫迪拉(赫迪拉)/29-拉特(艾曼纽拿迪)
+[缓冲] 等待 0.5 秒后执行下一条命令
+[执行] npx cross-env CUP_ANALYZER_CUP=bundesliga node processors/leagueSquadProcessor.js
+  [写入] C:\www\newFoot-master\cup-analyzer\bundesliga\squad\柏林联合.md
+[LeagueSquadProcessor] 已写入: C:\www\newFoot-master\cup-analyzer\bundesliga\squad\柏林联合.md
+[缓冲] 等待 0.5 秒后执行下一条命令
+[执行] npx cross-env CUP_ANALYZER_CUP=bundesliga node processors/teamScheduleProcessor.js
+[TeamScheduleProcessor] 正在请求懂球帝最新球队赛程...
+[playerListCrawler] 已写入懂球帝赛程 C:\www\newFoot-master\cup-analyzer\crawler-server\output\1087-schedule.json
+  [写入] C:\www\newFoot-master\cup-analyzer\bundesliga\squad\柏林联合.md
+[TeamScheduleProcessor] 已写入赛程区块: C:\www\newFoot-master\cup-analyzer\bundesliga\squad\柏林联合.md
+  [写入] C:\www\newFoot-master\cup-analyzer\bundesliga\squad-final\柏林联合.md
+[TeamScheduleProcessor] 已同步赛程区块至最终名单: C:\www\newFoot-master\cup-analyzer\bundesliga\squad-final\柏林联合.md
+  [写入] C:\www\newFoot-master\cup-analyzer\bundesliga\teamProfile\Union_Berlin\柏林联合.md
+[TeamScheduleProcessor] 已同步赛程区块至球队画像: C:\www\newFoot-master\cup-analyzer\bundesliga\teamProfile\Union_Berlin\柏林联合.md
+[TeamScheduleProcessor] 已同步未来赛程至球队画像JSON: C:\www\newFoot-master\cup-analyzer\bundesliga\teamProfile\Union_Berlin\Union_Berlin.json
+[缓冲] 等待 0.5 秒后执行下一条命令
+[执行] npx cross-env CUP_ANALYZER_CUP=bundesliga node processors/squadFinalInitializer.js --team 1087
+  [写入] C:\www\newFoot-master\cup-analyzer\bundesliga\squad-final\柏林联合.md
+[SquadFinalInitializer] 单队初始化完成: 柏林联合 → C:\www\newFoot-master\cup-analyzer\bundesliga\squad-final\柏林联合.md
+
+[16/18] 更新 bundesliga 球队 1078
+[球探] 已存在 C:\www\newFoot-master\cup-analyzer\crawler-server\output\player_center\1078.json，跳过抓取
+[缓冲] 等待 0.5 秒后执行下一条命令
+[执行] npm run crawl:player-list:club -- -w dqd
+
+> cup-analyzer-crawler-server@1.0.0 crawl:player-list:club
+> node crawlers/playerListCrawler.js --with-club -w dqd
+
+[playerListCrawler] 数据源: 懂球帝
+[playerListCrawler] 分析赛季: 2026-2027；名单与联赛统计赛季: 2026/2027（ID 27622）
+[playerListCrawler] 已写入懂球帝赛程 C:\www\newFoot-master\cup-analyzer\crawler-server\output\1078-schedule.json
+[playerListCrawler] 懂球帝 1/28: 伊泽尔
+[playerListCrawler] 懂球帝 2/28: 奥利弗-鲍曼
+[playerListCrawler] 懂球帝 3/28: 卢卡-菲利普
+[playerListCrawler] 卢卡-菲利普没有赛事赛季 27622 的统计记录，保留统计字段为空
+[playerListCrawler] 懂球帝 4/28: 卢卡斯-彼得松
+[playerListCrawler] 卢卡斯-彼得松没有赛事赛季 27622 的统计记录，保留统计字段为空
+[playerListCrawler] 懂球帝 5/28: 町田浩树
+[playerListCrawler] 懂球帝 6/28: 卡巴克
+[playerListCrawler] 懂球帝 7/28: 曹法尔
+[playerListCrawler] 懂球帝 8/28: 马茨-罗茨
+[playerListCrawler] 懂球帝 9/28: 赫拉纳奇
+[playerListCrawler] 懂球帝 10/28: 贝尔纳多
+[playerListCrawler] 懂球帝 11/28: 哈伊达里
+[playerListCrawler] 懂球帝 12/28: 阿布拉哈​
+[playerListCrawler] 懂球帝 13/28: 让德雷
+[playerListCrawler] 懂球帝 14/28: 肖恩-杜利奇
+[playerListCrawler] 肖恩-杜利奇没有赛事赛季 27622 的统计记录，保留统计字段为空
+[playerListCrawler] 懂球帝 15/28: 孔泰
+[playerListCrawler] 懂球帝 16/28: 普拉斯
+[playerListCrawler] 懂球帝 17/28: 布格尔
+[playerListCrawler] 懂球帝 18/28: 阿夫杜拉于
+[playerListCrawler] 懂球帝 19/28: 德卡特
+[playerListCrawler] 懂球帝 20/28: 伦茨
+[playerListCrawler] 懂球帝 21/28: 恩格尔恩斯
+[playerListCrawler] 恩格尔恩斯没有赛事赛季 27622 的统计记录，保留统计字段为空
+[playerListCrawler] 懂球帝 22/28: 赫洛热克
+[playerListCrawler] 懂球帝 23/28: 阿斯拉尼
+[playerListCrawler] 懂球帝 24/28: 达吉姆
+[playerListCrawler] 懂球帝 25/28: 莫尔施泰特
+[playerListCrawler] 懂球帝 26/28: 克拉马里奇
+[playerListCrawler] 懂球帝 27/28: 伦佩尔
+[playerListCrawler] 懂球帝 28/28: 维默尔
+主教练: 伊泽尔
+
+所有上场球员信息:
+1-奥利弗-鲍曼 13场13首发 0球0助 GK 德国 36 187cm 200万欧元
+7-阿夫杜拉于 13场13首发 1球0助 CM 科索沃 22 185cm 3000万欧元
+34-曹法尔 12场12首发 0球2助 RM 捷克 34 175cm 200万欧元
+14-达吉姆 13场10首发 3球2助 RM 丹麦 21 186cm 1500万欧元
+28-町田浩树 11场10首发 0球0助 CB 日本 29 190cm 600万欧元
+10-赫洛热克 13场9首发 4球1助 ST 捷克 24 188cm 1000万欧元
+39-马茨-罗茨 11场9首发 0球0助 CM 荷兰 20 191cm 1600万欧元
+5-卡巴克 10场9首发 1球0助 CB 土耳其 26 187cm 1500万欧元
+18-布格尔 10场9首发 0球1助 CDM 荷兰 25 191cm 1700万欧元
+11-阿斯拉尼 11场8首发 2球3助 ST 科索沃 24 191cm 2500万欧元
+20-孔泰 11场7首发 2球2助 ST 德国 23 182cm 1200万欧元
+19-伦佩尔 11场7首发 2球1助 ST 德国 24 186cm 1700万欧元
+22-普拉斯 8场7首发 2球1助 LM 奥地利 25 180cm 900万欧元
+27-克拉马里奇 13场5首发 1球1助 CAM 克罗地亚 35 177cm 200万欧元
+8-维默尔 7场4首发 0球0助 LM 奥地利 25 182cm 1000万欧元
+13-贝尔纳多 6场4首发 0球0助 LB 巴西 31 186cm 300万欧元
+21-哈伊达里 4场3首发 0球0助 CB 科索沃 23 189cm 2500万欧元
+2-赫拉纳奇 6场2首发 0球0助 CB 捷克 26 189cm 700万欧元
+9-莫尔施泰特 7场1首发 1球1助 ST 德国 20 194cm 700万欧元
+29-阿布拉哈​ 3场1首发 0球0助 CB 德国 18 183cm 250万欧元
+32-伦茨 3场0首发 0球0助 CDM 德国 20 190cm 800万欧元
+15-让德雷 2场0首发 0球0助 RB 法国 26 181cm 400万欧元
+17-德卡特 2场0首发 0球0助 CDM 比利时 18 192cm 2500万欧元
+
+[playerListCrawler] 已写入 C:\www\newFoot-master\cup-analyzer\crawler-server\output\player_center\1078.json（共 28 人）
+[缓冲] 等待 0.5 秒后执行下一条命令
+[执行] npm run analyze:club-domestic
+
+> cup-analyzer-crawler-server@1.0.0 analyze:club-domestic
+> node analyzers/clubMatchAnalyzer.js
+
+开始分析联赛格式(s/R_*)比赛数据（球员匹配：球衣号）...
+开始分析球队数据...
+分析模式: 联赛赛程(s/R_*) | 球员匹配: 球衣号
+球队序号: 1078
+联赛/赛事ID: 8
+开始分析联赛格式(s/R_*)比赛数据（球员匹配：球衣号）...
+球队序号: 1078
+读取联赛数据文件: C:\www\newFoot-master\cup-analyzer\bundesliga\data\s8.js
+成功读取联赛数据文件，共有 34 个分组/轮次
+成功读取球队数据，共有 0 支球队
+成功读取联赛赛程数据
+成功读取球队数据，共有 28 名球员
+成功读取球队数据，共有 28 名球员
+共找到 13 场需要分析的比赛
+找到 13 场比赛需要分析
+分析比赛 1/13: 3018790
+分析比赛 2/13: 3018799
+分析比赛 3/13: 3018809
+分析比赛 4/13: 3018818
+分析比赛 5/13: 3018826
+分析比赛 6/13: 3018833
+找不到匹配的球员: V.拉西格 (#47), 接下来找名字包含的
+找不到匹配的球员: V.拉西格 (#47)
+分析比赛 7/13: 3018844
+分析比赛 8/13: 3018857
+找不到匹配的球员: 菲尔兹 (#46), 接下来找名字包含的
+找不到匹配的球员: 菲尔兹 (#46)
+找不到匹配的球员: 贾苏拉 (#52), 接下来找名字包含的
+找不到匹配的球员: 贾苏拉 (#52)
+找不到匹配的球员: 亨克 (#41), 接下来找名字包含的
+找不到匹配的球员: 亨克 (#41)
+找不到匹配的球员: V.拉西格 (#47), 接下来找名字包含的
+找不到匹配的球员: V.拉西格 (#47)
+找不到匹配的球员: 穆罕默德 (#55), 接下来找名字包含的
+找不到匹配的球员: 穆罕默德 (#55)
+分析比赛 9/13: 3018862
+找不到匹配的球员: V.拉西格 (#47), 接下来找名字包含的
+找不到匹配的球员: V.拉西格 (#47)
+找不到匹配的球员:  (#46), 接下来找名字包含的
+分析比赛 10/13: 3018871
+分析比赛 11/13: 3018880
+找不到匹配的球员: V.拉西格 (#47), 接下来找名字包含的
+找不到匹配的球员: V.拉西格 (#47)
+找不到匹配的球员: 贾苏拉 (#52), 接下来找名字包含的
+找不到匹配的球员: 贾苏拉 (#52)
+分析比赛 12/13: 3018890
+找不到匹配的球员: 亨克 (#41), 接下来找名字包含的
+找不到匹配的球员: 亨克 (#41)
+找不到匹配的球员: V.拉西格 (#47), 接下来找名字包含的
+找不到匹配的球员: V.拉西格 (#47)
+找不到匹配的球员: 贾苏拉 (#52), 接下来找名字包含的
+找不到匹配的球员: 贾苏拉 (#52)
+分析比赛 13/13: 3018898
+找不到匹配的球员: V.拉西格 (#47), 接下来找名字包含的
+找不到匹配的球员: V.拉西格 (#47)
+成功从JSON文件获取球员信息
+分析结果已保存至 C:\www\newFoot-master\cup-analyzer\crawler-server\output\player_center\1078-new.json
+分析完成!
+球队: 霍芬海姆 (序号:1078)
+最常用阵型: 4231
+分析球员数量: 25
+
+所有上场球员信息:
+1-奥利弗-鲍曼(鲍曼) 13场13首发 0球0助 {"GK":13} 德国 36 187cm 200万欧元
+7-阿夫杜拉于(阿杜拉胡) 13场13首发 1球0助 {"CDM":13} 科索沃 22 185cm 3000万欧元
+34-曹法尔 12场12首发 0球2助 {"RB":10,"RCB":2} 捷克 34 175cm 200万欧元
+14-达吉姆 13场10首发 3球2助 {"LM":7,"RB":2,"LB":1} 丹麦 21 186cm 1500万欧元
+28-町田浩树 11场10首发 0球0助 {"CB":10} 日本 29 190cm 600万欧元
+10-赫洛热克 13场9首发 4球1助 {"ST":7,"CAM":1,"LM":1} 捷克 24 188cm 1000万欧元
+39-马茨-罗茨(马茨·罗茨) 11场9首发 0球0助 {"LB":7,"LCB":2} 荷兰 20 191cm 1600万欧元
+5-卡巴克 10场9首发 1球0助 {"CB":8,"RCB":1} 土耳其 26 187cm 1500万欧元
+18-布格尔(沃特伯格) 10场9首发 0球1助 {"CDM":8,"CM":1} 荷兰 25 191cm 1700万欧元
+11-阿斯拉尼(菲斯尼克·阿斯拉尼) 11场8首发 2球3助 {"CAM":4,"ST":2,"LM":1,"CF":1} 科索沃 24 191cm 2500万欧元
+19-伦佩尔(T.伦佩勒) 11场7首发 2球1助 {"ST":7} 德国 24 186cm 1700万欧元
+20-孔泰(C.班巴斯) 11场7首发 2球2助 {"RM":5,"ST":1,"LM":1} 德国 23 182cm 1200万欧元
+22-普拉斯(A·普拉斯) 8场7首发 2球1助 {"CDM":4,"LM":2,"RM":1} 奥地利 25 180cm 900万欧元
+27-克拉马里奇 13场5首发 1球1助 {"RM":4,"CM":1} 克罗地亚 35 177cm 200万欧元
+8-维默尔 7场4首发 0球0助 {"RM":2,"LB":2} 奥地利 25 182cm 1000万欧元
+13-贝尔纳多(伯纳多) 6场4首发 0球0助 {"LB":3,"LCB":1} 巴西 31 186cm 300万欧元
+21-哈伊达里(哈达里) 4场3首发 1球0助 {"CB":3} 科索沃 23 189cm 2500万欧元
+2-赫拉纳奇(赫拉纳克) 6场2首发 0球0助 {"CB":2} 捷克 26 189cm 700万欧元
+9-莫尔施泰特(莫尔斯特) 7场1首发 1球1助 {"ST":1} 德国 20 194cm 700万欧元
+29-阿布拉哈​(阿布拉哈) 3场1首发 0球0助 {"RB":1} 德国 18 183cm 250万欧元
+32-伦茨 3场0首发 0球0助 {} 德国 20 190cm 800万欧元
+15-让德雷(冈德里) 2场0首发 0球0助 {} 法国 26 181cm 400万欧元
+17-德卡特(卡特) 2场0首发 0球0助 {} 比利时 18 192cm 2500万欧元
+
+推荐首发阵容: 1-奥利弗-鲍曼(鲍曼)/39-马茨-罗茨(马茨·罗茨)，28-町田浩树，5-卡巴克，34-曹法尔/7-阿夫杜拉于(阿杜拉胡)，18-布格尔(沃特伯格)，14-达吉姆，11-阿斯拉尼(菲斯尼克·阿斯拉尼)，20-孔泰(C.班巴斯)/10-赫洛热克
+[缓冲] 等待 0.5 秒后执行下一条命令
+[执行] npx cross-env CUP_ANALYZER_CUP=bundesliga node processors/leagueSquadProcessor.js
+  [写入] C:\www\newFoot-master\cup-analyzer\bundesliga\squad\霍芬海姆.md
+[LeagueSquadProcessor] 已写入: C:\www\newFoot-master\cup-analyzer\bundesliga\squad\霍芬海姆.md
+[缓冲] 等待 0.5 秒后执行下一条命令
+[执行] npx cross-env CUP_ANALYZER_CUP=bundesliga node processors/teamScheduleProcessor.js
+[TeamScheduleProcessor] 正在请求懂球帝最新球队赛程...
+[playerListCrawler] 已写入懂球帝赛程 C:\www\newFoot-master\cup-analyzer\crawler-server\output\1078-schedule.json
+  [写入] C:\www\newFoot-master\cup-analyzer\bundesliga\squad\霍芬海姆.md
+[TeamScheduleProcessor] 已写入赛程区块: C:\www\newFoot-master\cup-analyzer\bundesliga\squad\霍芬海姆.md
+  [写入] C:\www\newFoot-master\cup-analyzer\bundesliga\squad-final\霍芬海姆.md
+[TeamScheduleProcessor] 已同步赛程区块至最终名单: C:\www\newFoot-master\cup-analyzer\bundesliga\squad-final\霍芬海姆.md
+  [写入] C:\www\newFoot-master\cup-analyzer\bundesliga\teamProfile\TSG_Hoffenheim\霍芬海姆.md
+[TeamScheduleProcessor] 已同步赛程区块至球队画像: C:\www\newFoot-master\cup-analyzer\bundesliga\teamProfile\TSG_Hoffenheim\霍芬海姆.md
+[TeamScheduleProcessor] 已同步未来赛程至球队画像JSON: C:\www\newFoot-master\cup-analyzer\bundesliga\teamProfile\TSG_Hoffenheim\TSG_Hoffenheim.json
+[缓冲] 等待 0.5 秒后执行下一条命令
+[执行] npx cross-env CUP_ANALYZER_CUP=bundesliga node processors/squadFinalInitializer.js --team 1078
+  [写入] C:\www\newFoot-master\cup-analyzer\bundesliga\squad-final\霍芬海姆.md
+[SquadFinalInitializer] 单队初始化完成: 霍芬海姆 → C:\www\newFoot-master\cup-analyzer\bundesliga\squad-final\霍芬海姆.md
+
+[17/18] 更新 bundesliga 球队 151
+[球探] 已存在 C:\www\newFoot-master\cup-analyzer\crawler-server\output\player_center\151.json，跳过抓取
+[缓冲] 等待 0.5 秒后执行下一条命令
+[执行] npm run crawl:player-list:club -- -w dqd
+
+> cup-analyzer-crawler-server@1.0.0 crawl:player-list:club
+> node crawlers/playerListCrawler.js --with-club -w dqd
+
+[playerListCrawler] 数据源: 懂球帝
+[playerListCrawler] 分析赛季: 2026-2027；名单与联赛统计赛季: 2026/2027（ID 27622）
+[playerListCrawler] 已写入懂球帝赛程 C:\www\newFoot-master\cup-analyzer\crawler-server\output\151-schedule.json
+[playerListCrawler] 懂球帝 1/28: 穆斯利奇
+[playerListCrawler] 懂球帝 2/28: 卡里乌斯
+[playerListCrawler] 懂球帝 3/28: 凯文-穆勒
+[playerListCrawler] 懂球帝 4/28: 约翰内斯-西贝金
+[playerListCrawler] 约翰内斯-西贝金没有赛事赛季 27622 的统计记录，保留统计字段为空
+[playerListCrawler] 懂球帝 5/28: 戈森斯
+[playerListCrawler] 懂球帝 6/28: 沃贝尔
+[playerListCrawler] 懂球帝 7/28: 卡蒂奇
+[playerListCrawler] 懂球帝 8/28: 甘滕拜因
+[playerListCrawler] 懂球帝 9/28: 库鲁凯
+[playerListCrawler] 懂球帝 10/28: 维塔列-贝克尔
+[playerListCrawler] 懂球帝 11/28: 贝克尔
+[playerListCrawler] 懂球帝 12/28: 梅尔特詹-艾汗
+[playerListCrawler] 懂球帝 13/28: 卡拉曼
+[playerListCrawler] 懂球帝 14/28: 阿迪勒-奥希什
+[playerListCrawler] 懂球帝 15/28: 柳比契奇
+[playerListCrawler] 懂球帝 16/28: 法乌齐
+[playerListCrawler] 懂球帝 17/28: 迪纳-埃宾贝
+[playerListCrawler] 懂球帝 18/28: 田中聪
+[playerListCrawler] 懂球帝 19/28: 巴赫曼
+[playerListCrawler] 懂球帝 20/28: 沙伦贝格
+[playerListCrawler] 懂球帝 21/28: 卢卡-沃扎尔
+[playerListCrawler] 懂球帝 22/28: 波拉特
+[playerListCrawler] 波拉特没有赛事赛季 27622 的统计记录，保留统计字段为空
+[playerListCrawler] 懂球帝 23/28: 阿达穆
+[playerListCrawler] 懂球帝 24/28: 哲科
+[playerListCrawler] 懂球帝 25/28: 穆萨-西拉
+[playerListCrawler] 懂球帝 26/28: 黄喜灿
+[playerListCrawler] 懂球帝 27/28: 拉斯梅
+[playerListCrawler] 懂球帝 28/28: 埃米尔-霍伊伦
+[playerListCrawler] 埃米尔-霍伊伦没有赛事赛季 27622 的统计记录，保留统计字段为空
+主教练: 穆斯利奇
+
+所有上场球员信息:
+1-卡里乌斯 13场13首发 0球0助 GK 德国 33 190cm 120万欧元
+25-卡蒂奇 13场13首发 0球1助 CB 波黑 30 194cm 150万欧元
+4-库鲁凯 13场13首发 0球0助 CB 土耳其 29 188cm 250万欧元
+23-法乌齐 12场12首发 0球1助 CM 摩洛哥 24 177cm 1200万欧元
+24-阿迪勒-奥希什 12场11首发 2球0助 LM 阿尔及利亚 24 181cm 800万欧元
+19-卡拉曼 11场10首发 2球1助 ST 土耳其 32 189cm 150万欧元
+8-戈森斯 11场9首发 1球1助 LB 德国 32 183cm 300万欧元
+13-田中聪 10场8首发 0球0助 CDM 日本 24 174cm 400万欧元
+21-柳比契奇 9场8首发 0球0助 CM 奥地利 29 187cm 250万欧元
+20-阿达穆 11场7首发 1球1助 ST 奥地利 25 183cm 200万欧元
+5-贝克尔 9场7首发 0球0助 CB 德国 29 186cm 150万欧元
+33-维塔列-贝克尔 11场6首发 0球0助 LM 德国 21 179cm 400万欧元
+7-黄喜灿 11场5首发 1球1助 ST 韩国 30 177cm 250万欧元
+29-迪纳-埃宾贝 10场5首发 0球0助 LM 喀麦隆 26 175cm 300万欧元
+9-穆萨-西拉 8场5首发 1球0助 ST 马里 27 181cm 350万欧元
+43-梅尔特詹-艾汗 8场4首发 0球0助 CB 土耳其 20 190cm 700万欧元
+10-哲科 11场3首发 0球0助 ST 波黑 40 193cm 100万欧元
+17-甘滕拜因 4场2首发 0球1助 RM 瑞士 25 183cm 90万欧元
+39-沃贝尔 6场1首发 1球0助 CB 奥地利 28 188cm 200万欧元
+6-沙伦贝格 3场1首发 0球0助 CB 德国 28 185cm 200万欧元
+14-巴赫曼 4场0首发 0球0助 CDM 德国 30 196cm 50万欧元
+22-凯文-穆勒 1场0首发 0球0助 GK 德国 35 190cm 30万欧元
+38-卢卡-沃扎尔 1场0首发 0球0助 CM 德国 19 173cm 80万欧元
+11-拉斯梅 1场0首发 0球0助 ST 法国 28 192cm 60万欧元
+
+[playerListCrawler] 已写入 C:\www\newFoot-master\cup-analyzer\crawler-server\output\player_center\151.json（共 28 人）
+[缓冲] 等待 0.5 秒后执行下一条命令
+[执行] npm run analyze:club-domestic
+
+> cup-analyzer-crawler-server@1.0.0 analyze:club-domestic
+> node analyzers/clubMatchAnalyzer.js
+
+开始分析联赛格式(s/R_*)比赛数据（球员匹配：球衣号）...
+开始分析球队数据...
+分析模式: 联赛赛程(s/R_*) | 球员匹配: 球衣号
+球队序号: 151
+联赛/赛事ID: 8
+开始分析联赛格式(s/R_*)比赛数据（球员匹配：球衣号）...
+球队序号: 151
+读取联赛数据文件: C:\www\newFoot-master\cup-analyzer\bundesliga\data\s8.js
+成功读取联赛数据文件，共有 34 个分组/轮次
+成功读取球队数据，共有 0 支球队
+成功读取联赛赛程数据
+成功读取球队数据，共有 28 名球员
+成功读取球队数据，共有 28 名球员
+共找到 13 场需要分析的比赛
+找到 13 场比赛需要分析
+分析比赛 1/13: 3018787
+分析比赛 2/13: 3018801
+分析比赛 3/13: 3018812
+分析比赛 4/13: 3018819
+分析比赛 5/13: 3018825
+分析比赛 6/13: 3018837
+分析比赛 7/13: 3018842
+找不到匹配的球员: 恩迪亚耶 (#35), 接下来找名字包含的
+找不到匹配的球员: 恩迪亚耶 (#35)
+分析比赛 8/13: 3018855
+找不到匹配的球员: E·加什 (#40), 接下来找名字包含的
+找不到匹配的球员: E·加什 (#40)
+找不到匹配的球员: 恩迪亚耶 (#35), 接下来找名字包含的
+找不到匹配的球员: 恩迪亚耶 (#35)
+分析比赛 9/13: 3018862
+找不到匹配的球员:  (#40), 接下来找名字包含的
+分析比赛 10/13: 3018873
+分析比赛 11/13: 3018882
+分析比赛 12/13: 3018892
+找不到匹配的球员: 卡德尔 (#45), 接下来找名字包含的
+找不到匹配的球员: 卡德尔 (#45)
+分析比赛 13/13: 3018897
+找不到匹配的球员: 卡德尔 (#45), 接下来找名字包含的
+找不到匹配的球员: 卡德尔 (#45)
+成功从JSON文件获取球员信息
+分析结果已保存至 C:\www\newFoot-master\cup-analyzer\crawler-server\output\player_center\151-new.json
+分析完成!
+球队: 沙尔克04 (序号:151)
+最常用阵型: 043421
+分析球员数量: 27
+
+所有上场球员信息:
+1-卡里乌斯 13场13首发 0球0助 {"GK":13} 德国 33 190cm 120万欧元
+4-库鲁凯(库鲁卡伊) 13场13首发 0球0助 {"CB":7,"LB":6} 土耳其 29 188cm 250万欧元
+25-卡蒂奇 13场13首发 0球1助 {"CB":13} 波黑 30 194cm 150万欧元
+23-法乌齐(苏菲安·法乌齐) 12场12首发 0球1助 {"CDM":10,"RM":2} 摩洛哥 24 177cm 1200万欧元
+24-阿迪勒-奥希什(奥奇切) 12场11首发 2球0助 {"RM":5,"CDM":3,"LM":3} 阿尔及利亚 24 181cm 800万欧元
+19-卡拉曼 11场10首发 2球1助 {"ST":5,"RM":5} 土耳其 32 189cm 150万欧元
+8-戈森斯 11场9首发 1球1助 {"RB":6,"LB":3} 德国 32 183cm 300万欧元
+13-田中聪 10场8首发 0球0助 {"LM":5,"CDM":3} 日本 24 174cm 400万欧元
+21-柳比契奇(D·柳比契奇) 9场8首发 0球0助 {"CDM":4,"ST":2,"LM":2} 奥地利 29 187cm 250万欧元
+20-阿达穆(阿达姆) 11场7首发 1球1助 {"ST":7} 奥地利 25 183cm 200万欧元
+5-贝克尔 9场7首发 0球0助 {"CB":4,"RB":3} 德国 29 186cm 150万欧元
+33-维塔列-贝克尔(贝克尔) 11场6首发 0球0助 {"LB":3,"CDM":2,"RB":1} 德国 21 179cm 400万欧元
+7-黄喜灿 11场5首发 1球1助 {"ST":4,"RM":1} 韩国 30 177cm 250万欧元
+29-迪纳-埃宾贝(埃比姆) 10场5首发 0球0助 {"LM":2,"RB":2,"CDM":1} 喀麦隆 26 175cm 300万欧元
+9-穆萨-西拉(西拉) 8场5首发 1球0助 {"ST":5} 马里 27 181cm 350万欧元
+43-梅尔特詹-艾汗(艾汉) 8场4首发 0球0助 {"CB":2,"CDM":1,"RB":1} 土耳其 20 190cm 700万欧元
+10-哲科 11场3首发 0球0助 {"ST":3} 波黑 40 193cm 100万欧元
+17-甘滕拜因(甘滕贝因) 4场2首发 0球1助 {"CDM":2} 瑞士 25 183cm 90万欧元
+39-沃贝尔(沃波尔) 6场1首发 1球0助 {"LB":1} 奥地利 28 188cm 200万欧元
+6-沙伦贝格(罗恩.斯查伦博格) 3场1首发 0球0助 {"LM":1} 德国 28 185cm 200万欧元
+14-巴赫曼(J.巴治文) 4场0首发 0球0助 {} 德国 30 196cm 50万欧元
+11-拉斯梅(拉斯姆) 1场0首发 0球0助 {} 法国 28 192cm 60万欧元
+22-凯文-穆勒(穆勒) 1场0首发 0球0助 {} 德国 35 190cm 30万欧元
+38-卢卡-沃扎尔(沃扎尔) 1场0首发 0球0助 {} 德国 19 173cm 80万欧元
+
+推荐首发阵容: 1-卡里乌斯/4-库鲁凯(库鲁卡伊)，25-卡蒂奇，5-贝克尔，8-戈森斯/13-田中聪，23-法乌齐(苏菲安·法乌齐)，21-柳比契奇(D·柳比契奇)，24-阿迪勒-奥希什(奥奇切)/20-阿达穆(阿达姆)，19-卡拉曼
+[缓冲] 等待 0.5 秒后执行下一条命令
+[执行] npx cross-env CUP_ANALYZER_CUP=bundesliga node processors/leagueSquadProcessor.js
+  [写入] C:\www\newFoot-master\cup-analyzer\bundesliga\squad\沙尔克04.md
+[LeagueSquadProcessor] 已写入: C:\www\newFoot-master\cup-analyzer\bundesliga\squad\沙尔克04.md
+[缓冲] 等待 0.5 秒后执行下一条命令
+[执行] npx cross-env CUP_ANALYZER_CUP=bundesliga node processors/teamScheduleProcessor.js
+[TeamScheduleProcessor] 正在请求懂球帝最新球队赛程...
+[playerListCrawler] 已写入懂球帝赛程 C:\www\newFoot-master\cup-analyzer\crawler-server\output\151-schedule.json
+  [写入] C:\www\newFoot-master\cup-analyzer\bundesliga\squad\沙尔克04.md
+[TeamScheduleProcessor] 已写入赛程区块: C:\www\newFoot-master\cup-analyzer\bundesliga\squad\沙尔克04.md
+  [写入] C:\www\newFoot-master\cup-analyzer\bundesliga\squad-final\沙尔克04.md
+[TeamScheduleProcessor] 已同步赛程区块至最终名单: C:\www\newFoot-master\cup-analyzer\bundesliga\squad-final\沙尔克04.md
+  [写入] C:\www\newFoot-master\cup-analyzer\bundesliga\teamProfile\Schalke_04\沙尔克04.md
+[TeamScheduleProcessor] 已同步赛程区块至球队画像: C:\www\newFoot-master\cup-analyzer\bundesliga\teamProfile\Schalke_04\沙尔克04.md
+[TeamScheduleProcessor] 已同步未来赛程至球队画像JSON: C:\www\newFoot-master\cup-analyzer\bundesliga\teamProfile\Schalke_04\Schalke_04.json
+[缓冲] 等待 0.5 秒后执行下一条命令
+[执行] npx cross-env CUP_ANALYZER_CUP=bundesliga node processors/squadFinalInitializer.js --team 151
+  [写入] C:\www\newFoot-master\cup-analyzer\bundesliga\squad-final\沙尔克04.md
+[SquadFinalInitializer] 单队初始化完成: 沙尔克04 → C:\www\newFoot-master\cup-analyzer\bundesliga\squad-final\沙尔克04.md
+
+[18/18] 更新 bundesliga 球队 128
+[球探] 已存在 C:\www\newFoot-master\cup-analyzer\crawler-server\output\player_center\128.json，跳过抓取
+[缓冲] 等待 0.5 秒后执行下一条命令
+[执行] npm run crawl:player-list:club -- -w dqd
+
+> cup-analyzer-crawler-server@1.0.0 crawl:player-list:club
+> node crawlers/playerListCrawler.js --with-club -w dqd
+
+[playerListCrawler] 数据源: 懂球帝
+[playerListCrawler] 分析赛季: 2026-2027；名单与联赛统计赛季: 2026/2027（ID 27622）
+[playerListCrawler] 已写入懂球帝赛程 C:\www\newFoot-master\cup-analyzer\crawler-server\output\128-schedule.json
+[playerListCrawler] 懂球帝 1/31: 布勒辛
+[playerListCrawler] 懂球帝 2/31: 巴茨
+[playerListCrawler] 懂球帝 3/31: 莫里茨-尼古拉斯
+[playerListCrawler] 懂球帝 4/31: 奥尔朔夫斯基
+[playerListCrawler] 奥尔朔夫斯基没有赛事赛季 27622 的统计记录，保留统计字段为空
+[playerListCrawler] 懂球帝 5/31: 西佩尔
+[playerListCrawler] 西佩尔没有赛事赛季 27622 的统计记录，保留统计字段为空
+[playerListCrawler] 懂球帝 6/31: 约瑟夫-斯卡利
+[playerListCrawler] 懂球帝 7/31: 卢卡斯-乌尔里希
+[playerListCrawler] 懂球帝 8/31: 凯文-迪克斯
+[playerListCrawler] 懂球帝 9/31: 板仓滉
+[playerListCrawler] 懂球帝 10/31: 桥冈大树
+[playerListCrawler] 懂球帝 11/31: 基亚罗迪亚
+[playerListCrawler] 懂球帝 12/31: 黑罗尔德
+[playerListCrawler] 懂球帝 13/31: 莱什琴斯基
+[playerListCrawler] 懂球帝 14/31: 科诺普利亚
+[playerListCrawler] 懂球帝 15/31: 瓦伊勒-穆赫亚
+[playerListCrawler] 懂球帝 16/31: 诺伊豪斯
+[playerListCrawler] 懂球帝 17/31: 宇野禅斗
+[playerListCrawler] 懂球帝 18/31: 桑德尔
+[playerListCrawler] 懂球帝 19/31: 凯文-施特格尔
+[playerListCrawler] 懂球帝 20/31: 恩格法克​
+[playerListCrawler] 懂球帝 21/31: 卡斯特罗普
+[playerListCrawler] 懂球帝 22/31: 弗里茨-弗莱克
+[playerListCrawler] 懂球帝 23/31: 利奥波德
+[playerListCrawler] 利奥波德没有赛事赛季 27622 的统计记录，保留统计字段为空
+[playerListCrawler] 懂球帝 24/31: 胡戈-博林
+[playerListCrawler] 懂球帝 25/31: 奥诺拉
+[playerListCrawler] 懂球帝 26/31: 哈克
+[playerListCrawler] 懂球帝 27/31: 町野修斗
+[playerListCrawler] 懂球帝 28/31: 莱德伯格
+[playerListCrawler] 懂球帝 29/31: 克莱因丁斯特
+[playerListCrawler] 懂球帝 30/31: 尼古拉斯-库恩
+[playerListCrawler] 懂球帝 31/31: 亚亚-丹法
+主教练: 布勒辛
+
+所有上场球员信息:
+16-桑德尔 13场13首发 0球0助 CB 德国 28 185cm 400万欧元
+29-约瑟夫-斯卡利 13场12首发 3球2助 CB 美国 23 184cm 600万欧元
+36-瓦伊勒-穆赫亚 13场10首发 4球2助 CAM 德国 17 176cm 3000万欧元
+4-凯文-迪克斯 11场10首发 1球0助 CB 印度尼西亚 30 186cm 400万欧元
+10-诺伊豪斯 10场10首发 2球1助 CM 德国 29 185cm 250万欧元
+2-基亚罗迪亚 9场8首发 0球0助 CB 意大利 21 186cm 400万欧元
+47-宇野禅斗 9场8首发 0球2助 CDM 日本 23 176cm 300万欧元
+26-卢卡斯-乌尔里希 8场8首发 0球2助 LB 德国 22 180cm 600万欧元
+18-町野修斗 11场7首发 2球1助 ST 日本 27 185cm 300万欧元
+38-胡戈-博林 9场7首发 2球0助 CM 瑞典 23 179cm 750万欧元
+1-莫里茨-尼古拉斯 7场7首发 0球0助 GK 德国 29 193cm 600万欧元
+25-哈克 10场6首发 1球0助 ST 德国 28 178cm 400万欧元
+9-奥诺拉 9场6首发 2球2助 ST 法国 30 180cm 600万欧元
+33-巴茨 6场6首发 0球0助 GK 德国 35 191cm 40万欧元
+6-板仓滉 7场5首发 0球0助 CB 日本 29 188cm 300万欧元
+14-桥冈大树 6场4首发 0球0助 RB 日本 27 182cm 150万欧元
+17-卡斯特罗普 6场4首发 0球0助 CM 韩国 23 177cm 800万欧元
+3-莱德伯格 10场3首发 1球0助 ST 瑞典 28 187cm 350万欧元
+11-克莱因丁斯特 6场3首发 0球0助 ST 德国 31 194cm 500万欧元
+5-莱什琴斯基 3场2首发 0球0助 CB 波兰 19 191cm 300万欧元
+7-凯文-施特格尔 3场2首发 0球0助 CM 奥地利 33 175cm 150万欧元
+34-恩格法克​ 7场1首发 0球0助 CDM 德国 18 172cm 400万欧元
+20-黑罗尔德 6场1首发 0球0助 LM 德国 23 185cm 300万欧元
+19-尼古拉斯-库恩 3场0首发 0球0助 RM 德国 26 176cm 750万欧元
+27-弗里茨-弗莱克 2场0首发 0球0助 RM 德国 19 172cm 100万欧元
+22-科诺普利亚 1场0首发 0球0助 RM 乌克兰 27 180cm 350万欧元
+39-亚亚-丹法 1场0首发 0球0助 ST 几内亚比绍 19 175cm 25万欧元
+
+[playerListCrawler] 已写入 C:\www\newFoot-master\cup-analyzer\crawler-server\output\player_center\128.json（共 31 人）
+[缓冲] 等待 0.5 秒后执行下一条命令
+[执行] npm run analyze:club-domestic
+
+> cup-analyzer-crawler-server@1.0.0 analyze:club-domestic
+> node analyzers/clubMatchAnalyzer.js
+
+开始分析联赛格式(s/R_*)比赛数据（球员匹配：球衣号）...
+开始分析球队数据...
+分析模式: 联赛赛程(s/R_*) | 球员匹配: 球衣号
+球队序号: 128
+联赛/赛事ID: 8
+开始分析联赛格式(s/R_*)比赛数据（球员匹配：球衣号）...
+球队序号: 128
+读取联赛数据文件: C:\www\newFoot-master\cup-analyzer\bundesliga\data\s8.js
+成功读取联赛数据文件，共有 34 个分组/轮次
+成功读取球队数据，共有 0 支球队
+成功读取联赛赛程数据
+成功读取球队数据，共有 31 名球员
+成功读取球队数据，共有 31 名球员
+共找到 13 场需要分析的比赛
+找到 13 场比赛需要分析
+分析比赛 1/13: 3018793
+分析比赛 2/13: 3018796
+分析比赛 3/13: 3018808
+分析比赛 4/13: 3018815
+分析比赛 5/13: 3018824
+分析比赛 6/13: 3018833
+分析比赛 7/13: 3018848
+找不到匹配的球员: L.斯赫韦斯 (#48), 接下来找名字包含的
+找不到匹配的球员: L.斯赫韦斯 (#48)
+找不到匹配的球员: 乌瓦霍尼耶 (#35), 接下来找名字包含的
+找不到匹配的球员: 乌瓦霍尼耶 (#35)
+分析比赛 8/13: 3018852
+分析比赛 9/13: 3018861
+分析比赛 10/13: 3018870
+分析比赛 11/13: 3018884
+分析比赛 12/13: 3018886
+分析比赛 13/13: 3018894
+成功从JSON文件获取球员信息
+分析结果已保存至 C:\www\newFoot-master\cup-analyzer\crawler-server\output\player_center\128-new.json
+分析完成!
+球队: 门兴格拉德巴赫 (序号:128)
+最常用阵型: 3421
+分析球员数量: 29
+
+所有上场球员信息:
+16-桑德尔(菲利普.桑德) 13场13首发 0球0助 {"CB":7,"CDM":5,"RB":1} 德国 28 185cm 400万欧元
+29-约瑟夫-斯卡利(斯卡利) 12场12首发 3球2助 {"RB":11,"RM":1} 美国 23 184cm 600万欧元
+36-瓦伊勒-穆赫亚(莫希亚) 13场10首发 4球2助 {"LM":9,"CAM":1} 德国 17 176cm 3000万欧元
+4-凯文-迪克斯(迪克斯) 11场10首发 1球0助 {"CB":5,"RCB":4,"LCB":1} 印度尼西亚 30 186cm 400万欧元
+10-诺伊豪斯(F.纽豪斯) 10场10首发 2球1助 {"CDM":9,"LM":1} 德国 29 185cm 250万欧元
+2-基亚罗迪亚(法比奥·奇亚罗迪) 9场8首发 0球0助 {"LCB":7,"CB":1} 意大利 21 186cm 400万欧元
+47-宇野禅斗(宇野 禅斗) 9场8首发 0球2助 {"CDM":8} 日本 23 176cm 300万欧元
+26-卢卡斯-乌尔里希(L·乌尔里希) 8场8首发 0球2助 {"LB":8} 德国 22 180cm 600万欧元
+18-町野修斗 12场7首发 2球1助 {"ST":7} 日本 27 185cm 300万欧元
+38-胡戈-博林(雨果·博林) 9场7首发 2球0助 {"RM":3,"ST":2,"CAM":1,"CDM":1} 瑞典 23 179cm 750万欧元
+1-莫里茨-尼古拉斯(尼古拉斯) 7场7首发 0球0助 {"GK":7} 德国 29 193cm 600万欧元
+25-哈克(罗宾汉克) 10场6首发 1球0助 {"LM":3,"RM":3} 德国 28 178cm 400万欧元
+9-奥诺拉(洪诺拉特) 9场6首发 2球2助 {"RM":6} 法国 30 180cm 600万欧元
+33-巴茨(巴特斯) 6场6首发 0球0助 {"GK":6} 德国 35 191cm 40万欧元
+6-板仓滉 7场5首发 0球0助 {"CB":3,"RCB":2} 日本 29 188cm 300万欧元
+14-桥冈大树 6场4首发 0球0助 {"RCB":3,"RB":1} 日本 27 182cm 150万欧元
+17-卡斯特罗普 6场4首发 0球0助 {"LB":4} 韩国 23 177cm 800万欧元
+3-莱德伯格(I.利德博格) 10场3首发 1球0助 {"ST":3} 瑞典 28 187cm 350万欧元
+11-克莱因丁斯特 6场3首发 0球0助 {"ST":3} 德国 31 194cm 500万欧元
+5-莱什琴斯基(J.莱斯钦斯基) 3场2首发 0球0助 {"CB":1,"LCB":1} 波兰 19 191cm 300万欧元
+7-凯文-施特格尔(斯特格) 3场2首发 0球0助 {"CDM":2} 奥地利 33 175cm 150万欧元
+34-恩格法克​(恩格法克) 7场1首发 0球0助 {"CDM":1} 德国 18 172cm 400万欧元
+20-黑罗尔德(赫罗尔德) 6场1首发 0球0助 {"LB":1} 德国 23 185cm 300万欧元
+19-尼古拉斯-库恩(尼古拉斯库恩) 3场0首发 0球0助 {} 德国 26 176cm 750万欧元
+27-弗里茨-弗莱克(弗莱克) 2场0首发 0球0助 {} 德国 19 172cm 100万欧元
+22-科诺普利亚 1场0首发 0球0助 {} 乌克兰 27 180cm 350万欧元
+39-亚亚-丹法(丹发) 1场0首发 0球0助 {} 几内亚比绍 19 175cm 25万欧元
+
+推荐首发阵容: 1-莫里茨-尼古拉斯(尼古拉斯)/16-桑德尔(菲利普.桑德)，26-卢卡斯-乌尔里希(L·乌尔里希)，29-约瑟夫-斯卡利(斯卡利)/10-诺伊豪斯(F.纽豪斯)，47-宇野禅斗(宇野 禅斗)，36-瓦伊勒-穆赫亚(莫希亚)，38-胡戈-博林(雨果·博林)/18-町野修斗
+[缓冲] 等待 0.5 秒后执行下一条命令
+[执行] npx cross-env CUP_ANALYZER_CUP=bundesliga node processors/leagueSquadProcessor.js
+  [写入] C:\www\newFoot-master\cup-analyzer\bundesliga\squad\门兴格拉德巴赫.md
+[LeagueSquadProcessor] 已写入: C:\www\newFoot-master\cup-analyzer\bundesliga\squad\门兴格拉德巴赫.md
+[缓冲] 等待 0.5 秒后执行下一条命令
+[执行] npx cross-env CUP_ANALYZER_CUP=bundesliga node processors/teamScheduleProcessor.js
+[TeamScheduleProcessor] 正在请求懂球帝最新球队赛程...
+[playerListCrawler] 已写入懂球帝赛程 C:\www\newFoot-master\cup-analyzer\crawler-server\output\128-schedule.json
+  [写入] C:\www\newFoot-master\cup-analyzer\bundesliga\squad\门兴格拉德巴赫.md
+[TeamScheduleProcessor] 已写入赛程区块: C:\www\newFoot-master\cup-analyzer\bundesliga\squad\门兴格拉德巴赫.md
+  [写入] C:\www\newFoot-master\cup-analyzer\bundesliga\squad-final\门兴格拉德巴赫.md
+[TeamScheduleProcessor] 已同步赛程区块至最终名单: C:\www\newFoot-master\cup-analyzer\bundesliga\squad-final\门兴格拉德巴赫.md
+  [写入] C:\www\newFoot-master\cup-analyzer\bundesliga\teamProfile\Borussia_Monchengladbach\门兴格拉德巴赫.md
+[TeamScheduleProcessor] 已同步赛程区块至球队画像: C:\www\newFoot-master\cup-analyzer\bundesliga\teamProfile\Borussia_Monchengladbach\门兴格拉德巴赫.md
+[TeamScheduleProcessor] 已同步未来赛程至球队画像JSON: C:\www\newFoot-master\cup-analyzer\bundesliga\teamProfile\Borussia_Monchengladbach\Borussia_Monchengladbach.json
+[缓冲] 等待 0.5 秒后执行下一条命令
+[执行] npx cross-env CUP_ANALYZER_CUP=bundesliga node processors/squadFinalInitializer.js --team 128
+  [写入] C:\www\newFoot-master\cup-analyzer\bundesliga\squad-final\门兴格拉德巴赫.md
+[SquadFinalInitializer] 单队初始化完成: 门兴格拉德巴赫 → C:\www\newFoot-master\cup-analyzer\bundesliga\squad-final\门兴格拉德巴赫.md
+
+批量更新结果：
+┌─────────┬──────────────┬────────────┬─────────┐
+│ (index) │ leagueSlug   │ teamSerial │ success │
+├─────────┼──────────────┼────────────┼─────────┤
+│ 0       │ 'bundesliga' │ '88'       │ true    │
+│ 1       │ 'bundesliga' │ '132'      │ true    │
+│ 2       │ 'bundesliga' │ '1076'     │ true    │
+│ 3       │ 'bundesliga' │ '160'      │ true    │
+│ 4       │ 'bundesliga' │ '162'      │ true    │
+│ 5       │ 'bundesliga' │ '490'      │ true    │
+│ 6       │ 'bundesliga' │ '1135'     │ true    │
+│ 7       │ 'bundesliga' │ '1720'     │ true    │
+│ 8       │ 'bundesliga' │ '165'      │ true    │
+│ 9       │ 'bundesliga' │ '423'      │ true    │
+│ 10      │ 'bundesliga' │ '13201'    │ true    │
+│ 11      │ 'bundesliga' │ '99'       │ true    │
+│ 12      │ 'bundesliga' │ '172'      │ true    │
+│ 13      │ 'bundesliga' │ '155'      │ true    │
+│ 14      │ 'bundesliga' │ '1087'     │ true    │
+│ 15      │ 'bundesliga' │ '1078'     │ true    │
+│ 16      │ 'bundesliga' │ '151'      │ true    │
+│ 17      │ 'bundesliga' │ '128'      │ true    │
+└─────────┴──────────────┴────────────┴─────────┘
+
+[1/18] 更新 bundesliga 球队 88 画像
+[执行] npx cross-env CUP_ANALYZER_CUP=bundesliga node processors/teamProfileGenerator.js --team 88
+  [写入] C:\www\newFoot-master\cup-analyzer\bundesliga\teamProfile\Bayern_Munchen\拜仁慕尼黑.md
+[TeamProfileGenerator] 待补数据 3 项：见 C:\www\newFoot-master\cup-analyzer\bundesliga\teamProfile\Bayern_Munchen\拜仁慕尼黑.md 末尾；补齐后重新运行画像命令。
+  [写入] C:\www\newFoot-master\cup-analyzer\bundesliga\squad-final\拜仁慕尼黑.md
+[TeamProfileGenerator] 已同步 squad-final 统计摘要: C:\www\newFoot-master\cup-analyzer\bundesliga\squad-final\拜仁慕尼黑.md
+[TeamProfileGenerator] 单队画像完成: 拜仁慕尼黑 → C:\www\newFoot-master\cup-analyzer\bundesliga\teamProfile\Bayern_Munchen\拜仁慕尼黑.md（来源: final）
+[TeamProfileGenerator] 请补充 3 项数据：见 C:\www\newFoot-master\cup-analyzer\bundesliga\teamProfile\Bayern_Munchen\拜仁慕尼黑.md 末尾，然后重新生成。
+
+[2/18] 更新 bundesliga 球队 132 画像
+[执行] npx cross-env CUP_ANALYZER_CUP=bundesliga node processors/teamProfileGenerator.js --team 132
+  [写入] C:\www\newFoot-master\cup-analyzer\bundesliga\teamProfile\Werder_Bremen\云达不莱梅.md
+[TeamProfileGenerator] 待补数据 20 项：见 C:\www\newFoot-master\cup-analyzer\bundesliga\teamProfile\Werder_Bremen\云达不莱梅.md 末尾；补齐后重新运行画像命令。
+  [写入] C:\www\newFoot-master\cup-analyzer\bundesliga\squad-final\云达不莱梅.md
+[TeamProfileGenerator] 已同步 squad-final 统计摘要: C:\www\newFoot-master\cup-analyzer\bundesliga\squad-final\云达不莱梅.md
+[TeamProfileGenerator] 单队画像完成: 云达不莱梅 → C:\www\newFoot-master\cup-analyzer\bundesliga\teamProfile\Werder_Bremen\云达不莱梅.md（来源: final）
+[TeamProfileGenerator] 请补充 20 项数据：见 C:\www\newFoot-master\cup-analyzer\bundesliga\teamProfile\Werder_Bremen\云达不莱梅.md 末尾，然后重新生成。
+
+[3/18] 更新 bundesliga 球队 1076 画像
+[执行] npx cross-env CUP_ANALYZER_CUP=bundesliga node processors/teamProfileGenerator.js --team 1076
+  [写入] C:\www\newFoot-master\cup-analyzer\bundesliga\teamProfile\SV_Elversberg\埃尔沃斯贝格.md
+[TeamProfileGenerator] 待补数据 17 项：见 C:\www\newFoot-master\cup-analyzer\bundesliga\teamProfile\SV_Elversberg\埃尔沃斯贝格.md 末尾；补齐后重新运行画像命令。
+  [写入] C:\www\newFoot-master\cup-analyzer\bundesliga\squad-final\埃尔沃斯贝格.md
+[TeamProfileGenerator] 已同步 squad-final 统计摘要: C:\www\newFoot-master\cup-analyzer\bundesliga\squad-final\埃尔沃斯贝格.md
+[TeamProfileGenerator] 单队画像完成: 埃尔沃斯贝格 → C:\www\newFoot-master\cup-analyzer\bundesliga\teamProfile\SV_Elversberg\埃尔沃斯贝格.md（来源: final）
+[TeamProfileGenerator] 请补充 17 项数据：见 C:\www\newFoot-master\cup-analyzer\bundesliga\teamProfile\SV_Elversberg\埃尔沃斯贝格.md 末尾，然后重新生成。
+
+[4/18] 更新 bundesliga 球队 160 画像
+[执行] npx cross-env CUP_ANALYZER_CUP=bundesliga node processors/teamProfileGenerator.js --team 160
+  [写入] C:\www\newFoot-master\cup-analyzer\bundesliga\teamProfile\Hamburger_SV\汉堡.md
+[TeamProfileGenerator] 待补数据 10 项：见 C:\www\newFoot-master\cup-analyzer\bundesliga\teamProfile\Hamburger_SV\汉堡.md 末尾；补齐后重新运行画像命令。
+  [写入] C:\www\newFoot-master\cup-analyzer\bundesliga\squad-final\汉堡.md
+[TeamProfileGenerator] 已同步 squad-final 统计摘要: C:\www\newFoot-master\cup-analyzer\bundesliga\squad-final\汉堡.md
+[TeamProfileGenerator] 单队画像完成: 汉堡 → C:\www\newFoot-master\cup-analyzer\bundesliga\teamProfile\Hamburger_SV\汉堡.md（来源: final）
+[TeamProfileGenerator] 请补充 10 项数据：见 C:\www\newFoot-master\cup-analyzer\bundesliga\teamProfile\Hamburger_SV\汉堡.md 末尾，然后重新生成。
+
+[5/18] 更新 bundesliga 球队 162 画像
+[执行] npx cross-env CUP_ANALYZER_CUP=bundesliga node processors/teamProfileGenerator.js --team 162
+  [写入] C:\www\newFoot-master\cup-analyzer\bundesliga\teamProfile\FSV_Mainz_05\美因茨.md
+[TeamProfileGenerator] 待补数据 8 项：见 C:\www\newFoot-master\cup-analyzer\bundesliga\teamProfile\FSV_Mainz_05\美因茨.md 末尾；补齐后重新运行画像命令。
+  [写入] C:\www\newFoot-master\cup-analyzer\bundesliga\squad-final\美因茨.md
+[TeamProfileGenerator] 已同步 squad-final 统计摘要: C:\www\newFoot-master\cup-analyzer\bundesliga\squad-final\美因茨.md
+[TeamProfileGenerator] 单队画像完成: 美因茨 → C:\www\newFoot-master\cup-analyzer\bundesliga\teamProfile\FSV_Mainz_05\美因茨.md（来源: final）
+[TeamProfileGenerator] 请补充 8 项数据：见 C:\www\newFoot-master\cup-analyzer\bundesliga\teamProfile\FSV_Mainz_05\美因茨.md 末尾，然后重新生成。
+
+[6/18] 更新 bundesliga 球队 490 画像
+[执行] npx cross-env CUP_ANALYZER_CUP=bundesliga node processors/teamProfileGenerator.js --team 490
+  [写入] C:\www\newFoot-master\cup-analyzer\bundesliga\teamProfile\FC_Koln\科隆.md
+[TeamProfileGenerator] 待补数据 12 项：见 C:\www\newFoot-master\cup-analyzer\bundesliga\teamProfile\FC_Koln\科隆.md 末尾；补齐后重新运行画像命令。
+  [写入] C:\www\newFoot-master\cup-analyzer\bundesliga\squad-final\科隆.md
+[TeamProfileGenerator] 已同步 squad-final 统计摘要: C:\www\newFoot-master\cup-analyzer\bundesliga\squad-final\科隆.md
+[TeamProfileGenerator] 单队画像完成: 科隆 → C:\www\newFoot-master\cup-analyzer\bundesliga\teamProfile\FC_Koln\科隆.md（来源: final）
+[TeamProfileGenerator] 请补充 12 项数据：见 C:\www\newFoot-master\cup-analyzer\bundesliga\teamProfile\FC_Koln\科隆.md 末尾，然后重新生成。
+
+[7/18] 更新 bundesliga 球队 1135 画像
+[执行] npx cross-env CUP_ANALYZER_CUP=bundesliga node processors/teamProfileGenerator.js --team 1135
+  [写入] C:\www\newFoot-master\cup-analyzer\bundesliga\teamProfile\Augsburg\奥格斯堡.md
+[TeamProfileGenerator] 待补数据 14 项：见 C:\www\newFoot-master\cup-analyzer\bundesliga\teamProfile\Augsburg\奥格斯堡.md 末尾；补齐后重新运行画像命令。
+  [写入] C:\www\newFoot-master\cup-analyzer\bundesliga\squad-final\奥格斯堡.md
+[TeamProfileGenerator] 已同步 squad-final 统计摘要: C:\www\newFoot-master\cup-analyzer\bundesliga\squad-final\奥格斯堡.md
+[TeamProfileGenerator] 单队画像完成: 奥格斯堡 → C:\www\newFoot-master\cup-analyzer\bundesliga\teamProfile\Augsburg\奥格斯堡.md（来源: final）
+[TeamProfileGenerator] 请补充 14 项数据：见 C:\www\newFoot-master\cup-analyzer\bundesliga\teamProfile\Augsburg\奥格斯堡.md 末尾，然后重新生成。
+
+[8/18] 更新 bundesliga 球队 1720 画像
+[执行] npx cross-env CUP_ANALYZER_CUP=bundesliga node processors/teamProfileGenerator.js --team 1720
+  [写入] C:\www\newFoot-master\cup-analyzer\bundesliga\teamProfile\SC_Paderborn_07\帕德博恩.md
+[TeamProfileGenerator] 待补数据 29 项：见 C:\www\newFoot-master\cup-analyzer\bundesliga\teamProfile\SC_Paderborn_07\帕德博恩.md 末尾；补齐后重新运行画像命令。
+  [写入] C:\www\newFoot-master\cup-analyzer\bundesliga\squad-final\帕德博恩.md
+[TeamProfileGenerator] 已同步 squad-final 统计摘要: C:\www\newFoot-master\cup-analyzer\bundesliga\squad-final\帕德博恩.md
+[TeamProfileGenerator] 单队画像完成: 帕德博恩 → C:\www\newFoot-master\cup-analyzer\bundesliga\teamProfile\SC_Paderborn_07\帕德博恩.md（来源: final）
+[TeamProfileGenerator] 请补充 29 项数据：见 C:\www\newFoot-master\cup-analyzer\bundesliga\teamProfile\SC_Paderborn_07\帕德博恩.md 末尾，然后重新生成。
+
+[9/18] 更新 bundesliga 球队 165 画像
+[执行] npx cross-env CUP_ANALYZER_CUP=bundesliga node processors/teamProfileGenerator.js --team 165
+  [写入] C:\www\newFoot-master\cup-analyzer\bundesliga\teamProfile\Bayer_Leverkusen\勒沃库森.md
+[TeamProfileGenerator] 待补数据 15 项：见 C:\www\newFoot-master\cup-analyzer\bundesliga\teamProfile\Bayer_Leverkusen\勒沃库森.md 末尾；补齐后重新运行画像命令。
+  [写入] C:\www\newFoot-master\cup-analyzer\bundesliga\squad-final\勒沃库森.md
+[TeamProfileGenerator] 已同步 squad-final 统计摘要: C:\www\newFoot-master\cup-analyzer\bundesliga\squad-final\勒沃库森.md
+[TeamProfileGenerator] 单队画像完成: 勒沃库森 → C:\www\newFoot-master\cup-analyzer\bundesliga\teamProfile\Bayer_Leverkusen\勒沃库森.md（来源: final）
+[TeamProfileGenerator] 请补充 15 项数据：见 C:\www\newFoot-master\cup-analyzer\bundesliga\teamProfile\Bayer_Leverkusen\勒沃库森.md 末尾，然后重新生成。
+
+[10/18] 更新 bundesliga 球队 423 画像
+[执行] npx cross-env CUP_ANALYZER_CUP=bundesliga node processors/teamProfileGenerator.js --team 423
+  [写入] C:\www\newFoot-master\cup-analyzer\bundesliga\teamProfile\Eintracht_Frankfurt\法兰克福.md
+[TeamProfileGenerator] 待补数据 15 项：见 C:\www\newFoot-master\cup-analyzer\bundesliga\teamProfile\Eintracht_Frankfurt\法兰克福.md 末尾；补齐后重新运行画像命令。
+  [写入] C:\www\newFoot-master\cup-analyzer\bundesliga\squad-final\法兰克福.md
+[TeamProfileGenerator] 已同步 squad-final 统计摘要: C:\www\newFoot-master\cup-analyzer\bundesliga\squad-final\法兰克福.md
+[TeamProfileGenerator] 单队画像完成: 法兰克福 → C:\www\newFoot-master\cup-analyzer\bundesliga\teamProfile\Eintracht_Frankfurt\法兰克福.md（来源: final）
+[TeamProfileGenerator] 请补充 15 项数据：见 C:\www\newFoot-master\cup-analyzer\bundesliga\teamProfile\Eintracht_Frankfurt\法兰克福.md 末尾，然后重新生成。
+
+[11/18] 更新 bundesliga 球队 13201 画像
+[执行] npx cross-env CUP_ANALYZER_CUP=bundesliga node processors/teamProfileGenerator.js --team 13201
+  [写入] C:\www\newFoot-master\cup-analyzer\bundesliga\teamProfile\RB_Leipzig\RB莱比锡.md
+[TeamProfileGenerator] 待补数据 9 项：见 C:\www\newFoot-master\cup-analyzer\bundesliga\teamProfile\RB_Leipzig\RB莱比锡.md 末尾；补齐后重新运行画像命令。
+  [写入] C:\www\newFoot-master\cup-analyzer\bundesliga\squad-final\RB莱比锡.md
+[TeamProfileGenerator] 已同步 squad-final 统计摘要: C:\www\newFoot-master\cup-analyzer\bundesliga\squad-final\RB莱比锡.md
+[TeamProfileGenerator] 单队画像完成: RB莱比锡 → C:\www\newFoot-master\cup-analyzer\bundesliga\teamProfile\RB_Leipzig\RB莱比锡.md（来源: final）
+[TeamProfileGenerator] 请补充 9 项数据：见 C:\www\newFoot-master\cup-analyzer\bundesliga\teamProfile\RB_Leipzig\RB莱比锡.md 末尾，然后重新生成。
+
+[12/18] 更新 bundesliga 球队 99 画像
+[执行] npx cross-env CUP_ANALYZER_CUP=bundesliga node processors/teamProfileGenerator.js --team 99
+  [写入] C:\www\newFoot-master\cup-analyzer\bundesliga\teamProfile\Borussia_Dortmund\多特蒙德.md
+[TeamProfileGenerator] 待补数据 16 项：见 C:\www\newFoot-master\cup-analyzer\bundesliga\teamProfile\Borussia_Dortmund\多特蒙德.md 末尾；补齐后重新运行画像命令。
+  [写入] C:\www\newFoot-master\cup-analyzer\bundesliga\squad-final\多特蒙德.md
+[TeamProfileGenerator] 已同步 squad-final 统计摘要: C:\www\newFoot-master\cup-analyzer\bundesliga\squad-final\多特蒙德.md
+[TeamProfileGenerator] 单队画像完成: 多特蒙德 → C:\www\newFoot-master\cup-analyzer\bundesliga\teamProfile\Borussia_Dortmund\多特蒙德.md（来源: final）
+[TeamProfileGenerator] 请补充 16 项数据：见 C:\www\newFoot-master\cup-analyzer\bundesliga\teamProfile\Borussia_Dortmund\多特蒙德.md 末尾，然后重新生成。
+
+[13/18] 更新 bundesliga 球队 172 画像
+[执行] npx cross-env CUP_ANALYZER_CUP=bundesliga node processors/teamProfileGenerator.js --team 172
+  [写入] C:\www\newFoot-master\cup-analyzer\bundesliga\teamProfile\SC_Freiburg\弗赖堡.md
+[TeamProfileGenerator] 待补数据 8 项：见 C:\www\newFoot-master\cup-analyzer\bundesliga\teamProfile\SC_Freiburg\弗赖堡.md 末尾；补齐后重新运行画像命令。
+  [写入] C:\www\newFoot-master\cup-analyzer\bundesliga\squad-final\弗赖堡.md
+[TeamProfileGenerator] 已同步 squad-final 统计摘要: C:\www\newFoot-master\cup-analyzer\bundesliga\squad-final\弗赖堡.md
+[TeamProfileGenerator] 单队画像完成: 弗赖堡 → C:\www\newFoot-master\cup-analyzer\bundesliga\teamProfile\SC_Freiburg\弗赖堡.md（来源: final）
+[TeamProfileGenerator] 请补充 8 项数据：见 C:\www\newFoot-master\cup-analyzer\bundesliga\teamProfile\SC_Freiburg\弗赖堡.md 末尾，然后重新生成。
+
+[14/18] 更新 bundesliga 球队 155 画像
+[执行] npx cross-env CUP_ANALYZER_CUP=bundesliga node processors/teamProfileGenerator.js --team 155
+  [写入] C:\www\newFoot-master\cup-analyzer\bundesliga\teamProfile\VfB_Stuttgart\斯图加特.md
+[TeamProfileGenerator] 待补数据 16 项：见 C:\www\newFoot-master\cup-analyzer\bundesliga\teamProfile\VfB_Stuttgart\斯图加特.md 末尾；补齐后重新运行画像命令。
+  [写入] C:\www\newFoot-master\cup-analyzer\bundesliga\squad-final\斯图加特.md
+[TeamProfileGenerator] 已同步 squad-final 统计摘要: C:\www\newFoot-master\cup-analyzer\bundesliga\squad-final\斯图加特.md
+[TeamProfileGenerator] 单队画像完成: 斯图加特 → C:\www\newFoot-master\cup-analyzer\bundesliga\teamProfile\VfB_Stuttgart\斯图加特.md（来源: final）
+[TeamProfileGenerator] 请补充 16 项数据：见 C:\www\newFoot-master\cup-analyzer\bundesliga\teamProfile\VfB_Stuttgart\斯图加特.md 末尾，然后重新生成。
+
+[15/18] 更新 bundesliga 球队 1087 画像
+[执行] npx cross-env CUP_ANALYZER_CUP=bundesliga node processors/teamProfileGenerator.js --team 1087
+  [写入] C:\www\newFoot-master\cup-analyzer\bundesliga\teamProfile\Union_Berlin\柏林联合.md
+[TeamProfileGenerator] 待补数据 14 项：见 C:\www\newFoot-master\cup-analyzer\bundesliga\teamProfile\Union_Berlin\柏林联合.md 末尾；补齐后重新运行画像命令。
+  [写入] C:\www\newFoot-master\cup-analyzer\bundesliga\squad-final\柏林联合.md
+[TeamProfileGenerator] 已同步 squad-final 统计摘要: C:\www\newFoot-master\cup-analyzer\bundesliga\squad-final\柏林联合.md
+[TeamProfileGenerator] 单队画像完成: 柏林联合 → C:\www\newFoot-master\cup-analyzer\bundesliga\teamProfile\Union_Berlin\柏林联合.md（来源: final）
+[TeamProfileGenerator] 请补充 14 项数据：见 C:\www\newFoot-master\cup-analyzer\bundesliga\teamProfile\Union_Berlin\柏林联合.md 末尾，然后重新生成。
+
+[16/18] 更新 bundesliga 球队 1078 画像
+[执行] npx cross-env CUP_ANALYZER_CUP=bundesliga node processors/teamProfileGenerator.js --team 1078
+  [写入] C:\www\newFoot-master\cup-analyzer\bundesliga\teamProfile\TSG_Hoffenheim\霍芬海姆.md
+[TeamProfileGenerator] 待补数据 12 项：见 C:\www\newFoot-master\cup-analyzer\bundesliga\teamProfile\TSG_Hoffenheim\霍芬海姆.md 末尾；补齐后重新运行画像命令。
+  [写入] C:\www\newFoot-master\cup-analyzer\bundesliga\squad-final\霍芬海姆.md
+[TeamProfileGenerator] 已同步 squad-final 统计摘要: C:\www\newFoot-master\cup-analyzer\bundesliga\squad-final\霍芬海姆.md
+[TeamProfileGenerator] 单队画像完成: 霍芬海姆 → C:\www\newFoot-master\cup-analyzer\bundesliga\teamProfile\TSG_Hoffenheim\霍芬海姆.md（来源: final）
+[TeamProfileGenerator] 请补充 12 项数据：见 C:\www\newFoot-master\cup-analyzer\bundesliga\teamProfile\TSG_Hoffenheim\霍芬海姆.md 末尾，然后重新生成。
+
+[17/18] 更新 bundesliga 球队 151 画像
+[执行] npx cross-env CUP_ANALYZER_CUP=bundesliga node processors/teamProfileGenerator.js --team 151
+  [写入] C:\www\newFoot-master\cup-analyzer\bundesliga\teamProfile\Schalke_04\沙尔克04.md
+[TeamProfileGenerator] 待补数据 4 项：见 C:\www\newFoot-master\cup-analyzer\bundesliga\teamProfile\Schalke_04\沙尔克04.md 末尾；补齐后重新运行画像命令。
+  [写入] C:\www\newFoot-master\cup-analyzer\bundesliga\squad-final\沙尔克04.md
+[TeamProfileGenerator] 已同步 squad-final 统计摘要: C:\www\newFoot-master\cup-analyzer\bundesliga\squad-final\沙尔克04.md
+[TeamProfileGenerator] 单队画像完成: 沙尔克04 → C:\www\newFoot-master\cup-analyzer\bundesliga\teamProfile\Schalke_04\沙尔克04.md（来源: final）
+[TeamProfileGenerator] 请补充 4 项数据：见 C:\www\newFoot-master\cup-analyzer\bundesliga\teamProfile\Schalke_04\沙尔克04.md 末尾，然后重新生成。
+
+[18/18] 更新 bundesliga 球队 128 画像
+[执行] npx cross-env CUP_ANALYZER_CUP=bundesliga node processors/teamProfileGenerator.js --team 128
+  [写入] C:\www\newFoot-master\cup-analyzer\bundesliga\teamProfile\Borussia_Monchengladbach\门兴格拉德巴赫.md
+[TeamProfileGenerator] 待补数据 4 项：见 C:\www\newFoot-master\cup-analyzer\bundesliga\teamProfile\Borussia_Monchengladbach\门兴格拉德巴赫.md 末尾；补齐后重新运行画像命令。
+  [写入] C:\www\newFoot-master\cup-analyzer\bundesliga\squad-final\门兴格拉德巴赫.md
+[TeamProfileGenerator] 已同步 squad-final 统计摘要: C:\www\newFoot-master\cup-analyzer\bundesliga\squad-final\门兴格拉德巴赫.md
+[TeamProfileGenerator] 单队画像完成: 门兴格拉德巴赫 → C:\www\newFoot-master\cup-analyzer\bundesliga\teamProfile\Borussia_Monchengladbach\门兴格拉德巴赫.md（来源: final）
+[TeamProfileGenerator] 请补充 4 项数据：见 C:\www\newFoot-master\cup-analyzer\bundesliga\teamProfile\Borussia_Monchengladbach\门兴格拉德巴赫.md 末尾，然后重新生成。
+
+批量更新画像结果：
+┌─────────┬──────────────┬────────────┬─────────┐
+│ (index) │ leagueSlug   │ teamSerial │ success │
+├─────────┼──────────────┼────────────┼─────────┤
+│ 0       │ 'bundesliga' │ '88'       │ true    │
+│ 1       │ 'bundesliga' │ '132'      │ true    │
+│ 2       │ 'bundesliga' │ '1076'     │ true    │
+│ 3       │ 'bundesliga' │ '160'      │ true    │
+│ 4       │ 'bundesliga' │ '162'      │ true    │
+│ 5       │ 'bundesliga' │ '490'      │ true    │
+│ 6       │ 'bundesliga' │ '1135'     │ true    │
+│ 7       │ 'bundesliga' │ '1720'     │ true    │
+│ 8       │ 'bundesliga' │ '165'      │ true    │
+│ 9       │ 'bundesliga' │ '423'      │ true    │
+│ 10      │ 'bundesliga' │ '13201'    │ true    │
+│ 11      │ 'bundesliga' │ '99'       │ true    │
+│ 12      │ 'bundesliga' │ '172'      │ true    │
+│ 13      │ 'bundesliga' │ '155'      │ true    │
+│ 14      │ 'bundesliga' │ '1087'     │ true    │
+│ 15      │ 'bundesliga' │ '1078'     │ true    │
+│ 16      │ 'bundesliga' │ '151'      │ true    │
+│ 17      │ 'bundesliga' │ '128'      │ true    │
+└─────────┴──────────────┴────────────┴─────────┘

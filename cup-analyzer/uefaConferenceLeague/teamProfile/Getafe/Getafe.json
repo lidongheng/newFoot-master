@@ -1004,21 +1004,12 @@
         "opponentScore": "",
         "teamPenaltyScore": "",
         "opponentPenaltyScore": "",
-        "startTime": "2027-01-11 00:00:00",
-        "status": "Uncertain"
+        "startTime": "2027-01-09 04:00:00",
+        "status": "Fixture"
       }
     ]
   },
   "injured": [
-    {
-      "number": "17",
-      "name": "费梅尼亚",
-      "reason": "受伤",
-      "reasonClass": "reason_injured",
-      "personId": "42388",
-      "status": "injured",
-      "source": "dongqiudi"
-    },
     {
       "number": "14",
       "name": "卡瓦哈尔",
@@ -1045,18 +1036,19 @@
       "personId": "227767",
       "status": "injured",
       "source": "dongqiudi"
-    },
+    }
+  ],
+  "doubtful": [
     {
       "number": "11",
       "name": "拉蒙-特拉茨",
-      "reason": "受伤",
-      "reasonClass": "reason_injured",
+      "reason": "待定",
+      "reasonClass": "reason_doubtful",
       "personId": "528154",
-      "status": "injured",
+      "status": "doubtful",
       "source": "dongqiudi"
     }
   ],
-  "doubtful": [],
   "sourceFiles": {
     "squad": "C:\\www\\newFoot-master\\cup-analyzer\\uefaConferenceLeague\\squad-final\\赫塔菲.md",
     "rawPlayers": "C:\\www\\newFoot-master\\cup-analyzer\\crawler-server\\output\\player_center\\98.json",

@@ -1,0 +1,201 @@
+// 指定复跑：德甲第14轮（18 队，9 场 × 主客，赛程 2026-12-19~21；联赛格式 isNation:false + matchByName:false）。
+const targets = [
+  {
+    leagueSerial: '8',
+    leagueSlug: 'bundesliga',
+    season: '2026-2027',
+    teamSerial: '88', // 拜仁慕尼黑（主队）vs 云达不莱梅｜德甲第14轮
+    matchTime: '2026-12-19 03:30:00',
+    roundSerial: '14',
+    isNation: false,
+    matchByName: false,
+    teamChineseName: '拜仁慕尼黑',
+  },
+  {
+    leagueSerial: '8',
+    leagueSlug: 'bundesliga',
+    season: '2026-2027',
+    teamSerial: '132', // 云达不莱梅（客队）vs 拜仁慕尼黑｜德甲第14轮
+    matchTime: '2026-12-19 03:30:00',
+    roundSerial: '14',
+    isNation: false,
+    matchByName: false,
+    teamChineseName: '云达不莱梅',
+  },
+  {
+    leagueSerial: '8',
+    leagueSlug: 'bundesliga',
+    season: '2026-2027',
+    teamSerial: '1076', // 埃尔沃斯贝格（主队）vs 汉堡｜德甲第14轮
+    matchTime: '2026-12-19 22:30:00',
+    roundSerial: '14',
+    isNation: false,
+    matchByName: false,
+    teamChineseName: '埃尔沃斯贝格',
+  },
+  {
+    leagueSerial: '8',
+    leagueSlug: 'bundesliga',
+    season: '2026-2027',
+    teamSerial: '160', // 汉堡（客队）vs 埃尔沃斯贝格｜德甲第14轮
+    matchTime: '2026-12-19 22:30:00',
+    roundSerial: '14',
+    isNation: false,
+    matchByName: false,
+    teamChineseName: '汉堡',
+  },
+  {
+    leagueSerial: '8',
+    leagueSlug: 'bundesliga',
+    season: '2026-2027',
+    teamSerial: '162', // 美因茨（主队）vs 科隆｜德甲第14轮
+    matchTime: '2026-12-19 22:30:00',
+    roundSerial: '14',
+    isNation: false,
+    matchByName: false,
+    teamChineseName: '美因茨',
+  },
+  {
+    leagueSerial: '8',
+    leagueSlug: 'bundesliga',
+    season: '2026-2027',
+    teamSerial: '490', // 科隆（客队）vs 美因茨｜德甲第14轮
+    matchTime: '2026-12-19 22:30:00',
+    roundSerial: '14',
+    isNation: false,
+    matchByName: false,
+    teamChineseName: '科隆',
+  },
+  {
+    leagueSerial: '8',
+    leagueSlug: 'bundesliga',
+    season: '2026-2027',
+    teamSerial: '1135', // 奥格斯堡（主队）vs 帕德博恩｜德甲第14轮
+    matchTime: '2026-12-19 22:30:00',
+    roundSerial: '14',
+    isNation: false,
+    matchByName: false,
+    teamChineseName: '奥格斯堡',
+  },
+  {
+    leagueSerial: '8',
+    leagueSlug: 'bundesliga',
+    season: '2026-2027',
+    teamSerial: '1720', // 帕德博恩（客队）vs 奥格斯堡｜德甲第14轮
+    matchTime: '2026-12-19 22:30:00',
+    roundSerial: '14',
+    isNation: false,
+    matchByName: false,
+    teamChineseName: '帕德博恩',
+  },
+  {
+    leagueSerial: '8',
+    leagueSlug: 'bundesliga',
+    season: '2026-2027',
+    teamSerial: '165', // 勒沃库森（主队）vs 法兰克福｜德甲第14轮
+    matchTime: '2026-12-19 22:30:00',
+    roundSerial: '14',
+    isNation: false,
+    matchByName: false,
+    teamChineseName: '勒沃库森',
+  },
+  {
+    leagueSerial: '8',
+    leagueSlug: 'bundesliga',
+    season: '2026-2027',
+    teamSerial: '423', // 法兰克福（客队）vs 勒沃库森｜德甲第14轮
+    matchTime: '2026-12-19 22:30:00',
+    roundSerial: '14',
+    isNation: false,
+    matchByName: false,
+    teamChineseName: '法兰克福',
+  },
+  {
+    leagueSerial: '8',
+    leagueSlug: 'bundesliga',
+    season: '2026-2027',
+    teamSerial: '13201', // RB莱比锡（主队）vs 多特蒙德｜德甲第14轮
+    matchTime: '2026-12-20 01:30:00',
+    roundSerial: '14',
+    isNation: false,
+    matchByName: false,
+    teamChineseName: 'RB莱比锡',
+  },
+  {
+    leagueSerial: '8',
+    leagueSlug: 'bundesliga',
+    season: '2026-2027',
+    teamSerial: '99', // 多特蒙德（客队）vs RB莱比锡｜德甲第14轮
+    matchTime: '2026-12-20 01:30:00',
+    roundSerial: '14',
+    isNation: false,
+    matchByName: false,
+    teamChineseName: '多特蒙德',
+  },
+  {
+    leagueSerial: '8',
+    leagueSlug: 'bundesliga',
+    season: '2026-2027',
+    teamSerial: '172', // 弗赖堡（主队）vs 斯图加特｜德甲第14轮
+    matchTime: '2026-12-20 22:30:00',
+    roundSerial: '14',
+    isNation: false,
+    matchByName: false,
+    teamChineseName: '弗赖堡',
+  },
+  {
+    leagueSerial: '8',
+    leagueSlug: 'bundesliga',
+    season: '2026-2027',
+    teamSerial: '155', // 斯图加特（客队）vs 弗赖堡｜德甲第14轮
+    matchTime: '2026-12-20 22:30:00',
+    roundSerial: '14',
+    isNation: false,
+    matchByName: false,
+    teamChineseName: '斯图加特',
+  },
+  {
+    leagueSerial: '8',
+    leagueSlug: 'bundesliga',
+    season: '2026-2027',
+    teamSerial: '1087', // 柏林联合（主队）vs 霍芬海姆｜德甲第14轮
+    matchTime: '2026-12-21 00:30:00',
+    roundSerial: '14',
+    isNation: false,
+    matchByName: false,
+    teamChineseName: '柏林联合',
+  },
+  {
+    leagueSerial: '8',
+    leagueSlug: 'bundesliga',
+    season: '2026-2027',
+    teamSerial: '1078', // 霍芬海姆（客队）vs 柏林联合｜德甲第14轮
+    matchTime: '2026-12-21 00:30:00',
+    roundSerial: '14',
+    isNation: false,
+    matchByName: false,
+    teamChineseName: '霍芬海姆',
+  },
+  {
+    leagueSerial: '8',
+    leagueSlug: 'bundesliga',
+    season: '2026-2027',
+    teamSerial: '151', // 沙尔克04（主队）vs 门兴格拉德巴赫｜德甲第14轮
+    matchTime: '2026-12-21 02:30:00',
+    roundSerial: '14',
+    isNation: false,
+    matchByName: false,
+    teamChineseName: '沙尔克04',
+  },
+  {
+    leagueSerial: '8',
+    leagueSlug: 'bundesliga',
+    season: '2026-2027',
+    teamSerial: '128', // 门兴格拉德巴赫（客队）vs 沙尔克04｜德甲第14轮
+    matchTime: '2026-12-21 02:30:00',
+    roundSerial: '14',
+    isNation: false,
+    matchByName: false,
+    teamChineseName: '门兴格拉德巴赫',
+  },
+];

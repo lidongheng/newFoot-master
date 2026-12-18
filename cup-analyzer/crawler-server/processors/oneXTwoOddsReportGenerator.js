@@ -1,6 +1,8 @@
 const config = require('../config');
 const { reportContext, resolveMatchInCompetition } = require('../utils/reportMatchResolver');
 const { readCookie, requestTitan, dataUrl } = require('../utils/jingcaiKelly');
+const { requestOdds } = require('../utils/oddsRequest');
+const { setTimeout: sleep } = require('node:timers/promises');
 const { writeOneXTwoOddsReport } = require('./preMatchReportGenerator');
 
 const COMPANY_IDS = ['1129', '281', '80', '432', '115', '82', '81', '545'];
@@ -182,9 +184,9 @@ async function fetchOneXTwoOdds(match) {
   const listUrl = `https://1x2.titan007.com/oddslist/${match.matchId}.htm`;
   let records;
   try {
-    const html = await requestTitan(listUrl, { cookie, referer: listUrl, timeout: 20000 });
+    const html = await requestTitan(listUrl, { cookie, referer: listUrl, timeout: 20000 }, requestOdds);
     const scriptUrl = dataUrl(html, { id: match.matchId });
-    const script = await requestTitan(scriptUrl, { cookie, referer: listUrl, timeout: 20000 });
+    const script = await requestTitan(scriptUrl, { cookie, referer: listUrl, timeout: 20000 }, requestOdds);
     records = parseGameRows(script, match);
   } catch (error) {
     // 比赛列表和 game 脚本由所有公司共用，共用数据失败时逐家公司记录问题。
@@ -202,7 +204,9 @@ async function fetchOneXTwoOdds(match) {
         throw new Error('公司记录格式异常');
       }
       const url = `https://1x2.titan007.com/OddsHistory.aspx?id=${recordId}&sid=${match.matchId}&cid=${companyId}&l=0`;
-      const html = await requestTitan(url, { cookie, referer: listUrl, timeout: 20000 });
+      // 历史页同一场最多连续请求八家公司，串行时也要拉开间隔。
+      await sleep(500);
+      const html = await requestTitan(url, { cookie, referer: listUrl, timeout: 20000 }, requestOdds);
       companies.push({ companyId, name: companyName, ...parseHistory(html, match) });
     } catch (error) {
       issues.push({ companyId, message: error.message });
@@ -260,6 +264,8 @@ async function main(argv) {
     away: match.away,
     oneXTwoOdds,
   });
+  const limited = oneXTwoOdds.issues.find((issue) => issue.message.includes('HTTP 429'));
+  if (limited) throw new Error(limited.message);
 }
 
 if (require.main === module) {

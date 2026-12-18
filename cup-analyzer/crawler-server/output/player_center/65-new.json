@@ -3,14 +3,14 @@
   "teamChineseName": "桑德兰",
   "isNation": false,
   "matchByName": false,
-  "analysisDate": "2026-12-08T05:41:36.676Z",
+  "analysisDate": "2026-12-18T16:21:38.453Z",
   "mostUsedFormation": "4231",
   "recommendedLineup": [
     {
       "name": "R·鲁夫斯",
       "number": 22,
-      "caps": 14,
-      "lineups": 14,
+      "caps": 15,
+      "lineups": 15,
       "matches": [
         {
           "id": 3003852,
@@ -207,14 +207,28 @@
           "handicapResult": "win",
           "totalLine": "2.5/3",
           "totalGoalsResult": "under"
+        },
+        {
+          "id": 3003998,
+          "round": 15,
+          "position": "GK",
+          "caps": 1,
+          "lineups": 1,
+          "goals": 0,
+          "assists": 0,
+          "handicap": 0,
+          "score": "2-2",
+          "handicapResult": "draw",
+          "totalLine": "2/2.5",
+          "totalGoalsResult": "over"
         }
       ],
       "positions": {
-        "GK": 14
+        "GK": 15
       },
       "goals": 0,
       "assists": 0,
-      "minutesPlayed": 1260,
+      "minutesPlayed": 1350,
       "substitutedIn": 0,
       "substitutedOut": 0,
       "alternativeNames": [],
@@ -228,7 +242,7 @@
         "GK"
       ],
       "positionsWithCounts": {
-        "GK": 14
+        "GK": 15
       },
       "mainPositionGroup": "GK",
       "recommendedPosition": "GK"
@@ -236,8 +250,8 @@
     {
       "name": "曼达瓦",
       "number": 17,
-      "caps": 13,
-      "lineups": 13,
+      "caps": 14,
+      "lineups": 14,
       "matches": [
         {
           "id": 3003852,
@@ -420,14 +434,28 @@
           "handicapResult": "win",
           "totalLine": "2.5/3",
           "totalGoalsResult": "under"
+        },
+        {
+          "id": 3003998,
+          "round": 15,
+          "position": "LB",
+          "caps": 1,
+          "lineups": 1,
+          "goals": 0,
+          "assists": 0,
+          "handicap": 0,
+          "score": "2-2",
+          "handicapResult": "draw",
+          "totalLine": "2/2.5",
+          "totalGoalsResult": "over"
         }
       ],
       "positions": {
-        "LB": 13
+        "LB": 14
       },
       "goals": 0,
       "assists": 0,
-      "minutesPlayed": 1150,
+      "minutesPlayed": 1240,
       "substitutedIn": 0,
       "substitutedOut": 1,
       "alternativeNames": [],
@@ -441,7 +469,7 @@
         "LB"
       ],
       "positionsWithCounts": {
-        "LB": 13
+        "LB": 14
       },
       "mainPositionGroup": "DF",
       "recommendedPosition": "LB"
@@ -449,8 +477,8 @@
     {
       "name": "奥尼恩",
       "number": 13,
-      "caps": 9,
-      "lineups": 8,
+      "caps": 10,
+      "lineups": 9,
       "matches": [
         {
           "id": 3003852,
@@ -647,30 +675,47 @@
           "handicapResult": "win",
           "totalLine": "2.5/3",
           "totalGoalsResult": "under"
+        },
+        {
+          "id": 3003998,
+          "round": 15,
+          "position": "LCB",
+          "caps": 1,
+          "lineups": 1,
+          "goals": 1,
+          "assists": 0,
+          "handicap": 0,
+          "score": "2-2",
+          "handicapResult": "draw",
+          "totalLine": "2/2.5",
+          "totalGoalsResult": "over"
         }
       ],
       "positions": {
-        "CB": 8
+        "CB": 8,
+        "LCB": 1
       },
-      "goals": 0,
+      "goals": 1,
       "assists": 0,
-      "minutesPlayed": 720,
+      "minutesPlayed": 810,
       "substitutedIn": 1,
       "substitutedOut": 1,
       "alternativeNames": [
         "奥尼安"
       ],
       "age": 32,
-      "socialStatus": 70,
+      "socialStatus": 100,
       "nation": "英格兰",
       "height": 179,
       "currentClub": "桑德兰",
       "recentTransfers": [],
       "positionPreferences": [
-        "CB"
+        "CB",
+        "LCB"
       ],
       "positionsWithCounts": {
-        "CB": 8
+        "CB": 8,
+        "LCB": 1
       },
       "mainPositionGroup": "DF",
       "recommendedPosition": "CB"
@@ -678,8 +723,8 @@
     {
       "name": "穆杰莱",
       "number": 20,
-      "caps": 12,
-      "lineups": 12,
+      "caps": 13,
+      "lineups": 13,
       "matches": [
         {
           "id": 3003852,
@@ -862,15 +907,30 @@
           "handicapResult": "win",
           "totalLine": "2.5/3",
           "totalGoalsResult": "under"
+        },
+        {
+          "id": 3003998,
+          "round": 15,
+          "position": "RCB",
+          "caps": 1,
+          "lineups": 1,
+          "goals": 0,
+          "assists": 1,
+          "handicap": 0,
+          "score": "2-2",
+          "handicapResult": "draw",
+          "totalLine": "2/2.5",
+          "totalGoalsResult": "over"
         }
       ],
       "positions": {
         "CB": 6,
-        "RB": 6
+        "RB": 6,
+        "RCB": 1
       },
       "goals": 0,
-      "assists": 0,
-      "minutesPlayed": 1040,
+      "assists": 1,
+      "minutesPlayed": 1130,
       "substitutedIn": 0,
       "substitutedOut": 2,
       "alternativeNames": [],
@@ -882,11 +942,13 @@
       "recentTransfers": [],
       "positionPreferences": [
         "CB",
-        "RB"
+        "RB",
+        "RCB"
       ],
       "positionsWithCounts": {
         "CB": 6,
-        "RB": 6
+        "RB": 6,
+        "RCB": 1
       },
       "mainPositionGroup": "DF",
       "recommendedPosition": "CB"
@@ -1049,7 +1111,7 @@
       "substitutedOut": 4,
       "alternativeNames": [],
       "age": 35,
-      "socialStatus": 150,
+      "socialStatus": 120,
       "nation": "比利时",
       "height": 191,
       "currentClub": "桑德兰",
@@ -1286,7 +1348,7 @@
       "substitutedIn": 0,
       "substitutedOut": 4,
       "alternativeNames": [],
-      "age": 21,
+      "age": 22,
       "socialStatus": 4000,
       "nation": "刚果民主共和国",
       "height": 173,
@@ -1458,7 +1520,7 @@
       "substitutedOut": 1,
       "alternativeNames": [],
       "age": 34,
-      "socialStatus": 800,
+      "socialStatus": 700,
       "nation": "瑞士",
       "height": 186,
       "currentClub": "桑德兰",
@@ -1475,8 +1537,8 @@
     {
       "name": "安古洛",
       "number": 10,
-      "caps": 13,
-      "lineups": 8,
+      "caps": 14,
+      "lineups": 9,
       "matches": [
         {
           "id": 3003852,
@@ -1673,16 +1735,31 @@
           "handicapResult": "win",
           "totalLine": "2.5/3",
           "totalGoalsResult": "under"
+        },
+        {
+          "id": 3003998,
+          "round": 15,
+          "position": "RM",
+          "caps": 1,
+          "lineups": 1,
+          "goals": 0,
+          "assists": 0,
+          "handicap": 0,
+          "score": "2-2",
+          "handicapResult": "draw",
+          "totalLine": "2/2.5",
+          "totalGoalsResult": "over"
         }
       ],
       "positions": {
-        "LM": 8
+        "LM": 8,
+        "RM": 1
       },
       "goals": 1,
       "assists": 1,
-      "minutesPlayed": 660,
+      "minutesPlayed": 730,
       "substitutedIn": 5,
-      "substitutedOut": 8,
+      "substitutedOut": 9,
       "alternativeNames": [],
       "age": 23,
       "socialStatus": 2000,
@@ -1691,10 +1768,12 @@
       "currentClub": "桑德兰",
       "recentTransfers": [],
       "positionPreferences": [
-        "LM"
+        "LM",
+        "RM"
       ],
       "positionsWithCounts": {
-        "LM": 8
+        "LM": 8,
+        "RM": 1
       },
       "mainPositionGroup": "MF",
       "recommendedPosition": "LM"
@@ -1885,7 +1964,7 @@
       "substitutedOut": 6,
       "alternativeNames": [],
       "age": 26,
-      "socialStatus": 3000,
+      "socialStatus": 3200,
       "nation": "法国",
       "height": 173,
       "currentClub": "桑德兰",
@@ -1904,8 +1983,8 @@
     {
       "name": "特雷休姆",
       "number": 32,
-      "caps": 13,
-      "lineups": 11,
+      "caps": 14,
+      "lineups": 12,
       "matches": [
         {
           "id": 3003852,
@@ -2102,20 +2181,34 @@
           "handicapResult": "win",
           "totalLine": "2.5/3",
           "totalGoalsResult": "under"
+        },
+        {
+          "id": 3003998,
+          "round": 15,
+          "position": "RB",
+          "caps": 1,
+          "lineups": 1,
+          "goals": 0,
+          "assists": 1,
+          "handicap": 0,
+          "score": "2-2",
+          "handicapResult": "draw",
+          "totalLine": "2/2.5",
+          "totalGoalsResult": "over"
         }
       ],
       "positions": {
         "RM": 8,
-        "RB": 3
+        "RB": 4
       },
       "goals": 1,
-      "assists": 1,
-      "minutesPlayed": 990,
+      "assists": 2,
+      "minutesPlayed": 1080,
       "substitutedIn": 2,
       "substitutedOut": 2,
       "alternativeNames": [],
       "age": 24,
-      "socialStatus": 2200,
+      "socialStatus": 2800,
       "nation": "北爱尔兰",
       "height": 180,
       "currentClub": "桑德兰",
@@ -2126,7 +2219,7 @@
       ],
       "positionsWithCounts": {
         "RM": 8,
-        "RB": 3
+        "RB": 4
       },
       "mainPositionGroup": "MF",
       "recommendedPosition": "RM"
@@ -2134,7 +2227,7 @@
     {
       "name": "布罗比",
       "number": 9,
-      "caps": 8,
+      "caps": 9,
       "lineups": 8,
       "matches": [
         {
@@ -2248,6 +2341,20 @@
           "handicapResult": "win",
           "totalLine": "2.5",
           "totalGoalsResult": "under"
+        },
+        {
+          "id": 3003998,
+          "round": 15,
+          "position": "Substitute",
+          "caps": 1,
+          "lineups": 0,
+          "goals": 0,
+          "assists": 0,
+          "handicap": 0,
+          "score": "2-2",
+          "handicapResult": "draw",
+          "totalLine": "2/2.5",
+          "totalGoalsResult": "over"
         }
       ],
       "positions": {
@@ -2255,8 +2362,8 @@
       },
       "goals": 3,
       "assists": 0,
-      "minutesPlayed": 640,
-      "substitutedIn": 0,
+      "minutesPlayed": 660,
+      "substitutedIn": 1,
       "substitutedOut": 4,
       "alternativeNames": [],
       "age": 24,
@@ -2279,8 +2386,8 @@
     "4": {
       "name": "K·丹索",
       "number": 4,
-      "caps": 7,
-      "lineups": 7,
+      "caps": 8,
+      "lineups": 8,
       "matches": [
         {
           "id": 3003870,
@@ -2421,19 +2528,33 @@
           "handicapResult": "win",
           "totalLine": "2.5/3",
           "totalGoalsResult": "under"
+        },
+        {
+          "id": 3003998,
+          "round": 15,
+          "position": "CB",
+          "caps": 1,
+          "lineups": 1,
+          "goals": 0,
+          "assists": 0,
+          "handicap": 0,
+          "score": "2-2",
+          "handicapResult": "draw",
+          "totalLine": "2/2.5",
+          "totalGoalsResult": "over"
         }
       ],
       "positions": {
-        "CB": 7
+        "CB": 8
       },
       "goals": 0,
       "assists": 0,
-      "minutesPlayed": 630,
+      "minutesPlayed": 720,
       "substitutedIn": 0,
       "substitutedOut": 0,
       "alternativeNames": [],
       "age": 28,
-      "socialStatus": 2000,
+      "socialStatus": 1800,
       "nation": "奥地利",
       "height": 190,
       "currentClub": "桑德兰",
@@ -2722,6 +2843,20 @@
           "handicapResult": "win",
           "totalLine": "2.5/3",
           "totalGoalsResult": "under"
+        },
+        {
+          "id": 3003998,
+          "round": 15,
+          "position": "Substitute",
+          "caps": 0,
+          "lineups": 0,
+          "goals": 0,
+          "assists": 0,
+          "handicap": 0,
+          "score": "2-2",
+          "handicapResult": "draw",
+          "totalLine": "2/2.5",
+          "totalGoalsResult": "over"
         }
       ],
       "positions": {
@@ -2752,8 +2887,8 @@
     "7": {
       "name": "塔勒比",
       "number": 7,
-      "caps": 8,
-      "lineups": 5,
+      "caps": 9,
+      "lineups": 6,
       "matches": [
         {
           "id": 3003852,
@@ -2936,16 +3071,30 @@
           "handicapResult": "win",
           "totalLine": "2.5/3",
           "totalGoalsResult": "under"
+        },
+        {
+          "id": 3003998,
+          "round": 15,
+          "position": "LM",
+          "caps": 1,
+          "lineups": 1,
+          "goals": 0,
+          "assists": 0,
+          "handicap": 0,
+          "score": "2-2",
+          "handicapResult": "draw",
+          "totalLine": "2/2.5",
+          "totalGoalsResult": "over"
         }
       ],
       "positions": {
-        "LM": 5
+        "LM": 6
       },
       "goals": 0,
       "assists": 0,
-      "minutesPlayed": 430,
+      "minutesPlayed": 500,
       "substitutedIn": 3,
-      "substitutedOut": 4,
+      "substitutedOut": 5,
       "alternativeNames": [],
       "age": 21,
       "socialStatus": 2500,
@@ -2983,7 +3132,7 @@
       "substitutedOut": 0,
       "alternativeNames": [],
       "age": 31,
-      "socialStatus": 130,
+      "socialStatus": 100,
       "nation": "爱尔兰",
       "height": 179,
       "currentClub": "桑德兰",
@@ -2992,7 +3141,7 @@
     "9": {
       "name": "布罗比",
       "number": 9,
-      "caps": 8,
+      "caps": 9,
       "lineups": 8,
       "matches": [
         {
@@ -3106,6 +3255,20 @@
           "handicapResult": "win",
           "totalLine": "2.5",
           "totalGoalsResult": "under"
+        },
+        {
+          "id": 3003998,
+          "round": 15,
+          "position": "Substitute",
+          "caps": 1,
+          "lineups": 0,
+          "goals": 0,
+          "assists": 0,
+          "handicap": 0,
+          "score": "2-2",
+          "handicapResult": "draw",
+          "totalLine": "2/2.5",
+          "totalGoalsResult": "over"
         }
       ],
       "positions": {
@@ -3113,8 +3276,8 @@
       },
       "goals": 3,
       "assists": 0,
-      "minutesPlayed": 640,
-      "substitutedIn": 0,
+      "minutesPlayed": 660,
+      "substitutedIn": 1,
       "substitutedOut": 4,
       "alternativeNames": [],
       "age": 24,
@@ -3127,8 +3290,8 @@
     "10": {
       "name": "安古洛",
       "number": 10,
-      "caps": 13,
-      "lineups": 8,
+      "caps": 14,
+      "lineups": 9,
       "matches": [
         {
           "id": 3003852,
@@ -3325,16 +3488,31 @@
           "handicapResult": "win",
           "totalLine": "2.5/3",
           "totalGoalsResult": "under"
+        },
+        {
+          "id": 3003998,
+          "round": 15,
+          "position": "RM",
+          "caps": 1,
+          "lineups": 1,
+          "goals": 0,
+          "assists": 0,
+          "handicap": 0,
+          "score": "2-2",
+          "handicapResult": "draw",
+          "totalLine": "2/2.5",
+          "totalGoalsResult": "over"
         }
       ],
       "positions": {
-        "LM": 8
+        "LM": 8,
+        "RM": 1
       },
       "goals": 1,
       "assists": 1,
-      "minutesPlayed": 660,
+      "minutesPlayed": 730,
       "substitutedIn": 5,
-      "substitutedOut": 8,
+      "substitutedOut": 9,
       "alternativeNames": [],
       "age": 23,
       "socialStatus": 2000,
@@ -3346,8 +3524,8 @@
     "11": {
       "name": "里格",
       "number": 11,
-      "caps": 9,
-      "lineups": 5,
+      "caps": 10,
+      "lineups": 6,
       "matches": [
         {
           "id": 3003852,
@@ -3544,15 +3722,30 @@
           "handicapResult": "win",
           "totalLine": "2.5/3",
           "totalGoalsResult": "under"
+        },
+        {
+          "id": 3003998,
+          "round": 15,
+          "position": "CDM",
+          "caps": 1,
+          "lineups": 1,
+          "goals": 0,
+          "assists": 0,
+          "handicap": 0,
+          "score": "2-2",
+          "handicapResult": "draw",
+          "totalLine": "2/2.5",
+          "totalGoalsResult": "over"
         }
       ],
       "positions": {
         "CAM": 3,
-        "RM": 2
+        "RM": 2,
+        "CDM": 1
       },
       "goals": 0,
       "assists": 0,
-      "minutesPlayed": 490,
+      "minutesPlayed": 580,
       "substitutedIn": 4,
       "substitutedOut": 2,
       "alternativeNames": [],
@@ -3721,7 +3914,7 @@
       "substitutedOut": 4,
       "alternativeNames": [],
       "age": 35,
-      "socialStatus": 150,
+      "socialStatus": 120,
       "nation": "比利时",
       "height": 191,
       "currentClub": "桑德兰",
@@ -3739,8 +3932,8 @@
     "13": {
       "name": "奥尼恩",
       "number": 13,
-      "caps": 9,
-      "lineups": 8,
+      "caps": 10,
+      "lineups": 9,
       "matches": [
         {
           "id": 3003852,
@@ -3937,21 +4130,36 @@
           "handicapResult": "win",
           "totalLine": "2.5/3",
           "totalGoalsResult": "under"
+        },
+        {
+          "id": 3003998,
+          "round": 15,
+          "position": "LCB",
+          "caps": 1,
+          "lineups": 1,
+          "goals": 1,
+          "assists": 0,
+          "handicap": 0,
+          "score": "2-2",
+          "handicapResult": "draw",
+          "totalLine": "2/2.5",
+          "totalGoalsResult": "over"
         }
       ],
       "positions": {
-        "CB": 8
+        "CB": 8,
+        "LCB": 1
       },
-      "goals": 0,
+      "goals": 1,
       "assists": 0,
-      "minutesPlayed": 720,
+      "minutesPlayed": 810,
       "substitutedIn": 1,
       "substitutedOut": 1,
       "alternativeNames": [
         "奥尼安"
       ],
       "age": 32,
-      "socialStatus": 70,
+      "socialStatus": 100,
       "nation": "英格兰",
       "height": 179,
       "currentClub": "桑德兰",
@@ -4000,7 +4208,7 @@
       "substitutedOut": 0,
       "alternativeNames": [],
       "age": 23,
-      "socialStatus": 500,
+      "socialStatus": 400,
       "nation": "英格兰",
       "height": 172,
       "currentClub": "桑德兰",
@@ -4163,7 +4371,7 @@
       "substitutedOut": 1,
       "alternativeNames": [],
       "age": 29,
-      "socialStatus": 1000,
+      "socialStatus": 900,
       "nation": "巴拉圭",
       "height": 188,
       "currentClub": "桑德兰",
@@ -4172,8 +4380,8 @@
     "17": {
       "name": "曼达瓦",
       "number": 17,
-      "caps": 13,
-      "lineups": 13,
+      "caps": 14,
+      "lineups": 14,
       "matches": [
         {
           "id": 3003852,
@@ -4356,14 +4564,28 @@
           "handicapResult": "win",
           "totalLine": "2.5/3",
           "totalGoalsResult": "under"
+        },
+        {
+          "id": 3003998,
+          "round": 15,
+          "position": "LB",
+          "caps": 1,
+          "lineups": 1,
+          "goals": 0,
+          "assists": 0,
+          "handicap": 0,
+          "score": "2-2",
+          "handicapResult": "draw",
+          "totalLine": "2/2.5",
+          "totalGoalsResult": "over"
         }
       ],
       "positions": {
-        "LB": 13
+        "LB": 14
       },
       "goals": 0,
       "assists": 0,
-      "minutesPlayed": 1150,
+      "minutesPlayed": 1240,
       "substitutedIn": 0,
       "substitutedOut": 1,
       "alternativeNames": [],
@@ -4377,8 +4599,8 @@
     "18": {
       "name": "威尔逊伊西多",
       "number": 18,
-      "caps": 12,
-      "lineups": 5,
+      "caps": 13,
+      "lineups": 6,
       "matches": [
         {
           "id": 3003852,
@@ -4547,16 +4769,30 @@
           "handicapResult": "win",
           "totalLine": "2.5/3",
           "totalGoalsResult": "under"
+        },
+        {
+          "id": 3003998,
+          "round": 15,
+          "position": "ST",
+          "caps": 1,
+          "lineups": 1,
+          "goals": 1,
+          "assists": 0,
+          "handicap": 0,
+          "score": "2-2",
+          "handicapResult": "draw",
+          "totalLine": "2/2.5",
+          "totalGoalsResult": "over"
         }
       ],
       "positions": {
-        "ST": 5
+        "ST": 6
       },
-      "goals": 2,
+      "goals": 3,
       "assists": 0,
-      "minutesPlayed": 530,
+      "minutesPlayed": 600,
       "substitutedIn": 7,
-      "substitutedOut": 3,
+      "substitutedOut": 4,
       "alternativeNames": [],
       "age": 26,
       "socialStatus": 1800,
@@ -4568,7 +4804,7 @@
     "19": {
       "name": "迪亚拉",
       "number": 19,
-      "caps": 4,
+      "caps": 5,
       "lineups": 0,
       "matches": [
         {
@@ -4626,17 +4862,31 @@
           "handicapResult": "draw",
           "totalLine": "2.5",
           "totalGoalsResult": "under"
+        },
+        {
+          "id": 3003998,
+          "round": 15,
+          "position": "Substitute",
+          "caps": 1,
+          "lineups": 0,
+          "goals": 0,
+          "assists": 0,
+          "handicap": 0,
+          "score": "2-2",
+          "handicapResult": "draw",
+          "totalLine": "2/2.5",
+          "totalGoalsResult": "over"
         }
       ],
       "positions": {},
       "goals": 0,
       "assists": 1,
-      "minutesPlayed": 80,
-      "substitutedIn": 4,
+      "minutesPlayed": 100,
+      "substitutedIn": 5,
       "substitutedOut": 1,
       "alternativeNames": [],
       "age": 22,
-      "socialStatus": 3500,
+      "socialStatus": 3200,
       "nation": "塞内加尔",
       "height": 178,
       "currentClub": "桑德兰",
@@ -4645,8 +4895,8 @@
     "20": {
       "name": "穆杰莱",
       "number": 20,
-      "caps": 12,
-      "lineups": 12,
+      "caps": 13,
+      "lineups": 13,
       "matches": [
         {
           "id": 3003852,
@@ -4829,15 +5079,30 @@
           "handicapResult": "win",
           "totalLine": "2.5/3",
           "totalGoalsResult": "under"
+        },
+        {
+          "id": 3003998,
+          "round": 15,
+          "position": "RCB",
+          "caps": 1,
+          "lineups": 1,
+          "goals": 0,
+          "assists": 1,
+          "handicap": 0,
+          "score": "2-2",
+          "handicapResult": "draw",
+          "totalLine": "2/2.5",
+          "totalGoalsResult": "over"
         }
       ],
       "positions": {
         "CB": 6,
-        "RB": 6
+        "RB": 6,
+        "RCB": 1
       },
       "goals": 0,
-      "assists": 0,
-      "minutesPlayed": 1040,
+      "assists": 1,
+      "minutesPlayed": 1130,
       "substitutedIn": 0,
       "substitutedOut": 2,
       "alternativeNames": [],
@@ -4851,8 +5116,8 @@
     "22": {
       "name": "R·鲁夫斯",
       "number": 22,
-      "caps": 14,
-      "lineups": 14,
+      "caps": 15,
+      "lineups": 15,
       "matches": [
         {
           "id": 3003852,
@@ -5049,14 +5314,28 @@
           "handicapResult": "win",
           "totalLine": "2.5/3",
           "totalGoalsResult": "under"
+        },
+        {
+          "id": 3003998,
+          "round": 15,
+          "position": "GK",
+          "caps": 1,
+          "lineups": 1,
+          "goals": 0,
+          "assists": 0,
+          "handicap": 0,
+          "score": "2-2",
+          "handicapResult": "draw",
+          "totalLine": "2/2.5",
+          "totalGoalsResult": "over"
         }
       ],
       "positions": {
-        "GK": 14
+        "GK": 15
       },
       "goals": 0,
       "assists": 0,
-      "minutesPlayed": 1260,
+      "minutesPlayed": 1350,
       "substitutedIn": 0,
       "substitutedOut": 0,
       "alternativeNames": [],
@@ -5279,7 +5558,7 @@
       "substitutedIn": 0,
       "substitutedOut": 4,
       "alternativeNames": [],
-      "age": 21,
+      "age": 22,
       "socialStatus": 4000,
       "nation": "刚果民主共和国",
       "height": 173,
@@ -5472,7 +5751,7 @@
       "substitutedOut": 6,
       "alternativeNames": [],
       "age": 26,
-      "socialStatus": 3000,
+      "socialStatus": 3200,
       "nation": "法国",
       "height": 173,
       "currentClub": "桑德兰",
@@ -5481,8 +5760,8 @@
     "29": {
       "name": "阿霍卡",
       "number": 29,
-      "caps": 6,
-      "lineups": 4,
+      "caps": 7,
+      "lineups": 5,
       "matches": [
         {
           "id": 3003867,
@@ -5637,19 +5916,33 @@
           "handicapResult": "win",
           "totalLine": "2.5/3",
           "totalGoalsResult": "under"
+        },
+        {
+          "id": 3003998,
+          "round": 15,
+          "position": "CDM",
+          "caps": 1,
+          "lineups": 1,
+          "goals": 0,
+          "assists": 0,
+          "handicap": 0,
+          "score": "2-2",
+          "handicapResult": "draw",
+          "totalLine": "2/2.5",
+          "totalGoalsResult": "over"
         }
       ],
       "positions": {
-        "CDM": 4
+        "CDM": 5
       },
       "goals": 0,
       "assists": 0,
-      "minutesPlayed": 400,
+      "minutesPlayed": 490,
       "substitutedIn": 2,
       "substitutedOut": 0,
       "alternativeNames": [],
       "age": 20,
-      "socialStatus": 700,
+      "socialStatus": 1500,
       "nation": "刚果民主共和国",
       "height": 190,
       "currentClub": "桑德兰",
@@ -5873,6 +6166,20 @@
           "handicapResult": "win",
           "totalLine": "2.5/3",
           "totalGoalsResult": "under"
+        },
+        {
+          "id": 3003998,
+          "round": 15,
+          "position": "Substitute",
+          "caps": 0,
+          "lineups": 0,
+          "goals": 0,
+          "assists": 0,
+          "handicap": 0,
+          "score": "2-2",
+          "handicapResult": "draw",
+          "totalLine": "2/2.5",
+          "totalGoalsResult": "over"
         }
       ],
       "positions": {},
@@ -5892,8 +6199,8 @@
     "32": {
       "name": "特雷休姆",
       "number": 32,
-      "caps": 13,
-      "lineups": 11,
+      "caps": 14,
+      "lineups": 12,
       "matches": [
         {
           "id": 3003852,
@@ -6090,20 +6397,34 @@
           "handicapResult": "win",
           "totalLine": "2.5/3",
           "totalGoalsResult": "under"
+        },
+        {
+          "id": 3003998,
+          "round": 15,
+          "position": "RB",
+          "caps": 1,
+          "lineups": 1,
+          "goals": 0,
+          "assists": 1,
+          "handicap": 0,
+          "score": "2-2",
+          "handicapResult": "draw",
+          "totalLine": "2/2.5",
+          "totalGoalsResult": "over"
         }
       ],
       "positions": {
         "RM": 8,
-        "RB": 3
+        "RB": 4
       },
       "goals": 1,
-      "assists": 1,
-      "minutesPlayed": 990,
+      "assists": 2,
+      "minutesPlayed": 1080,
       "substitutedIn": 2,
       "substitutedOut": 2,
       "alternativeNames": [],
       "age": 24,
-      "socialStatus": 2200,
+      "socialStatus": 2800,
       "nation": "北爱尔兰",
       "height": 180,
       "currentClub": "桑德兰",
@@ -6266,7 +6587,7 @@
       "substitutedOut": 1,
       "alternativeNames": [],
       "age": 34,
-      "socialStatus": 800,
+      "socialStatus": 700,
       "nation": "瑞士",
       "height": 186,
       "currentClub": "桑德兰",
@@ -6361,6 +6682,20 @@
           "handicapResult": "win",
           "totalLine": "2.5/3",
           "totalGoalsResult": "under"
+        },
+        {
+          "id": 3003998,
+          "round": 15,
+          "position": "Substitute",
+          "caps": 0,
+          "lineups": 0,
+          "goals": 0,
+          "assists": 0,
+          "handicap": 0,
+          "score": "2-2",
+          "handicapResult": "draw",
+          "totalLine": "2/2.5",
+          "totalGoalsResult": "over"
         }
       ],
       "positions": {},
@@ -6371,7 +6706,7 @@
       "substitutedOut": 0,
       "alternativeNames": [],
       "age": 21,
-      "socialStatus": 250,
+      "socialStatus": 300,
       "nation": "科特迪瓦",
       "height": 175,
       "currentClub": "桑德兰",
@@ -6380,7 +6715,7 @@
     "39": {
       "name": "福法纳",
       "number": 39,
-      "caps": 6,
+      "caps": 7,
       "lineups": 0,
       "matches": [
         {
@@ -6550,17 +6885,31 @@
           "handicapResult": "win",
           "totalLine": "2.5/3",
           "totalGoalsResult": "under"
+        },
+        {
+          "id": 3003998,
+          "round": 15,
+          "position": "Substitute",
+          "caps": 1,
+          "lineups": 0,
+          "goals": 0,
+          "assists": 0,
+          "handicap": 0,
+          "score": "2-2",
+          "handicapResult": "draw",
+          "totalLine": "2/2.5",
+          "totalGoalsResult": "over"
         }
       ],
       "positions": {},
       "goals": 0,
       "assists": 0,
-      "minutesPlayed": 120,
-      "substitutedIn": 6,
+      "minutesPlayed": 140,
+      "substitutedIn": 7,
       "substitutedOut": 0,
       "alternativeNames": [],
       "age": 21,
-      "socialStatus": 3000,
+      "socialStatus": 2700,
       "nation": "比利时",
       "height": 170,
       "currentClub": "桑德兰",
@@ -6664,6 +7013,20 @@
           "handicapResult": "win",
           "totalLine": "2.5/3",
           "totalGoalsResult": "under"
+        },
+        {
+          "id": 3003998,
+          "round": 15,
+          "position": "Substitute",
+          "caps": 0,
+          "lineups": 0,
+          "goals": 0,
+          "assists": 0,
+          "handicap": 0,
+          "score": "2-2",
+          "handicapResult": "draw",
+          "totalLine": "2/2.5",
+          "totalGoalsResult": "over"
         }
       ],
       "positions": {},
@@ -6781,6 +7144,20 @@
           "handicapResult": "win",
           "totalLine": "2.5/3",
           "totalGoalsResult": "under"
+        },
+        {
+          "id": 3003998,
+          "round": 15,
+          "position": "Substitute",
+          "caps": 0,
+          "lineups": 0,
+          "goals": 0,
+          "assists": 0,
+          "handicap": 0,
+          "score": "2-2",
+          "handicapResult": "draw",
+          "totalLine": "2/2.5",
+          "totalGoalsResult": "over"
         }
       ],
       "positions": {
@@ -6793,7 +7170,7 @@
       "substitutedOut": 1,
       "alternativeNames": [],
       "age": 21,
-      "socialStatus": 30,
+      "socialStatus": 400,
       "nation": "乌克兰",
       "height": 183,
       "currentClub": "桑德兰",
@@ -6810,14 +7187,15 @@
     }
   },
   "formationStats": {
+    "3421": 1,
     "4231": 14
   },
   "asianHandicap": {
-    "total": 14,
+    "total": 15,
     "win": 5,
     "lose": 7,
-    "draw": 2,
-    "winRate": "35.71",
+    "draw": 3,
+    "winRate": "33.33",
     "matches": [
       {
         "score": "2-1",
@@ -6916,15 +7294,22 @@
         "status": "guest",
         "handicapResult": "away_win",
         "teamResult": "win"
+      },
+      {
+        "score": "2-2",
+        "handicap": 0,
+        "status": "home",
+        "handicapResult": "draw",
+        "teamResult": "draw"
       }
     ]
   },
   "totalGoals": {
-    "total": 14,
-    "over": 3,
+    "total": 15,
+    "over": 4,
     "under": 10,
     "draw": 1,
-    "overRate": "21.43",
+    "overRate": "26.67",
     "matches": [
       {
         "score": "2-1",
@@ -7037,6 +7422,14 @@
         "status": "guest",
         "totalGoals": 1,
         "result": "under"
+      },
+      {
+        "score": "2-2",
+        "totalLine": "2/2.5",
+        "totalLineValue": 2.25,
+        "status": "home",
+        "totalGoals": 4,
+        "result": "over"
       }
     ]
   }

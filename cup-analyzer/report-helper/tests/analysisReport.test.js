@@ -6,16 +6,17 @@ const test = require('node:test');
 const { renderInjuries } = require('../src/renderInjuries');
 const { writeAnalysisReport } = require('../src/writeAnalysisReport');
 
-test('伤病报告保留场次覆盖、零伤停、未知伤疑和缺失比赛', () => {
+test('伤病报告保留零伤停和缺失比赛，不统计伤疑', () => {
   const scope = { leagueName: '欧会杯', season: '26-27', stage: 'G29095A' };
   const markdown = renderInjuries({
     rounds: [{ ...scope, expectedMatches: 2, availableMatches: 1 }],
-    ranking: [{ ...scope, team: '甲|队', injuryCount: 0, doubtfulCount: null }],
+    ranking: [{ ...scope, team: '甲|队', injuryCount: 0 }],
     missing: [{ ...scope, matchId: '42', home: '乙队', away: '丙队', reason: '缺少比赛报告' }],
   });
   assert.match(markdown, /^# 球队伤病排名\n/);
   assert.ok(markdown.includes('| 欧会杯 | 26-27 | G29095A | 2 | 1 |'));
-  assert.ok(markdown.includes('| 1 | 甲\\|队 | 欧会杯 | G29095A | 0 | 未知 |'));
+  assert.ok(markdown.includes('| 1 | 甲\\|队 | 欧会杯 | G29095A | 0 |'));
+  assert.doesNotMatch(markdown, /伤疑/);
   assert.ok(markdown.includes('| 欧会杯 | G29095A | 乙队 vs 丙队 | 42 | 缺少比赛报告 |'));
 });
 

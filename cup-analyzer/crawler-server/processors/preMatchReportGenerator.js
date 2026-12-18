@@ -140,6 +140,25 @@ function renderSection(lines, title, sections, sectionNames) {
   lines.push('');
 }
 
+function renderInjuries(lines, title, team) {
+  // 批量更新画像时已合并伤停和伤疑，报告只保留球员明细。
+  lines.push(`## ${title}`);
+  for (const section of [team.sections.injury, team.sections.doubtful]) {
+    if (section) lines.push(...section.split(/\r?\n/).slice(1).filter(Boolean));
+  }
+  lines.push('');
+}
+
+function renderPrediction(lines, title, sections) {
+  renderSection(lines, title, sections, ['predictedLineup', 'predictedSubstitutes']);
+  // 画像按球员分行，人数只统计标题下的非空明细。
+  for (const [label, section] of [['伤停', sections.injury], ['伤疑', sections.doubtful]]) {
+    if (!section) continue;
+    const players = section.split(/\r?\n/).slice(1).filter((line) => line.trim());
+    if (players.length) lines.push(`### ${label}（${players.length}人）：`, ...players, '');
+  }
+}
+
 function renderMarkdown(report) {
   const isCup = typeof report.round === 'string' && /^G\d+[A-Z]*$/.test(report.round);
   const lines = [];
@@ -157,11 +176,10 @@ function renderMarkdown(report) {
   }
   renderSection(lines, '主队大名单', report.homeTeam.sections, ['roster']);
   renderSection(lines, '客队大名单', report.awayTeam.sections, ['roster']);
-  renderSection(lines, '主队伤病', report.homeTeam.sections, ['injury', 'doubtful']);
-  renderSection(lines, '客队伤病', report.awayTeam.sections, ['injury', 'doubtful']);
-  const predictionSections = ['predictedLineup', 'predictedSubstitutes', 'injury', 'doubtful'];
-  renderSection(lines, '主队预测首发', report.homeTeam.sections, predictionSections);
-  renderSection(lines, '客队预测首发', report.awayTeam.sections, predictionSections);
+  renderInjuries(lines, '主队伤病', report.homeTeam);
+  renderInjuries(lines, '客队伤病', report.awayTeam);
+  renderPrediction(lines, '主队预测首发', report.homeTeam.sections);
+  renderPrediction(lines, '客队预测首发', report.awayTeam.sections);
   renderAsianOdds(lines, report.asianOdds);
   if (report.overUnder) lines.push(renderOverUnder(report), '');
   renderOneXTwoOdds(lines, report.oneXTwoOdds);

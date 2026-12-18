@@ -58,9 +58,9 @@ function readSideline(entries) {
   return { injured, doubtful };
 }
 
-async function fetchDongqiudiMatchReport(match, homeMarkdown, awayMarkdown) {
-  const matchId = findDongqiudiMatchId(match, homeMarkdown, awayMarkdown);
-  const url = `https://sport-data.dongqiudi.com/soccer/biz/dqd/v1/match/lineup/${matchId}?app=dqd&lang=zh-cn`;
+// 画像和报告共用懂球帝请求，避免携带球探专用的 Host。
+async function fetchDongqiudiLineup(matchId) {
+  const url = `https://sport-data.dongqiudi.com/soccer/biz/dqd/v1/match/lineup/${encodeURIComponent(matchId)}?app=dqd&lang=zh-cn`;
   const response = await fetch(url, {
     headers: { Accept: 'application/json' },
     signal: AbortSignal.timeout(8000),
@@ -79,6 +79,12 @@ async function fetchDongqiudiMatchReport(match, homeMarkdown, awayMarkdown) {
     throw new Error('懂球帝阵容接口响应结构无效');
   }
 
+  return lineup;
+}
+
+async function fetchDongqiudiMatchReport(match, homeMarkdown, awayMarkdown) {
+  const matchId = findDongqiudiMatchId(match, homeMarkdown, awayMarkdown);
+  const lineup = await fetchDongqiudiLineup(matchId);
   const result = { matchId, issues: [] };
   if (typeof lineup.base?.field === 'string' && lineup.base.field.trim()) result.stadium = lineup.base.field.trim();
   if (typeof lineup.base?.weather === 'string' && lineup.base.weather.trim()) result.weather = lineup.base.weather.trim();
@@ -92,4 +98,4 @@ async function fetchDongqiudiMatchReport(match, homeMarkdown, awayMarkdown) {
   return result;
 }
 
-module.exports = { fetchDongqiudiMatchReport };
+module.exports = { fetchDongqiudiLineup, fetchDongqiudiMatchReport };

@@ -46,13 +46,12 @@ test('跨联赛按伤停人数排序，保留明确的零值并列出缺报告�
 
   const result = rankInjuries([epl.target, laLiga.target]);
   assert.deepEqual(result.rounds.map(({ expectedMatches, availableMatches }) => [expectedMatches, availableMatches]), [[2, 1], [2, 2]]);
-  assert.deepEqual(result.ranking.map(({ teamId, injuryCount, doubtfulCount }) => [teamId, injuryCount, doubtfulCount]), [
-    [5, 2, 0], [6, 1, null], [1, 0, 1],
+  assert.deepEqual(result.ranking.map(({ teamId, injuryCount }) => [teamId, injuryCount]), [
+    [5, 2], [6, 1], [1, 0],
   ]);
   assert.deepEqual(result.missing.map(({ matchId, teamId, reason }) => [matchId, teamId, reason]), [
     ['101', 2, '缺少有效的结构化伤停数据'],
     ['102', undefined, '缺少比赛报告'],
-    ['201', 6, '缺少有效的结构化伤疑数据'],
     ['202', 7, '缺少有效的结构化伤停数据'],
     ['202', 8, '缺少有效的结构化伤停数据'],
   ]);

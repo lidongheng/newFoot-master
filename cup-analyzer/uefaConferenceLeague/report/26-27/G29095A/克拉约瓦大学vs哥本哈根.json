@@ -24,6 +24,58 @@
         }
       ],
       "doubtful": []
+    },
+    "leaguePointsRanking": [
+      {
+        "label": "全场",
+        "played": 5,
+        "won": 3,
+        "drawn": 1,
+        "lost": 1,
+        "goalsFor": 9,
+        "goalsAgainst": 6,
+        "points": 10,
+        "rank": 8,
+        "winRate": "60%"
+      },
+      {
+        "label": "主",
+        "played": 2,
+        "won": 1,
+        "drawn": 1,
+        "lost": 0,
+        "goalsFor": 3,
+        "goalsAgainst": 1,
+        "points": 4,
+        "rank": 17,
+        "winRate": "50%"
+      },
+      {
+        "label": "客",
+        "played": 3,
+        "won": 2,
+        "drawn": 0,
+        "lost": 1,
+        "goalsFor": 6,
+        "goalsAgainst": 5,
+        "points": 6,
+        "rank": 6,
+        "winRate": "67%"
+      }
+    ],
+    "leaguePointsRankingStages": [
+      "G29095A"
+    ],
+    "domesticLeague": {
+      "sameTierOpponents": {
+        "missing": "球探球队 ID 14945 未找到可核实的本地国内联赛赛程"
+      },
+      "broadStrength": {
+        "missing": "球探球队 ID 14945 未找到可核实的本地国内联赛赛程"
+      },
+      "teamOverview": {
+        "missing": "球探球队 ID 14945 未找到可核实的本地国内联赛赛程"
+      }
     }
   },
   "awayTeam": {
@@ -31,9 +83,9 @@
     "profile": "FC_Copenhagen/哥本哈根.md",
     "sections": {
       "roster": "### 阵型：3-4-2-1\n\n门将(GK)：1-拉马伊(3场3首发，GK，74，德国，25岁，650万)、31-鲁纳尔松(2场2首发，GK，66，冰岛，31岁，30万)、51-布雷乌姆-哈里尔德(GK，55，丹麦，19岁)\n右后卫(RB、RWB)：13-罗德里戈-韦斯卡斯(3场2首发，RB，72，墨西哥，23岁，600万)、18-克奈-迈里(1场，RB，62，哥斯达黎加，20岁，80万)\n中后卫(CB、LCB、RCB)：2-贝伊莫(4场3首发，CB，74，瑞典，28岁，350万)、4-瑟伦森(2场2首发，CB，75，丹麦，30岁，120万)、6-阿科什-马克格拉夫(4场2首发1助，CB，63，匈牙利，21岁，200万)、20-铃木淳之介(5场5首发，RCB，71，日本，23岁，320万)\n左后卫(LB、LWB)：15-马科斯-洛佩斯(4场3首发，LB，70，秘鲁，27岁，350万)、24-梅林(4场2首发1助，LB，69，挪威，31岁，70万)\n后腰(CDM、RDM、LDM)：33-卡拉尔(4场3首发，CDM，75，捷克，28岁，300万)、27-德莱尼(4场3首发，CDM，72，丹麦，35岁，30万)、28-胡诺尔-内梅特(4场3首发，CDM，61，匈牙利，19岁，100万)、21-马德森(4场2首发，CDM，72，丹麦，28岁，300万)、36-克莱姆(3场2首发，CDM，71，丹麦，22岁，700万)\n前腰(CAM、CM)：8-马特松(CM，73，丹麦，27岁，350万)\n右边锋(RM、RW)：7-马埃尔-卡里索(4场3首发1球，RM，76，阿根廷，20岁，700万)、12-马塞科(3场2首发1助，RM，68，南非，23岁，150万)\n左边锋(LM、LW)：10-埃尔尤努西(5场4首发2球，LM，76，挪威，32岁，350万)、16-罗伯特(5场3首发，LM，70，巴西，21岁，350万)\n中锋(ST、CF)：39-维克托-达达松(5场3首发，ST，66，冰岛，18岁，450万)、14-科内柳斯(3场2首发3球，ST，69，丹麦，33岁，25万)、44-乔瓦尼-恩杰(3场1首发，ST，63，喀麦隆，19岁，75万)\n其他：34-马尔文-纳斯纳斯(1场，丹麦，16岁，70万)",
-      "injury": "### 伤停\n4-瑟伦森(2场2首发，CB，75，丹麦，30岁，120万)（受伤）\n1-拉马伊(3场3首发，GK，74，德国，25岁，650万)（受伤）",
-      "predictedLineup": "### 预测首发(3-4-2-1)：\n20-铃木淳之介(5场5首发，RCB，71，23岁，320万)/2-贝伊莫(4场3首发，CB，74，28岁，350万)，13-罗德里戈-韦斯卡斯(3场2首发，RB，72，23岁，600万)，15-马科斯-洛佩斯(4场3首发，LB，70，27岁，350万)/6-阿科什-马克格拉夫(4场2首发1助，CB，63，21岁，200万)，27-德莱尼(4场3首发，CDM，72，35岁，30万)，28-胡诺尔-内梅特(4场3首发，CDM，61，19岁，100万)，10-埃尔尤努西(5场4首发2球，LM，76，32岁，350万)/7-马埃尔-卡里索(4场3首发1球，RM，76，20岁，700万)，39-维克托-达达松(5场3首发，ST，66，18岁，450万)/16-罗伯特(5场3首发，LM，70，21岁，350万)",
-      "predictedSubstitutes": "### 预测替补（9人）：\n门将：31-鲁纳尔松(2场2首发，GK，66，冰岛，31岁，30万)\n后卫：24-梅林(4场2首发1助，LB，69，挪威，31岁，70万)、18-克奈-迈里(1场，RB，62，哥斯达黎加，20岁，80万)\n中场：33-卡拉尔(4场3首发，CDM，75，捷克，28岁，300万)、21-马德森(4场2首发，CDM，72，丹麦，28岁，300万)、36-克莱姆(3场2首发，CDM，71，丹麦，22岁，700万)、12-马塞科(3场2首发1助，RM，68，南非，23岁，150万)\n前锋：14-科内柳斯(3场2首发3球，ST，69，丹麦，33岁，25万)、44-乔瓦尼-恩杰(3场1首发，ST，63，喀麦隆，19岁，75万)"
+      "injury": "### 伤停\n14-科内柳斯(3场2首发3球，ST，69，丹麦，33岁，25万)（受伤）\n4-瑟伦森(2场2首发，CB，75，丹麦，30岁，120万)（受伤）",
+      "predictedLineup": "### 预测首发(3-4-2-1)：\n1-拉马伊(3场3首发，GK，74，25岁，650万)/20-铃木淳之介(5场5首发，RCB，71，23岁，320万)，2-贝伊莫(4场3首发，CB，74，28岁，350万)，13-罗德里戈-韦斯卡斯(3场2首发，RB，72，23岁，600万)/15-马科斯-洛佩斯(4场3首发，LB，70，27岁，350万)，6-阿科什-马克格拉夫(4场2首发1助，CB，63，21岁，200万)，27-德莱尼(4场3首发，CDM，72，35岁，30万)，10-埃尔尤努西(5场4首发2球，LM，76，32岁，350万)/16-罗伯特(5场3首发，LM，70，21岁，350万)，7-马埃尔-卡里索(4场3首发1球，RM，76，20岁，700万)/39-维克托-达达松(5场3首发，ST，66，18岁，450万)",
+      "predictedSubstitutes": "### 预测替补（9人）：\n门将：31-鲁纳尔松(2场2首发，GK，66，冰岛，31岁，30万)\n后卫：24-梅林(4场2首发1助，LB，69，挪威，31岁，70万)、18-克奈-迈里(1场，RB，62，哥斯达黎加，20岁，80万)\n中场：33-卡拉尔(4场3首发，CDM，75，捷克，28岁，300万)、28-胡诺尔-内梅特(4场3首发，CDM，61，匈牙利，19岁，100万)、21-马德森(4场2首发，CDM，72，丹麦，28岁，300万)、36-克莱姆(3场2首发，CDM，71，丹麦，22岁，700万)、12-马塞科(3场2首发1助，RM，68，南非，23岁，150万)\n前锋：44-乔瓦尼-恩杰(3场1首发，ST，63，喀麦隆，19岁，75万)"
     },
     "id": 227,
     "injuries": {
@@ -54,6 +106,58 @@
         }
       ],
       "doubtful": []
+    },
+    "leaguePointsRanking": [
+      {
+        "label": "全场",
+        "played": 5,
+        "won": 2,
+        "drawn": 2,
+        "lost": 1,
+        "goalsFor": 8,
+        "goalsAgainst": 6,
+        "points": 8,
+        "rank": 15,
+        "winRate": "40%"
+      },
+      {
+        "label": "主",
+        "played": 3,
+        "won": 2,
+        "drawn": 1,
+        "lost": 0,
+        "goalsFor": 6,
+        "goalsAgainst": 2,
+        "points": 7,
+        "rank": 3,
+        "winRate": "67%"
+      },
+      {
+        "label": "客",
+        "played": 2,
+        "won": 0,
+        "drawn": 1,
+        "lost": 1,
+        "goalsFor": 2,
+        "goalsAgainst": 4,
+        "points": 1,
+        "rank": 24,
+        "winRate": "0%"
+      }
+    ],
+    "leaguePointsRankingStages": [
+      "G29095A"
+    ],
+    "domesticLeague": {
+      "sameTierOpponents": {
+        "missing": "球探球队 ID 227 未找到可核实的本地国内联赛赛程"
+      },
+      "broadStrength": {
+        "missing": "球探球队 ID 227 未找到可核实的本地国内联赛赛程"
+      },
+      "teamOverview": {
+        "missing": "球探球队 ID 227 未找到可核实的本地国内联赛赛程"
+      }
     }
   },
   "leagueName": "欧会杯",
@@ -61,5 +165,1570 @@
   "stadium": "艾昂奥布莱门科球场",
   "weather": "局部有云",
   "dongqiudiMatchId": "54579597",
-  "schemaVersion": 2
+  "schemaVersion": 2,
+  "asianOdds": {
+    "matchId": "3073855",
+    "companies": [
+      {
+        "name": "澳彩",
+        "companyId": "1",
+        "initial": {
+          "homeWater": "0.78",
+          "handicap": "平手",
+          "awayWater": "1.00",
+          "line": 0
+        },
+        "current": {
+          "homeWater": "1.01",
+          "handicap": "平手/半球",
+          "awayWater": "0.77",
+          "line": 0.25
+        }
+      },
+      {
+        "name": "Crown",
+        "companyId": "3",
+        "initial": {
+          "homeWater": "0.82",
+          "handicap": "平手",
+          "awayWater": "1.00",
+          "line": 0
+        },
+        "current": {
+          "homeWater": "1.06",
+          "handicap": "平手/半球",
+          "awayWater": "0.82",
+          "line": 0.25
+        }
+      },
+      {
+        "name": "bet365",
+        "companyId": "8",
+        "initial": {
+          "homeWater": "1.00",
+          "handicap": "平手/半球",
+          "awayWater": "0.80",
+          "line": 0.25
+        },
+        "current": {
+          "homeWater": "1.00",
+          "handicap": "平手/半球",
+          "awayWater": "0.80",
+          "line": 0.25
+        }
+      }
+    ],
+    "crownAnalysis": "本场比赛Crown公司初盘以主队平手低水开盘，即时盘升盘至平手/半球中高水"
+  },
+  "oneXTwoOdds": {
+    "companies": [
+      {
+        "companyId": "281",
+        "name": "Bet 365",
+        "initial": {
+          "timestamp": 1797205680000,
+          "time": "12-13 23:48",
+          "homeOdds": "2.25",
+          "drawOdds": "3.40",
+          "awayOdds": "2.90",
+          "homeKelly": "0.90",
+          "drawKelly": "0.96",
+          "awayKelly": "0.92"
+        },
+        "current": {
+          "timestamp": 1797550920000,
+          "time": "12-17 23:42",
+          "homeOdds": "2.30",
+          "drawOdds": "3.40",
+          "awayOdds": "2.90",
+          "homeKelly": "0.92",
+          "drawKelly": "0.96",
+          "awayKelly": "0.92"
+        }
+      },
+      {
+        "companyId": "80",
+        "name": "Macauslot",
+        "initial": {
+          "timestamp": 1797275040000,
+          "time": "12-14 19:04",
+          "homeOdds": "2.31",
+          "drawOdds": "3.25",
+          "awayOdds": "2.60",
+          "homeKelly": "0.92",
+          "drawKelly": "0.92",
+          "awayKelly": "0.83"
+        },
+        "current": {
+          "timestamp": 1797552180000,
+          "time": "12-18 00:03",
+          "homeOdds": "2.22",
+          "drawOdds": "3.42",
+          "awayOdds": "2.62",
+          "homeKelly": "0.89",
+          "drawKelly": "0.96",
+          "awayKelly": "0.84"
+        }
+      },
+      {
+        "companyId": "432",
+        "name": "HK Jockey Club",
+        "initial": {
+          "timestamp": 1797363060000,
+          "time": "12-15 19:31",
+          "homeOdds": "2.23",
+          "drawOdds": "3.30",
+          "awayOdds": "2.62",
+          "homeKelly": "0.89",
+          "drawKelly": "0.93",
+          "awayKelly": "0.84"
+        },
+        "current": {
+          "timestamp": 1797363060000,
+          "time": "12-15 19:31",
+          "homeOdds": "2.23",
+          "drawOdds": "3.30",
+          "awayOdds": "2.62",
+          "homeKelly": "0.89",
+          "drawKelly": "0.93",
+          "awayKelly": "0.84"
+        }
+      },
+      {
+        "companyId": "115",
+        "name": "William Hill",
+        "initial": {
+          "timestamp": 1797204360000,
+          "time": "12-13 23:26",
+          "homeOdds": "2.20",
+          "drawOdds": "3.25",
+          "awayOdds": "3.00",
+          "homeKelly": "0.88",
+          "drawKelly": "0.92",
+          "awayKelly": "0.96"
+        },
+        "current": {
+          "timestamp": 1797538500000,
+          "time": "12-17 20:15",
+          "homeOdds": "2.25",
+          "drawOdds": "3.10",
+          "awayOdds": "2.90",
+          "homeKelly": "0.90",
+          "drawKelly": "0.87",
+          "awayKelly": "0.92"
+        }
+      },
+      {
+        "companyId": "82",
+        "name": "Ladbrokes",
+        "initial": {
+          "timestamp": 1796999640000,
+          "time": "12-11 14:34",
+          "homeOdds": "2.20",
+          "drawOdds": "3.50",
+          "awayOdds": "3.10",
+          "homeKelly": "0.88",
+          "drawKelly": "0.99",
+          "awayKelly": "0.99"
+        },
+        "current": {
+          "timestamp": 1797540600000,
+          "time": "12-17 20:50",
+          "homeOdds": "2.30",
+          "drawOdds": "3.40",
+          "awayOdds": "2.90",
+          "homeKelly": "0.92",
+          "drawKelly": "0.96",
+          "awayKelly": "0.92"
+        }
+      },
+      {
+        "companyId": "81",
+        "name": "Vcbet",
+        "initial": {
+          "timestamp": 1797001260000,
+          "time": "12-11 15:01",
+          "homeOdds": "2.20",
+          "drawOdds": "3.40",
+          "awayOdds": "3.00",
+          "homeKelly": "0.88",
+          "drawKelly": "0.96",
+          "awayKelly": "0.96"
+        },
+        "current": {
+          "timestamp": 1797550260000,
+          "time": "12-17 23:31",
+          "homeOdds": "2.25",
+          "drawOdds": "3.30",
+          "awayOdds": "2.90",
+          "homeKelly": "0.90",
+          "drawKelly": "0.93",
+          "awayKelly": "0.92"
+        }
+      },
+      {
+        "companyId": "545",
+        "name": "Crown",
+        "initial": {
+          "timestamp": 1797247140000,
+          "time": "12-14 11:19",
+          "homeOdds": "2.38",
+          "drawOdds": "3.35",
+          "awayOdds": "2.63",
+          "homeKelly": "0.95",
+          "drawKelly": "0.95",
+          "awayKelly": "0.84"
+        },
+        "current": {
+          "timestamp": 1797526440000,
+          "time": "12-17 16:54",
+          "homeOdds": "2.30",
+          "drawOdds": "3.30",
+          "awayOdds": "2.76",
+          "homeKelly": "0.92",
+          "drawKelly": "0.93",
+          "awayKelly": "0.88"
+        }
+      }
+    ],
+    "issues": [
+      {
+        "companyId": "1129",
+        "message": "公司记录数量为 0，要求唯一"
+      }
+    ]
+  },
+  "overUnder": {
+    "matchId": "3073855",
+    "companies": [
+      {
+        "name": "澳彩",
+        "companyId": "1",
+        "rowFound": true,
+        "initial": {
+          "bigWater": "0.78",
+          "handicap": "2/2.5",
+          "line": 2.25,
+          "smallWater": "0.94"
+        },
+        "current": {
+          "bigWater": "0.88",
+          "handicap": "2.5",
+          "line": 2.5,
+          "smallWater": "0.84"
+        },
+        "missingFields": []
+      },
+      {
+        "name": "Crown",
+        "companyId": "3",
+        "rowFound": true,
+        "initial": {
+          "bigWater": "0.80",
+          "handicap": "2/2.5",
+          "line": 2.25,
+          "smallWater": "1.00"
+        },
+        "current": {
+          "bigWater": "0.92",
+          "handicap": "2.5",
+          "line": 2.5,
+          "smallWater": "0.94"
+        },
+        "missingFields": []
+      },
+      {
+        "name": "bet365",
+        "companyId": "8",
+        "rowFound": true,
+        "initial": {
+          "bigWater": "0.85",
+          "handicap": "2.5",
+          "line": 2.5,
+          "smallWater": "0.95"
+        },
+        "current": {
+          "bigWater": "0.90",
+          "handicap": "2.5",
+          "line": 2.5,
+          "smallWater": "0.90"
+        },
+        "missingFields": []
+      },
+      {
+        "name": "香港马会",
+        "companyId": "48",
+        "rowFound": true,
+        "initial": {
+          "bigWater": "0.77",
+          "handicap": "2.5",
+          "line": 2.5,
+          "smallWater": "0.93"
+        },
+        "current": {
+          "bigWater": "0.77",
+          "handicap": "2.5",
+          "line": 2.5,
+          "smallWater": "0.93"
+        },
+        "missingFields": []
+      }
+    ],
+    "missingItems": [],
+    "crownAnalysis": {
+      "status": "complete",
+      "missingFields": [],
+      "summary": "本场比赛Crown公司大小球盘以2/2.5大球低水开盘，即时盘升盘至2.5大球中水"
+    }
+  },
+  "marketRankings": {
+    "match": {
+      "leagueSlug": "uefaConferenceLeague",
+      "season": "26-27",
+      "round": "G29095A",
+      "matchId": "3073855",
+      "kickoffTime": "2026-12-18 04:00:00"
+    },
+    "collectedAt": "2026-12-17T16:31:19.730Z",
+    "sources": {
+      "asianHandicap": {
+        "file": "data/l2187.js",
+        "lastUpdateTime": "2026-12-12 07:00:31"
+      },
+      "overUnder": {
+        "file": "data/bs2187.js",
+        "lastUpdateTime": "2026-12-12 07:00:30"
+      }
+    },
+    "homeTeam": {
+      "teamId": 14945,
+      "name": "克拉约瓦大学",
+      "asianHandicap": {
+        "total": {
+          "rank": 4,
+          "net": 3,
+          "winRate": 80
+        },
+        "home": {
+          "rank": 18,
+          "net": 2,
+          "winRate": 100
+        },
+        "away": {
+          "rank": 31,
+          "net": 1,
+          "winRate": 66.7
+        }
+      },
+      "overUnder": {
+        "total": {
+          "rank": 44,
+          "overRate": 60
+        },
+        "home": {
+          "rank": 148,
+          "overRate": 0
+        },
+        "away": {
+          "rank": 6,
+          "overRate": 100
+        }
+      }
+    },
+    "awayTeam": {
+      "teamId": 227,
+      "name": "哥本哈根",
+      "asianHandicap": {
+        "total": {
+          "rank": 40,
+          "net": 1,
+          "winRate": 54.5
+        },
+        "home": {
+          "rank": 22,
+          "net": 2,
+          "winRate": 66.7
+        },
+        "away": {
+          "rank": 90,
+          "net": -1,
+          "winRate": 40
+        }
+      },
+      "overUnder": {
+        "total": {
+          "rank": 2,
+          "overRate": 63.6
+        },
+        "home": {
+          "rank": 3,
+          "overRate": 66.7
+        },
+        "away": {
+          "rank": 7,
+          "overRate": 60
+        }
+      }
+    }
+  },
+  "matchStatistics": {
+    "pageHomeTeam": "克拉约瓦大学",
+    "pageAwayTeam": "哥本哈根",
+    "pageHomeTeamId": 14945,
+    "pageAwayTeamId": 227,
+    "headToHead": [],
+    "homeTeamMatches": [
+      {
+        "date": "26-12-10",
+        "league": "欧协联",
+        "homeTeam": "阿拉木图凯拉特",
+        "awayTeam": "克拉约瓦大学",
+        "score": "0-3",
+        "homeTeamId": 2556,
+        "awayTeamId": 14945,
+        "matchId": 3073821,
+        "handicap": "0",
+        "ouLine": "2.25",
+        "isHome": false,
+        "opponent": "阿拉木图凯拉特",
+        "analyzedTeamId": 14945,
+        "handicapResult": "win",
+        "handicapDisplay": "0赢",
+        "totalDisplay": "2/2.5大"
+      },
+      {
+        "date": "26-12-07",
+        "league": "罗甲",
+        "homeTeam": "佩特罗鲁",
+        "awayTeam": "克拉约瓦大学",
+        "score": "0-1",
+        "homeTeamId": 3071,
+        "awayTeamId": 14945,
+        "matchId": 3010495,
+        "handicap": "-1",
+        "ouLine": "2.75",
+        "isHome": false,
+        "opponent": "佩特罗鲁",
+        "analyzedTeamId": 14945,
+        "handicapResult": "push",
+        "handicapDisplay": "-1走",
+        "totalDisplay": "2.5/3小"
+      },
+      {
+        "date": "26-12-04",
+        "league": "罗杯",
+        "homeTeam": "克拉约瓦大学",
+        "awayTeam": "布加勒斯特迪纳摩",
+        "score": "3-0",
+        "homeTeamId": 14945,
+        "awayTeamId": 721,
+        "matchId": 3074154,
+        "handicap": "0.25",
+        "ouLine": "2.25",
+        "isHome": true,
+        "opponent": "布加勒斯特迪纳摩",
+        "analyzedTeamId": 14945,
+        "handicapResult": "win",
+        "handicapDisplay": "0/0.5赢",
+        "totalDisplay": "2/2.5大"
+      },
+      {
+        "date": "26-12-01",
+        "league": "罗甲",
+        "homeTeam": "克拉约瓦大学",
+        "awayTeam": "布加勒斯特迪纳摩",
+        "score": "3-1",
+        "homeTeamId": 14945,
+        "awayTeamId": 721,
+        "matchId": 3010489,
+        "handicap": "0.75",
+        "ouLine": "2.5",
+        "isHome": true,
+        "opponent": "布加勒斯特迪纳摩",
+        "analyzedTeamId": 14945,
+        "handicapResult": "win",
+        "handicapDisplay": "0.5/1赢",
+        "totalDisplay": "2.5大"
+      },
+      {
+        "date": "26-11-27",
+        "league": "欧协联",
+        "homeTeam": "布莱顿",
+        "awayTeam": "克拉约瓦大学",
+        "score": "4-0",
+        "homeTeamId": 60,
+        "awayTeamId": 14945,
+        "matchId": 3073878,
+        "handicap": "2.25",
+        "ouLine": "3.5",
+        "isHome": false,
+        "opponent": "布莱顿",
+        "analyzedTeamId": 14945,
+        "handicapResult": "lose",
+        "handicapDisplay": "2/2.5输",
+        "totalDisplay": "3.5大"
+      },
+      {
+        "date": "26-11-22",
+        "league": "罗甲",
+        "homeTeam": "阿拉德联队",
+        "awayTeam": "克拉约瓦大学",
+        "score": "2-6",
+        "homeTeamId": 4434,
+        "awayTeamId": 14945,
+        "matchId": 3010481,
+        "handicap": "-0.75",
+        "ouLine": "2.5",
+        "isHome": false,
+        "opponent": "阿拉德联队",
+        "analyzedTeamId": 14945,
+        "handicapResult": "win",
+        "handicapDisplay": "-0.5/1赢",
+        "totalDisplay": "2.5大"
+      },
+      {
+        "date": "26-11-09",
+        "league": "罗甲",
+        "homeTeam": "克卢日",
+        "awayTeam": "克拉约瓦大学",
+        "score": "0-0",
+        "homeTeamId": 1298,
+        "awayTeamId": 14945,
+        "matchId": 3010466,
+        "handicap": "-1",
+        "ouLine": "2.75",
+        "isHome": false,
+        "opponent": "克卢日",
+        "analyzedTeamId": 14945,
+        "handicapResult": "lose",
+        "handicapDisplay": "-1输",
+        "totalDisplay": "2.5/3小"
+      },
+      {
+        "date": "26-11-06",
+        "league": "欧协联",
+        "homeTeam": "克拉约瓦大学",
+        "awayTeam": "埃格纳蒂亚",
+        "score": "2-0",
+        "homeTeamId": 14945,
+        "awayTeamId": 4038,
+        "matchId": 3075347,
+        "handicap": "1.25",
+        "ouLine": "2.75",
+        "isHome": true,
+        "opponent": "埃格纳蒂亚",
+        "analyzedTeamId": 14945,
+        "handicapResult": "win",
+        "handicapDisplay": "1/1.5赢",
+        "totalDisplay": "2.5/3小"
+      },
+      {
+        "date": "26-11-01",
+        "league": "罗甲",
+        "homeTeam": "克拉约瓦大学",
+        "awayTeam": "博托沙尼",
+        "score": "2-1",
+        "homeTeamId": 14945,
+        "awayTeamId": 6731,
+        "matchId": 3010465,
+        "handicap": "1.25",
+        "ouLine": "2.75",
+        "isHome": true,
+        "opponent": "博托沙尼",
+        "analyzedTeamId": 14945,
+        "handicapResult": "halfLoss",
+        "handicapDisplay": "1/1.5输",
+        "totalDisplay": "2.5/3大"
+      },
+      {
+        "date": "26-10-30",
+        "league": "罗杯",
+        "homeTeam": "沃伦塔利",
+        "awayTeam": "克拉约瓦大学",
+        "score": "1-1",
+        "homeTeamId": 15409,
+        "awayTeamId": 14945,
+        "matchId": 3074150,
+        "handicap": "-0.75",
+        "ouLine": "2.5",
+        "isHome": false,
+        "opponent": "沃伦塔利",
+        "analyzedTeamId": 14945,
+        "handicapResult": "lose",
+        "handicapDisplay": "-0.5/1输",
+        "totalDisplay": "2.5小"
+      },
+      {
+        "date": "26-10-27",
+        "league": "罗甲",
+        "homeTeam": "圣格奥尔基塞普西",
+        "awayTeam": "克拉约瓦大学",
+        "score": "0-5",
+        "homeTeamId": 23525,
+        "awayTeamId": 14945,
+        "matchId": 3010457,
+        "handicap": "-1",
+        "ouLine": "2.5",
+        "isHome": false,
+        "opponent": "圣格奥尔基塞普西",
+        "analyzedTeamId": 14945,
+        "handicapResult": "win",
+        "handicapDisplay": "-1赢",
+        "totalDisplay": "2.5大"
+      },
+      {
+        "date": "26-10-23",
+        "league": "欧协联",
+        "homeTeam": "伊斯卡尔德斯(中)",
+        "awayTeam": "克拉约瓦大学",
+        "score": "1-3",
+        "homeTeamId": 11672,
+        "awayTeamId": 14945,
+        "matchId": 3075348,
+        "handicap": "-1",
+        "ouLine": "2.5",
+        "isHome": false,
+        "opponent": "伊斯卡尔德斯(中)",
+        "analyzedTeamId": 14945,
+        "handicapResult": "win",
+        "handicapDisplay": "-1赢",
+        "totalDisplay": "2.5大"
+      },
+      {
+        "date": "26-10-19",
+        "league": "罗甲",
+        "homeTeam": "克拉约瓦大学",
+        "awayTeam": "法鲁尔",
+        "score": "2-0",
+        "homeTeamId": 14945,
+        "awayTeamId": 1215,
+        "matchId": 3010448,
+        "handicap": "1.25",
+        "ouLine": "2.75",
+        "isHome": true,
+        "opponent": "法鲁尔",
+        "analyzedTeamId": 14945,
+        "handicapResult": "win",
+        "handicapDisplay": "1/1.5赢",
+        "totalDisplay": "2.5/3小"
+      },
+      {
+        "date": "26-10-16",
+        "league": "欧协联",
+        "homeTeam": "克拉约瓦大学",
+        "awayTeam": "赫塔菲",
+        "score": "1-1",
+        "homeTeamId": 14945,
+        "awayTeamId": 98,
+        "matchId": 3075322,
+        "handicap": "-0.25",
+        "ouLine": "2.25",
+        "isHome": true,
+        "opponent": "赫塔菲",
+        "analyzedTeamId": 14945,
+        "handicapResult": "halfWin",
+        "handicapDisplay": "-0/0.5赢",
+        "totalDisplay": "2/2.5小"
+      },
+      {
+        "date": "26-10-11",
+        "league": "罗甲",
+        "homeTeam": "FK米耶尔库雷亚丘克",
+        "awayTeam": "克拉约瓦大学",
+        "score": "0-1",
+        "homeTeamId": 29433,
+        "awayTeamId": 14945,
+        "matchId": 3010435,
+        "handicap": "-1.5",
+        "ouLine": "2.75",
+        "isHome": false,
+        "opponent": "FK米耶尔库雷亚丘克",
+        "analyzedTeamId": 14945,
+        "handicapResult": "lose",
+        "handicapDisplay": "-1.5输",
+        "totalDisplay": "2.5/3小"
+      },
+      {
+        "date": "26-10-04",
+        "league": "球会友谊",
+        "homeTeam": "CSM斯拉蒂纳",
+        "awayTeam": "克拉约瓦大学",
+        "score": "0-4",
+        "homeTeamId": 55698,
+        "awayTeamId": 14945,
+        "matchId": 3097232,
+        "handicap": "-1",
+        "ouLine": "3",
+        "isHome": false,
+        "opponent": "CSM斯拉蒂纳",
+        "analyzedTeamId": 14945,
+        "handicapResult": "win",
+        "handicapDisplay": "-1赢",
+        "totalDisplay": "3大"
+      },
+      {
+        "date": "26-09-20",
+        "league": "罗甲",
+        "homeTeam": "克拉约瓦大学",
+        "awayTeam": "布加勒斯特星队",
+        "score": "5-0",
+        "homeTeamId": 14945,
+        "awayTeamId": 626,
+        "matchId": 3010432,
+        "handicap": "0.75",
+        "ouLine": "3",
+        "isHome": true,
+        "opponent": "布加勒斯特星队",
+        "analyzedTeamId": 14945,
+        "handicapResult": "win",
+        "handicapDisplay": "0.5/1赢",
+        "totalDisplay": "3大"
+      },
+      {
+        "date": "26-09-14",
+        "league": "罗甲",
+        "homeTeam": "胡内多阿拉",
+        "awayTeam": "克拉约瓦大学",
+        "score": "0-1",
+        "homeTeamId": 4846,
+        "awayTeamId": 14945,
+        "matchId": 3010418,
+        "handicap": "-0.5",
+        "ouLine": "2.5",
+        "isHome": false,
+        "opponent": "胡内多阿拉",
+        "analyzedTeamId": 14945,
+        "handicapResult": "win",
+        "handicapDisplay": "-0.5赢",
+        "totalDisplay": "2.5小"
+      },
+      {
+        "date": "26-09-08",
+        "league": "罗甲",
+        "homeTeam": "克拉约瓦大学",
+        "awayTeam": "克卢日大学",
+        "score": "4-0",
+        "homeTeamId": 14945,
+        "awayTeamId": 4847,
+        "matchId": 3010416,
+        "handicap": "0.75",
+        "ouLine": "2.75",
+        "isHome": true,
+        "opponent": "克卢日大学",
+        "analyzedTeamId": 14945,
+        "handicapResult": "win",
+        "handicapDisplay": "0.5/1赢",
+        "totalDisplay": "2.5/3大"
+      },
+      {
+        "date": "26-09-03",
+        "league": "罗杯",
+        "homeTeam": "FC贝卡",
+        "awayTeam": "克拉约瓦大学",
+        "score": "1-2",
+        "homeTeamId": 66967,
+        "awayTeamId": 14945,
+        "matchId": 3074148,
+        "handicap": "-1.25",
+        "ouLine": "2.75",
+        "isHome": false,
+        "opponent": "FC贝卡",
+        "analyzedTeamId": 14945,
+        "handicapResult": "halfLoss",
+        "handicapDisplay": "-1/1.5输",
+        "totalDisplay": "2.5/3大"
+      },
+      {
+        "date": "26-09-01",
+        "league": "罗甲",
+        "homeTeam": "布加勒斯特快速",
+        "awayTeam": "克拉约瓦大学",
+        "score": "1-1",
+        "homeTeamId": 1236,
+        "awayTeamId": 14945,
+        "matchId": 3010406,
+        "handicap": "-0.25",
+        "ouLine": "2.25",
+        "isHome": false,
+        "opponent": "布加勒斯特快速",
+        "analyzedTeamId": 14945,
+        "handicapResult": "halfLoss",
+        "handicapDisplay": "-0/0.5输",
+        "totalDisplay": "2/2.5小"
+      },
+      {
+        "date": "26-08-28",
+        "league": "欧罗巴杯",
+        "homeTeam": "阿拉特亚美尼亚",
+        "awayTeam": "克拉约瓦大学",
+        "score": "1-0",
+        "homeTeamId": 34203,
+        "awayTeamId": 14945,
+        "matchId": 3064807,
+        "handicap": "-0.25",
+        "ouLine": "2.25",
+        "isHome": false,
+        "opponent": "阿拉特亚美尼亚",
+        "analyzedTeamId": 14945,
+        "handicapResult": "lose",
+        "handicapDisplay": "-0/0.5输",
+        "totalDisplay": "2/2.5小"
+      },
+      {
+        "date": "26-08-23",
+        "league": "罗甲",
+        "homeTeam": "克拉约瓦大学",
+        "awayTeam": "沃伦塔利",
+        "score": "3-1",
+        "homeTeamId": 14945,
+        "awayTeamId": 15409,
+        "matchId": 3010400,
+        "handicap": "1.25",
+        "ouLine": "2.75",
+        "isHome": true,
+        "opponent": "沃伦塔利",
+        "analyzedTeamId": 14945,
+        "handicapResult": "win",
+        "handicapDisplay": "1/1.5赢",
+        "totalDisplay": "2.5/3大"
+      },
+      {
+        "date": "26-08-21",
+        "league": "欧罗巴杯",
+        "homeTeam": "克拉约瓦大学",
+        "awayTeam": "阿拉特亚美尼亚",
+        "score": "1-1",
+        "homeTeamId": 14945,
+        "awayTeamId": 34203,
+        "matchId": 3064802,
+        "handicap": "1.25",
+        "ouLine": "2.75",
+        "isHome": true,
+        "opponent": "阿拉特亚美尼亚",
+        "analyzedTeamId": 14945,
+        "handicapResult": "lose",
+        "handicapDisplay": "1/1.5输",
+        "totalDisplay": "2.5/3小"
+      },
+      {
+        "date": "26-08-16",
+        "league": "罗甲",
+        "homeTeam": "加拉茨钢铁",
+        "awayTeam": "克拉约瓦大学",
+        "score": "1-1",
+        "homeTeamId": 1299,
+        "awayTeamId": 14945,
+        "matchId": 3010392,
+        "handicap": "-0.5",
+        "ouLine": "2.5",
+        "isHome": false,
+        "opponent": "加拉茨钢铁",
+        "analyzedTeamId": 14945,
+        "handicapResult": "lose",
+        "handicapDisplay": "-0.5输",
+        "totalDisplay": "2.5小"
+      },
+      {
+        "date": "26-08-14",
+        "league": "欧罗巴杯",
+        "homeTeam": "克拉约瓦大学",
+        "awayTeam": "古比斯",
+        "score": "2-1",
+        "homeTeamId": 14945,
+        "awayTeamId": 1986,
+        "matchId": 3049751,
+        "handicap": "1.25",
+        "ouLine": "2.5",
+        "isHome": true,
+        "opponent": "古比斯",
+        "analyzedTeamId": 14945,
+        "handicapResult": "halfLoss",
+        "handicapDisplay": "1/1.5输",
+        "totalDisplay": "2.5大"
+      },
+      {
+        "date": "26-08-10",
+        "league": "罗甲",
+        "homeTeam": "克拉约瓦大学",
+        "awayTeam": "阿格斯",
+        "score": "0-1",
+        "homeTeamId": 14945,
+        "awayTeamId": 21993,
+        "matchId": 3010384,
+        "handicap": "1",
+        "ouLine": "2.25",
+        "isHome": true,
+        "opponent": "阿格斯",
+        "analyzedTeamId": 14945,
+        "handicapResult": "lose",
+        "handicapDisplay": "1输",
+        "totalDisplay": "2/2.5小"
+      },
+      {
+        "date": "26-08-06",
+        "league": "欧罗巴杯",
+        "homeTeam": "古比斯",
+        "awayTeam": "克拉约瓦大学",
+        "score": "1-1",
+        "homeTeamId": 1986,
+        "awayTeamId": 14945,
+        "matchId": 3049741,
+        "handicap": "-0.5",
+        "ouLine": "2.5",
+        "isHome": false,
+        "opponent": "古比斯",
+        "analyzedTeamId": 14945,
+        "handicapResult": "lose",
+        "handicapDisplay": "-0.5输",
+        "totalDisplay": "2.5小"
+      },
+      {
+        "date": "26-08-02",
+        "league": "罗甲",
+        "homeTeam": "克拉约瓦大学",
+        "awayTeam": "佩特罗鲁",
+        "score": "4-0",
+        "homeTeamId": 14945,
+        "awayTeamId": 3071,
+        "matchId": 3010377,
+        "handicap": "1.25",
+        "ouLine": "2.25",
+        "isHome": true,
+        "opponent": "佩特罗鲁",
+        "analyzedTeamId": 14945,
+        "handicapResult": "win",
+        "handicapDisplay": "1/1.5赢",
+        "totalDisplay": "2/2.5大"
+      },
+      {
+        "date": "26-07-30",
+        "league": "欧冠杯",
+        "homeTeam": "克拉约瓦大学",
+        "awayTeam": "索非亚列夫斯基",
+        "score": "2-2",
+        "homeTeamId": 14945,
+        "awayTeamId": 617,
+        "matchId": 3033105,
+        "handicap": "0.5",
+        "ouLine": "2.25",
+        "isHome": true,
+        "opponent": "索非亚列夫斯基",
+        "analyzedTeamId": 14945,
+        "handicapResult": "lose",
+        "handicapDisplay": "0.5输",
+        "totalDisplay": "2/2.5大"
+      }
+    ],
+    "awayTeamMatches": [
+      {
+        "date": "26-12-14",
+        "league": "丹麦杯",
+        "homeTeam": "中日德兰",
+        "awayTeam": "哥本哈根",
+        "score": "3-0",
+        "homeTeamId": 238,
+        "awayTeamId": 227,
+        "matchId": 3117101,
+        "handicap": "0.25",
+        "ouLine": "2.5",
+        "isHome": false,
+        "opponent": "中日德兰",
+        "analyzedTeamId": 227,
+        "handicapResult": "lose",
+        "handicapDisplay": "0/0.5输",
+        "totalDisplay": "2.5大"
+      },
+      {
+        "date": "26-12-11",
+        "league": "欧协联",
+        "homeTeam": "哥本哈根",
+        "awayTeam": "卢加诺",
+        "score": "1-1",
+        "homeTeamId": 227,
+        "awayTeamId": 1229,
+        "matchId": 3073854,
+        "handicap": "0.75",
+        "ouLine": "2.75",
+        "isHome": true,
+        "opponent": "卢加诺",
+        "analyzedTeamId": 227,
+        "handicapResult": "lose",
+        "handicapDisplay": "0.5/1输",
+        "totalDisplay": "2.5/3小"
+      },
+      {
+        "date": "26-12-07",
+        "league": "丹麦超",
+        "homeTeam": "霍森斯",
+        "awayTeam": "哥本哈根",
+        "score": "2-2",
+        "homeTeamId": 1017,
+        "awayTeamId": 227,
+        "matchId": 2998298,
+        "handicap": "-1",
+        "ouLine": "2.75",
+        "isHome": false,
+        "opponent": "霍森斯",
+        "analyzedTeamId": 227,
+        "handicapResult": "lose",
+        "handicapDisplay": "-1输",
+        "totalDisplay": "2.5/3大"
+      },
+      {
+        "date": "26-12-03",
+        "league": "丹麦杯",
+        "homeTeam": "哥本哈根",
+        "awayTeam": "中日德兰",
+        "score": "0-2",
+        "homeTeamId": 227,
+        "awayTeamId": 238,
+        "matchId": 3117097,
+        "handicap": "0.25",
+        "ouLine": "2.75",
+        "isHome": true,
+        "opponent": "中日德兰",
+        "analyzedTeamId": 227,
+        "handicapResult": "lose",
+        "handicapDisplay": "0/0.5输",
+        "totalDisplay": "2.5/3小"
+      },
+      {
+        "date": "26-11-29",
+        "league": "丹麦超",
+        "homeTeam": "哥本哈根",
+        "awayTeam": "中日德兰",
+        "score": "0-0",
+        "homeTeamId": 227,
+        "awayTeamId": 238,
+        "matchId": 2998290,
+        "handicap": "0.5",
+        "ouLine": "3",
+        "isHome": true,
+        "opponent": "中日德兰",
+        "analyzedTeamId": 227,
+        "handicapResult": "lose",
+        "handicapDisplay": "0.5输",
+        "totalDisplay": "3小"
+      },
+      {
+        "date": "26-11-27",
+        "league": "欧协联",
+        "homeTeam": "伊斯卡尔德斯",
+        "awayTeam": "哥本哈根",
+        "score": "2-0",
+        "homeTeamId": 11672,
+        "awayTeamId": 227,
+        "matchId": 3073856,
+        "handicap": "-1.75",
+        "ouLine": "3.25",
+        "isHome": false,
+        "opponent": "伊斯卡尔德斯",
+        "analyzedTeamId": 227,
+        "handicapResult": "lose",
+        "handicapDisplay": "-1.5/2输",
+        "totalDisplay": "3/3.5小"
+      },
+      {
+        "date": "26-11-23",
+        "league": "丹麦超",
+        "homeTeam": "北西兰",
+        "awayTeam": "哥本哈根",
+        "score": "5-0",
+        "homeTeamId": 231,
+        "awayTeamId": 227,
+        "matchId": 2998287,
+        "handicap": "0",
+        "ouLine": "2.75",
+        "isHome": false,
+        "opponent": "北西兰",
+        "analyzedTeamId": 227,
+        "handicapResult": "lose",
+        "handicapDisplay": "0输",
+        "totalDisplay": "2.5/3大"
+      },
+      {
+        "date": "26-11-08",
+        "league": "丹麦超",
+        "homeTeam": "哥本哈根",
+        "awayTeam": "布隆德比",
+        "score": "1-0",
+        "homeTeamId": 227,
+        "awayTeamId": 230,
+        "matchId": 2998279,
+        "handicap": "0.75",
+        "ouLine": "3",
+        "isHome": true,
+        "opponent": "布隆德比",
+        "analyzedTeamId": 227,
+        "handicapResult": "halfWin",
+        "handicapDisplay": "0.5/1赢",
+        "totalDisplay": "3小"
+      },
+      {
+        "date": "26-11-06",
+        "league": "欧协联",
+        "homeTeam": "哥本哈根",
+        "awayTeam": "伊比利亚",
+        "score": "2-1",
+        "homeTeamId": 227,
+        "awayTeamId": 22112,
+        "matchId": 3073857,
+        "handicap": "2.25",
+        "ouLine": "3.5",
+        "isHome": true,
+        "opponent": "伊比利亚",
+        "analyzedTeamId": 227,
+        "handicapResult": "lose",
+        "handicapDisplay": "2/2.5输",
+        "totalDisplay": "3.5小"
+      },
+      {
+        "date": "26-11-03",
+        "league": "丹麦超",
+        "homeTeam": "桑德捷斯基",
+        "awayTeam": "哥本哈根",
+        "score": "0-2",
+        "homeTeamId": 1029,
+        "awayTeamId": 227,
+        "matchId": 2998276,
+        "handicap": "-1.25",
+        "ouLine": "3.25",
+        "isHome": false,
+        "opponent": "桑德捷斯基",
+        "analyzedTeamId": 227,
+        "handicapResult": "win",
+        "handicapDisplay": "-1/1.5赢",
+        "totalDisplay": "3/3.5小"
+      },
+      {
+        "date": "26-10-29",
+        "league": "丹麦杯",
+        "homeTeam": "奥胡斯费马",
+        "awayTeam": "哥本哈根",
+        "score": "0-3",
+        "homeTeamId": 1699,
+        "awayTeamId": 227,
+        "matchId": 3094517,
+        "handicap": "-1.5",
+        "ouLine": "3",
+        "isHome": false,
+        "opponent": "奥胡斯费马",
+        "analyzedTeamId": 227,
+        "handicapResult": "win",
+        "handicapDisplay": "-1.5赢",
+        "totalDisplay": "3走"
+      },
+      {
+        "date": "26-10-27",
+        "league": "丹麦超",
+        "homeTeam": "哥本哈根",
+        "awayTeam": "欧登塞",
+        "score": "1-1",
+        "homeTeamId": 227,
+        "awayTeamId": 229,
+        "matchId": 2998267,
+        "handicap": "1.25",
+        "ouLine": "3",
+        "isHome": true,
+        "opponent": "欧登塞",
+        "analyzedTeamId": 227,
+        "handicapResult": "lose",
+        "handicapDisplay": "1/1.5输",
+        "totalDisplay": "3小"
+      },
+      {
+        "date": "26-10-23",
+        "league": "欧协联",
+        "homeTeam": "贝尔格莱德红星",
+        "awayTeam": "哥本哈根",
+        "score": "2-2",
+        "homeTeamId": 612,
+        "awayTeamId": 227,
+        "matchId": 3073853,
+        "handicap": "0.25",
+        "ouLine": "2.75",
+        "isHome": false,
+        "opponent": "贝尔格莱德红星",
+        "analyzedTeamId": 227,
+        "handicapResult": "halfWin",
+        "handicapDisplay": "0/0.5赢",
+        "totalDisplay": "2.5/3大"
+      },
+      {
+        "date": "26-10-19",
+        "league": "丹麦超",
+        "homeTeam": "哥本哈根",
+        "awayTeam": "奥胡斯",
+        "score": "1-1",
+        "homeTeamId": 227,
+        "awayTeamId": 247,
+        "matchId": 2998260,
+        "handicap": "0.75",
+        "ouLine": "3",
+        "isHome": true,
+        "opponent": "奥胡斯",
+        "analyzedTeamId": 227,
+        "handicapResult": "lose",
+        "handicapDisplay": "0.5/1输",
+        "totalDisplay": "3小"
+      },
+      {
+        "date": "26-10-16",
+        "league": "欧协联",
+        "homeTeam": "哥本哈根",
+        "awayTeam": "布拉加",
+        "score": "3-0",
+        "homeTeamId": 227,
+        "awayTeamId": 459,
+        "matchId": 3073811,
+        "handicap": "0.25",
+        "ouLine": "2.5",
+        "isHome": true,
+        "opponent": "布拉加",
+        "analyzedTeamId": 227,
+        "handicapResult": "win",
+        "handicapDisplay": "0/0.5赢",
+        "totalDisplay": "2.5大"
+      },
+      {
+        "date": "26-10-12",
+        "league": "丹麦超",
+        "homeTeam": "中日德兰",
+        "awayTeam": "哥本哈根",
+        "score": "2-1",
+        "homeTeamId": 238,
+        "awayTeamId": 227,
+        "matchId": 2998256,
+        "handicap": "0.25",
+        "ouLine": "3",
+        "isHome": false,
+        "opponent": "中日德兰",
+        "analyzedTeamId": 227,
+        "handicapResult": "lose",
+        "handicapDisplay": "0/0.5输",
+        "totalDisplay": "3走"
+      },
+      {
+        "date": "26-10-04",
+        "league": "球会友谊",
+        "homeTeam": "汉堡",
+        "awayTeam": "哥本哈根",
+        "score": "2-0",
+        "homeTeamId": 160,
+        "awayTeamId": 227,
+        "matchId": 3096451,
+        "handicap": "0",
+        "ouLine": "2.75",
+        "isHome": false,
+        "opponent": "汉堡",
+        "analyzedTeamId": 227,
+        "handicapResult": "lose",
+        "handicapDisplay": "0输",
+        "totalDisplay": "2.5/3小"
+      },
+      {
+        "date": "26-09-20",
+        "league": "丹麦超",
+        "homeTeam": "布隆德比",
+        "awayTeam": "哥本哈根",
+        "score": "0-1",
+        "homeTeamId": 230,
+        "awayTeamId": 227,
+        "matchId": 2998248,
+        "handicap": "-0.25",
+        "ouLine": "2.75",
+        "isHome": false,
+        "opponent": "布隆德比",
+        "analyzedTeamId": 227,
+        "handicapResult": "win",
+        "handicapDisplay": "-0/0.5赢",
+        "totalDisplay": "2.5/3小"
+      },
+      {
+        "date": "26-09-16",
+        "league": "丹麦杯",
+        "homeTeam": "斯科修夫",
+        "awayTeam": "哥本哈根",
+        "score": "0-3",
+        "homeTeamId": 23401,
+        "awayTeamId": 227,
+        "matchId": 3084435,
+        "handicap": "-4.75",
+        "ouLine": "5.25",
+        "isHome": false,
+        "opponent": "斯科修夫",
+        "analyzedTeamId": 227,
+        "handicapResult": "lose",
+        "handicapDisplay": "-4.5/5输",
+        "totalDisplay": "5/5.5小"
+      },
+      {
+        "date": "26-09-12",
+        "league": "丹麦超",
+        "homeTeam": "哥本哈根",
+        "awayTeam": "霍森斯",
+        "score": "2-0",
+        "homeTeamId": 227,
+        "awayTeamId": 1017,
+        "matchId": 2998242,
+        "handicap": "1.75",
+        "ouLine": "3.25",
+        "isHome": true,
+        "opponent": "霍森斯",
+        "analyzedTeamId": 227,
+        "handicapResult": "halfWin",
+        "handicapDisplay": "1.5/2赢",
+        "totalDisplay": "3/3.5小"
+      },
+      {
+        "date": "26-09-06",
+        "league": "丹麦超",
+        "homeTeam": "欧登塞",
+        "awayTeam": "哥本哈根",
+        "score": "0-5",
+        "homeTeamId": 229,
+        "awayTeamId": 227,
+        "matchId": 2998239,
+        "handicap": "-0.75",
+        "ouLine": "3",
+        "isHome": false,
+        "opponent": "欧登塞",
+        "analyzedTeamId": 227,
+        "handicapResult": "win",
+        "handicapDisplay": "-0.5/1赢",
+        "totalDisplay": "3大"
+      },
+      {
+        "date": "26-09-04",
+        "league": "丹麦超",
+        "homeTeam": "哥本哈根",
+        "awayTeam": "北西兰",
+        "score": "2-0",
+        "homeTeamId": 227,
+        "awayTeamId": 231,
+        "matchId": 2998217,
+        "handicap": "0.5",
+        "ouLine": "3",
+        "isHome": true,
+        "opponent": "北西兰",
+        "analyzedTeamId": 227,
+        "handicapResult": "win",
+        "handicapDisplay": "0.5赢",
+        "totalDisplay": "3小"
+      },
+      {
+        "date": "26-09-01",
+        "league": "丹麦超",
+        "homeTeam": "哥本哈根",
+        "awayTeam": "桑德捷斯基",
+        "score": "3-1",
+        "homeTeamId": 227,
+        "awayTeamId": 1029,
+        "matchId": 2998235,
+        "handicap": "1.25",
+        "ouLine": "3.25",
+        "isHome": true,
+        "opponent": "桑德捷斯基",
+        "analyzedTeamId": 227,
+        "handicapResult": "win",
+        "handicapDisplay": "1/1.5赢",
+        "totalDisplay": "3/3.5大"
+      },
+      {
+        "date": "26-08-28",
+        "league": "欧协联",
+        "homeTeam": "哥本哈根",
+        "awayTeam": "图尔库国际",
+        "score": "4-1",
+        "homeTeamId": 227,
+        "awayTeamId": 386,
+        "matchId": 3064850,
+        "handicap": "1.75",
+        "ouLine": "3",
+        "isHome": true,
+        "opponent": "图尔库国际",
+        "analyzedTeamId": 227,
+        "handicapResult": "win",
+        "handicapDisplay": "1.5/2赢",
+        "totalDisplay": "3大"
+      },
+      {
+        "date": "26-08-24",
+        "league": "丹麦超",
+        "homeTeam": "维堡",
+        "awayTeam": "哥本哈根",
+        "score": "4-0",
+        "homeTeamId": 240,
+        "awayTeamId": 227,
+        "matchId": 2998228,
+        "handicap": "-0.25",
+        "ouLine": "3",
+        "isHome": false,
+        "opponent": "维堡",
+        "analyzedTeamId": 227,
+        "handicapResult": "lose",
+        "handicapDisplay": "-0/0.5输",
+        "totalDisplay": "3大"
+      },
+      {
+        "date": "26-08-21",
+        "league": "欧协联",
+        "homeTeam": "图尔库国际",
+        "awayTeam": "哥本哈根",
+        "score": "0-0",
+        "homeTeamId": 386,
+        "awayTeamId": 227,
+        "matchId": 3064827,
+        "handicap": "-1",
+        "ouLine": "2.75",
+        "isHome": false,
+        "opponent": "图尔库国际",
+        "analyzedTeamId": 227,
+        "handicapResult": "lose",
+        "handicapDisplay": "-1输",
+        "totalDisplay": "2.5/3小"
+      },
+      {
+        "date": "26-08-17",
+        "league": "丹麦超",
+        "homeTeam": "兰讷斯",
+        "awayTeam": "哥本哈根",
+        "score": "0-4",
+        "homeTeamId": 226,
+        "awayTeamId": 227,
+        "matchId": 2998222,
+        "handicap": "-0.75",
+        "ouLine": "2.75",
+        "isHome": false,
+        "opponent": "兰讷斯",
+        "analyzedTeamId": 227,
+        "handicapResult": "win",
+        "handicapDisplay": "-0.5/1赢",
+        "totalDisplay": "2.5/3大"
+      },
+      {
+        "date": "26-08-13",
+        "league": "欧协联",
+        "homeTeam": "哥本哈根",
+        "awayTeam": "德布勒森尼",
+        "score": "5-1",
+        "homeTeamId": 227,
+        "awayTeamId": 695,
+        "matchId": 3049784,
+        "handicap": "1.75",
+        "ouLine": "3",
+        "isHome": true,
+        "opponent": "德布勒森尼",
+        "analyzedTeamId": 227,
+        "handicapResult": "win",
+        "handicapDisplay": "1.5/2赢",
+        "totalDisplay": "3大"
+      },
+      {
+        "date": "26-08-07",
+        "league": "欧协联",
+        "homeTeam": "德布勒森尼",
+        "awayTeam": "哥本哈根",
+        "score": "0-3",
+        "homeTeamId": 695,
+        "awayTeamId": 227,
+        "matchId": 3049756,
+        "handicap": "-0.75",
+        "ouLine": "2.5",
+        "isHome": false,
+        "opponent": "德布勒森尼",
+        "analyzedTeamId": 227,
+        "handicapResult": "win",
+        "handicapDisplay": "-0.5/1赢",
+        "totalDisplay": "2.5大"
+      },
+      {
+        "date": "26-08-03",
+        "league": "丹麦超",
+        "homeTeam": "锡尔克堡",
+        "awayTeam": "哥本哈根",
+        "score": "1-3",
+        "homeTeamId": 248,
+        "awayTeamId": 227,
+        "matchId": 2998210,
+        "handicap": "-0.75",
+        "ouLine": "2.75",
+        "isHome": false,
+        "opponent": "锡尔克堡",
+        "analyzedTeamId": 227,
+        "handicapResult": "win",
+        "handicapDisplay": "-0.5/1赢",
+        "totalDisplay": "2.5/3大"
+      }
+    ],
+    "futureMatches": {
+      "teamName": "克拉约瓦大学",
+      "home": [
+        {
+          "dateLine": "27-12-22",
+          "league": "罗甲",
+          "teams": "克拉约瓦大学vs加拉茨钢铁",
+          "interval": "4天"
+        },
+        {
+          "dateLine": "27-01-17",
+          "league": "罗甲",
+          "teams": "沃伦塔利vs克拉约瓦大学",
+          "interval": "30天"
+        },
+        {
+          "dateLine": "27-01-24",
+          "league": "罗甲",
+          "teams": "克拉约瓦大学vs布加勒斯特快速",
+          "interval": "37天"
+        },
+        {
+          "dateLine": "27-01-31",
+          "league": "罗甲",
+          "teams": "克卢日大学vs克拉约瓦大学",
+          "interval": "44天"
+        },
+        {
+          "dateLine": "27-02-07",
+          "league": "罗甲",
+          "teams": "克拉约瓦大学vs胡内多阿拉",
+          "interval": "51天"
+        }
+      ],
+      "awayTeamName": "哥本哈根",
+      "away": [
+        {
+          "dateLine": "27-02-22",
+          "league": "丹麦超",
+          "teams": "哥本哈根vs维堡",
+          "interval": "66天"
+        },
+        {
+          "dateLine": "27-03-01",
+          "league": "丹麦超",
+          "teams": "奥胡斯vs哥本哈根",
+          "interval": "73天"
+        },
+        {
+          "dateLine": "27-03-08",
+          "league": "丹麦超",
+          "teams": "哥本哈根vs兰讷斯",
+          "interval": "80天"
+        },
+        {
+          "dateLine": "27-03-15",
+          "league": "丹麦超",
+          "teams": "哥本哈根vs锡尔克堡",
+          "interval": "87天"
+        },
+        {
+          "dateLine": "27-03-22",
+          "league": "丹麦超",
+          "teams": "利恩比vs哥本哈根",
+          "interval": "94天"
+        }
+      ]
+    },
+    "matchSerial": "3073855"
+  }
 }

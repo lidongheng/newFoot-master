@@ -18,13 +18,13 @@ function readCookie() {
   return cookie;
 }
 
-async function requestTitan(url, { cookie, referer, timeout }) {
+async function requestTitan(url, { cookie, referer, timeout }, get = axios.get) {
   const target = new URL(url);
   if (target.protocol !== 'https:' || !['1x2.titan007.com', '1x2d.titan007.com'].includes(target.host)) {
     throw new Error('球探凯利请求地址无效');
   }
   // 禁止自动重定向，避免登录 Cookie 被转发到其他站点。
-  const response = await axios.get(url, {
+  const response = await get(url, {
     maxRedirects: 0,
     timeout,
     responseType: 'arraybuffer',

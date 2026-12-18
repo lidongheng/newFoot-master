@@ -30,10 +30,9 @@ function renderInjuries({ rounds, ranking, missing }) {
   if (ranking.length === 0) {
     lines.push('暂无可排名的球队。');
   } else {
-    lines.push('| 排名 | 球队 | 赛事 | 轮次或阶段 | 伤停人数 | 伤疑人数 |', '| ---: | --- | --- | --- | ---: | ---: |');
+    lines.push('| 排名 | 球队 | 赛事 | 轮次或阶段 | 伤停人数 |', '| ---: | --- | --- | --- | ---: |');
     for (const [index, team] of ranking.entries()) {
-      const doubtful = team.doubtfulCount === null ? '未知' : team.doubtfulCount;
-      lines.push(tableRow([index + 1, team.team, team.leagueName, selectionLabel(team), team.injuryCount, doubtful]));
+      lines.push(tableRow([index + 1, team.team, team.leagueName, selectionLabel(team), team.injuryCount]));
     }
   }
 

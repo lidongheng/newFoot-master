@@ -2,6 +2,7 @@ const path = require('path');
 const fs = require('fs');
 const profileDataUtil = require('../utils/teamProfileData');
 const { readFutureSchedule } = require('../utils/teamScheduleData');
+const { fetchDongqiudiLineup } = require('../utils/dongqiudiMatchReport');
 const BaseCrawler = require('../crawlers/base');
 const config = require('../config');
 const { readJSON, readFile, saveMarkdown, fileExists } = require('../utils/fileWriter');
@@ -609,9 +610,7 @@ class TeamProfileGenerator extends BaseCrawler {
       if (String(futureSchedule.sourceTeamId) === String(currentMatch.awayTeamId)) side = 'team_B';
       if (!side) throw new Error('当前球队 ID 与本场主客队 ID 不匹配');
 
-      const url = `https://sport-data.dongqiudi.com/soccer/biz/dqd/v1/match/lineup/${encodeURIComponent(currentMatch.matchId)}?app=dqd&lang=zh-cn`;
-      const response = await this.fetchJson(url, { Accept: 'application/json' });
-      const lineupData = response.data || response;
+      const lineupData = await fetchDongqiudiLineup(currentMatch.matchId);
       const sideline = lineupData.sideline;
       if (!sideline || !Array.isArray(sideline[side])) throw new Error(`响应缺少 ${side} 伤停列表`);
 

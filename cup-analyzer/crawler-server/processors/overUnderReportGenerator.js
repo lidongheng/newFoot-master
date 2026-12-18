@@ -1,13 +1,14 @@
 const fs = require('fs');
 const path = require('path');
 
-const axios = require('axios');
+const { requestOdds } = require('../utils/oddsRequest');
 const { Agent } = require('node:https');
 const cheerio = require('cheerio');
 const iconv = require('iconv-lite');
 const config = require('../config');
 const targets = require('../config/targets');
 const { readCookie } = require('../utils/jingcaiKelly');
+const { isEmptyOddsPage } = require('../utils/asianOdds');
 const { renderMarkdown, renderOverUnder } = require('./preMatchReportGenerator');
 const { reportContext, resolveMatchInCompetition } = require('../utils/reportMatchResolver');
 const { readSchedule, seasonFolder } = require('../utils/teamAgent');
@@ -225,7 +226,8 @@ function parseOverUnder(html, matchId, company) {
     }
   }
 
-  if (histories.length !== 1) throw new Error('球探大小球详情表格缺失或结构无法唯一识别');
+  if (isEmptyOddsPage($)) return missingCompany(company, '盘口历史记录缺失');
+  if (histories.length !== 1) throw new Error(`球探${company.name}大小球详情表格缺失或结构无法唯一识别`);
   const { rows, columns } = histories[0];
   const records = rows.slice(1).filter((row) => $(row).children('td').length > Math.max(columns.big, columns.line, columns.small));
   if (records.length === 0) return missingCompany(company, '盘口历史记录缺失');
@@ -333,7 +335,7 @@ async function fetchCompanyOverUnder(matchId, company) {
   }
 
   // Cookie 仅发送到已校验的 VIP 域名，并拒绝重定向，避免凭据跨站转发。
-  const response = await axios.get(url, {
+  const response = await requestOdds(url, {
     // 球探 VIP 在默认 TLS 参数下会重置连接，仅对详情页指定 X25519。
     httpsAgent: new Agent({ ecdhCurve: 'X25519' }),
     maxRedirects: 0,
@@ -356,7 +358,10 @@ async function fetchCompanyOverUnder(matchId, company) {
 
 async function fetchOverUnder(matchId) {
   if (!/^[1-9]\d*$/.test(String(matchId))) throw new Error(`球探比赛 ID 无效：${matchId}`);
-  const companies = await Promise.all(COMPANIES.map((company) => fetchCompanyOverUnder(matchId, company)));
+  const companies = [];
+  for (const company of COMPANIES) {
+    companies.push(await fetchCompanyOverUnder(matchId, company));
+  }
   return buildOverUnder(matchId, companies);
 }
 

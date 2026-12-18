@@ -52,9 +52,10 @@ npx cross-env CUP_ANALYZER_CUP=uefaConferenceLeague node processors/leagueTeamOv
 
 ### 批量生成杯赛赛前报告
 
-在 `crawler-server` 目录运行：
+在 `crawler-server` 目录先更新球队画像，再生成报告。主客队伤病栏直接展示画像中合并后的伤停和伤疑明细，每人一行。
 
 ```bash
+node config/batchTeamProfileUpdater.js
 node config/batchCupPreMatchReportGenerator.js
 ```
 

@@ -1,0 +1,223 @@
+// 指定复跑：意甲第16轮（20 队，10 场 × 主客，赛程 2026-12-19~21；联赛格式 isNation:false + matchByName:false）。
+const targets = [
+  {
+    leagueSerial: '34',
+    leagueSlug: 'serieA',
+    season: '2026-2027',
+    teamSerial: '1359', // 弗洛西诺尼（主队）vs 拉齐奥｜意甲第16轮
+    matchTime: '2026-12-19 01:30:00',
+    roundSerial: '16',
+    isNation: false,
+    matchByName: false,
+    teamChineseName: '弗洛西诺尼',
+  },
+  {
+    leagueSerial: '34',
+    leagueSlug: 'serieA',
+    season: '2026-2027',
+    teamSerial: '182', // 拉齐奥（客队）vs 弗洛西诺尼｜意甲第16轮
+    matchTime: '2026-12-19 01:30:00',
+    roundSerial: '16',
+    isNation: false,
+    matchByName: false,
+    teamChineseName: '拉齐奥',
+  },
+  {
+    leagueSerial: '34',
+    leagueSlug: 'serieA',
+    season: '2026-2027',
+    teamSerial: '158', // 莱切（主队）vs 国际米兰｜意甲第16轮
+    matchTime: '2026-12-19 03:45:00',
+    roundSerial: '16',
+    isNation: false,
+    matchByName: false,
+    teamChineseName: '莱切',
+  },
+  {
+    leagueSerial: '34',
+    leagueSlug: 'serieA',
+    season: '2026-2027',
+    teamSerial: '152', // 国际米兰（客队）vs 莱切｜意甲第16轮
+    matchTime: '2026-12-19 03:45:00',
+    roundSerial: '16',
+    isNation: false,
+    matchByName: false,
+    teamChineseName: '国际米兰',
+  },
+  {
+    leagueSerial: '34',
+    leagueSlug: 'serieA',
+    season: '2026-2027',
+    teamSerial: '2960', // 萨索洛（主队）vs 帕尔马｜意甲第16轮
+    matchTime: '2026-12-19 22:00:00',
+    roundSerial: '16',
+    isNation: false,
+    matchByName: false,
+    teamChineseName: '萨索洛',
+  },
+  {
+    leagueSerial: '34',
+    leagueSlug: 'serieA',
+    season: '2026-2027',
+    teamSerial: '189', // 帕尔马（客队）vs 萨索洛｜意甲第16轮
+    matchTime: '2026-12-19 22:00:00',
+    roundSerial: '16',
+    isNation: false,
+    matchByName: false,
+    teamChineseName: '帕尔马',
+  },
+  {
+    leagueSerial: '34',
+    leagueSlug: 'serieA',
+    season: '2026-2027',
+    teamSerial: '150', // AC米兰（主队）vs 科莫｜意甲第16轮
+    matchTime: '2026-12-20 01:00:00',
+    roundSerial: '16',
+    isNation: false,
+    matchByName: false,
+    teamChineseName: 'AC米兰',
+  },
+  {
+    leagueSerial: '34',
+    leagueSlug: 'serieA',
+    season: '2026-2027',
+    teamSerial: '1397', // 科莫（客队）vs AC米兰｜意甲第16轮
+    matchTime: '2026-12-20 01:00:00',
+    roundSerial: '16',
+    isNation: false,
+    matchByName: false,
+    teamChineseName: '科莫',
+  },
+  {
+    leagueSerial: '34',
+    leagueSlug: 'serieA',
+    season: '2026-2027',
+    teamSerial: '174', // 罗马（主队）vs 尤文图斯｜意甲第16轮
+    matchTime: '2026-12-20 03:45:00',
+    roundSerial: '16',
+    isNation: false,
+    matchByName: false,
+    teamChineseName: '罗马',
+  },
+  {
+    leagueSerial: '34',
+    leagueSlug: 'serieA',
+    season: '2026-2027',
+    teamSerial: '166', // 尤文图斯（客队）vs 罗马｜意甲第16轮
+    matchTime: '2026-12-20 03:45:00',
+    roundSerial: '16',
+    isNation: false,
+    matchByName: false,
+    teamChineseName: '尤文图斯',
+  },
+  {
+    leagueSerial: '34',
+    leagueSlug: 'serieA',
+    season: '2026-2027',
+    teamSerial: '176', // 佛罗伦萨（主队）vs 博洛尼亚｜意甲第16轮
+    matchTime: '2026-12-20 19:30:00',
+    roundSerial: '16',
+    isNation: false,
+    matchByName: false,
+    teamChineseName: '佛罗伦萨',
+  },
+  {
+    leagueSerial: '34',
+    leagueSlug: 'serieA',
+    season: '2026-2027',
+    teamSerial: '185', // 博洛尼亚（客队）vs 佛罗伦萨｜意甲第16轮
+    matchTime: '2026-12-20 19:30:00',
+    roundSerial: '16',
+    isNation: false,
+    matchByName: false,
+    teamChineseName: '博洛尼亚',
+  },
+  {
+    leagueSerial: '34',
+    leagueSlug: 'serieA',
+    season: '2026-2027',
+    teamSerial: '558', // 都灵（主队）vs 卡利亚里｜意甲第16轮
+    matchTime: '2026-12-20 22:00:00',
+    roundSerial: '16',
+    isNation: false,
+    matchByName: false,
+    teamChineseName: '都灵',
+  },
+  {
+    leagueSerial: '34',
+    leagueSlug: 'serieA',
+    season: '2026-2027',
+    teamSerial: '183', // 卡利亚里（客队）vs 都灵｜意甲第16轮
+    matchTime: '2026-12-20 22:00:00',
+    roundSerial: '16',
+    isNation: false,
+    matchByName: false,
+    teamChineseName: '卡利亚里',
+  },
+  {
+    leagueSerial: '34',
+    leagueSlug: 'serieA',
+    season: '2026-2027',
+    teamSerial: '557', // 威尼斯（主队）vs 蒙扎｜意甲第16轮
+    matchTime: '2026-12-20 22:00:00',
+    roundSerial: '16',
+    isNation: false,
+    matchByName: false,
+    teamChineseName: '威尼斯',
+  },
+  {
+    leagueSerial: '34',
+    leagueSlug: 'serieA',
+    season: '2026-2027',
+    teamSerial: '2667', // 蒙扎（客队）vs 威尼斯｜意甲第16轮
+    matchTime: '2026-12-20 22:00:00',
+    roundSerial: '16',
+    isNation: false,
+    matchByName: false,
+    teamChineseName: '蒙扎',
+  },
+  {
+    leagueSerial: '34',
+    leagueSlug: 'serieA',
+    season: '2026-2027',
+    teamSerial: '552', // 热那亚（主队）vs 乌迪内斯｜意甲第16轮
+    matchTime: '2026-12-21 01:00:00',
+    roundSerial: '16',
+    isNation: false,
+    matchByName: false,
+    teamChineseName: '热那亚',
+  },
+  {
+    leagueSerial: '34',
+    leagueSlug: 'serieA',
+    season: '2026-2027',
+    teamSerial: '187', // 乌迪内斯（客队）vs 热那亚｜意甲第16轮
+    matchTime: '2026-12-21 01:00:00',
+    roundSerial: '16',
+    isNation: false,
+    matchByName: false,
+    teamChineseName: '乌迪内斯',
+  },
+  {
+    leagueSerial: '34',
+    leagueSlug: 'serieA',
+    season: '2026-2027',
+    teamSerial: '154', // 亚特兰大（主队）vs 那不勒斯｜意甲第16轮
+    matchTime: '2026-12-21 03:45:00',
+    roundSerial: '16',
+    isNation: false,
+    matchByName: false,
+    teamChineseName: '亚特兰大',
+  },
+  {
+    leagueSerial: '34',
+    leagueSlug: 'serieA',
+    season: '2026-2027',
+    teamSerial: '1419', // 那不勒斯（客队）vs 亚特兰大｜意甲第16轮
+    matchTime: '2026-12-21 03:45:00',
+    roundSerial: '16',
+    isNation: false,
+    matchByName: false,
+    teamChineseName: '那不勒斯',
+  },
+];

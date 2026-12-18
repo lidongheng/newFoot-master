@@ -1,0 +1,223 @@
+// 指定复跑：西甲第17轮（20 队，10 场 × 主客，赛程 2026-12-19~22；联赛格式 isNation:false + matchByName:false）。
+const targets = [
+  {
+    leagueSerial: '31',
+    leagueSlug: 'laLiga',
+    season: '2026-2027',
+    teamSerial: '86', // 塞维利亚（主队）vs 桑坦德竞技｜西甲第17轮
+    matchTime: '2026-12-19 21:00:00',
+    roundSerial: '17',
+    isNation: false,
+    matchByName: false,
+    teamChineseName: '塞维利亚',
+  },
+  {
+    leagueSerial: '31',
+    leagueSlug: 'laLiga',
+    season: '2026-2027',
+    teamSerial: '104', // 桑坦德竞技（客队）vs 塞维利亚｜西甲第17轮
+    matchTime: '2026-12-19 21:00:00',
+    roundSerial: '17',
+    isNation: false,
+    matchByName: false,
+    teamChineseName: '桑坦德竞技',
+  },
+  {
+    leagueSerial: '31',
+    leagueSlug: 'laLiga',
+    season: '2026-2027',
+    teamSerial: '91', // 巴伦西亚（主队）vs 西班牙人｜西甲第17轮
+    matchTime: '2026-12-19 23:15:00',
+    roundSerial: '17',
+    isNation: false,
+    matchByName: false,
+    teamChineseName: '巴伦西亚',
+  },
+  {
+    leagueSerial: '31',
+    leagueSlug: 'laLiga',
+    season: '2026-2027',
+    teamSerial: '100', // 西班牙人（客队）vs 巴伦西亚｜西甲第17轮
+    matchTime: '2026-12-19 23:15:00',
+    roundSerial: '17',
+    isNation: false,
+    matchByName: false,
+    teamChineseName: '西班牙人',
+  },
+  {
+    leagueSerial: '31',
+    leagueSlug: 'laLiga',
+    season: '2026-2027',
+    teamSerial: '94', // 奥萨苏纳（主队）vs 比利亚雷亚尔｜西甲第17轮
+    matchTime: '2026-12-20 01:30:00',
+    roundSerial: '17',
+    isNation: false,
+    matchByName: false,
+    teamChineseName: '奥萨苏纳',
+  },
+  {
+    leagueSerial: '31',
+    leagueSlug: 'laLiga',
+    season: '2026-2027',
+    teamSerial: '107', // 比利亚雷亚尔（客队）vs 奥萨苏纳｜西甲第17轮
+    matchTime: '2026-12-20 01:30:00',
+    roundSerial: '17',
+    isNation: false,
+    matchByName: false,
+    teamChineseName: '比利亚雷亚尔',
+  },
+  {
+    leagueSerial: '31',
+    leagueSlug: 'laLiga',
+    season: '2026-2027',
+    teamSerial: '84', // 巴塞罗那（主队）vs 皇家社会｜西甲第17轮
+    matchTime: '2026-12-20 04:00:00',
+    roundSerial: '17',
+    isNation: false,
+    matchByName: false,
+    teamChineseName: '巴塞罗那',
+  },
+  {
+    leagueSerial: '31',
+    leagueSlug: 'laLiga',
+    season: '2026-2027',
+    teamSerial: '106', // 皇家社会（客队）vs 巴塞罗那｜西甲第17轮
+    matchTime: '2026-12-20 04:00:00',
+    roundSerial: '17',
+    isNation: false,
+    matchByName: false,
+    teamChineseName: '皇家社会',
+  },
+  {
+    leagueSerial: '31',
+    leagueSlug: 'laLiga',
+    season: '2026-2027',
+    teamSerial: '994', // 巴列卡诺（主队）vs 马拉加｜西甲第17轮
+    matchTime: '2026-12-20 21:00:00',
+    roundSerial: '17',
+    isNation: false,
+    matchByName: false,
+    teamChineseName: '巴列卡诺',
+  },
+  {
+    leagueSerial: '31',
+    leagueSlug: 'laLiga',
+    season: '2026-2027',
+    teamSerial: '102', // 马拉加（客队）vs 巴列卡诺｜西甲第17轮
+    matchTime: '2026-12-20 21:00:00',
+    roundSerial: '17',
+    isNation: false,
+    matchByName: false,
+    teamChineseName: '马拉加',
+  },
+  {
+    leagueSerial: '31',
+    leagueSlug: 'laLiga',
+    season: '2026-2027',
+    teamSerial: '114', // 塞尔塔（主队）vs 马德里竞技｜西甲第17轮
+    matchTime: '2026-12-20 23:15:00',
+    roundSerial: '17',
+    isNation: false,
+    matchByName: false,
+    teamChineseName: '塞尔塔',
+  },
+  {
+    leagueSerial: '31',
+    leagueSlug: 'laLiga',
+    season: '2026-2027',
+    teamSerial: '109', // 马德里竞技（客队）vs 塞尔塔｜西甲第17轮
+    matchTime: '2026-12-20 23:15:00',
+    roundSerial: '17',
+    isNation: false,
+    matchByName: false,
+    teamChineseName: '马德里竞技',
+  },
+  {
+    leagueSerial: '31',
+    leagueSlug: 'laLiga',
+    season: '2026-2027',
+    teamSerial: '137', // 阿拉维斯（主队）vs 埃尔切｜西甲第17轮
+    matchTime: '2026-12-21 01:30:00',
+    roundSerial: '17',
+    isNation: false,
+    matchByName: false,
+    teamChineseName: '阿拉维斯',
+  },
+  {
+    leagueSerial: '31',
+    leagueSlug: 'laLiga',
+    season: '2026-2027',
+    teamSerial: '126', // 埃尔切（客队）vs 阿拉维斯｜西甲第17轮
+    matchTime: '2026-12-21 01:30:00',
+    roundSerial: '17',
+    isNation: false,
+    matchByName: false,
+    teamChineseName: '埃尔切',
+  },
+  {
+    leagueSerial: '31',
+    leagueSlug: 'laLiga',
+    season: '2026-2027',
+    teamSerial: '98', // 赫塔菲（主队）vs 莱万特｜西甲第17轮
+    matchTime: '2026-12-21 01:30:00',
+    roundSerial: '17',
+    isNation: false,
+    matchByName: false,
+    teamChineseName: '赫塔菲',
+  },
+  {
+    leagueSerial: '31',
+    leagueSlug: 'laLiga',
+    season: '2026-2027',
+    teamSerial: '103', // 莱万特（客队）vs 赫塔菲｜西甲第17轮
+    matchTime: '2026-12-21 01:30:00',
+    roundSerial: '17',
+    isNation: false,
+    matchByName: false,
+    teamChineseName: '莱万特',
+  },
+  {
+    leagueSerial: '31',
+    leagueSlug: 'laLiga',
+    season: '2026-2027',
+    teamSerial: '93', // 拉科鲁尼亚（主队）vs 皇家马德里｜西甲第17轮
+    matchTime: '2026-12-21 04:00:00',
+    roundSerial: '17',
+    isNation: false,
+    matchByName: false,
+    teamChineseName: '拉科鲁尼亚',
+  },
+  {
+    leagueSerial: '31',
+    leagueSlug: 'laLiga',
+    season: '2026-2027',
+    teamSerial: '82', // 皇家马德里（客队）vs 拉科鲁尼亚｜西甲第17轮
+    matchTime: '2026-12-21 04:00:00',
+    roundSerial: '17',
+    isNation: false,
+    matchByName: false,
+    teamChineseName: '皇家马德里',
+  },
+  {
+    leagueSerial: '31',
+    leagueSlug: 'laLiga',
+    season: '2026-2027',
+    teamSerial: '92', // 毕尔巴鄂竞技（主队）vs 皇家贝蒂斯｜西甲第17轮
+    matchTime: '2026-12-22 04:00:00',
+    roundSerial: '17',
+    isNation: false,
+    matchByName: false,
+    teamChineseName: '毕尔巴鄂竞技',
+  },
+  {
+    leagueSerial: '31',
+    leagueSlug: 'laLiga',
+    season: '2026-2027',
+    teamSerial: '96', // 皇家贝蒂斯（客队）vs 毕尔巴鄂竞技｜西甲第17轮
+    matchTime: '2026-12-22 04:00:00',
+    roundSerial: '17',
+    isNation: false,
+    matchByName: false,
+    teamChineseName: '皇家贝蒂斯',
+  },
+];

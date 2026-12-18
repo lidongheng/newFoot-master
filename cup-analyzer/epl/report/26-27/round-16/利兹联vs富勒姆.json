@@ -1,0 +1,2411 @@
+{
+  "leagueSlug": "epl",
+  "season": "26-27",
+  "round": 16,
+  "matchId": "3004004",
+  "homeTeam": {
+    "name": "利兹联",
+    "profile": "Leeds_United/利兹联.md",
+    "sections": {
+      "roster": "### 阵型：3-4-2-1\n\n门将(GK)：1-特拉福德(15场15首发，GK，77，英格兰，24岁，4000万)、16-泽特尔(GK，75，德国，31岁，300万)、21-凯恩斯(GK，61，英格兰，33岁，5万)\n右后卫(RB、RWB)：2-博格尔(14场14首发2球，RB，77，英格兰，26岁，2200万)\n中后卫(CB、LCB、RCB)：30-尼科-埃尔维迪(13场12首发1助，CB，79，瑞士，30岁，1000万)、15-比约尔(6场3首发，CB，79，斯洛文尼亚，27岁，1800万)、5-穆哈雷莫维奇(15场15首发2助，LCB，77，波黑，23岁，5500万)、24-詹姆斯-贾斯廷(15场15首发1球，RCB，75，英格兰，28岁，2000万)、6-乔-罗顿(5场3首发，RCB，78，威尔士，29岁，1600万)\n左后卫(LB、LWB)：3-古德蒙松(12场12首发2助，LB，79，瑞典，27岁，3000万)、26-巴尔(5场1首发，LB，78，法国，26岁，1000万)\n后腰(CDM、RDM、LDM)：4-阿姆帕杜(15场15首发1助，CDM，80，威尔士，26岁，4000万)、22-田中碧(14场13首发1助，CDM，77，日本，28岁，1800万)、44-伊利亚-格鲁耶夫(2场，CDM，74，保加利亚，26岁，1000万)\n前腰(CAM、CM)：18-施塔赫(13场7首发1球，CM，81，德国，28岁，3000万)\n右边锋(RM、RW)：8-肖恩-朗斯塔夫(11场6首发2球1助，RM，75，英格兰，29岁，1200万)、10-哈里-威尔逊(13场4首发1助，RM，81，威尔士，29岁，1800万)\n左边锋(LM、LW)：19-奥卡福尔(13场10首发4球，LM，78，瑞士，26岁，4000万)、11-阿伦森(12场3首发1球，LM，79，美国，26岁，2000万)、7-丹尼尔-詹姆斯(5场1首发，LM，76，威尔士，29岁，800万)、14-卢卡斯-恩梅加(13场1首发2助，LM，78，德国，28岁，1000万)、23-巴霍亚(3场，LM，77，法国，21岁，2200万)\n中锋(ST、CF)：9-卡尔弗特-勒温(15场15首发7球2助，ST，81，英格兰，29岁，2700万)、马特奥-约瑟夫(ST，75，西班牙，23岁，250万)",
+      "injury": "### 伤停\n19-奥卡福尔(13场10首发4球，LM，78，瑞士，26岁，4000万)（受伤）\n11-阿伦森(12场3首发1球，LM，79，美国，26岁，2000万)（受伤）\n马特奥-约瑟夫(ST，75，西班牙，23岁，250万)（受伤）",
+      "predictedLineup": "### 预测首发(3-4-2-1)：\n1-特拉福德(15场15首发，GK，77，24岁，4000万)/5-穆哈雷莫维奇(15场15首发2助，LCB，77，23岁，5500万)，30-尼科-埃尔维迪(13场12首发1助，CB，79，30岁，1000万)，24-詹姆斯-贾斯廷(15场15首发1球，RCB，75，28岁，2000万)/3-古德蒙松(12场12首发2助，LB，79，27岁，3000万)，2-博格尔(14场14首发2球，RB，77，26岁，2200万)，4-阿姆帕杜(15场15首发1助，CDM，80，26岁，4000万)，22-田中碧(14场13首发1助，CDM，77，28岁，1800万)/18-施塔赫(13场7首发1球，CM，81，28岁，3000万)，8-肖恩-朗斯塔夫(11场6首发2球1助，RM，75，29岁，1200万)/9-卡尔弗特-勒温(15场15首发7球2助，ST，81，29岁，2700万)",
+      "predictedSubstitutes": "### 预测替补（9人）：\n门将：16-泽特尔(GK，75，德国，31岁，300万)、21-凯恩斯(GK，61，英格兰，33岁，5万)\n后卫：15-比约尔(6场3首发，CB，79，斯洛文尼亚，27岁，1800万)、6-乔-罗顿(5场3首发，RCB，78，威尔士，29岁，1600万)、26-巴尔(5场1首发，LB，78，法国，26岁，1000万)\n中场：10-哈里-威尔逊(13场4首发1助，RM，81，威尔士，29岁，1800万)、44-伊利亚-格鲁耶夫(2场，CDM，74，保加利亚，26岁，1000万)、7-丹尼尔-詹姆斯(5场1首发，LM，76，威尔士，29岁，800万)、14-卢卡斯-恩梅加(13场1首发2助，LM，78，德国，28岁，1000万)"
+    },
+    "id": 56,
+    "injuries": {
+      "injured": [
+        {
+          "personId": "271138",
+          "name": "奥卡福尔",
+          "reason": "受伤",
+          "number": "19",
+          "reasonClass": "reason_injured"
+        },
+        {
+          "personId": "458960",
+          "name": "阿伦森",
+          "reason": "受伤",
+          "number": "11",
+          "reasonClass": "reason_injured"
+        },
+        {
+          "personId": "790244",
+          "name": "马特奥-约瑟夫",
+          "reason": "受伤",
+          "number": "",
+          "reasonClass": "reason_injured"
+        }
+      ],
+      "doubtful": []
+    },
+    "leaguePointsRanking": [
+      {
+        "label": "全场",
+        "played": 15,
+        "won": 6,
+        "drawn": 6,
+        "lost": 3,
+        "goalsFor": 19,
+        "goalsAgainst": 12,
+        "points": 24,
+        "rank": 7,
+        "winRate": "40%"
+      },
+      {
+        "label": "主",
+        "played": 7,
+        "won": 4,
+        "drawn": 3,
+        "lost": 0,
+        "goalsFor": 12,
+        "goalsAgainst": 4,
+        "points": 15,
+        "rank": 6,
+        "winRate": "57%"
+      },
+      {
+        "label": "客",
+        "played": 8,
+        "won": 2,
+        "drawn": 3,
+        "lost": 3,
+        "goalsFor": 7,
+        "goalsAgainst": 8,
+        "points": 9,
+        "rank": 10,
+        "winRate": "25%"
+      }
+    ],
+    "sameTierOpponents": {
+      "bookmaker": "澳彩",
+      "initialHandicap": {
+        "label": "半球",
+        "line": 0.5
+      },
+      "historicalLineSource": "data/s36.js[10]",
+      "venue": "主场",
+      "matches": [
+        {
+          "round": 5,
+          "opponent": "水晶宫",
+          "score": "0-0",
+          "outcome": "输盘",
+          "matchId": "3003894"
+        }
+      ]
+    },
+    "teamOverview": "利兹联，联赛排名第7，场均xG 1.45，排名第8，场均射门13.31，排名第11，实际进球与预期进球差值-1.86，排名第11，总亚盘赢率61.5%，排名第2，大球率30.8%，排名第17\n\n球队战力方面，球队积20分排名第7，胜场数5场，排名第7，主场胜场数3场，排名第7，球队总身价44600万，排名第15\n\n争冠赔率：251，第7\n降级赔率：501，并列第13\n\n未来5轮将对阵伊普斯维奇（主）、利物浦（客）、富勒姆（主）、阿斯顿维拉（客）、赫尔城（客），对手平均排名第11.80，位列排行榜第14。\n\n关键球员：\n9-卡尔弗特-勒温(13场13首发5球2助，ST，81，英格兰，29岁，2500万)，进球，助攻\n3-古德蒙松(10场10首发2助，LB，79，瑞典，27岁，2500万)，助攻\n5-穆哈雷莫维奇(13场13首发2助，LCB，77，波黑，23岁，4000万)，助攻，解围，传球，争顶，封堵\n24-詹姆斯-贾斯廷(13场13首发1球，RCB，75，英格兰，28岁，1600万)，抢断\n4-阿姆帕杜(13场13首发1助，CDM，80，威尔士，26岁，3500万)，拦截",
+    "blackHorseIndex": {
+      "title": "黑马指数",
+      "columns": [
+        "黑马指数排名",
+        "球队",
+        "已赛",
+        "实际积分",
+        "全季预期积分",
+        "当前预期积分",
+        "黑马指数"
+      ],
+      "row": {
+        "黑马指数排名": 2,
+        "球队": "利兹联",
+        "已赛": 15,
+        "实际积分": 24,
+        "全季预期积分": 46,
+        "当前预期积分": 18.157894736842106,
+        "黑马指数": 0.3217391304347825
+      }
+    }
+  },
+  "awayTeam": {
+    "name": "富勒姆",
+    "profile": "Fulham/富勒姆.md",
+    "sections": {
+      "roster": "### 阵型：4-2-3-1\n\n门将(GK)：1-莱诺(15场15首发，GK，80，德国，34岁，400万)、23-勒孔特(GK，73，法国，35岁，50万)、36-博尔托(GK，59，美国，23岁)\n右后卫(RB、RWB)：21-卡斯塔涅(12场10首发1助，RB，76，比利时，31岁，700万)、2-泰特(10场5首发1球，RB，77，荷兰，31岁，400万)\n中后卫(CB、LCB、RCB)：3-巴锡(14场14首发，CB，79，尼日利亚，26岁，4000万)、22-阿芬格鲁贝尔(12场12首发，CB，79，奥地利，25岁，2500万)、5-约西姆-安诺生(4场2首发，CB，80，丹麦，30岁，1300万)、4-豪尔赫-昆卡(2场2首发，CB，76，西班牙，27岁，600万)\n左后卫(LB、LWB)：33-罗宾逊(14场12首发1助，LB，82，美国，29岁，2000万)、30-瑞安-塞塞尼翁(10场5首发1球，LB，79，英格兰，26岁，2000万)\n后腰(CDM、RDM、LDM)：19-谢伊-查尔斯(15场13首发1助，CDM，75，北爱尔兰，23岁，3000万)、16-桑德-贝格(15场13首发1助，CDM，80，挪威，28岁，2500万)、15-胡戈-拉松(10场2首发1球，CDM，80，瑞典，22岁，2000万)、10-凯尔尼(8场，CDM，72，苏格兰，35岁，30万)、6-哈里森-里德(CDM，68，英格兰，31岁，100万)\n前腰(CAM、CM)：24-乔希-金(14场13首发2球1助，CAM，75，英格兰，19岁，5000万)、20-曼努埃尔-安赫尔(2场，CM，68，西班牙，22岁，400万)\n右边锋(RM、RW)：14-奥斯卡-鲍勃(11场11首发1球1助，RM，78，挪威，23岁，3500万)\n左边锋(LM、LW)：17-伊沃比(15场14首发1球，LM，80，尼日利亚，30岁，1700万)、8-塞萨尔-帕拉西奥斯(13场5首发1球，LM，68，西班牙，22岁，1000万)、11-凯文(7场1首发，LM，78，巴西，23岁，2000万)、32-史密斯-罗(4场，LM，78，英格兰，26岁，1300万)\n中锋(ST、CF)：7-贡萨洛-加西亚(14场11首发1球，ST，77，西班牙，22岁，3200万)、9-罗德里戈-穆尼斯(13场5首发4球1助，ST，77，巴西，25岁，2500万)、18-库西-阿萨雷(ST，62，瑞典，19岁，400万)",
+      "injury": "### 伤停\n23-勒孔特(GK，73，法国，35岁，50万)（受伤）\n30-瑞安-塞塞尼翁(10场5首发1球，LB，79，英格兰，26岁，2000万)（受伤）\n32-史密斯-罗(4场，LM，78，英格兰，26岁，1300万)（受伤）\n14-奥斯卡-鲍勃(11场11首发1球1助，RM，78，挪威，23岁，3500万)（受伤）\n15-胡戈-拉松(10场2首发1球，CDM，80，瑞典，22岁，2000万)（受伤）\n24-乔希-金(14场13首发2球1助，CAM，75，英格兰，19岁，5000万)（受伤）",
+      "predictedLineup": "### 预测首发(4-2-3-1)：\n1-莱诺(15场15首发，GK，80，34岁，400万)/33-罗宾逊(14场12首发1助，LB，82，29岁，2000万)，3-巴锡(14场14首发，CB，79，26岁，4000万)，22-阿芬格鲁贝尔(12场12首发，CB，79，25岁，2500万)，21-卡斯塔涅(12场10首发1助，RB，76，31岁，700万)/19-谢伊-查尔斯(15场13首发1助，CDM，75，23岁，3000万)，16-桑德-贝格(15场13首发1助，CDM，80，28岁，2500万)/17-伊沃比(15场14首发1球，LM，80，30岁，1700万)，8-塞萨尔-帕拉西奥斯(13场5首发1球，LM，68，22岁，1000万)，7-贡萨洛-加西亚(14场11首发1球，ST，77，22岁，3200万)/11-凯文(7场1首发，LM，78，23岁，2000万)",
+      "predictedSubstitutes": "### 预测替补（9人）：\n门将：36-博尔托(GK，59，美国，23岁)\n后卫：2-泰特(10场5首发1球，RB，77，荷兰，31岁，400万)、5-约西姆-安诺生(4场2首发，CB，80，丹麦，30岁，1300万)、4-豪尔赫-昆卡(2场2首发，CB，76，西班牙，27岁，600万)\n中场：10-凯尔尼(8场，CDM，72，苏格兰，35岁，30万)、6-哈里森-里德(CDM，68，英格兰，31岁，100万)、20-曼努埃尔-安赫尔(2场，CM，68，西班牙，22岁，400万)\n前锋：9-罗德里戈-穆尼斯(13场5首发4球1助，ST，77，巴西，25岁，2500万)、18-库西-阿萨雷(ST，62，瑞典，19岁，400万)"
+    },
+    "id": 29,
+    "injuries": {
+      "injured": [
+        {
+          "personId": "92209",
+          "name": "勒孔特",
+          "reason": "受伤",
+          "number": "23",
+          "reasonClass": "reason_injured"
+        },
+        {
+          "personId": "259394",
+          "name": "瑞安-塞塞尼翁",
+          "reason": "受伤",
+          "number": "30",
+          "reasonClass": "reason_injured"
+        },
+        {
+          "personId": "267173",
+          "name": "史密斯-罗",
+          "reason": "受伤",
+          "number": "32",
+          "reasonClass": "reason_injured"
+        },
+        {
+          "personId": "527683",
+          "name": "奥斯卡-鲍勃",
+          "reason": "受伤",
+          "number": "14",
+          "reasonClass": "reason_injured"
+        },
+        {
+          "personId": "665392",
+          "name": "胡戈-拉松",
+          "reason": "受伤",
+          "number": "15",
+          "reasonClass": "reason_injured"
+        },
+        {
+          "personId": "919235",
+          "name": "乔希-金",
+          "reason": "受伤",
+          "number": "24",
+          "reasonClass": "reason_injured"
+        }
+      ],
+      "doubtful": []
+    },
+    "leaguePointsRanking": [
+      {
+        "label": "全场",
+        "played": 15,
+        "won": 2,
+        "drawn": 7,
+        "lost": 6,
+        "goalsFor": 15,
+        "goalsAgainst": 20,
+        "points": 13,
+        "rank": 16,
+        "winRate": "13%"
+      },
+      {
+        "label": "主",
+        "played": 7,
+        "won": 1,
+        "drawn": 2,
+        "lost": 4,
+        "goalsFor": 8,
+        "goalsAgainst": 12,
+        "points": 5,
+        "rank": 20,
+        "winRate": "14%"
+      },
+      {
+        "label": "客",
+        "played": 8,
+        "won": 1,
+        "drawn": 5,
+        "lost": 2,
+        "goalsFor": 7,
+        "goalsAgainst": 8,
+        "points": 8,
+        "rank": 11,
+        "winRate": "13%"
+      }
+    ],
+    "sameTierOpponents": {
+      "bookmaker": "澳彩",
+      "initialHandicap": {
+        "label": "半球",
+        "line": 0.5
+      },
+      "historicalLineSource": "data/s36.js[10]",
+      "venue": "客场",
+      "matches": [
+        {
+          "round": 9,
+          "opponent": "阿斯顿维拉",
+          "score": "1-1",
+          "outcome": "赢盘",
+          "matchId": "3003930"
+        },
+        {
+          "round": 13,
+          "opponent": "托特纳姆热刺",
+          "score": "1-1",
+          "outcome": "赢盘",
+          "matchId": "3003978"
+        }
+      ]
+    },
+    "teamOverview": "富勒姆，联赛排名第16，场均xG 1.34，排名第13，场均射门12.46，排名第14，实际进球与预期进球差值-4.37，排名第17，总亚盘赢率53.8%，排名第7，大球率30.8%，排名第18\n\n球队战力方面，球队积12分排名第16，胜场数2场，排名第17，主场胜场数1场，排名第18，球队总身价41150万，排名第17\n\n争冠赔率：2001，第15\n降级赔率：11，第7\n\n未来5轮将对阵埃弗顿（客）、布伦特福德（主）、利兹联（客）、布莱顿（主）、阿森纳（主），对手平均排名第6.20，位列排行榜第3。\n\n关键球员：\n9-罗德里戈-穆尼斯(11场3首发4球，ST，77，巴西，25岁，2000万)，进球，争顶\n21-卡斯塔涅(10场9首发1助，RB，76，比利时，31岁，800万)，助攻\n16-桑德-贝格(13场11首发1助，CDM，80，挪威，28岁，2500万)，助攻\n33-罗宾逊(12场10首发1助，LB，82，美国，29岁，2200万)，助攻，抢断\n14-奥斯卡-鲍勃(11场11首发1球1助，RM，78，挪威，23岁，2800万)，助攻\n24-乔希-金(13场13首发2球1助，CAM，75，英格兰，19岁，4000万)，助攻\n22-阿芬格鲁贝尔(10场10首发，CB，79，奥地利，25岁，2000万)，解围\n3-巴锡(13场13首发，CB，79，尼日利亚，26岁，2800万)，传球\n19-谢伊-查尔斯(13场11首发，CDM，75，北爱尔兰，23岁，2500万)，拦截\n4-豪尔赫-昆卡(1场1首发，CB，76，西班牙，27岁，800万)，封堵",
+    "blackHorseIndex": {
+      "title": "黑马指数",
+      "columns": [
+        "黑马指数排名",
+        "球队",
+        "已赛",
+        "实际积分",
+        "全季预期积分",
+        "当前预期积分",
+        "黑马指数"
+      ],
+      "row": {
+        "黑马指数排名": 18,
+        "球队": "富勒姆",
+        "已赛": 15,
+        "实际积分": 13,
+        "全季预期积分": 44.5,
+        "当前预期积分": 17.56578947368421,
+        "黑马指数": -0.25992509363295874
+      }
+    }
+  },
+  "leagueName": "英超",
+  "time": "2026-12-19 23:00:00",
+  "stadium": "埃兰路球场",
+  "weather": "局部有云",
+  "dongqiudiMatchId": "54483771",
+  "schemaVersion": 2,
+  "asianOdds": {
+    "matchId": "3004004",
+    "companies": [
+      {
+        "name": "澳彩",
+        "companyId": "1",
+        "initial": {
+          "homeWater": "0.79",
+          "handicap": "半球",
+          "awayWater": "1.05",
+          "line": 0.5
+        },
+        "current": {
+          "homeWater": "1.06",
+          "handicap": "半球/一球",
+          "awayWater": "0.78",
+          "line": 0.75
+        }
+      },
+      {
+        "name": "Crown",
+        "companyId": "3",
+        "initial": {
+          "homeWater": "0.91",
+          "handicap": "半球",
+          "awayWater": "0.97",
+          "line": 0.5
+        },
+        "current": {
+          "homeWater": "1.06",
+          "handicap": "半球/一球",
+          "awayWater": "0.82",
+          "line": 0.75
+        }
+      },
+      {
+        "name": "bet365",
+        "companyId": "8",
+        "initial": {
+          "homeWater": "0.98",
+          "handicap": "半球/一球",
+          "awayWater": "0.88",
+          "line": 0.75
+        },
+        "current": {
+          "homeWater": "1.05",
+          "handicap": "半球/一球",
+          "awayWater": "0.80",
+          "line": 0.75
+        }
+      },
+      {
+        "name": "香港马会",
+        "companyId": "48",
+        "initial": {
+          "homeWater": "0.90",
+          "handicap": "半球/一球",
+          "awayWater": "0.86",
+          "line": 0.75
+        },
+        "current": {
+          "homeWater": "0.90",
+          "handicap": "半球/一球",
+          "awayWater": "0.86",
+          "line": 0.75
+        }
+      }
+    ],
+    "crownAnalysis": "本场比赛Crown公司初盘以主队半球中水开盘，即时盘升盘至半球/一球中高水"
+  },
+  "oneXTwoOdds": {
+    "companies": [
+      {
+        "companyId": "1129",
+        "name": "Lottery Official",
+        "initial": {
+          "timestamp": 1797586140000,
+          "time": "12-18 09:29",
+          "homeOdds": "1.65",
+          "drawOdds": "3.35",
+          "awayOdds": "4.25",
+          "homeKelly": "0.87",
+          "drawKelly": "0.87",
+          "awayKelly": "0.91"
+        },
+        "current": {
+          "timestamp": 1797586140000,
+          "time": "12-18 09:29",
+          "homeOdds": "1.65",
+          "drawOdds": "3.35",
+          "awayOdds": "4.25",
+          "homeKelly": "0.87",
+          "drawKelly": "0.87",
+          "awayKelly": "0.91"
+        }
+      },
+      {
+        "companyId": "281",
+        "name": "Bet 365",
+        "initial": {
+          "timestamp": 1796520540000,
+          "time": "12-06 01:29",
+          "homeOdds": "1.70",
+          "drawOdds": "3.60",
+          "awayOdds": "4.50",
+          "homeKelly": "0.90",
+          "drawKelly": "0.93",
+          "awayKelly": "0.96"
+        },
+        "current": {
+          "timestamp": 1797512640000,
+          "time": "12-17 13:04",
+          "homeOdds": "1.80",
+          "drawOdds": "3.70",
+          "awayOdds": "4.33",
+          "homeKelly": "0.95",
+          "drawKelly": "0.96",
+          "awayKelly": "0.92"
+        }
+      },
+      {
+        "companyId": "80",
+        "name": "Macauslot",
+        "initial": {
+          "timestamp": 1797182040000,
+          "time": "12-13 17:14",
+          "homeOdds": "1.79",
+          "drawOdds": "3.42",
+          "awayOdds": "3.81",
+          "homeKelly": "0.94",
+          "drawKelly": "0.89",
+          "awayKelly": "0.81"
+        },
+        "current": {
+          "timestamp": 1797636900000,
+          "time": "12-18 23:35",
+          "homeOdds": "1.78",
+          "drawOdds": "3.43",
+          "awayOdds": "3.83",
+          "homeKelly": "0.94",
+          "drawKelly": "0.89",
+          "awayKelly": "0.82"
+        }
+      },
+      {
+        "companyId": "432",
+        "name": "HK Jockey Club",
+        "initial": {
+          "timestamp": 1797535860000,
+          "time": "12-17 19:31",
+          "homeOdds": "1.61",
+          "drawOdds": "3.55",
+          "awayOdds": "4.45",
+          "homeKelly": "0.85",
+          "drawKelly": "0.92",
+          "awayKelly": "0.95"
+        },
+        "current": {
+          "timestamp": 1797535860000,
+          "time": "12-17 19:31",
+          "homeOdds": "1.61",
+          "drawOdds": "3.55",
+          "awayOdds": "4.45",
+          "homeKelly": "0.85",
+          "drawKelly": "0.92",
+          "awayKelly": "0.95"
+        }
+      },
+      {
+        "companyId": "115",
+        "name": "William Hill",
+        "initial": {
+          "timestamp": 1796523900000,
+          "time": "12-06 02:25",
+          "homeOdds": "1.75",
+          "drawOdds": "3.60",
+          "awayOdds": "4.50",
+          "homeKelly": "0.92",
+          "drawKelly": "0.93",
+          "awayKelly": "0.96"
+        },
+        "current": {
+          "timestamp": 1797283680000,
+          "time": "12-14 21:28",
+          "homeOdds": "1.80",
+          "drawOdds": "3.50",
+          "awayOdds": "4.33",
+          "homeKelly": "0.95",
+          "drawKelly": "0.91",
+          "awayKelly": "0.92"
+        }
+      },
+      {
+        "companyId": "82",
+        "name": "Ladbrokes",
+        "initial": {
+          "timestamp": 1796524500000,
+          "time": "12-06 02:35",
+          "homeOdds": "1.75",
+          "drawOdds": "3.60",
+          "awayOdds": "4.50",
+          "homeKelly": "0.92",
+          "drawKelly": "0.93",
+          "awayKelly": "0.96"
+        },
+        "current": {
+          "timestamp": 1797637200000,
+          "time": "12-18 23:40",
+          "homeOdds": "1.80",
+          "drawOdds": "3.60",
+          "awayOdds": "4.33",
+          "homeKelly": "0.95",
+          "drawKelly": "0.93",
+          "awayKelly": "0.92"
+        }
+      },
+      {
+        "companyId": "81",
+        "name": "Vcbet",
+        "initial": {
+          "timestamp": 1796527200000,
+          "time": "12-06 03:20",
+          "homeOdds": "1.73",
+          "drawOdds": "3.60",
+          "awayOdds": "4.60",
+          "homeKelly": "0.91",
+          "drawKelly": "0.93",
+          "awayKelly": "0.98"
+        },
+        "current": {
+          "timestamp": 1797292560000,
+          "time": "12-14 23:56",
+          "homeOdds": "1.75",
+          "drawOdds": "3.60",
+          "awayOdds": "4.40",
+          "homeKelly": "0.92",
+          "drawKelly": "0.93",
+          "awayKelly": "0.94"
+        }
+      },
+      {
+        "companyId": "545",
+        "name": "Crown",
+        "initial": {
+          "timestamp": 1796625420000,
+          "time": "12-07 06:37",
+          "homeOdds": "1.91",
+          "drawOdds": "3.70",
+          "awayOdds": "4.05",
+          "homeKelly": "1.01",
+          "drawKelly": "0.96",
+          "awayKelly": "0.87"
+        },
+        "current": {
+          "timestamp": 1797180360000,
+          "time": "12-13 16:46",
+          "homeOdds": "1.81",
+          "drawOdds": "3.75",
+          "awayOdds": "4.50",
+          "homeKelly": "0.95",
+          "drawKelly": "0.97",
+          "awayKelly": "0.96"
+        }
+      }
+    ],
+    "issues": []
+  },
+  "overUnder": {
+    "matchId": "3004004",
+    "companies": [
+      {
+        "name": "澳彩",
+        "companyId": "1",
+        "rowFound": true,
+        "initial": {
+          "bigWater": "0.97",
+          "handicap": "2.5",
+          "line": 2.5,
+          "smallWater": "0.83"
+        },
+        "current": {
+          "bigWater": "0.98",
+          "handicap": "2.5",
+          "line": 2.5,
+          "smallWater": "0.82"
+        },
+        "missingFields": []
+      },
+      {
+        "name": "Crown",
+        "companyId": "3",
+        "rowFound": true,
+        "initial": {
+          "bigWater": "1.00",
+          "handicap": "2.5",
+          "line": 2.5,
+          "smallWater": "0.86"
+        },
+        "current": {
+          "bigWater": "1.01",
+          "handicap": "2.5",
+          "line": 2.5,
+          "smallWater": "0.87"
+        },
+        "missingFields": []
+      },
+      {
+        "name": "bet365",
+        "companyId": "8",
+        "rowFound": true,
+        "initial": {
+          "bigWater": "0.93",
+          "handicap": "2.5",
+          "line": 2.5,
+          "smallWater": "0.93"
+        },
+        "current": {
+          "bigWater": "1.03",
+          "handicap": "2.5",
+          "line": 2.5,
+          "smallWater": "0.83"
+        },
+        "missingFields": []
+      },
+      {
+        "name": "香港马会",
+        "companyId": "48",
+        "rowFound": true,
+        "initial": {
+          "bigWater": "0.83",
+          "handicap": "2.5",
+          "line": 2.5,
+          "smallWater": "0.87"
+        },
+        "current": {
+          "bigWater": "0.83",
+          "handicap": "2.5",
+          "line": 2.5,
+          "smallWater": "0.87"
+        },
+        "missingFields": []
+      }
+    ],
+    "missingItems": [],
+    "crownAnalysis": {
+      "status": "complete",
+      "missingFields": [],
+      "summary": "本场比赛Crown公司大小球盘以2.5大球高水开盘，即时盘升水至2.5大球高水"
+    }
+  },
+  "marketRankings": {
+    "match": {
+      "leagueSlug": "epl",
+      "season": "26-27",
+      "round": 16,
+      "matchId": "3004004",
+      "kickoffTime": "2026-12-19 23:00:00"
+    },
+    "collectedAt": "2026-12-18T16:29:27.947Z",
+    "sources": {
+      "asianHandicap": {
+        "file": "data/l36.js",
+        "lastUpdateTime": "2026-12-15 07:40:46"
+      },
+      "overUnder": {
+        "file": "data/bs36.js",
+        "lastUpdateTime": "2026-12-15 07:40:53"
+      }
+    },
+    "homeTeam": {
+      "teamId": 56,
+      "name": "利兹联",
+      "asianHandicap": {
+        "total": {
+          "rank": 2,
+          "net": 6,
+          "winRate": 60
+        },
+        "home": {
+          "rank": 4,
+          "net": 3,
+          "winRate": 57.1
+        },
+        "away": {
+          "rank": 5,
+          "net": 3,
+          "winRate": 62.5
+        }
+      },
+      "overUnder": {
+        "total": {
+          "rank": 15,
+          "overRate": 33.3
+        },
+        "home": {
+          "rank": 12,
+          "overRate": 42.9
+        },
+        "away": {
+          "rank": 18,
+          "overRate": 25
+        }
+      }
+    },
+    "awayTeam": {
+      "teamId": 29,
+      "name": "富勒姆",
+      "asianHandicap": {
+        "total": {
+          "rank": 7,
+          "net": 1,
+          "winRate": 53.3
+        },
+        "home": {
+          "rank": 16,
+          "net": -3,
+          "winRate": 28.6
+        },
+        "away": {
+          "rank": 2,
+          "net": 4,
+          "winRate": 75
+        }
+      },
+      "overUnder": {
+        "total": {
+          "rank": 14,
+          "overRate": 33.3
+        },
+        "home": {
+          "rank": 10,
+          "overRate": 42.9
+        },
+        "away": {
+          "rank": 16,
+          "overRate": 25
+        }
+      }
+    }
+  },
+  "matchStatistics": {
+    "pageHomeTeam": "利兹联",
+    "pageAwayTeam": "富勒姆",
+    "pageHomeTeamId": 56,
+    "pageAwayTeamId": 29,
+    "headToHead": [
+      {
+        "date": "26-01-17",
+        "league": "英超",
+        "homeTeam": "利兹联",
+        "awayTeam": "富勒姆",
+        "score": "1-0",
+        "homeTeamId": 56,
+        "awayTeamId": 29,
+        "matchId": 2789342,
+        "handicap": "0.25",
+        "ouLine": "2.25",
+        "isHome": true,
+        "opponent": "富勒姆",
+        "analyzedTeamId": 56,
+        "handicapResult": "win",
+        "handicapDisplay": "0/0.5赢",
+        "totalDisplay": "2/2.5小"
+      },
+      {
+        "date": "25-09-13",
+        "league": "英超",
+        "homeTeam": "富勒姆",
+        "awayTeam": "利兹联",
+        "score": "1-0",
+        "homeTeamId": 29,
+        "awayTeamId": 56,
+        "matchId": 2789165,
+        "handicap": "0.5",
+        "ouLine": "2.5",
+        "isHome": false,
+        "opponent": "富勒姆",
+        "analyzedTeamId": 56,
+        "handicapResult": "lose",
+        "handicapDisplay": "0.5输",
+        "totalDisplay": "2.5小"
+      },
+      {
+        "date": "23-04-22",
+        "league": "英超",
+        "homeTeam": "富勒姆",
+        "awayTeam": "利兹联",
+        "score": "2-1",
+        "homeTeamId": 29,
+        "awayTeamId": 56,
+        "matchId": 2213852,
+        "handicap": "0",
+        "ouLine": "2.5",
+        "isHome": false,
+        "opponent": "富勒姆",
+        "analyzedTeamId": 56,
+        "handicapResult": "lose",
+        "handicapDisplay": "0输",
+        "totalDisplay": "2.5大"
+      },
+      {
+        "date": "23-03-01",
+        "league": "英足总杯",
+        "homeTeam": "富勒姆",
+        "awayTeam": "利兹联",
+        "score": "2-0",
+        "homeTeamId": 29,
+        "awayTeamId": 56,
+        "matchId": 2345150,
+        "handicap": "0.25",
+        "ouLine": "2.5",
+        "isHome": false,
+        "opponent": "富勒姆",
+        "analyzedTeamId": 56,
+        "handicapResult": "lose",
+        "handicapDisplay": "0/0.5输",
+        "totalDisplay": "2.5小"
+      },
+      {
+        "date": "22-10-23",
+        "league": "英超",
+        "homeTeam": "利兹联",
+        "awayTeam": "富勒姆",
+        "score": "2-3",
+        "homeTeamId": 56,
+        "awayTeamId": 29,
+        "matchId": 2213665,
+        "handicap": "0.5",
+        "ouLine": "2.75",
+        "isHome": true,
+        "opponent": "富勒姆",
+        "analyzedTeamId": 56,
+        "handicapResult": "lose",
+        "handicapDisplay": "0.5输",
+        "totalDisplay": "2.5/3大"
+      },
+      {
+        "date": "21-09-22",
+        "league": "英联杯",
+        "homeTeam": "富勒姆",
+        "awayTeam": "利兹联",
+        "score": "0-0",
+        "homeTeamId": 29,
+        "awayTeamId": 56,
+        "matchId": 2092512,
+        "handicap": "0",
+        "ouLine": "2.5",
+        "isHome": false,
+        "opponent": "富勒姆",
+        "analyzedTeamId": 56,
+        "handicapResult": "push",
+        "handicapDisplay": "0走",
+        "totalDisplay": "2.5小"
+      },
+      {
+        "date": "21-03-20",
+        "league": "英超",
+        "homeTeam": "富勒姆",
+        "awayTeam": "利兹联",
+        "score": "1-2",
+        "homeTeamId": 29,
+        "awayTeamId": 56,
+        "matchId": 1904053,
+        "handicap": "0",
+        "ouLine": "2.25",
+        "isHome": false,
+        "opponent": "富勒姆",
+        "analyzedTeamId": 56,
+        "handicapResult": "win",
+        "handicapDisplay": "0赢",
+        "totalDisplay": "2/2.5大"
+      },
+      {
+        "date": "20-09-19",
+        "league": "英超",
+        "homeTeam": "利兹联",
+        "awayTeam": "富勒姆",
+        "score": "4-3",
+        "homeTeamId": 56,
+        "awayTeamId": 29,
+        "matchId": 1903823,
+        "handicap": "0.75",
+        "ouLine": "2.25",
+        "isHome": true,
+        "opponent": "富勒姆",
+        "analyzedTeamId": 56,
+        "handicapResult": "halfWin",
+        "handicapDisplay": "0.5/1赢",
+        "totalDisplay": "2/2.5大"
+      },
+      {
+        "date": "20-06-27",
+        "league": "英冠",
+        "homeTeam": "利兹联",
+        "awayTeam": "富勒姆",
+        "score": "3-0",
+        "homeTeamId": 56,
+        "awayTeamId": 29,
+        "matchId": 1727994,
+        "handicap": "0.75",
+        "ouLine": "2.5",
+        "isHome": true,
+        "opponent": "富勒姆",
+        "analyzedTeamId": 56,
+        "handicapResult": "win",
+        "handicapDisplay": "0.5/1赢",
+        "totalDisplay": "2.5大"
+      },
+      {
+        "date": "19-12-21",
+        "league": "英冠",
+        "homeTeam": "富勒姆",
+        "awayTeam": "利兹联",
+        "score": "2-1",
+        "homeTeamId": 29,
+        "awayTeamId": 56,
+        "matchId": 1727798,
+        "handicap": "-0.25",
+        "ouLine": "2.5",
+        "isHome": false,
+        "opponent": "富勒姆",
+        "analyzedTeamId": 56,
+        "handicapResult": "lose",
+        "handicapDisplay": "-0/0.5输",
+        "totalDisplay": "2.5大"
+      },
+      {
+        "date": "18-04-04",
+        "league": "英冠",
+        "homeTeam": "富勒姆",
+        "awayTeam": "利兹联",
+        "score": "2-0",
+        "homeTeamId": 29,
+        "awayTeamId": 56,
+        "matchId": 1400205,
+        "handicap": "1",
+        "ouLine": "2.75",
+        "isHome": false,
+        "opponent": "富勒姆",
+        "analyzedTeamId": 56,
+        "handicapResult": "lose",
+        "handicapDisplay": "1输",
+        "totalDisplay": "2.5/3小"
+      },
+      {
+        "date": "17-08-16",
+        "league": "英冠",
+        "homeTeam": "利兹联",
+        "awayTeam": "富勒姆",
+        "score": "0-0",
+        "homeTeamId": 56,
+        "awayTeamId": 29,
+        "matchId": 1399710,
+        "handicap": "0",
+        "ouLine": "2.5",
+        "isHome": true,
+        "opponent": "富勒姆",
+        "analyzedTeamId": 56,
+        "handicapResult": "push",
+        "handicapDisplay": "0走",
+        "totalDisplay": "2.5小"
+      },
+      {
+        "date": "17-03-08",
+        "league": "英冠",
+        "homeTeam": "富勒姆",
+        "awayTeam": "利兹联",
+        "score": "1-1",
+        "homeTeamId": 29,
+        "awayTeamId": 56,
+        "matchId": 1253366,
+        "handicap": "0.5",
+        "ouLine": "2.75",
+        "isHome": false,
+        "opponent": "富勒姆",
+        "analyzedTeamId": 56,
+        "handicapResult": "win",
+        "handicapDisplay": "0.5赢",
+        "totalDisplay": "2.5/3小"
+      },
+      {
+        "date": "16-08-17",
+        "league": "英冠",
+        "homeTeam": "利兹联",
+        "awayTeam": "富勒姆",
+        "score": "1-1",
+        "homeTeamId": 56,
+        "awayTeamId": 29,
+        "matchId": 1252972,
+        "handicap": "0",
+        "ouLine": "2.5",
+        "isHome": true,
+        "opponent": "富勒姆",
+        "analyzedTeamId": 56,
+        "handicapResult": "push",
+        "handicapDisplay": "0走",
+        "totalDisplay": "2.5小"
+      },
+      {
+        "date": "16-02-24",
+        "league": "英冠",
+        "homeTeam": "利兹联",
+        "awayTeam": "富勒姆",
+        "score": "1-1",
+        "homeTeamId": 56,
+        "awayTeamId": 29,
+        "matchId": 1131624,
+        "handicap": "0",
+        "ouLine": "2.5",
+        "isHome": true,
+        "opponent": "富勒姆",
+        "analyzedTeamId": 56,
+        "handicapResult": "push",
+        "handicapDisplay": "0走",
+        "totalDisplay": "2.5小"
+      },
+      {
+        "date": "15-10-22",
+        "league": "英冠",
+        "homeTeam": "富勒姆",
+        "awayTeam": "利兹联",
+        "score": "1-1",
+        "homeTeamId": 29,
+        "awayTeamId": 56,
+        "matchId": 1131370,
+        "handicap": "0.25",
+        "ouLine": "2.25",
+        "isHome": false,
+        "opponent": "富勒姆",
+        "analyzedTeamId": 56,
+        "handicapResult": "halfWin",
+        "handicapDisplay": "0/0.5赢",
+        "totalDisplay": "2/2.5小"
+      },
+      {
+        "date": "15-03-19",
+        "league": "英冠",
+        "homeTeam": "富勒姆",
+        "awayTeam": "利兹联",
+        "score": "0-3",
+        "homeTeamId": 29,
+        "awayTeamId": 56,
+        "matchId": 988917,
+        "handicap": "0.25",
+        "ouLine": "2.5",
+        "isHome": false,
+        "opponent": "富勒姆",
+        "analyzedTeamId": 56,
+        "handicapResult": "win",
+        "handicapDisplay": "0/0.5赢",
+        "totalDisplay": "2.5大"
+      },
+      {
+        "date": "14-12-13",
+        "league": "英冠",
+        "homeTeam": "利兹联",
+        "awayTeam": "富勒姆",
+        "score": "0-1",
+        "homeTeamId": 56,
+        "awayTeamId": 29,
+        "matchId": 988708,
+        "handicap": "0",
+        "ouLine": "2.5",
+        "isHome": true,
+        "opponent": "富勒姆",
+        "analyzedTeamId": 56,
+        "handicapResult": "lose",
+        "handicapDisplay": "0输",
+        "totalDisplay": "2.5小"
+      },
+      {
+        "date": "04-03-13",
+        "league": "英超",
+        "homeTeam": "富勒姆",
+        "awayTeam": "利兹联",
+        "score": "2-0",
+        "homeTeamId": 29,
+        "awayTeamId": 56,
+        "matchId": 21087,
+        "handicap": "0.25",
+        "ouLine": "",
+        "isHome": false,
+        "opponent": "富勒姆",
+        "analyzedTeamId": 56,
+        "handicapResult": "lose",
+        "handicapDisplay": "0/0.5输",
+        "totalDisplay": ""
+      },
+      {
+        "date": "03-12-15",
+        "league": "英超",
+        "homeTeam": "利兹联",
+        "awayTeam": "富勒姆",
+        "score": "3-2",
+        "homeTeamId": 56,
+        "awayTeamId": 29,
+        "matchId": 18475,
+        "handicap": "0.25",
+        "ouLine": "",
+        "isHome": true,
+        "opponent": "富勒姆",
+        "analyzedTeamId": 56,
+        "handicapResult": "win",
+        "handicapDisplay": "0/0.5赢",
+        "totalDisplay": ""
+      },
+      {
+        "date": "03-04-23",
+        "league": "英超",
+        "homeTeam": "利兹联",
+        "awayTeam": "富勒姆",
+        "score": "2-0",
+        "homeTeamId": 56,
+        "awayTeamId": 29,
+        "matchId": 1113568,
+        "handicap": "",
+        "ouLine": "",
+        "isHome": true,
+        "opponent": "富勒姆",
+        "analyzedTeamId": 56,
+        "handicapResult": null,
+        "handicapDisplay": "",
+        "totalDisplay": ""
+      },
+      {
+        "date": "02-12-07",
+        "league": "英超",
+        "homeTeam": "富勒姆",
+        "awayTeam": "利兹联",
+        "score": "1-0",
+        "homeTeamId": 29,
+        "awayTeamId": 56,
+        "matchId": 1113388,
+        "handicap": "",
+        "ouLine": "",
+        "isHome": false,
+        "opponent": "富勒姆",
+        "analyzedTeamId": 56,
+        "handicapResult": null,
+        "handicapDisplay": "",
+        "totalDisplay": ""
+      },
+      {
+        "date": "02-04-20",
+        "league": "英超",
+        "homeTeam": "利兹联",
+        "awayTeam": "富勒姆",
+        "score": "0-1",
+        "homeTeamId": 56,
+        "awayTeamId": 29,
+        "matchId": 1113926,
+        "handicap": "",
+        "ouLine": "",
+        "isHome": true,
+        "opponent": "富勒姆",
+        "analyzedTeamId": 56,
+        "handicapResult": null,
+        "handicapDisplay": "",
+        "totalDisplay": ""
+      },
+      {
+        "date": "01-12-02",
+        "league": "英超",
+        "homeTeam": "富勒姆",
+        "awayTeam": "利兹联",
+        "score": "0-0",
+        "homeTeamId": 29,
+        "awayTeamId": 56,
+        "matchId": 1113748,
+        "handicap": "",
+        "ouLine": "",
+        "isHome": false,
+        "opponent": "富勒姆",
+        "analyzedTeamId": 56,
+        "handicapResult": null,
+        "handicapDisplay": "",
+        "totalDisplay": ""
+      }
+    ],
+    "homeTeamMatches": [
+      {
+        "date": "26-12-12",
+        "league": "英超",
+        "homeTeam": "利物浦",
+        "awayTeam": "利兹联",
+        "score": "0-0",
+        "homeTeamId": 25,
+        "awayTeamId": 56,
+        "matchId": 3003996,
+        "handicap": "0.75",
+        "ouLine": "2.75",
+        "isHome": false,
+        "opponent": "利物浦",
+        "analyzedTeamId": 56,
+        "handicapResult": "win",
+        "handicapDisplay": "0.5/1赢",
+        "totalDisplay": "2.5/3小"
+      },
+      {
+        "date": "26-12-05",
+        "league": "英超",
+        "homeTeam": "利兹联",
+        "awayTeam": "伊普斯维奇",
+        "score": "2-1",
+        "homeTeamId": 56,
+        "awayTeamId": 68,
+        "matchId": 3003984,
+        "handicap": "1",
+        "ouLine": "2.75",
+        "isHome": true,
+        "opponent": "伊普斯维奇",
+        "analyzedTeamId": 56,
+        "handicapResult": "push",
+        "handicapDisplay": "1走",
+        "totalDisplay": "2.5/3大"
+      },
+      {
+        "date": "26-12-03",
+        "league": "英超",
+        "homeTeam": "曼彻斯特城",
+        "awayTeam": "利兹联",
+        "score": "2-0",
+        "homeTeamId": 26,
+        "awayTeamId": 56,
+        "matchId": 3003976,
+        "handicap": "1",
+        "ouLine": "3",
+        "isHome": false,
+        "opponent": "曼彻斯特城",
+        "analyzedTeamId": 56,
+        "handicapResult": "lose",
+        "handicapDisplay": "1输",
+        "totalDisplay": "3小"
+      },
+      {
+        "date": "26-11-28",
+        "league": "英超",
+        "homeTeam": "利兹联",
+        "awayTeam": "考文垂",
+        "score": "3-0",
+        "homeTeamId": 56,
+        "awayTeamId": 57,
+        "matchId": 3003965,
+        "handicap": "1",
+        "ouLine": "2.75",
+        "isHome": true,
+        "opponent": "考文垂",
+        "analyzedTeamId": 56,
+        "handicapResult": "win",
+        "handicapDisplay": "1赢",
+        "totalDisplay": "2.5/3大"
+      },
+      {
+        "date": "26-11-21",
+        "league": "英超",
+        "homeTeam": "切尔西",
+        "awayTeam": "利兹联",
+        "score": "1-4",
+        "homeTeamId": 24,
+        "awayTeamId": 56,
+        "matchId": 3003952,
+        "handicap": "0.5",
+        "ouLine": "2.75",
+        "isHome": false,
+        "opponent": "切尔西",
+        "analyzedTeamId": 56,
+        "handicapResult": "win",
+        "handicapDisplay": "0.5赢",
+        "totalDisplay": "2.5/3大"
+      },
+      {
+        "date": "26-11-07",
+        "league": "英超",
+        "homeTeam": "利兹联",
+        "awayTeam": "托特纳姆热刺",
+        "score": "1-0",
+        "homeTeamId": 56,
+        "awayTeamId": 33,
+        "matchId": 3003945,
+        "handicap": "0.25",
+        "ouLine": "2.5",
+        "isHome": true,
+        "opponent": "托特纳姆热刺",
+        "analyzedTeamId": 56,
+        "handicapResult": "win",
+        "handicapDisplay": "0/0.5赢",
+        "totalDisplay": "2.5小"
+      },
+      {
+        "date": "26-10-31",
+        "league": "英超",
+        "homeTeam": "伯恩茅斯",
+        "awayTeam": "利兹联",
+        "score": "2-0",
+        "homeTeamId": 348,
+        "awayTeamId": 56,
+        "matchId": 3003929,
+        "handicap": "0.25",
+        "ouLine": "2.75",
+        "isHome": false,
+        "opponent": "伯恩茅斯",
+        "analyzedTeamId": 56,
+        "handicapResult": "lose",
+        "handicapDisplay": "0/0.5输",
+        "totalDisplay": "2.5/3小"
+      },
+      {
+        "date": "26-10-26",
+        "league": "英超",
+        "homeTeam": "桑德兰",
+        "awayTeam": "利兹联",
+        "score": "0-0",
+        "homeTeamId": 65,
+        "awayTeamId": 56,
+        "matchId": 3003928,
+        "handicap": "0",
+        "ouLine": "2.5",
+        "isHome": false,
+        "opponent": "桑德兰",
+        "analyzedTeamId": 56,
+        "handicapResult": "push",
+        "handicapDisplay": "0走",
+        "totalDisplay": "2.5小"
+      },
+      {
+        "date": "26-10-18",
+        "league": "英超",
+        "homeTeam": "利兹联",
+        "awayTeam": "曼彻斯特联",
+        "score": "1-1",
+        "homeTeamId": 56,
+        "awayTeamId": 27,
+        "matchId": 3003914,
+        "handicap": "-0.25",
+        "ouLine": "2.75",
+        "isHome": true,
+        "opponent": "曼彻斯特联",
+        "analyzedTeamId": 56,
+        "handicapResult": "halfWin",
+        "handicapDisplay": "-0/0.5赢",
+        "totalDisplay": "2.5/3小"
+      },
+      {
+        "date": "26-10-10",
+        "league": "英超",
+        "homeTeam": "阿森纳",
+        "awayTeam": "利兹联",
+        "score": "2-1",
+        "homeTeamId": 19,
+        "awayTeamId": 56,
+        "matchId": 3003899,
+        "handicap": "1.5",
+        "ouLine": "2.75",
+        "isHome": false,
+        "opponent": "阿森纳",
+        "analyzedTeamId": 56,
+        "handicapResult": "win",
+        "handicapDisplay": "1.5赢",
+        "totalDisplay": "2.5/3大"
+      },
+      {
+        "date": "26-09-20",
+        "league": "英超",
+        "homeTeam": "利兹联",
+        "awayTeam": "水晶宫",
+        "score": "0-0",
+        "homeTeamId": 56,
+        "awayTeamId": 35,
+        "matchId": 3003894,
+        "handicap": "0.5",
+        "ouLine": "2.5",
+        "isHome": true,
+        "opponent": "水晶宫",
+        "analyzedTeamId": 56,
+        "handicapResult": "lose",
+        "handicapDisplay": "0.5输",
+        "totalDisplay": "2.5小"
+      },
+      {
+        "date": "26-09-15",
+        "league": "英超",
+        "homeTeam": "利兹联",
+        "awayTeam": "纽卡斯尔联",
+        "score": "4-1",
+        "homeTeamId": 56,
+        "awayTeamId": 28,
+        "matchId": 3003884,
+        "handicap": "0",
+        "ouLine": "2.75",
+        "isHome": true,
+        "opponent": "纽卡斯尔联",
+        "analyzedTeamId": 56,
+        "handicapResult": "win",
+        "handicapDisplay": "0赢",
+        "totalDisplay": "2.5/3大"
+      },
+      {
+        "date": "26-09-10",
+        "league": "英联杯",
+        "homeTeam": "切尔西",
+        "awayTeam": "利兹联",
+        "score": "6-3",
+        "homeTeamId": 24,
+        "awayTeamId": 56,
+        "matchId": 3073628,
+        "handicap": "0.75",
+        "ouLine": "2.75",
+        "isHome": false,
+        "opponent": "切尔西",
+        "analyzedTeamId": 56,
+        "handicapResult": "lose",
+        "handicapDisplay": "0.5/1输",
+        "totalDisplay": "2.5/3大"
+      },
+      {
+        "date": "26-09-05",
+        "league": "英超",
+        "homeTeam": "布莱顿",
+        "awayTeam": "利兹联",
+        "score": "1-1",
+        "homeTeamId": 60,
+        "awayTeamId": 56,
+        "matchId": 3003871,
+        "handicap": "0.5",
+        "ouLine": "2.5",
+        "isHome": false,
+        "opponent": "布莱顿",
+        "analyzedTeamId": 56,
+        "handicapResult": "win",
+        "handicapDisplay": "0.5赢",
+        "totalDisplay": "2.5小"
+      },
+      {
+        "date": "26-08-30",
+        "league": "英超",
+        "homeTeam": "利兹联",
+        "awayTeam": "布伦特福德",
+        "score": "1-1",
+        "homeTeamId": 56,
+        "awayTeamId": 365,
+        "matchId": 3003864,
+        "handicap": "0",
+        "ouLine": "2.5",
+        "isHome": true,
+        "opponent": "布伦特福德",
+        "analyzedTeamId": 56,
+        "handicapResult": "push",
+        "handicapDisplay": "0走",
+        "totalDisplay": "2.5小"
+      },
+      {
+        "date": "26-08-26",
+        "league": "英联杯",
+        "homeTeam": "诺丁汉森林",
+        "awayTeam": "利兹联",
+        "score": "0-2",
+        "homeTeamId": 49,
+        "awayTeamId": 56,
+        "matchId": 3062772,
+        "handicap": "0.25",
+        "ouLine": "2.5",
+        "isHome": false,
+        "opponent": "诺丁汉森林",
+        "analyzedTeamId": 56,
+        "handicapResult": "win",
+        "handicapDisplay": "0/0.5赢",
+        "totalDisplay": "2.5小"
+      },
+      {
+        "date": "26-08-22",
+        "league": "英超",
+        "homeTeam": "诺丁汉森林",
+        "awayTeam": "利兹联",
+        "score": "0-1",
+        "homeTeamId": 49,
+        "awayTeamId": 56,
+        "matchId": 3003853,
+        "handicap": "0.25",
+        "ouLine": "2.75",
+        "isHome": false,
+        "opponent": "诺丁汉森林",
+        "analyzedTeamId": 56,
+        "handicapResult": "win",
+        "handicapDisplay": "0/0.5赢",
+        "totalDisplay": "2.5/3小"
+      },
+      {
+        "date": "26-08-15",
+        "league": "球会友谊",
+        "homeTeam": "利兹联",
+        "awayTeam": "奥格斯堡",
+        "score": "4-0",
+        "homeTeamId": 56,
+        "awayTeamId": 1135,
+        "matchId": 3062215,
+        "handicap": "0.5",
+        "ouLine": "3.25",
+        "isHome": true,
+        "opponent": "奥格斯堡",
+        "analyzedTeamId": 56,
+        "handicapResult": "win",
+        "handicapDisplay": "0.5赢",
+        "totalDisplay": "3/3.5大"
+      },
+      {
+        "date": "26-08-13",
+        "league": "球会友谊",
+        "homeTeam": "曼彻斯特联",
+        "awayTeam": "利兹联",
+        "score": "1-1",
+        "homeTeamId": 27,
+        "awayTeamId": 56,
+        "matchId": 3058605,
+        "handicap": "0.25",
+        "ouLine": "3",
+        "isHome": false,
+        "opponent": "曼彻斯特联",
+        "analyzedTeamId": 56,
+        "handicapResult": "halfWin",
+        "handicapDisplay": "0/0.5赢",
+        "totalDisplay": "3小"
+      },
+      {
+        "date": "26-08-08",
+        "league": "球会友谊",
+        "homeTeam": "利兹联",
+        "awayTeam": "RB莱比锡",
+        "score": "2-0",
+        "homeTeamId": 56,
+        "awayTeamId": 13201,
+        "matchId": 3056995,
+        "handicap": "",
+        "ouLine": "",
+        "isHome": true,
+        "opponent": "RB莱比锡",
+        "analyzedTeamId": 56,
+        "handicapResult": null,
+        "handicapDisplay": "",
+        "totalDisplay": ""
+      },
+      {
+        "date": "26-08-03",
+        "league": "球会友谊",
+        "homeTeam": "利物浦(中)",
+        "awayTeam": "利兹联",
+        "score": "2-4",
+        "homeTeamId": 25,
+        "awayTeamId": 56,
+        "matchId": 3048017,
+        "handicap": "0.75",
+        "ouLine": "3.25",
+        "isHome": false,
+        "opponent": "利物浦(中)",
+        "analyzedTeamId": 56,
+        "handicapResult": "win",
+        "handicapDisplay": "0.5/1赢",
+        "totalDisplay": "3/3.5大"
+      },
+      {
+        "date": "26-07-31",
+        "league": "球会友谊",
+        "homeTeam": "桑德兰(中)",
+        "awayTeam": "利兹联",
+        "score": "0-1",
+        "homeTeamId": 65,
+        "awayTeamId": 56,
+        "matchId": 3044371,
+        "handicap": "-0.25",
+        "ouLine": "2.75",
+        "isHome": false,
+        "opponent": "桑德兰(中)",
+        "analyzedTeamId": 56,
+        "handicapResult": "win",
+        "handicapDisplay": "-0/0.5赢",
+        "totalDisplay": "2.5/3小"
+      },
+      {
+        "date": "26-07-26",
+        "league": "球会友谊",
+        "homeTeam": "利兹联(中)",
+        "awayTeam": "雷克瑟姆",
+        "score": "2-3",
+        "homeTeamId": 56,
+        "awayTeamId": 358,
+        "matchId": 3043020,
+        "handicap": "0.5",
+        "ouLine": "3",
+        "isHome": true,
+        "opponent": "雷克瑟姆",
+        "analyzedTeamId": 56,
+        "handicapResult": "lose",
+        "handicapDisplay": "0.5输",
+        "totalDisplay": "3大"
+      },
+      {
+        "date": "26-05-24",
+        "league": "英超",
+        "homeTeam": "西汉姆联",
+        "awayTeam": "利兹联",
+        "score": "3-0",
+        "homeTeamId": 62,
+        "awayTeamId": 56,
+        "matchId": 2789508,
+        "handicap": "0.25",
+        "ouLine": "2.75",
+        "isHome": false,
+        "opponent": "西汉姆联",
+        "analyzedTeamId": 56,
+        "handicapResult": "lose",
+        "handicapDisplay": "0/0.5输",
+        "totalDisplay": "2.5/3大"
+      },
+      {
+        "date": "26-05-17",
+        "league": "英超",
+        "homeTeam": "利兹联",
+        "awayTeam": "布莱顿",
+        "score": "1-0",
+        "homeTeamId": 56,
+        "awayTeamId": 60,
+        "matchId": 2789495,
+        "handicap": "-0.25",
+        "ouLine": "2.75",
+        "isHome": true,
+        "opponent": "布莱顿",
+        "analyzedTeamId": 56,
+        "handicapResult": "win",
+        "handicapDisplay": "-0/0.5赢",
+        "totalDisplay": "2.5/3小"
+      },
+      {
+        "date": "26-05-12",
+        "league": "英超",
+        "homeTeam": "托特纳姆热刺",
+        "awayTeam": "利兹联",
+        "score": "1-1",
+        "homeTeamId": 33,
+        "awayTeamId": 56,
+        "matchId": 2789487,
+        "handicap": "0.25",
+        "ouLine": "2.75",
+        "isHome": false,
+        "opponent": "托特纳姆热刺",
+        "analyzedTeamId": 56,
+        "handicapResult": "halfWin",
+        "handicapDisplay": "0/0.5赢",
+        "totalDisplay": "2.5/3小"
+      },
+      {
+        "date": "26-05-02",
+        "league": "英超",
+        "homeTeam": "利兹联",
+        "awayTeam": "伯恩利",
+        "score": "3-1",
+        "homeTeamId": 56,
+        "awayTeamId": 46,
+        "matchId": 2789475,
+        "handicap": "1.25",
+        "ouLine": "2.75",
+        "isHome": true,
+        "opponent": "伯恩利",
+        "analyzedTeamId": 56,
+        "handicapResult": "win",
+        "handicapDisplay": "1/1.5赢",
+        "totalDisplay": "2.5/3大"
+      },
+      {
+        "date": "26-04-26",
+        "league": "英足总杯",
+        "homeTeam": "切尔西(中)",
+        "awayTeam": "利兹联",
+        "score": "1-0",
+        "homeTeamId": 24,
+        "awayTeamId": 56,
+        "matchId": 2972651,
+        "handicap": "0.75",
+        "ouLine": "2.75",
+        "isHome": false,
+        "opponent": "切尔西(中)",
+        "analyzedTeamId": 56,
+        "handicapResult": "halfLoss",
+        "handicapDisplay": "0.5/1输",
+        "totalDisplay": "2.5/3小"
+      },
+      {
+        "date": "26-04-23",
+        "league": "英超",
+        "homeTeam": "伯恩茅斯",
+        "awayTeam": "利兹联",
+        "score": "2-2",
+        "homeTeamId": 348,
+        "awayTeamId": 56,
+        "matchId": 2789460,
+        "handicap": "0.5",
+        "ouLine": "2.75",
+        "isHome": false,
+        "opponent": "伯恩茅斯",
+        "analyzedTeamId": 56,
+        "handicapResult": "win",
+        "handicapDisplay": "0.5赢",
+        "totalDisplay": "2.5/3大"
+      },
+      {
+        "date": "26-04-18",
+        "league": "英超",
+        "homeTeam": "利兹联",
+        "awayTeam": "狼队",
+        "score": "3-0",
+        "homeTeamId": 56,
+        "awayTeamId": 52,
+        "matchId": 2789454,
+        "handicap": "0.75",
+        "ouLine": "2.5",
+        "isHome": true,
+        "opponent": "狼队",
+        "analyzedTeamId": 56,
+        "handicapResult": "win",
+        "handicapDisplay": "0.5/1赢",
+        "totalDisplay": "2.5大"
+      }
+    ],
+    "awayTeamMatches": [
+      {
+        "date": "26-12-12",
+        "league": "英超",
+        "homeTeam": "富勒姆",
+        "awayTeam": "布伦特福德",
+        "score": "0-2",
+        "homeTeamId": 29,
+        "awayTeamId": 365,
+        "matchId": 3003993,
+        "handicap": "0",
+        "ouLine": "2.75",
+        "isHome": true,
+        "opponent": "布伦特福德",
+        "analyzedTeamId": 29,
+        "handicapResult": "lose",
+        "handicapDisplay": "0输",
+        "totalDisplay": "2.5/3小"
+      },
+      {
+        "date": "26-12-06",
+        "league": "英超",
+        "homeTeam": "埃弗顿",
+        "awayTeam": "富勒姆",
+        "score": "2-2",
+        "homeTeamId": 31,
+        "awayTeamId": 29,
+        "matchId": 3003983,
+        "handicap": "0.25",
+        "ouLine": "2.5",
+        "isHome": false,
+        "opponent": "埃弗顿",
+        "analyzedTeamId": 29,
+        "handicapResult": "halfWin",
+        "handicapDisplay": "0/0.5赢",
+        "totalDisplay": "2.5大"
+      },
+      {
+        "date": "26-12-04",
+        "league": "英超",
+        "homeTeam": "托特纳姆热刺",
+        "awayTeam": "富勒姆",
+        "score": "1-1",
+        "homeTeamId": 33,
+        "awayTeamId": 29,
+        "matchId": 3003978,
+        "handicap": "0.5",
+        "ouLine": "2.75",
+        "isHome": false,
+        "opponent": "托特纳姆热刺",
+        "analyzedTeamId": 29,
+        "handicapResult": "win",
+        "handicapDisplay": "0.5赢",
+        "totalDisplay": "2.5/3小"
+      },
+      {
+        "date": "26-11-29",
+        "league": "英超",
+        "homeTeam": "富勒姆",
+        "awayTeam": "伯恩茅斯",
+        "score": "1-2",
+        "homeTeamId": 29,
+        "awayTeamId": 348,
+        "matchId": 3003963,
+        "handicap": "0",
+        "ouLine": "2.75",
+        "isHome": true,
+        "opponent": "伯恩茅斯",
+        "analyzedTeamId": 29,
+        "handicapResult": "lose",
+        "handicapDisplay": "0输",
+        "totalDisplay": "2.5/3大"
+      },
+      {
+        "date": "26-11-21",
+        "league": "英超",
+        "homeTeam": "曼彻斯特城",
+        "awayTeam": "富勒姆",
+        "score": "1-1",
+        "homeTeamId": 26,
+        "awayTeamId": 29,
+        "matchId": 3003956,
+        "handicap": "1.25",
+        "ouLine": "3.25",
+        "isHome": false,
+        "opponent": "曼彻斯特城",
+        "analyzedTeamId": 29,
+        "handicapResult": "win",
+        "handicapDisplay": "1/1.5赢",
+        "totalDisplay": "3/3.5小"
+      },
+      {
+        "date": "26-11-07",
+        "league": "英超",
+        "homeTeam": "富勒姆",
+        "awayTeam": "纽卡斯尔联",
+        "score": "1-1",
+        "homeTeamId": 29,
+        "awayTeamId": 28,
+        "matchId": 3003943,
+        "handicap": "0.25",
+        "ouLine": "2.75",
+        "isHome": true,
+        "opponent": "纽卡斯尔联",
+        "analyzedTeamId": 29,
+        "handicapResult": "halfLoss",
+        "handicapDisplay": "0/0.5输",
+        "totalDisplay": "2.5/3小"
+      },
+      {
+        "date": "26-11-01",
+        "league": "英超",
+        "homeTeam": "阿斯顿维拉",
+        "awayTeam": "富勒姆",
+        "score": "1-1",
+        "homeTeamId": 20,
+        "awayTeamId": 29,
+        "matchId": 3003930,
+        "handicap": "0.5",
+        "ouLine": "2.75",
+        "isHome": false,
+        "opponent": "阿斯顿维拉",
+        "analyzedTeamId": 29,
+        "handicapResult": "win",
+        "handicapDisplay": "0.5赢",
+        "totalDisplay": "2.5/3小"
+      },
+      {
+        "date": "26-10-29",
+        "league": "英联杯",
+        "homeTeam": "富勒姆",
+        "awayTeam": "水晶宫",
+        "score": "0-1",
+        "homeTeamId": 29,
+        "awayTeamId": 35,
+        "matchId": 3092103,
+        "handicap": "0.25",
+        "ouLine": "2.75",
+        "isHome": true,
+        "opponent": "水晶宫",
+        "analyzedTeamId": 29,
+        "handicapResult": "lose",
+        "handicapDisplay": "0/0.5输",
+        "totalDisplay": "2.5/3小"
+      },
+      {
+        "date": "26-10-24",
+        "league": "英超",
+        "homeTeam": "考文垂",
+        "awayTeam": "富勒姆",
+        "score": "0-1",
+        "homeTeamId": 57,
+        "awayTeamId": 29,
+        "matchId": 3003922,
+        "handicap": "-0.25",
+        "ouLine": "2.75",
+        "isHome": false,
+        "opponent": "考文垂",
+        "analyzedTeamId": 29,
+        "handicapResult": "win",
+        "handicapDisplay": "-0/0.5赢",
+        "totalDisplay": "2.5/3小"
+      },
+      {
+        "date": "26-10-17",
+        "league": "英超",
+        "homeTeam": "富勒姆",
+        "awayTeam": "赫尔城",
+        "score": "1-0",
+        "homeTeamId": 29,
+        "awayTeamId": 384,
+        "matchId": 3003913,
+        "handicap": "0.75",
+        "ouLine": "2.75",
+        "isHome": true,
+        "opponent": "赫尔城",
+        "analyzedTeamId": 29,
+        "handicapResult": "halfWin",
+        "handicapDisplay": "0.5/1赢",
+        "totalDisplay": "2.5/3小"
+      },
+      {
+        "date": "26-10-10",
+        "league": "英超",
+        "homeTeam": "伊普斯维奇",
+        "awayTeam": "富勒姆",
+        "score": "2-1",
+        "homeTeamId": 68,
+        "awayTeamId": 29,
+        "matchId": 3003905,
+        "handicap": "0",
+        "ouLine": "2.75",
+        "isHome": false,
+        "opponent": "伊普斯维奇",
+        "analyzedTeamId": 29,
+        "handicapResult": "lose",
+        "handicapDisplay": "0输",
+        "totalDisplay": "2.5/3大"
+      },
+      {
+        "date": "26-09-20",
+        "league": "英超",
+        "homeTeam": "富勒姆",
+        "awayTeam": "曼彻斯特联",
+        "score": "1-1",
+        "homeTeamId": 29,
+        "awayTeamId": 27,
+        "matchId": 3003893,
+        "handicap": "-0.5",
+        "ouLine": "3",
+        "isHome": true,
+        "opponent": "曼彻斯特联",
+        "analyzedTeamId": 29,
+        "handicapResult": "win",
+        "handicapDisplay": "-0.5赢",
+        "totalDisplay": "3小"
+      },
+      {
+        "date": "26-09-16",
+        "league": "英联杯",
+        "homeTeam": "西汉姆联",
+        "awayTeam": "富勒姆",
+        "score": "2-3",
+        "homeTeamId": 62,
+        "awayTeamId": 29,
+        "matchId": 3073629,
+        "handicap": "-0.25",
+        "ouLine": "2.75",
+        "isHome": false,
+        "opponent": "西汉姆联",
+        "analyzedTeamId": 29,
+        "handicapResult": "win",
+        "handicapDisplay": "-0/0.5赢",
+        "totalDisplay": "2.5/3大"
+      },
+      {
+        "date": "26-09-12",
+        "league": "英超",
+        "homeTeam": "利物浦",
+        "awayTeam": "富勒姆",
+        "score": "0-0",
+        "homeTeamId": 25,
+        "awayTeamId": 29,
+        "matchId": 3003885,
+        "handicap": "1.25",
+        "ouLine": "3.25",
+        "isHome": false,
+        "opponent": "利物浦",
+        "analyzedTeamId": 29,
+        "handicapResult": "win",
+        "handicapDisplay": "1/1.5赢",
+        "totalDisplay": "3/3.5小"
+      },
+      {
+        "date": "26-09-05",
+        "league": "英超",
+        "homeTeam": "富勒姆",
+        "awayTeam": "水晶宫",
+        "score": "2-3",
+        "homeTeamId": 29,
+        "awayTeamId": 35,
+        "matchId": 3003873,
+        "handicap": "0.25",
+        "ouLine": "2.5",
+        "isHome": true,
+        "opponent": "水晶宫",
+        "analyzedTeamId": 29,
+        "handicapResult": "lose",
+        "handicapDisplay": "0/0.5输",
+        "totalDisplay": "2.5大"
+      },
+      {
+        "date": "26-08-30",
+        "league": "英超",
+        "homeTeam": "桑德兰",
+        "awayTeam": "富勒姆",
+        "score": "1-0",
+        "homeTeamId": 65,
+        "awayTeamId": 29,
+        "matchId": 3003867,
+        "handicap": "0",
+        "ouLine": "2.25",
+        "isHome": false,
+        "opponent": "桑德兰",
+        "analyzedTeamId": 29,
+        "handicapResult": "lose",
+        "handicapDisplay": "0输",
+        "totalDisplay": "2/2.5小"
+      },
+      {
+        "date": "26-08-28",
+        "league": "英联杯",
+        "homeTeam": "富勒姆",
+        "awayTeam": "AFC温布尔登",
+        "score": "3-0",
+        "homeTeamId": 29,
+        "awayTeamId": 3545,
+        "matchId": 3062769,
+        "handicap": "2",
+        "ouLine": "3.25",
+        "isHome": true,
+        "opponent": "AFC温布尔登",
+        "analyzedTeamId": 29,
+        "handicapResult": "win",
+        "handicapDisplay": "2赢",
+        "totalDisplay": "3/3.5小"
+      },
+      {
+        "date": "26-08-25",
+        "league": "英超",
+        "homeTeam": "富勒姆",
+        "awayTeam": "切尔西",
+        "score": "2-3",
+        "homeTeamId": 29,
+        "awayTeamId": 24,
+        "matchId": 3003858,
+        "handicap": "-0.25",
+        "ouLine": "2.75",
+        "isHome": true,
+        "opponent": "切尔西",
+        "analyzedTeamId": 29,
+        "handicapResult": "lose",
+        "handicapDisplay": "-0/0.5输",
+        "totalDisplay": "2.5/3大"
+      },
+      {
+        "date": "26-08-15",
+        "league": "球会友谊",
+        "homeTeam": "富勒姆(中)",
+        "awayTeam": "斯图加特",
+        "score": "1-0",
+        "homeTeamId": 29,
+        "awayTeamId": 155,
+        "matchId": 3062226,
+        "handicap": "0.25",
+        "ouLine": "3",
+        "isHome": true,
+        "opponent": "斯图加特",
+        "analyzedTeamId": 29,
+        "handicapResult": "win",
+        "handicapDisplay": "0/0.5赢",
+        "totalDisplay": "3小"
+      },
+      {
+        "date": "26-08-13",
+        "league": "球会友谊",
+        "homeTeam": "马拉加",
+        "awayTeam": "富勒姆",
+        "score": "2-2",
+        "homeTeamId": 102,
+        "awayTeamId": 29,
+        "matchId": 3058608,
+        "handicap": "-0.5",
+        "ouLine": "2.75",
+        "isHome": false,
+        "opponent": "马拉加",
+        "analyzedTeamId": 29,
+        "handicapResult": "lose",
+        "handicapDisplay": "-0.5输",
+        "totalDisplay": "2.5/3大"
+      },
+      {
+        "date": "26-08-08",
+        "league": "球会友谊",
+        "homeTeam": "富勒姆(中)",
+        "awayTeam": "水晶宫",
+        "score": "1-2",
+        "homeTeamId": 29,
+        "awayTeamId": 35,
+        "matchId": 3055791,
+        "handicap": "0",
+        "ouLine": "2.75",
+        "isHome": true,
+        "opponent": "水晶宫",
+        "analyzedTeamId": 29,
+        "handicapResult": "lose",
+        "handicapDisplay": "0输",
+        "totalDisplay": "2.5/3大"
+      },
+      {
+        "date": "26-08-01",
+        "league": "球会友谊",
+        "homeTeam": "法伦斯",
+        "awayTeam": "富勒姆",
+        "score": "1-2",
+        "homeTeamId": 11499,
+        "awayTeamId": 29,
+        "matchId": 3049899,
+        "handicap": "",
+        "ouLine": "",
+        "isHome": false,
+        "opponent": "法伦斯",
+        "analyzedTeamId": 29,
+        "handicapResult": null,
+        "handicapDisplay": "",
+        "totalDisplay": ""
+      },
+      {
+        "date": "26-07-29",
+        "league": "球会友谊",
+        "homeTeam": "富勒姆(中)",
+        "awayTeam": "吉达国民",
+        "score": "1-1",
+        "homeTeamId": 29,
+        "awayTeamId": 2021,
+        "matchId": 3042886,
+        "handicap": "1",
+        "ouLine": "3",
+        "isHome": true,
+        "opponent": "吉达国民",
+        "analyzedTeamId": 29,
+        "handicapResult": "lose",
+        "handicapDisplay": "1输",
+        "totalDisplay": "3小"
+      },
+      {
+        "date": "26-05-24",
+        "league": "英超",
+        "homeTeam": "富勒姆",
+        "awayTeam": "纽卡斯尔联",
+        "score": "2-0",
+        "homeTeamId": 29,
+        "awayTeamId": 28,
+        "matchId": 2789502,
+        "handicap": "0",
+        "ouLine": "3",
+        "isHome": true,
+        "opponent": "纽卡斯尔联",
+        "analyzedTeamId": 29,
+        "handicapResult": "win",
+        "handicapDisplay": "0赢",
+        "totalDisplay": "3小"
+      },
+      {
+        "date": "26-05-17",
+        "league": "英超",
+        "homeTeam": "狼队",
+        "awayTeam": "富勒姆",
+        "score": "1-1",
+        "homeTeamId": 52,
+        "awayTeamId": 29,
+        "matchId": 2789498,
+        "handicap": "-0.5",
+        "ouLine": "2.75",
+        "isHome": false,
+        "opponent": "狼队",
+        "analyzedTeamId": 29,
+        "handicapResult": "lose",
+        "handicapDisplay": "-0.5输",
+        "totalDisplay": "2.5/3小"
+      },
+      {
+        "date": "26-05-09",
+        "league": "英超",
+        "homeTeam": "富勒姆",
+        "awayTeam": "伯恩茅斯",
+        "score": "0-1",
+        "homeTeamId": 29,
+        "awayTeamId": 348,
+        "matchId": 2789482,
+        "handicap": "0",
+        "ouLine": "3",
+        "isHome": true,
+        "opponent": "伯恩茅斯",
+        "analyzedTeamId": 29,
+        "handicapResult": "lose",
+        "handicapDisplay": "0输",
+        "totalDisplay": "3小"
+      },
+      {
+        "date": "26-05-03",
+        "league": "英超",
+        "homeTeam": "阿森纳",
+        "awayTeam": "富勒姆",
+        "score": "3-0",
+        "homeTeamId": 19,
+        "awayTeamId": 29,
+        "matchId": 2789469,
+        "handicap": "1.25",
+        "ouLine": "2.75",
+        "isHome": false,
+        "opponent": "阿森纳",
+        "analyzedTeamId": 29,
+        "handicapResult": "lose",
+        "handicapDisplay": "1/1.5输",
+        "totalDisplay": "2.5/3大"
+      },
+      {
+        "date": "26-04-25",
+        "league": "英超",
+        "homeTeam": "富勒姆",
+        "awayTeam": "阿斯顿维拉",
+        "score": "1-0",
+        "homeTeamId": 29,
+        "awayTeamId": 20,
+        "matchId": 2789463,
+        "handicap": "0",
+        "ouLine": "2.75",
+        "isHome": true,
+        "opponent": "阿斯顿维拉",
+        "analyzedTeamId": 29,
+        "handicapResult": "win",
+        "handicapDisplay": "0赢",
+        "totalDisplay": "2.5/3小"
+      },
+      {
+        "date": "26-04-18",
+        "league": "英超",
+        "homeTeam": "布伦特福德",
+        "awayTeam": "富勒姆",
+        "score": "0-0",
+        "homeTeamId": 365,
+        "awayTeamId": 29,
+        "matchId": 2789450,
+        "handicap": "0.25",
+        "ouLine": "2.75",
+        "isHome": false,
+        "opponent": "布伦特福德",
+        "analyzedTeamId": 29,
+        "handicapResult": "halfWin",
+        "handicapDisplay": "0/0.5赢",
+        "totalDisplay": "2.5/3小"
+      },
+      {
+        "date": "26-04-12",
+        "league": "英超",
+        "homeTeam": "利物浦",
+        "awayTeam": "富勒姆",
+        "score": "2-0",
+        "homeTeamId": 25,
+        "awayTeamId": 29,
+        "matchId": 2789444,
+        "handicap": "1",
+        "ouLine": "3",
+        "isHome": false,
+        "opponent": "利物浦",
+        "analyzedTeamId": 29,
+        "handicapResult": "lose",
+        "handicapDisplay": "1输",
+        "totalDisplay": "3小"
+      }
+    ],
+    "futureMatches": {
+      "teamName": "利兹联",
+      "home": [
+        {
+          "dateLine": "27-12-26",
+          "league": "英超",
+          "teams": "阿斯顿维拉vs利兹联",
+          "interval": "7天"
+        },
+        {
+          "dateLine": "27-12-30",
+          "league": "英超",
+          "teams": "赫尔城vs利兹联",
+          "interval": "10天"
+        },
+        {
+          "dateLine": "27-01-02",
+          "league": "英超",
+          "teams": "利兹联vs埃弗顿",
+          "interval": "13天"
+        },
+        {
+          "dateLine": "27-01-07",
+          "league": "英超",
+          "teams": "利兹联vs曼彻斯特城",
+          "interval": "18天"
+        },
+        {
+          "dateLine": "27-01-10",
+          "league": "英足总杯",
+          "teams": "利兹联vs水晶宫",
+          "interval": "21天"
+        }
+      ],
+      "awayTeamName": "富勒姆",
+      "away": [
+        {
+          "dateLine": "27-12-26",
+          "league": "英超",
+          "teams": "富勒姆vs布莱顿",
+          "interval": "7天"
+        },
+        {
+          "dateLine": "27-12-31",
+          "league": "英超",
+          "teams": "富勒姆vs阿森纳",
+          "interval": "11天"
+        },
+        {
+          "dateLine": "27-01-02",
+          "league": "英超",
+          "teams": "诺丁汉森林vs富勒姆",
+          "interval": "14天"
+        },
+        {
+          "dateLine": "27-01-07",
+          "league": "英超",
+          "teams": "富勒姆vs托特纳姆热刺",
+          "interval": "18天"
+        },
+        {
+          "dateLine": "27-01-10",
+          "league": "英足总杯",
+          "teams": "富勒姆vs布莱顿",
+          "interval": "22天"
+        }
+      ]
+    },
+    "matchSerial": "3004004"
+  },
+  "leagueBroadStrengthRanking": {
+    "title": "联赛广实排行榜",
+    "league": "epl",
+    "season": "2026-2027",
+    "source": "teamAgent/球队广实排行榜.json",
+    "tiers": [
+      {
+        "name": "第一档次",
+        "teams": [
+          {
+            "name": "阿森纳",
+            "score": 2.75
+          },
+          {
+            "name": "布莱顿",
+            "score": 3.25
+          },
+          {
+            "name": "曼城",
+            "score": 3.75
+          },
+          {
+            "name": "利物浦",
+            "score": 4
+          }
+        ]
+      },
+      {
+        "name": "第二档次",
+        "teams": [
+          {
+            "name": "布伦特福德",
+            "score": 5.75
+          },
+          {
+            "name": "伯恩茅斯",
+            "score": 7.5
+          },
+          {
+            "name": "托特纳姆热刺",
+            "score": 7.75
+          },
+          {
+            "name": "利兹联",
+            "score": 8.75
+          },
+          {
+            "name": "切尔西",
+            "score": 8.75
+          }
+        ]
+      },
+      {
+        "name": "第三档次",
+        "teams": [
+          {
+            "name": "埃弗顿",
+            "score": 11.75
+          },
+          {
+            "name": "纽卡斯尔联",
+            "score": 11.75
+          },
+          {
+            "name": "阿斯顿维拉",
+            "score": 12
+          },
+          {
+            "name": "曼联",
+            "score": 12
+          },
+          {
+            "name": "诺丁汉森林",
+            "score": 12.75
+          }
+        ]
+      },
+      {
+        "name": "第四档次",
+        "teams": [
+          {
+            "name": "富勒姆",
+            "score": 13.75
+          },
+          {
+            "name": "赫尔城",
+            "score": 14
+          },
+          {
+            "name": "桑德兰",
+            "score": 15.75
+          },
+          {
+            "name": "考文垂",
+            "score": 16.75
+          },
+          {
+            "name": "伊普斯维奇",
+            "score": 16.75
+          },
+          {
+            "name": "水晶宫",
+            "score": 17.5
+          }
+        ]
+      }
+    ]
+  }
+}

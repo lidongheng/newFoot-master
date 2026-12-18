@@ -29,66 +29,82 @@ function runProcessor(match, scriptName, timeArgument) {
   ], {
     cwd: crawlerRoot,
     env: { ...process.env, CUP_ANALYZER_CUP: match.leagueSlug },
-    stdio: 'inherit',
+    stdio: ['ignore', 'inherit', 'pipe'],
+    encoding: 'utf8',
     windowsHide: true,
   });
+  if (child.stderr) process.stderr.write(child.stderr);
   if (child.error) throw child.error;
   if (child.status !== 0) {
-    throw new Error(`${scriptName} 执行失败，退出码：${child.status}，信号：${child.signal}`);
+    if (child.stderr.trim()) throw new Error(child.stderr.trim());
+    throw new Error(`退出码：${child.status}，信号：${child.signal}`);
   }
 }
 
-function generateReport(match) {
-  const processors = [
-    ['preMatchReportGenerator.js', '--time'],
-    ['asianOddsReportGenerator.js', '--time'],
-    ['oneXTwoOddsReportGenerator.js', '--time'],
-    ['overUnderReportGenerator.js', '--match-time'],
-    ['marketRankingsReportGenerator.js', '--match-time'],
-    ['matchStatisticsProcessor.js', '--match-time'],
-    ['leaguePointsRanking.js', '--match-time'],
-    ['sameTierOpponents.js', '--match-time'],
-    ['leagueBroadStrengthRanking.js', '--match-time'],
-    ['leagueTeamOverview.js', '--match-time'],
-    ['leagueBlackHorseIndex.js', '--match-time'],
-  ];
+const mainReport = [['preMatchReportGenerator.js', '--time']];
+const matchProcessors = [
+  ['asianOddsReportGenerator.js', '--time'],
+  ['oneXTwoOddsReportGenerator.js', '--time'],
+  ['overUnderReportGenerator.js', '--match-time'],
+  ['marketRankingsReportGenerator.js', '--match-time'],
+  ['matchStatisticsProcessor.js', '--match-time'],
+];
+const teamProcessors = [
+  ['leaguePointsRanking.js', '--match-time'],
+  ['sameTierOpponents.js', '--match-time'],
+  ['leagueBroadStrengthRanking.js', '--match-time'],
+  ['leagueTeamOverview.js', '--match-time'],
+  ['leagueBlackHorseIndex.js', '--match-time'],
+];
 
-  // 每个球队目标按清单顺序串行执行，任一步失败就停止该目标的后续命令。
+function runSteps(match, processors, run) {
+  const errors = [];
   for (const [scriptName, timeArgument] of processors) {
-    runProcessor(match, scriptName, timeArgument);
+    try {
+      run(match, scriptName, timeArgument);
+    } catch (error) {
+      errors.push(`${scriptName}：${error.message}`);
+    }
   }
+  return errors;
 }
 
 /** 在 crawler-server 下运行 node config/batchPreMatchReportGenerator.js。 */
-function generateBatch(items) {
+function generateBatch(items, run = runProcessor) {
   if (!Array.isArray(items) || items.length === 0) throw new Error('共享 targets 为空');
   const schedules = new Map();
   const matches = new Map();
   const results = [];
 
-  // 合并完全重复的球队目标，但保留同一场比赛的主客队目标。
+  // 比赛级步骤只跑一次，球队级步骤保留各自的球队序号。
   for (const target of items) {
     const { leagueSlug, teamSerial, matchTime } = target;
     try {
       const match = resolveMatch(target, schedules);
-      const key = `${leagueSlug}:${match.matchId}:${teamSerial}`;
-      const previous = matches.get(key);
-      if (!previous) matches.set(key, { match, rounds: new Set([match.roundSerial]) });
-      else previous.rounds.add(match.roundSerial);
+      const key = `${leagueSlug}:${match.matchId}`;
+      if (!matches.has(key)) matches.set(key, { match, teams: new Map(), rounds: new Set() });
+      const fixture = matches.get(key);
+      fixture.teams.set(teamSerial, match);
+      fixture.rounds.add(match.roundSerial);
     } catch (error) {
       results.push({ leagueSlug, teamSerial, matchTime, success: false, error: error.message });
     }
   }
 
-  for (const { match, rounds } of matches.values()) {
+  for (const { match, teams, rounds } of matches.values()) {
     const { leagueSlug, matchId, roundSerial, homeId, awayId } = match;
-    const result = { leagueSlug, matchId, roundSerial, teamSerial: match.teamSerial, homeId, awayId };
-    try {
-      if (rounds.size !== 1) throw new Error(`同场比赛的 roundSerial 不一致：${[...rounds].join('、')}`);
-      generateReport(match);
-      results.push({ ...result, success: true });
-    } catch (error) {
-      results.push({ ...result, success: false, error: error.message });
+    const shared = [];
+    if (rounds.size !== 1) shared.push(`同场比赛的 roundSerial 不一致：${[...rounds].join('、')}`);
+    else shared.push(...runSteps(match, mainReport, run));
+    // 只有主报告成功后才能追加章节，避免误写上次运行留下的 JSON。
+    const ready = shared.length === 0;
+    if (ready) shared.push(...runSteps(match, matchProcessors, run));
+    for (const [teamSerial, team] of teams) {
+      const errors = [...shared];
+      if (ready) errors.push(...runSteps(team, teamProcessors, run));
+      const result = { leagueSlug, matchId, roundSerial, teamSerial, homeId, awayId, success: !errors.length };
+      if (errors.length) result.error = errors.join('；');
+      results.push(result);
     }
   }
 

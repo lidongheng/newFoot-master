@@ -3,14 +3,14 @@
   "teamChineseName": "科莫",
   "isNation": false,
   "matchByName": false,
-  "analysisDate": "2026-12-08T10:45:14.622Z",
+  "analysisDate": "2026-12-18T15:48:48.944Z",
   "mostUsedFormation": "4231",
   "recommendedLineup": [
     {
       "name": "布特兹",
       "number": 1,
-      "caps": 11,
-      "lineups": 11,
+      "caps": 12,
+      "lineups": 12,
       "matches": [
         {
           "id": 2993763,
@@ -207,14 +207,28 @@
           "handicapResult": "lose",
           "totalLine": "3",
           "totalGoalsResult": "under"
+        },
+        {
+          "id": 2993897,
+          "round": 15,
+          "position": "GK",
+          "caps": 1,
+          "lineups": 1,
+          "goals": 0,
+          "assists": 0,
+          "handicap": 1,
+          "score": "2-1",
+          "handicapResult": "draw",
+          "totalLine": "2.5/3",
+          "totalGoalsResult": "over"
         }
       ],
       "positions": {
-        "GK": 11
+        "GK": 12
       },
       "goals": 0,
       "assists": 0,
-      "minutesPlayed": 990,
+      "minutesPlayed": 1080,
       "substitutedIn": 0,
       "substitutedOut": 0,
       "alternativeNames": [],
@@ -228,7 +242,7 @@
         "GK"
       ],
       "positionsWithCounts": {
-        "GK": 11
+        "GK": 12
       },
       "mainPositionGroup": "GK",
       "recommendedPosition": "GK"
@@ -236,7 +250,7 @@
     {
       "name": "瓦莱·戈麦斯",
       "number": 3,
-      "caps": 11,
+      "caps": 12,
       "lineups": 9,
       "matches": [
         {
@@ -434,15 +448,29 @@
           "handicapResult": "lose",
           "totalLine": "3",
           "totalGoalsResult": "under"
+        },
+        {
+          "id": 2993897,
+          "round": 15,
+          "position": "Substitute",
+          "caps": 1,
+          "lineups": 0,
+          "goals": 1,
+          "assists": 0,
+          "handicap": 1,
+          "score": "2-1",
+          "handicapResult": "draw",
+          "totalLine": "2.5/3",
+          "totalGoalsResult": "over"
         }
       ],
       "positions": {
         "LB": 9
       },
-      "goals": 0,
+      "goals": 1,
       "assists": 2,
-      "minutesPlayed": 730,
-      "substitutedIn": 2,
+      "minutesPlayed": 750,
+      "substitutedIn": 3,
       "substitutedOut": 6,
       "alternativeNames": [],
       "age": 22,
@@ -463,8 +491,8 @@
     {
       "name": "J·拉蒙",
       "number": 4,
-      "caps": 14,
-      "lineups": 12,
+      "caps": 15,
+      "lineups": 13,
       "matches": [
         {
           "id": 2993763,
@@ -661,14 +689,28 @@
           "handicapResult": "lose",
           "totalLine": "3",
           "totalGoalsResult": "under"
+        },
+        {
+          "id": 2993897,
+          "round": 15,
+          "position": "CB",
+          "caps": 1,
+          "lineups": 1,
+          "goals": 1,
+          "assists": 0,
+          "handicap": 1,
+          "score": "2-1",
+          "handicapResult": "draw",
+          "totalLine": "2.5/3",
+          "totalGoalsResult": "over"
         }
       ],
       "positions": {
-        "CB": 12
+        "CB": 13
       },
-      "goals": 3,
+      "goals": 4,
       "assists": 0,
-      "minutesPlayed": 1120,
+      "minutesPlayed": 1210,
       "substitutedIn": 2,
       "substitutedOut": 0,
       "alternativeNames": [],
@@ -682,7 +724,7 @@
         "CB"
       ],
       "positionsWithCounts": {
-        "CB": 12
+        "CB": 13
       },
       "mainPositionGroup": "DF",
       "recommendedPosition": "CB"
@@ -690,8 +732,8 @@
     {
       "name": "查洛巴",
       "number": 99,
-      "caps": 8,
-      "lineups": 8,
+      "caps": 9,
+      "lineups": 9,
       "matches": [
         {
           "id": 2993763,
@@ -832,14 +874,29 @@
           "handicapResult": "lose",
           "totalLine": "3",
           "totalGoalsResult": "under"
+        },
+        {
+          "id": 2993897,
+          "round": 15,
+          "position": "RB",
+          "caps": 1,
+          "lineups": 1,
+          "goals": 0,
+          "assists": 0,
+          "handicap": 1,
+          "score": "2-1",
+          "handicapResult": "draw",
+          "totalLine": "2.5/3",
+          "totalGoalsResult": "over"
         }
       ],
       "positions": {
-        "CB": 8
+        "CB": 8,
+        "RB": 1
       },
       "goals": 0,
       "assists": 0,
-      "minutesPlayed": 680,
+      "minutesPlayed": 770,
       "substitutedIn": 0,
       "substitutedOut": 2,
       "alternativeNames": [],
@@ -859,10 +916,12 @@
         }
       ],
       "positionPreferences": [
-        "CB"
+        "CB",
+        "RB"
       ],
       "positionsWithCounts": {
-        "CB": 8
+        "CB": 8,
+        "RB": 1
       },
       "mainPositionGroup": "DF",
       "recommendedPosition": "CB"
@@ -870,7 +929,7 @@
     {
       "name": "库托",
       "number": 27,
-      "caps": 13,
+      "caps": 14,
       "lineups": 13,
       "matches": [
         {
@@ -1068,6 +1127,20 @@
           "handicapResult": "lose",
           "totalLine": "3",
           "totalGoalsResult": "under"
+        },
+        {
+          "id": 2993897,
+          "round": 15,
+          "position": "Substitute",
+          "caps": 1,
+          "lineups": 0,
+          "goals": 0,
+          "assists": 0,
+          "handicap": 1,
+          "score": "2-1",
+          "handicapResult": "draw",
+          "totalLine": "2.5/3",
+          "totalGoalsResult": "over"
         }
       ],
       "positions": {
@@ -1075,8 +1148,8 @@
       },
       "goals": 0,
       "assists": 4,
-      "minutesPlayed": 1030,
-      "substitutedIn": 0,
+      "minutesPlayed": 1050,
+      "substitutedIn": 1,
       "substitutedOut": 7,
       "alternativeNames": [],
       "age": 24,
@@ -1114,7 +1187,7 @@
     {
       "name": "佩罗内",
       "number": 5,
-      "caps": 14,
+      "caps": 15,
       "lineups": 9,
       "matches": [
         {
@@ -1312,6 +1385,20 @@
           "handicapResult": "lose",
           "totalLine": "3",
           "totalGoalsResult": "under"
+        },
+        {
+          "id": 2993897,
+          "round": 15,
+          "position": "Substitute",
+          "caps": 1,
+          "lineups": 0,
+          "goals": 0,
+          "assists": 0,
+          "handicap": 1,
+          "score": "2-1",
+          "handicapResult": "draw",
+          "totalLine": "2.5/3",
+          "totalGoalsResult": "over"
         }
       ],
       "positions": {
@@ -1319,8 +1406,8 @@
       },
       "goals": 0,
       "assists": 1,
-      "minutesPlayed": 810,
-      "substitutedIn": 5,
+      "minutesPlayed": 830,
+      "substitutedIn": 6,
       "substitutedOut": 5,
       "alternativeNames": [],
       "age": 23,
@@ -1563,8 +1650,8 @@
     {
       "name": "M.巴图里纳",
       "number": 20,
-      "caps": 13,
-      "lineups": 10,
+      "caps": 14,
+      "lineups": 11,
       "matches": [
         {
           "id": 2993763,
@@ -1761,17 +1848,31 @@
           "handicapResult": "lose",
           "totalLine": "3",
           "totalGoalsResult": "under"
+        },
+        {
+          "id": 2993897,
+          "round": 15,
+          "position": "LM",
+          "caps": 1,
+          "lineups": 1,
+          "goals": 0,
+          "assists": 0,
+          "handicap": 1,
+          "score": "2-1",
+          "handicapResult": "draw",
+          "totalLine": "2.5/3",
+          "totalGoalsResult": "over"
         }
       ],
       "positions": {
         "CAM": 1,
-        "LM": 9
+        "LM": 10
       },
       "goals": 3,
       "assists": 1,
-      "minutesPlayed": 780,
+      "minutesPlayed": 850,
       "substitutedIn": 3,
-      "substitutedOut": 9,
+      "substitutedOut": 10,
       "alternativeNames": [],
       "age": 23,
       "socialStatus": 5500,
@@ -1784,7 +1885,7 @@
         "CAM"
       ],
       "positionsWithCounts": {
-        "LM": 9,
+        "LM": 10,
         "CAM": 1
       },
       "mainPositionGroup": "MF",
@@ -1793,8 +1894,8 @@
     {
       "name": "帕斯",
       "number": 10,
-      "caps": 13,
-      "lineups": 12,
+      "caps": 14,
+      "lineups": 13,
       "matches": [
         {
           "id": 2993763,
@@ -1991,17 +2092,31 @@
           "handicapResult": "lose",
           "totalLine": "3",
           "totalGoalsResult": "under"
+        },
+        {
+          "id": 2993897,
+          "round": 15,
+          "position": "CAM",
+          "caps": 1,
+          "lineups": 1,
+          "goals": 0,
+          "assists": 1,
+          "handicap": 1,
+          "score": "2-1",
+          "handicapResult": "draw",
+          "totalLine": "2.5/3",
+          "totalGoalsResult": "over"
         }
       ],
       "positions": {
         "RM": 1,
-        "CAM": 11
+        "CAM": 12
       },
       "goals": 4,
-      "assists": 4,
-      "minutesPlayed": 980,
+      "assists": 5,
+      "minutesPlayed": 1050,
       "substitutedIn": 1,
-      "substitutedOut": 6,
+      "substitutedOut": 7,
       "alternativeNames": [],
       "age": 22,
       "socialStatus": 8000,
@@ -2014,7 +2129,7 @@
         "RM"
       ],
       "positionsWithCounts": {
-        "CAM": 11,
+        "CAM": 12,
         "RM": 1
       },
       "mainPositionGroup": "MF",
@@ -2023,8 +2138,8 @@
     {
       "name": "达库尼亚",
       "number": 7,
-      "caps": 14,
-      "lineups": 13,
+      "caps": 15,
+      "lineups": 14,
       "matches": [
         {
           "id": 2993763,
@@ -2221,16 +2336,30 @@
           "handicapResult": "lose",
           "totalLine": "3",
           "totalGoalsResult": "under"
+        },
+        {
+          "id": 2993897,
+          "round": 15,
+          "position": "CDM",
+          "caps": 1,
+          "lineups": 1,
+          "goals": 0,
+          "assists": 0,
+          "handicap": 1,
+          "score": "2-1",
+          "handicapResult": "draw",
+          "totalLine": "2.5/3",
+          "totalGoalsResult": "over"
         }
       ],
       "positions": {
-        "CDM": 5,
+        "CDM": 6,
         "CAM": 3,
         "RM": 5
       },
       "goals": 2,
       "assists": 0,
-      "minutesPlayed": 970,
+      "minutesPlayed": 1060,
       "substitutedIn": 1,
       "substitutedOut": 11,
       "alternativeNames": [],
@@ -2246,7 +2375,7 @@
         "CAM"
       ],
       "positionsWithCounts": {
-        "CDM": 5,
+        "CDM": 6,
         "RM": 5,
         "CAM": 3
       },
@@ -2256,8 +2385,8 @@
     {
       "name": "多维卡斯",
       "number": 9,
-      "caps": 14,
-      "lineups": 13,
+      "caps": 15,
+      "lineups": 14,
       "matches": [
         {
           "id": 2993763,
@@ -2454,14 +2583,28 @@
           "handicapResult": "lose",
           "totalLine": "3",
           "totalGoalsResult": "under"
+        },
+        {
+          "id": 2993897,
+          "round": 15,
+          "position": "ST",
+          "caps": 1,
+          "lineups": 1,
+          "goals": 0,
+          "assists": 1,
+          "handicap": 1,
+          "score": "2-1",
+          "handicapResult": "draw",
+          "totalLine": "2.5/3",
+          "totalGoalsResult": "over"
         }
       ],
       "positions": {
-        "ST": 13
+        "ST": 14
       },
       "goals": 7,
-      "assists": 0,
-      "minutesPlayed": 1130,
+      "assists": 1,
+      "minutesPlayed": 1220,
       "substitutedIn": 1,
       "substitutedOut": 3,
       "alternativeNames": [],
@@ -2475,7 +2618,7 @@
         "ST"
       ],
       "positionsWithCounts": {
-        "ST": 13
+        "ST": 14
       },
       "mainPositionGroup": "FW",
       "recommendedPosition": "ST"
@@ -2485,8 +2628,8 @@
     "1": {
       "name": "布特兹",
       "number": 1,
-      "caps": 11,
-      "lineups": 11,
+      "caps": 12,
+      "lineups": 12,
       "matches": [
         {
           "id": 2993763,
@@ -2683,14 +2826,28 @@
           "handicapResult": "lose",
           "totalLine": "3",
           "totalGoalsResult": "under"
+        },
+        {
+          "id": 2993897,
+          "round": 15,
+          "position": "GK",
+          "caps": 1,
+          "lineups": 1,
+          "goals": 0,
+          "assists": 0,
+          "handicap": 1,
+          "score": "2-1",
+          "handicapResult": "draw",
+          "totalLine": "2.5/3",
+          "totalGoalsResult": "over"
         }
       ],
       "positions": {
-        "GK": 11
+        "GK": 12
       },
       "goals": 0,
       "assists": 0,
-      "minutesPlayed": 990,
+      "minutesPlayed": 1080,
       "substitutedIn": 0,
       "substitutedOut": 0,
       "alternativeNames": [],
@@ -2704,8 +2861,8 @@
     "2": {
       "name": "肯普夫",
       "number": 2,
-      "caps": 10,
-      "lineups": 7,
+      "caps": 11,
+      "lineups": 8,
       "matches": [
         {
           "id": 2993763,
@@ -2902,14 +3059,28 @@
           "handicapResult": "lose",
           "totalLine": "3",
           "totalGoalsResult": "under"
+        },
+        {
+          "id": 2993897,
+          "round": 15,
+          "position": "CB",
+          "caps": 1,
+          "lineups": 1,
+          "goals": 0,
+          "assists": 0,
+          "handicap": 1,
+          "score": "2-1",
+          "handicapResult": "draw",
+          "totalLine": "2.5/3",
+          "totalGoalsResult": "over"
         }
       ],
       "positions": {
-        "CB": 7
+        "CB": 8
       },
       "goals": 0,
       "assists": 0,
-      "minutesPlayed": 690,
+      "minutesPlayed": 780,
       "substitutedIn": 3,
       "substitutedOut": 0,
       "alternativeNames": [],
@@ -2923,7 +3094,7 @@
     "3": {
       "name": "瓦莱·戈麦斯",
       "number": 3,
-      "caps": 11,
+      "caps": 12,
       "lineups": 9,
       "matches": [
         {
@@ -3121,15 +3292,29 @@
           "handicapResult": "lose",
           "totalLine": "3",
           "totalGoalsResult": "under"
+        },
+        {
+          "id": 2993897,
+          "round": 15,
+          "position": "Substitute",
+          "caps": 1,
+          "lineups": 0,
+          "goals": 1,
+          "assists": 0,
+          "handicap": 1,
+          "score": "2-1",
+          "handicapResult": "draw",
+          "totalLine": "2.5/3",
+          "totalGoalsResult": "over"
         }
       ],
       "positions": {
         "LB": 9
       },
-      "goals": 0,
+      "goals": 1,
       "assists": 2,
-      "minutesPlayed": 730,
-      "substitutedIn": 2,
+      "minutesPlayed": 750,
+      "substitutedIn": 3,
       "substitutedOut": 6,
       "alternativeNames": [],
       "age": 22,
@@ -3142,8 +3327,8 @@
     "4": {
       "name": "J·拉蒙",
       "number": 4,
-      "caps": 14,
-      "lineups": 12,
+      "caps": 15,
+      "lineups": 13,
       "matches": [
         {
           "id": 2993763,
@@ -3340,14 +3525,28 @@
           "handicapResult": "lose",
           "totalLine": "3",
           "totalGoalsResult": "under"
+        },
+        {
+          "id": 2993897,
+          "round": 15,
+          "position": "CB",
+          "caps": 1,
+          "lineups": 1,
+          "goals": 1,
+          "assists": 0,
+          "handicap": 1,
+          "score": "2-1",
+          "handicapResult": "draw",
+          "totalLine": "2.5/3",
+          "totalGoalsResult": "over"
         }
       ],
       "positions": {
-        "CB": 12
+        "CB": 13
       },
-      "goals": 3,
+      "goals": 4,
       "assists": 0,
-      "minutesPlayed": 1120,
+      "minutesPlayed": 1210,
       "substitutedIn": 2,
       "substitutedOut": 0,
       "alternativeNames": [],
@@ -3361,7 +3560,7 @@
     "5": {
       "name": "佩罗内",
       "number": 5,
-      "caps": 14,
+      "caps": 15,
       "lineups": 9,
       "matches": [
         {
@@ -3559,6 +3758,20 @@
           "handicapResult": "lose",
           "totalLine": "3",
           "totalGoalsResult": "under"
+        },
+        {
+          "id": 2993897,
+          "round": 15,
+          "position": "Substitute",
+          "caps": 1,
+          "lineups": 0,
+          "goals": 0,
+          "assists": 0,
+          "handicap": 1,
+          "score": "2-1",
+          "handicapResult": "draw",
+          "totalLine": "2.5/3",
+          "totalGoalsResult": "over"
         }
       ],
       "positions": {
@@ -3566,8 +3779,8 @@
       },
       "goals": 0,
       "assists": 1,
-      "minutesPlayed": 810,
-      "substitutedIn": 5,
+      "minutesPlayed": 830,
+      "substitutedIn": 6,
       "substitutedOut": 5,
       "alternativeNames": [],
       "age": 23,
@@ -3794,8 +4007,8 @@
     "7": {
       "name": "达库尼亚",
       "number": 7,
-      "caps": 14,
-      "lineups": 13,
+      "caps": 15,
+      "lineups": 14,
       "matches": [
         {
           "id": 2993763,
@@ -3992,16 +4205,30 @@
           "handicapResult": "lose",
           "totalLine": "3",
           "totalGoalsResult": "under"
+        },
+        {
+          "id": 2993897,
+          "round": 15,
+          "position": "CDM",
+          "caps": 1,
+          "lineups": 1,
+          "goals": 0,
+          "assists": 0,
+          "handicap": 1,
+          "score": "2-1",
+          "handicapResult": "draw",
+          "totalLine": "2.5/3",
+          "totalGoalsResult": "over"
         }
       ],
       "positions": {
-        "CDM": 5,
+        "CDM": 6,
         "CAM": 3,
         "RM": 5
       },
       "goals": 2,
       "assists": 0,
-      "minutesPlayed": 970,
+      "minutesPlayed": 1060,
       "substitutedIn": 1,
       "substitutedOut": 11,
       "alternativeNames": [],
@@ -4199,6 +4426,20 @@
           "handicapResult": "lose",
           "totalLine": "3",
           "totalGoalsResult": "under"
+        },
+        {
+          "id": 2993897,
+          "round": 15,
+          "position": "Substitute",
+          "caps": 0,
+          "lineups": 0,
+          "goals": 0,
+          "assists": 0,
+          "handicap": 1,
+          "score": "2-1",
+          "handicapResult": "draw",
+          "totalLine": "2.5/3",
+          "totalGoalsResult": "over"
         }
       ],
       "positions": {
@@ -4221,8 +4462,8 @@
     "9": {
       "name": "多维卡斯",
       "number": 9,
-      "caps": 14,
-      "lineups": 13,
+      "caps": 15,
+      "lineups": 14,
       "matches": [
         {
           "id": 2993763,
@@ -4419,14 +4660,28 @@
           "handicapResult": "lose",
           "totalLine": "3",
           "totalGoalsResult": "under"
+        },
+        {
+          "id": 2993897,
+          "round": 15,
+          "position": "ST",
+          "caps": 1,
+          "lineups": 1,
+          "goals": 0,
+          "assists": 1,
+          "handicap": 1,
+          "score": "2-1",
+          "handicapResult": "draw",
+          "totalLine": "2.5/3",
+          "totalGoalsResult": "over"
         }
       ],
       "positions": {
-        "ST": 13
+        "ST": 14
       },
       "goals": 7,
-      "assists": 0,
-      "minutesPlayed": 1130,
+      "assists": 1,
+      "minutesPlayed": 1220,
       "substitutedIn": 1,
       "substitutedOut": 3,
       "alternativeNames": [],
@@ -4440,8 +4695,8 @@
     "10": {
       "name": "帕斯",
       "number": 10,
-      "caps": 13,
-      "lineups": 12,
+      "caps": 14,
+      "lineups": 13,
       "matches": [
         {
           "id": 2993763,
@@ -4638,17 +4893,31 @@
           "handicapResult": "lose",
           "totalLine": "3",
           "totalGoalsResult": "under"
+        },
+        {
+          "id": 2993897,
+          "round": 15,
+          "position": "CAM",
+          "caps": 1,
+          "lineups": 1,
+          "goals": 0,
+          "assists": 1,
+          "handicap": 1,
+          "score": "2-1",
+          "handicapResult": "draw",
+          "totalLine": "2.5/3",
+          "totalGoalsResult": "over"
         }
       ],
       "positions": {
         "RM": 1,
-        "CAM": 11
+        "CAM": 12
       },
       "goals": 4,
-      "assists": 4,
-      "minutesPlayed": 980,
+      "assists": 5,
+      "minutesPlayed": 1050,
       "substitutedIn": 1,
-      "substitutedOut": 6,
+      "substitutedOut": 7,
       "alternativeNames": [],
       "age": 22,
       "socialStatus": 8000,
@@ -4660,7 +4929,7 @@
     "11": {
       "name": "A.迪奥",
       "number": 11,
-      "caps": 7,
+      "caps": 8,
       "lineups": 5,
       "matches": [
         {
@@ -4774,6 +5043,20 @@
           "handicapResult": "lose",
           "totalLine": "3",
           "totalGoalsResult": "under"
+        },
+        {
+          "id": 2993897,
+          "round": 15,
+          "position": "Substitute",
+          "caps": 1,
+          "lineups": 0,
+          "goals": 0,
+          "assists": 0,
+          "handicap": 1,
+          "score": "2-1",
+          "handicapResult": "draw",
+          "totalLine": "2.5/3",
+          "totalGoalsResult": "over"
         }
       ],
       "positions": {
@@ -4781,8 +5064,8 @@
       },
       "goals": 2,
       "assists": 1,
-      "minutesPlayed": 410,
-      "substitutedIn": 2,
+      "minutesPlayed": 430,
+      "substitutedIn": 3,
       "substitutedOut": 4,
       "alternativeNames": [],
       "age": 21,
@@ -4993,6 +5276,20 @@
           "handicapResult": "lose",
           "totalLine": "3",
           "totalGoalsResult": "under"
+        },
+        {
+          "id": 2993897,
+          "round": 15,
+          "position": "Substitute",
+          "caps": 0,
+          "lineups": 0,
+          "goals": 0,
+          "assists": 0,
+          "handicap": 1,
+          "score": "2-1",
+          "handicapResult": "draw",
+          "totalLine": "2.5/3",
+          "totalGoalsResult": "over"
         }
       ],
       "positions": {},
@@ -5229,6 +5526,20 @@
           "handicapResult": "lose",
           "totalLine": "3",
           "totalGoalsResult": "under"
+        },
+        {
+          "id": 2993897,
+          "round": 15,
+          "position": "Substitute",
+          "caps": 0,
+          "lineups": 0,
+          "goals": 0,
+          "assists": 0,
+          "handicap": 1,
+          "score": "2-1",
+          "handicapResult": "draw",
+          "totalLine": "2.5/3",
+          "totalGoalsResult": "over"
         }
       ],
       "positions": {},
@@ -5248,8 +5559,8 @@
     "16": {
       "name": "凯基",
       "number": 16,
-      "caps": 12,
-      "lineups": 5,
+      "caps": 13,
+      "lineups": 6,
       "matches": [
         {
           "id": 2993763,
@@ -5446,16 +5757,30 @@
           "handicapResult": "lose",
           "totalLine": "3",
           "totalGoalsResult": "under"
+        },
+        {
+          "id": 2993897,
+          "round": 15,
+          "position": "LB",
+          "caps": 1,
+          "lineups": 1,
+          "goals": 0,
+          "assists": 0,
+          "handicap": 1,
+          "score": "2-1",
+          "handicapResult": "draw",
+          "totalLine": "2.5/3",
+          "totalGoalsResult": "over"
         }
       ],
       "positions": {
-        "LB": 5
+        "LB": 6
       },
       "goals": 1,
       "assists": 1,
-      "minutesPlayed": 590,
+      "minutesPlayed": 660,
       "substitutedIn": 7,
-      "substitutedOut": 0,
+      "substitutedOut": 1,
       "alternativeNames": [],
       "age": 23,
       "socialStatus": 1400,
@@ -5803,6 +6128,20 @@
           "handicapResult": "lose",
           "totalLine": "3",
           "totalGoalsResult": "under"
+        },
+        {
+          "id": 2993897,
+          "round": 15,
+          "position": "Substitute",
+          "caps": 0,
+          "lineups": 0,
+          "goals": 0,
+          "assists": 0,
+          "handicap": 1,
+          "score": "2-1",
+          "handicapResult": "draw",
+          "totalLine": "2.5/3",
+          "totalGoalsResult": "over"
         }
       ],
       "positions": {},
@@ -5822,8 +6161,8 @@
     "20": {
       "name": "M.巴图里纳",
       "number": 20,
-      "caps": 13,
-      "lineups": 10,
+      "caps": 14,
+      "lineups": 11,
       "matches": [
         {
           "id": 2993763,
@@ -6020,17 +6359,31 @@
           "handicapResult": "lose",
           "totalLine": "3",
           "totalGoalsResult": "under"
+        },
+        {
+          "id": 2993897,
+          "round": 15,
+          "position": "LM",
+          "caps": 1,
+          "lineups": 1,
+          "goals": 0,
+          "assists": 0,
+          "handicap": 1,
+          "score": "2-1",
+          "handicapResult": "draw",
+          "totalLine": "2.5/3",
+          "totalGoalsResult": "over"
         }
       ],
       "positions": {
         "CAM": 1,
-        "LM": 9
+        "LM": 10
       },
       "goals": 3,
       "assists": 1,
-      "minutesPlayed": 780,
+      "minutesPlayed": 850,
       "substitutedIn": 3,
-      "substitutedOut": 9,
+      "substitutedOut": 10,
       "alternativeNames": [],
       "age": 23,
       "socialStatus": 5500,
@@ -6042,8 +6395,8 @@
     "21": {
       "name": "诺埃尔·托恩克",
       "number": 21,
-      "caps": 11,
-      "lineups": 4,
+      "caps": 12,
+      "lineups": 5,
       "matches": [
         {
           "id": 2993763,
@@ -6226,16 +6579,30 @@
           "handicapResult": "lose",
           "totalLine": "3",
           "totalGoalsResult": "under"
+        },
+        {
+          "id": 2993897,
+          "round": 15,
+          "position": "CDM",
+          "caps": 1,
+          "lineups": 1,
+          "goals": 0,
+          "assists": 0,
+          "handicap": 1,
+          "score": "2-1",
+          "handicapResult": "draw",
+          "totalLine": "2.5/3",
+          "totalGoalsResult": "over"
         }
       ],
       "positions": {
-        "CDM": 4
+        "CDM": 5
       },
       "goals": 0,
       "assists": 0,
-      "minutesPlayed": 420,
+      "minutesPlayed": 490,
       "substitutedIn": 7,
-      "substitutedOut": 4,
+      "substitutedOut": 5,
       "alternativeNames": [
         "里奇"
       ],
@@ -6464,6 +6831,20 @@
           "handicapResult": "lose",
           "totalLine": "3",
           "totalGoalsResult": "under"
+        },
+        {
+          "id": 2993897,
+          "round": 15,
+          "position": "Substitute",
+          "caps": 0,
+          "lineups": 0,
+          "goals": 0,
+          "assists": 0,
+          "handicap": 1,
+          "score": "2-1",
+          "handicapResult": "draw",
+          "totalLine": "2.5/3",
+          "totalGoalsResult": "over"
         }
       ],
       "positions": {},
@@ -6483,7 +6864,7 @@
     "27": {
       "name": "库托",
       "number": 27,
-      "caps": 13,
+      "caps": 14,
       "lineups": 13,
       "matches": [
         {
@@ -6681,6 +7062,20 @@
           "handicapResult": "lose",
           "totalLine": "3",
           "totalGoalsResult": "under"
+        },
+        {
+          "id": 2993897,
+          "round": 15,
+          "position": "Substitute",
+          "caps": 1,
+          "lineups": 0,
+          "goals": 0,
+          "assists": 0,
+          "handicap": 1,
+          "score": "2-1",
+          "handicapResult": "draw",
+          "totalLine": "2.5/3",
+          "totalGoalsResult": "over"
         }
       ],
       "positions": {
@@ -6688,8 +7083,8 @@
       },
       "goals": 0,
       "assists": 4,
-      "minutesPlayed": 1030,
-      "substitutedIn": 0,
+      "minutesPlayed": 1050,
+      "substitutedIn": 1,
       "substitutedOut": 7,
       "alternativeNames": [],
       "age": 24,
@@ -6719,7 +7114,7 @@
     "28": {
       "name": "斯莫西奇",
       "number": 28,
-      "caps": 9,
+      "caps": 10,
       "lineups": 1,
       "matches": [
         {
@@ -6917,6 +7312,20 @@
           "handicapResult": "lose",
           "totalLine": "3",
           "totalGoalsResult": "under"
+        },
+        {
+          "id": 2993897,
+          "round": 15,
+          "position": "Substitute",
+          "caps": 1,
+          "lineups": 0,
+          "goals": 0,
+          "assists": 0,
+          "handicap": 1,
+          "score": "2-1",
+          "handicapResult": "draw",
+          "totalLine": "2.5/3",
+          "totalGoalsResult": "over"
         }
       ],
       "positions": {
@@ -6924,8 +7333,8 @@
       },
       "goals": 0,
       "assists": 0,
-      "minutesPlayed": 250,
-      "substitutedIn": 8,
+      "minutesPlayed": 270,
+      "substitutedIn": 9,
       "substitutedOut": 0,
       "alternativeNames": [],
       "age": 26,
@@ -7108,6 +7517,20 @@
           "handicapResult": "lose",
           "totalLine": "3",
           "totalGoalsResult": "under"
+        },
+        {
+          "id": 2993897,
+          "round": 15,
+          "position": "Substitute",
+          "caps": 0,
+          "lineups": 0,
+          "goals": 0,
+          "assists": 0,
+          "handicap": 1,
+          "score": "2-1",
+          "handicapResult": "draw",
+          "totalLine": "2.5/3",
+          "totalGoalsResult": "over"
         }
       ],
       "positions": {
@@ -7138,8 +7561,8 @@
     "42": {
       "name": "阿达伊",
       "number": 42,
-      "caps": 4,
-      "lineups": 0,
+      "caps": 5,
+      "lineups": 1,
       "matches": [
         {
           "id": 2993799,
@@ -7238,14 +7661,30 @@
           "handicapResult": "lose",
           "totalLine": "3",
           "totalGoalsResult": "under"
+        },
+        {
+          "id": 2993897,
+          "round": 15,
+          "position": "RM",
+          "caps": 1,
+          "lineups": 1,
+          "goals": 0,
+          "assists": 0,
+          "handicap": 1,
+          "score": "2-1",
+          "handicapResult": "draw",
+          "totalLine": "2.5/3",
+          "totalGoalsResult": "over"
         }
       ],
-      "positions": {},
+      "positions": {
+        "RM": 1
+      },
       "goals": 0,
       "assists": 0,
-      "minutesPlayed": 80,
+      "minutesPlayed": 150,
       "substitutedIn": 4,
-      "substitutedOut": 1,
+      "substitutedOut": 2,
       "alternativeNames": [],
       "age": 21,
       "socialStatus": 2000,
@@ -7413,6 +7852,20 @@
           "handicapResult": "lose",
           "totalLine": "3",
           "totalGoalsResult": "under"
+        },
+        {
+          "id": 2993897,
+          "round": 15,
+          "position": "Substitute",
+          "caps": 0,
+          "lineups": 0,
+          "goals": 0,
+          "assists": 0,
+          "handicap": 1,
+          "score": "2-1",
+          "handicapResult": "draw",
+          "totalLine": "2.5/3",
+          "totalGoalsResult": "over"
         }
       ],
       "positions": {
@@ -7719,6 +8172,20 @@
           "handicapResult": "lose",
           "totalLine": "3",
           "totalGoalsResult": "under"
+        },
+        {
+          "id": 2993897,
+          "round": 15,
+          "position": "Substitute",
+          "caps": 0,
+          "lineups": 0,
+          "goals": 0,
+          "assists": 0,
+          "handicap": 1,
+          "score": "2-1",
+          "handicapResult": "draw",
+          "totalLine": "2.5/3",
+          "totalGoalsResult": "over"
         }
       ],
       "positions": {
@@ -7757,8 +8224,8 @@
     "99": {
       "name": "查洛巴",
       "number": 99,
-      "caps": 8,
-      "lineups": 8,
+      "caps": 9,
+      "lineups": 9,
       "matches": [
         {
           "id": 2993763,
@@ -7899,14 +8366,29 @@
           "handicapResult": "lose",
           "totalLine": "3",
           "totalGoalsResult": "under"
+        },
+        {
+          "id": 2993897,
+          "round": 15,
+          "position": "RB",
+          "caps": 1,
+          "lineups": 1,
+          "goals": 0,
+          "assists": 0,
+          "handicap": 1,
+          "score": "2-1",
+          "handicapResult": "draw",
+          "totalLine": "2.5/3",
+          "totalGoalsResult": "over"
         }
       ],
       "positions": {
-        "CB": 8
+        "CB": 8,
+        "RB": 1
       },
       "goals": 0,
       "assists": 0,
-      "minutesPlayed": 680,
+      "minutesPlayed": 770,
       "substitutedIn": 0,
       "substitutedOut": 2,
       "alternativeNames": [],
@@ -7929,14 +8411,14 @@
   },
   "formationStats": {
     "4141": 1,
-    "4231": 13
+    "4231": 14
   },
   "asianHandicap": {
-    "total": 14,
+    "total": 15,
     "win": 7,
     "lose": 6,
-    "draw": 1,
-    "winRate": "50.00",
+    "draw": 2,
+    "winRate": "46.67",
     "matches": [
       {
         "score": "1-1",
@@ -8035,15 +8517,22 @@
         "status": "guest",
         "handicapResult": "home_win",
         "teamResult": "lose"
+      },
+      {
+        "score": "2-1",
+        "handicap": 1,
+        "status": "home",
+        "handicapResult": "draw",
+        "teamResult": "draw"
       }
     ]
   },
   "totalGoals": {
-    "total": 14,
-    "over": 6,
+    "total": 15,
+    "over": 7,
     "under": 8,
     "draw": 0,
-    "overRate": "42.86",
+    "overRate": "46.67",
     "matches": [
       {
         "score": "1-1",
@@ -8156,6 +8645,14 @@
         "status": "guest",
         "totalGoals": 2,
         "result": "under"
+      },
+      {
+        "score": "2-1",
+        "totalLine": "2.5/3",
+        "totalLineValue": 2.75,
+        "status": "home",
+        "totalGoals": 3,
+        "result": "over"
       }
     ]
   }

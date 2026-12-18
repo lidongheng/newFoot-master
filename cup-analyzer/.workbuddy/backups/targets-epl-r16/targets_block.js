@@ -1,0 +1,223 @@
+// 指定复跑：英超第16轮（20 队，10 场 × 主客，赛程 2026-12-19~22；联赛格式 isNation:false + matchByName:false）。
+const targets = [
+  {
+    leagueSerial: '36',
+    leagueSlug: 'epl',
+    season: '2026-2027',
+    teamSerial: '365', // 布伦特福德（主队）vs 纽卡斯尔联｜英超第16轮
+    matchTime: '2026-12-19 20:30:00',
+    roundSerial: '16',
+    isNation: false,
+    matchByName: false,
+    teamChineseName: '布伦特福德',
+  },
+  {
+    leagueSerial: '36',
+    leagueSlug: 'epl',
+    season: '2026-2027',
+    teamSerial: '28', // 纽卡斯尔联（客队）vs 布伦特福德｜英超第16轮
+    matchTime: '2026-12-19 20:30:00',
+    roundSerial: '16',
+    isNation: false,
+    matchByName: false,
+    teamChineseName: '纽卡斯尔联',
+  },
+  {
+    leagueSerial: '36',
+    leagueSlug: 'epl',
+    season: '2026-2027',
+    teamSerial: '348', // 伯恩茅斯（主队）vs 考文垂｜英超第16轮
+    matchTime: '2026-12-19 23:00:00',
+    roundSerial: '16',
+    isNation: false,
+    matchByName: false,
+    teamChineseName: '伯恩茅斯',
+  },
+  {
+    leagueSerial: '36',
+    leagueSlug: 'epl',
+    season: '2026-2027',
+    teamSerial: '57', // 考文垂（客队）vs 伯恩茅斯｜英超第16轮
+    matchTime: '2026-12-19 23:00:00',
+    roundSerial: '16',
+    isNation: false,
+    matchByName: false,
+    teamChineseName: '考文垂',
+  },
+  {
+    leagueSerial: '36',
+    leagueSlug: 'epl',
+    season: '2026-2027',
+    teamSerial: '56', // 利兹联（主队）vs 富勒姆｜英超第16轮
+    matchTime: '2026-12-19 23:00:00',
+    roundSerial: '16',
+    isNation: false,
+    matchByName: false,
+    teamChineseName: '利兹联',
+  },
+  {
+    leagueSerial: '36',
+    leagueSlug: 'epl',
+    season: '2026-2027',
+    teamSerial: '29', // 富勒姆（客队）vs 利兹联｜英超第16轮
+    matchTime: '2026-12-19 23:00:00',
+    roundSerial: '16',
+    isNation: false,
+    matchByName: false,
+    teamChineseName: '富勒姆',
+  },
+  {
+    leagueSerial: '36',
+    leagueSlug: 'epl',
+    season: '2026-2027',
+    teamSerial: '26', // 曼彻斯特城（主队）vs 赫尔城｜英超第16轮
+    matchTime: '2026-12-19 23:00:00',
+    roundSerial: '16',
+    isNation: false,
+    matchByName: false,
+    teamChineseName: '曼彻斯特城',
+  },
+  {
+    leagueSerial: '36',
+    leagueSlug: 'epl',
+    season: '2026-2027',
+    teamSerial: '384', // 赫尔城（客队）vs 曼彻斯特城｜英超第16轮
+    matchTime: '2026-12-19 23:00:00',
+    roundSerial: '16',
+    isNation: false,
+    matchByName: false,
+    teamChineseName: '赫尔城',
+  },
+  {
+    leagueSerial: '36',
+    leagueSlug: 'epl',
+    season: '2026-2027',
+    teamSerial: '25', // 利物浦（主队）vs 托特纳姆热刺｜英超第16轮
+    matchTime: '2026-12-20 01:30:00',
+    roundSerial: '16',
+    isNation: false,
+    matchByName: false,
+    teamChineseName: '利物浦',
+  },
+  {
+    leagueSerial: '36',
+    leagueSlug: 'epl',
+    season: '2026-2027',
+    teamSerial: '33', // 托特纳姆热刺（客队）vs 利物浦｜英超第16轮
+    matchTime: '2026-12-20 01:30:00',
+    roundSerial: '16',
+    isNation: false,
+    matchByName: false,
+    teamChineseName: '托特纳姆热刺',
+  },
+  {
+    leagueSerial: '36',
+    leagueSlug: 'epl',
+    season: '2026-2027',
+    teamSerial: '60', // 布莱顿（主队）vs 伊普斯维奇｜英超第16轮
+    matchTime: '2026-12-20 22:00:00',
+    roundSerial: '16',
+    isNation: false,
+    matchByName: false,
+    teamChineseName: '布莱顿',
+  },
+  {
+    leagueSerial: '36',
+    leagueSlug: 'epl',
+    season: '2026-2027',
+    teamSerial: '68', // 伊普斯维奇（客队）vs 布莱顿｜英超第16轮
+    matchTime: '2026-12-20 22:00:00',
+    roundSerial: '16',
+    isNation: false,
+    matchByName: false,
+    teamChineseName: '伊普斯维奇',
+  },
+  {
+    leagueSerial: '36',
+    leagueSlug: 'epl',
+    season: '2026-2027',
+    teamSerial: '49', // 诺丁汉森林（主队）vs 埃弗顿｜英超第16轮
+    matchTime: '2026-12-20 22:00:00',
+    roundSerial: '16',
+    isNation: false,
+    matchByName: false,
+    teamChineseName: '诺丁汉森林',
+  },
+  {
+    leagueSerial: '36',
+    leagueSlug: 'epl',
+    season: '2026-2027',
+    teamSerial: '31', // 埃弗顿（客队）vs 诺丁汉森林｜英超第16轮
+    matchTime: '2026-12-20 22:00:00',
+    roundSerial: '16',
+    isNation: false,
+    matchByName: false,
+    teamChineseName: '埃弗顿',
+  },
+  {
+    leagueSerial: '36',
+    leagueSlug: 'epl',
+    season: '2026-2027',
+    teamSerial: '65', // 桑德兰（主队）vs 水晶宫｜英超第16轮
+    matchTime: '2026-12-20 22:00:00',
+    roundSerial: '16',
+    isNation: false,
+    matchByName: false,
+    teamChineseName: '桑德兰',
+  },
+  {
+    leagueSerial: '36',
+    leagueSlug: 'epl',
+    season: '2026-2027',
+    teamSerial: '35', // 水晶宫（客队）vs 桑德兰｜英超第16轮
+    matchTime: '2026-12-20 22:00:00',
+    roundSerial: '16',
+    isNation: false,
+    matchByName: false,
+    teamChineseName: '水晶宫',
+  },
+  {
+    leagueSerial: '36',
+    leagueSlug: 'epl',
+    season: '2026-2027',
+    teamSerial: '19', // 阿森纳（主队）vs 曼彻斯特联｜英超第16轮
+    matchTime: '2026-12-21 00:30:00',
+    roundSerial: '16',
+    isNation: false,
+    matchByName: false,
+    teamChineseName: '阿森纳',
+  },
+  {
+    leagueSerial: '36',
+    leagueSlug: 'epl',
+    season: '2026-2027',
+    teamSerial: '27', // 曼彻斯特联（客队）vs 阿森纳｜英超第16轮
+    matchTime: '2026-12-21 00:30:00',
+    roundSerial: '16',
+    isNation: false,
+    matchByName: false,
+    teamChineseName: '曼彻斯特联',
+  },
+  {
+    leagueSerial: '36',
+    leagueSlug: 'epl',
+    season: '2026-2027',
+    teamSerial: '24', // 切尔西（主队）vs 阿斯顿维拉｜英超第16轮
+    matchTime: '2026-12-22 04:00:00',
+    roundSerial: '16',
+    isNation: false,
+    matchByName: false,
+    teamChineseName: '切尔西',
+  },
+  {
+    leagueSerial: '36',
+    leagueSlug: 'epl',
+    season: '2026-2027',
+    teamSerial: '20', // 阿斯顿维拉（客队）vs 切尔西｜英超第16轮
+    matchTime: '2026-12-22 04:00:00',
+    roundSerial: '16',
+    isNation: false,
+    matchByName: false,
+    teamChineseName: '阿斯顿维拉',
+  },
+];

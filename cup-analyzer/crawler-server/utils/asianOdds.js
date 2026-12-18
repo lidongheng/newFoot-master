@@ -1,4 +1,4 @@
-const axios = require('axios');
+const { requestOdds } = require('./oddsRequest');
 const { Agent } = require('node:https');
 const cheerio = require('cheerio');
 const iconv = require('iconv-lite');
@@ -133,7 +133,8 @@ function parseAsianOdds(html, matchId, company) {
     }
   }
 
-  if (histories.length !== 1) throw new Error('球探亚盘详情表格缺失或结构无法唯一识别');
+  if (isEmptyOddsPage($)) return null;
+  if (histories.length !== 1) throw new Error(`球探${company.name}亚盘详情表格缺失或结构无法唯一识别`);
   const { rows, columns } = histories[0];
   const preMatchRecords = rows.slice(1).flatMap((row) => {
     const cells = $(row).children('td');
@@ -200,7 +201,7 @@ async function fetchCompanyAsianOdds(matchId, leagueSlug, company, cookie) {
   // Cookie 只发给已校验的 VIP 域名，并拒绝重定向，避免凭据跨站转发。
   let response;
   try {
-    response = await axios.get(url, {
+    response = await requestOdds(url, {
       // 球探 VIP 在默认 TLS 参数下会重置连接，仅对详情页指定 X25519。
       httpsAgent: new Agent({ ecdhCurve: 'X25519' }),
       maxRedirects: 0,
@@ -217,7 +218,7 @@ async function fetchCompanyAsianOdds(matchId, leagueSlug, company, cookie) {
     throw error;
   }
   if (response.status === 404) return null;
-  if (response.status < 200 || response.status >= 300) throw new Error(`球探亚盘 HTTP ${response.status}`);
+  if (response.status < 200 || response.status >= 300) throw new Error(`球探${company.name}亚盘 HTTP ${response.status}`);
   const html = decodeHtml(Buffer.from(response.data), response.headers['content-type']);
   return parseAsianOdds(html, matchId, company);
 }
@@ -226,10 +227,19 @@ async function fetchAsianOdds(matchId, leagueSlug) {
   if (!/^[1-9]\d*$/.test(String(matchId))) throw new Error(`球探比赛 ID 无效：${matchId}`);
   if (!config.cups[leagueSlug]) throw new Error(`未知赛事：${leagueSlug}`);
   const cookie = readCookie();
-  const companies = await Promise.all(COMPANY_RULES.map((company) =>
-    fetchCompanyAsianOdds(matchId, leagueSlug, company, cookie)
-  ));
+  const companies = [];
+  for (const company of COMPANY_RULES) {
+    companies.push(await fetchCompanyAsianOdds(matchId, leagueSlug, company, cookie));
+  }
   return buildAsianOdds(matchId, companies);
 }
 
-module.exports = { crownAnalysis, fetchAsianOdds, parseAsianOdds, waterLevel };
+// 无报价时球探只返回玩法导航。登录页和结构变化仍需报错。
+function isEmptyOddsPage($) {
+  if ($('table').length !== 1) return false;
+  const body = $('body').clone();
+  body.find('script,style').remove();
+  return body.text().replace(/\s+/g, '') === '亚让胜平负进球数半场亚让半场进球数';
+}
+
+module.exports = { crownAnalysis, fetchAsianOdds, isEmptyOddsPage, parseAsianOdds, waterLevel };
