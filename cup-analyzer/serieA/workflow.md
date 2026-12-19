@@ -50,6 +50,8 @@ npx cross-env CUP_ANALYZER_CUP=serieA node processors/teamScheduleProcessor.js
 npx cross-env CUP_ANALYZER_CUP=serieA node processors/squadFinalInitializer.js --team <序号>
 # 人工审核 serieA/squad-final/{队名}.md
 npx cross-env CUP_ANALYZER_CUP=serieA node processors/teamProfileGenerator.js --team <序号>
+# 已有画像时，单独运行下一条即可刷新预测阵容、伤停和伤疑，无需重跑前序步骤。
+npx cross-env CUP_ANALYZER_CUP=serieA node processors/teamProfileGeneratorUpdate.js --team <序号>
 npx cross-env CUP_ANALYZER_CUP=serieA node processors/preMatchReportGenerator.js --team <球队序号> --time "<北京时间 YYYY-MM-DD HH:mm:ss>"
 npx cross-env CUP_ANALYZER_CUP=serieA node processors/asianOddsReportGenerator.js --team <球队序号> --time "<北京时间 YYYY-MM-DD HH:mm:ss>"
 npx cross-env CUP_ANALYZER_CUP=serieA node processors/oneXTwoOddsReportGenerator.js --team <球队序号> --time "<北京时间 YYYY-MM-DD HH:mm:ss>"

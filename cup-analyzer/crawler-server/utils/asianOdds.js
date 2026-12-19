@@ -1,3 +1,4 @@
+const { requestCompany } = require('./reportOddsHistory');
 const { requestOdds } = require('./oddsRequest');
 const { Agent } = require('node:https');
 const cheerio = require('cheerio');
@@ -223,13 +224,15 @@ async function fetchCompanyAsianOdds(matchId, leagueSlug, company, cookie) {
   return parseAsianOdds(html, matchId, company);
 }
 
-async function fetchAsianOdds(matchId, leagueSlug) {
+async function fetchAsianOdds(matchId, leagueSlug, previous) {
   if (!/^[1-9]\d*$/.test(String(matchId))) throw new Error(`球探比赛 ID 无效：${matchId}`);
   if (!config.cups[leagueSlug]) throw new Error(`未知赛事：${leagueSlug}`);
   const cookie = readCookie();
   const companies = [];
   for (const company of COMPANY_RULES) {
-    companies.push(await fetchCompanyAsianOdds(matchId, leagueSlug, company, cookie));
+    companies.push(await requestCompany(
+      () => fetchCompanyAsianOdds(matchId, leagueSlug, company, cookie), previous, matchId, company
+    ));
   }
   return buildAsianOdds(matchId, companies);
 }

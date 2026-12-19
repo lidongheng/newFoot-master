@@ -95,6 +95,7 @@ function ensureMainReport(match, profiles, paths) {
   validateExistingReport(report, expected);
   if (!report.homeTeam.profile || !report.awayTeam.profile) throw new Error('主报告 JSON 缺少主客队画像路径');
   rebuildMarkdownFromJson(paths.jsonPath, paths.markdownPath);
+  return report;
 }
 
 async function generateReport(options) {
@@ -104,9 +105,9 @@ async function generateReport(options) {
   const profiles = resolveProfiles(match);
   const paths = reportPaths(match.league.paths.cupAnalyzer, match.season, match.round,
     profiles.homeTeamName, profiles.awayTeamName, match.reportFileMatchId);
-  ensureMainReport(match, profiles, paths);
+  const report = ensureMainReport(match, profiles, paths);
 
-  const asianOdds = await fetchAsianOdds(String(match.matchId), match.leagueSlug);
+  const asianOdds = await fetchAsianOdds(String(match.matchId), match.leagueSlug, report.asianOdds);
   const writtenPaths = writeAsianOddsReport({
     leagueSlug: match.leagueSlug,
     season: match.season,

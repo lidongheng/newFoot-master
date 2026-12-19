@@ -12,6 +12,7 @@
 const fs = require('fs');
 const config = require('../config');
 const squadTarget = require('../config/squadTarget');
+const { isRequestFailure } = require('../utils/reportOddsHistory');
 const { fetchMatchStatistics } = require('../analyzers/matchStatisticsAnalyzer');
 const { resolveProcessorTarget, validateUpcomingMatch } = require('../utils/processorTarget');
 const { reportContext, resolveMatchInCompetition } = require('../utils/reportMatchResolver');
@@ -101,7 +102,16 @@ async function updatePreMatchReport(args, fetcher) {
 
   const match = resolveMatchInCompetition(config.activeCupKey, options.team, options['match-time']);
   const context = reportContext(match);
-  const data = await fetcher(String(match.matchId));
+  const report = JSON.parse(fs.readFileSync(context.jsonPath, 'utf8'));
+  validateReport(report, context.expected);
+  let data;
+  try {
+    data = await fetcher(String(match.matchId));
+  } catch (error) {
+    if (!isRequestFailure(error) || report.matchStatistics?.matchSerial !== String(match.matchId)) throw error;
+    console.warn(`比赛统计请求失败，沿用报告 JSON：${error.message}`);
+    data = report.matchStatistics;
+  }
   validateStatisticsMatch(data, match);
 
   const matchStatistics = { ...data };

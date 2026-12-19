@@ -1066,8 +1066,55 @@
       }
     ]
   },
-  "injured": [],
-  "doubtful": [],
+  "injured": [
+    {
+      "number": "25",
+      "name": "塞瓦略斯",
+      "reason": "受伤",
+      "reasonClass": "reason_injured",
+      "personId": "213851",
+      "status": "injured",
+      "source": "dongqiudi"
+    },
+    {
+      "number": "20",
+      "name": "洛塞尔索",
+      "reason": "受伤",
+      "reasonClass": "reason_injured",
+      "personId": "231179",
+      "status": "injured",
+      "source": "dongqiudi"
+    },
+    {
+      "number": "7",
+      "name": "安东尼",
+      "reason": "受伤",
+      "reasonClass": "reason_injured",
+      "personId": "472952",
+      "status": "injured",
+      "source": "dongqiudi"
+    },
+    {
+      "number": "16",
+      "name": "巴伦廷-戈麦斯",
+      "reason": "受伤",
+      "reasonClass": "reason_injured",
+      "personId": "768333",
+      "status": "injured",
+      "source": "dongqiudi"
+    }
+  ],
+  "doubtful": [
+    {
+      "number": "8",
+      "name": "福尔纳尔斯",
+      "reason": "待定",
+      "reasonClass": "reason_doubtful",
+      "personId": "249701",
+      "status": "doubtful",
+      "source": "dongqiudi"
+    }
+  ],
   "sourceFiles": {
     "squad": "C:\\www\\newFoot-master\\cup-analyzer\\laLiga\\squad-final\\皇家贝蒂斯.md",
     "rawPlayers": "C:\\www\\newFoot-master\\cup-analyzer\\crawler-server\\output\\player_center\\96.json",

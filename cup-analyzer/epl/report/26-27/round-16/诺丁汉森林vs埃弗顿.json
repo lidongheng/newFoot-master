@@ -1188,7 +1188,6 @@
   "leagueName": "英超",
   "time": "2026-12-20 22:00:00",
   "stadium": "城市球场",
-  "weather": "阴",
   "dongqiudiMatchId": "54483930",
   "schemaVersion": 2,
   "asianOdds": {
@@ -1435,7 +1434,35 @@
     "issues": [
       {
         "companyId": "1129",
-        "message": "公司记录数量为 0，要求唯一"
+        "message": "胜平负历史页主客队与本地赛程不一致"
+      },
+      {
+        "companyId": "281",
+        "message": "沿用上次抓取数据（胜平负历史页主客队与本地赛程不一致）"
+      },
+      {
+        "companyId": "80",
+        "message": "沿用上次抓取数据（胜平负历史页主客队与本地赛程不一致）"
+      },
+      {
+        "companyId": "432",
+        "message": "沿用上次抓取数据（胜平负历史页主客队与本地赛程不一致）"
+      },
+      {
+        "companyId": "115",
+        "message": "沿用上次抓取数据（胜平负历史页主客队与本地赛程不一致）"
+      },
+      {
+        "companyId": "82",
+        "message": "沿用上次抓取数据（胜平负历史页主客队与本地赛程不一致）"
+      },
+      {
+        "companyId": "81",
+        "message": "沿用上次抓取数据（胜平负历史页主客队与本地赛程不一致）"
+      },
+      {
+        "companyId": "545",
+        "message": "沿用上次抓取数据（胜平负历史页主客队与本地赛程不一致）"
       }
     ]
   },
@@ -1530,7 +1557,7 @@
       "matchId": "3004007",
       "kickoffTime": "2026-12-20 22:00:00"
     },
-    "collectedAt": "2026-12-18T16:30:20.139Z",
+    "collectedAt": "2026-12-19T12:16:55.370Z",
     "sources": {
       "asianHandicap": {
         "file": "data/l36.js",

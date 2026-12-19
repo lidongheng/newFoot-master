@@ -1082,29 +1082,11 @@
       "source": "dongqiudi"
     },
     {
-      "number": "32",
-      "name": "史密斯-罗",
-      "reason": "受伤",
-      "reasonClass": "reason_injured",
-      "personId": "267173",
-      "status": "injured",
-      "source": "dongqiudi"
-    },
-    {
       "number": "14",
       "name": "奥斯卡-鲍勃",
       "reason": "受伤",
       "reasonClass": "reason_injured",
       "personId": "527683",
-      "status": "injured",
-      "source": "dongqiudi"
-    },
-    {
-      "number": "15",
-      "name": "胡戈-拉松",
-      "reason": "受伤",
-      "reasonClass": "reason_injured",
-      "personId": "665392",
       "status": "injured",
       "source": "dongqiudi"
     },
@@ -1118,7 +1100,17 @@
       "source": "dongqiudi"
     }
   ],
-  "doubtful": [],
+  "doubtful": [
+    {
+      "number": "15",
+      "name": "胡戈-拉松",
+      "reason": "待定",
+      "reasonClass": "reason_doubtful",
+      "personId": "665392",
+      "status": "doubtful",
+      "source": "dongqiudi"
+    }
+  ],
   "sourceFiles": {
     "squad": "C:\\www\\newFoot-master\\cup-analyzer\\epl\\squad-final\\富勒姆.md",
     "rawPlayers": "C:\\www\\newFoot-master\\cup-analyzer\\crawler-server\\output\\player_center\\29.json",

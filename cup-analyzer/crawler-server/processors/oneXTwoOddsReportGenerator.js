@@ -1,9 +1,11 @@
+const fs = require('fs');
+const { mergeOneXTwoOdds } = require('../utils/reportOddsHistory');
 const config = require('../config');
 const { reportContext, resolveMatchInCompetition } = require('../utils/reportMatchResolver');
 const { readCookie, requestTitan, dataUrl } = require('../utils/jingcaiKelly');
 const { requestOdds } = require('../utils/oddsRequest');
 const { setTimeout: sleep } = require('node:timers/promises');
-const { writeOneXTwoOddsReport } = require('./preMatchReportGenerator');
+const { validateExistingReport, writeOneXTwoOddsReport } = require('./preMatchReportGenerator');
 
 const COMPANY_IDS = ['1129', '281', '80', '432', '115', '82', '81', '545'];
 const TIME_PATTERN = /^(\d{4})-(\d{2})-(\d{2}) (\d{2}):(\d{2})(?::(\d{2}))?$/;
@@ -49,9 +51,10 @@ function resolveMatch(teamSerial, matchTime) {
   if (!/^[1-9]\d*$/.test(teamSerial)) throw new Error(`球队序号无效：${teamSerial}`);
   const requestedTime = formatTime(parseTime(matchTime, '比赛开始时间'));
   const match = resolveMatchInCompetition(config.activeCupKey, teamSerial, requestedTime);
-  const { homeTeam, awayTeam } = reportContext(match);
+  const { homeTeam, awayTeam, jsonPath } = reportContext(match);
   const parsedTime = parseTime(requestedTime, '赛程开球时间');
   return {
+    jsonPath,
     leagueSlug: config.activeCupKey,
     season: match.season,
     round: match.roundSerial,
@@ -253,7 +256,18 @@ async function main(argv) {
     if (!options[name]) throw new Error(`缺少必需参数：--${name}`);
   }
   const match = resolveMatch(options.team, options.time);
-  const oneXTwoOdds = await fetchOneXTwoOdds(match);
+  let previous;
+  if (fs.existsSync(match.jsonPath)) {
+    const report = JSON.parse(fs.readFileSync(match.jsonPath, 'utf8'));
+    validateExistingReport(report, {
+      ...match,
+      round: config.cups[match.leagueSlug].type === 'cup' ? match.round : Number(match.round),
+      homeTeam: { name: match.home },
+      awayTeam: { name: match.away },
+    });
+    if (report.matchId === match.matchId) previous = report.oneXTwoOdds;
+  }
+  const oneXTwoOdds = mergeOneXTwoOdds(await fetchOneXTwoOdds(match), previous, COMPANY_IDS);
   writeOneXTwoOddsReport({
     leagueSlug: match.leagueSlug,
     season: match.season,
@@ -264,7 +278,8 @@ async function main(argv) {
     away: match.away,
     oneXTwoOdds,
   });
-  const limited = oneXTwoOdds.issues.find((issue) => issue.message.includes('HTTP 429'));
+  const limited = oneXTwoOdds.issues.find((issue) => issue.message.includes('HTTP 429') &&
+    !oneXTwoOdds.companies.some((company) => company.companyId === issue.companyId));
   if (limited) throw new Error(limited.message);
 }
 

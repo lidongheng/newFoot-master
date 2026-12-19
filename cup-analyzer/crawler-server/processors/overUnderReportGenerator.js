@@ -1,6 +1,7 @@
 const fs = require('fs');
 const path = require('path');
 
+const { requestCompany } = require('../utils/reportOddsHistory');
 const { requestOdds } = require('../utils/oddsRequest');
 const { Agent } = require('node:https');
 const cheerio = require('cheerio');
@@ -356,11 +357,13 @@ async function fetchCompanyOverUnder(matchId, company) {
   return parseOverUnder(html, matchId, company);
 }
 
-async function fetchOverUnder(matchId) {
+async function fetchOverUnder(matchId, previous) {
   if (!/^[1-9]\d*$/.test(String(matchId))) throw new Error(`球探比赛 ID 无效：${matchId}`);
   const companies = [];
   for (const company of COMPANIES) {
-    companies.push(await fetchCompanyOverUnder(matchId, company));
+    companies.push(await requestCompany(
+      () => fetchCompanyOverUnder(matchId, company), previous, matchId, company
+    ));
   }
   return buildOverUnder(matchId, companies);
 }
@@ -444,8 +447,8 @@ if (require.main === module) {
     if (!options['match-time']) throw new Error('缺少必需参数：--match-time');
 
     const { expected, paths } = resolveMatch(options.team, options['match-time']);
-    readReport(paths.jsonPath, expected);
-    const overUnder = await fetchOverUnder(expected.matchId);
+    const report = readReport(paths.jsonPath, expected);
+    const overUnder = await fetchOverUnder(expected.matchId, report.overUnder);
     writeReport(paths, expected, overUnder);
   })().catch((error) => {
     console.error(`生成大小球报告失败：${error.message}`);

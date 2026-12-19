@@ -1482,9 +1482,9 @@
           "line": 0.75
         },
         "current": {
-          "homeWater": "0.99",
+          "homeWater": "1.00",
           "handicap": "一球",
-          "awayWater": "0.85",
+          "awayWater": "0.84",
           "line": 1
         }
       },
@@ -1734,7 +1734,40 @@
         }
       }
     ],
-    "issues": []
+    "issues": [
+      {
+        "companyId": "1129",
+        "message": "沿用上次抓取数据（胜平负历史页主客队与本地赛程不一致）"
+      },
+      {
+        "companyId": "281",
+        "message": "沿用上次抓取数据（胜平负历史页主客队与本地赛程不一致）"
+      },
+      {
+        "companyId": "80",
+        "message": "沿用上次抓取数据（胜平负历史页主客队与本地赛程不一致）"
+      },
+      {
+        "companyId": "432",
+        "message": "沿用上次抓取数据（胜平负历史页主客队与本地赛程不一致）"
+      },
+      {
+        "companyId": "115",
+        "message": "沿用上次抓取数据（胜平负历史页主客队与本地赛程不一致）"
+      },
+      {
+        "companyId": "82",
+        "message": "沿用上次抓取数据（胜平负历史页主客队与本地赛程不一致）"
+      },
+      {
+        "companyId": "81",
+        "message": "沿用上次抓取数据（胜平负历史页主客队与本地赛程不一致）"
+      },
+      {
+        "companyId": "545",
+        "message": "沿用上次抓取数据（胜平负历史页主客队与本地赛程不一致）"
+      }
+    ]
   },
   "overUnder": {
     "matchId": "3013809",
@@ -1827,7 +1860,7 @@
       "matchId": "3013809",
       "kickoffTime": "2026-12-20 21:00:00"
     },
-    "collectedAt": "2026-12-18T16:53:44.236Z",
+    "collectedAt": "2026-12-19T12:10:24.165Z",
     "sources": {
       "asianHandicap": {
         "file": "data/l31.js",

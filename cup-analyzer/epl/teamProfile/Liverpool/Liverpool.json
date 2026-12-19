@@ -1298,11 +1298,11 @@
       "source": "dongqiudi"
     },
     {
-      "number": "4",
-      "name": "范戴克",
+      "number": "38",
+      "name": "赫拉芬贝赫",
       "reason": "受伤",
       "reasonClass": "reason_injured",
-      "personId": "120777",
+      "personId": "451030",
       "status": "injured",
       "source": "dongqiudi"
     },
@@ -1325,7 +1325,17 @@
       "source": "dongqiudi"
     }
   ],
-  "doubtful": [],
+  "doubtful": [
+    {
+      "number": "4",
+      "name": "范戴克",
+      "reason": "待定",
+      "reasonClass": "reason_doubtful",
+      "personId": "120777",
+      "status": "doubtful",
+      "source": "dongqiudi"
+    }
+  ],
   "sourceFiles": {
     "squad": "C:\\www\\newFoot-master\\cup-analyzer\\epl\\squad-final\\利物浦.md",
     "rawPlayers": "C:\\www\\newFoot-master\\cup-analyzer\\crawler-server\\output\\player_center\\25.json",

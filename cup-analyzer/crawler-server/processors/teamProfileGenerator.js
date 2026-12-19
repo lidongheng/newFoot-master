@@ -589,7 +589,23 @@ class TeamProfileGenerator extends BaseCrawler {
     return firstName !== '' && firstName === secondName;
   }
 
-  async mergeDongqiudiInjuries(teamInfo, injured, doubtful, manualSections) {
+  // 单次批处理内，主客队和两次画像命令共用同一场的伤停列表。
+  async fetchProfileLineup(matchId) {
+    const dir = process.env.CUP_PROFILE_LINEUP_DIR;
+    if (!dir) return fetchDongqiudiLineup(matchId);
+    if (!/^\d+$/.test(matchId)) throw new Error('比赛 ID 无效');
+    const file = path.join(dir, `${matchId}.json`);
+    if (fs.existsSync(file)) return JSON.parse(fs.readFileSync(file, 'utf8'));
+    const { sideline } = await fetchDongqiudiLineup(matchId);
+    if (!Array.isArray(sideline?.team_A) || !Array.isArray(sideline?.team_B)) {
+      throw new Error('阵容接口缺少主客队伤停列表');
+    }
+    fs.writeFileSync(file, JSON.stringify({ sideline }));
+    this.log(`已请求懂球帝阵容 ${matchId}`);
+    return { sideline };
+  }
+
+  async mergeDongqiudiInjuries(teamInfo, injured, doubtful, manualSections, update) {
     const records = {
       injured: injured.map((raw) => ({ ...this.parseInjuryLine(raw), status: 'injured', source: 'manual', raw })),
       doubtful: doubtful.map((raw) => ({ ...this.parseInjuryLine(raw), status: 'doubtful', source: 'manual', raw })),
@@ -597,7 +613,7 @@ class TeamProfileGenerator extends BaseCrawler {
     const lines = { injured: injured.slice(), doubtful: doubtful.slice() };
 
     try {
-      const futureSchedule = readFutureSchedule(manualSections.join('\n'), teamInfo.id);
+      const futureSchedule = update ? update.schedule : readFutureSchedule(manualSections.join('\n'), teamInfo.id);
       if (!futureSchedule || !futureSchedule.currentMatch || !futureSchedule.currentMatch.matchId) {
         throw new Error('赛程缺少当前比赛 ID');
       }
@@ -610,7 +626,7 @@ class TeamProfileGenerator extends BaseCrawler {
       if (String(futureSchedule.sourceTeamId) === String(currentMatch.awayTeamId)) side = 'team_B';
       if (!side) throw new Error('当前球队 ID 与本场主客队 ID 不匹配');
 
-      const lineupData = await fetchDongqiudiLineup(currentMatch.matchId);
+      const lineupData = await this.fetchProfileLineup(currentMatch.matchId);
       const sideline = lineupData.sideline;
       if (!sideline || !Array.isArray(sideline[side])) throw new Error(`响应缺少 ${side} 伤停列表`);
 
@@ -641,6 +657,8 @@ class TeamProfileGenerator extends BaseCrawler {
         lines[category].push(`${label}（${record.reason}）`);
       }
     } catch (error) {
+      // 局部更新失败时保留原画像，禁止用人工名单覆盖接口数据。
+      if (update) throw error;
       this.log(`${teamInfo.chineseName} 懂球帝伤停伤疑未获取，沿用人工名单: ${error.message}`);
     }
 
@@ -1952,10 +1970,23 @@ class TeamProfileGenerator extends BaseCrawler {
     return results;
   }
 
+  // 确保所请求的场次与即将写回画像的赛程一致，避免跨场次合并伤停。
+  readProfileMatch(team, scheduleData, manualSections) {
+    const dir = path.dirname(this.getTeamProfilePath(team, scheduleData));
+    const profile = JSON.parse(fs.readFileSync(path.join(dir, `${path.basename(dir)}.json`), 'utf8'));
+    const schedule = profile.futureSchedule;
+    const squadSchedule = readFutureSchedule(manualSections.join('\n'), team.id);
+    if (String(profile.teamId) !== String(team.id) || !schedule?.currentMatch?.matchId ||
+        schedule.currentMatch.matchId !== squadSchedule?.currentMatch?.matchId) {
+      throw new Error('画像与 squad-final 当前比赛缺失或不一致');
+    }
+    return { schedule };
+  }
+
   /**
    * 生成单支球队画像
    * @param {string|number} teamSerial 球队序号
-   * @param {{ source?: 'final'|'raw' }} options
+   * @param {{ source?: 'final'|'raw', update?: boolean }} options
    */
   async generateOne(teamSerial, options = {}) {
     const source = options.source || 'final';
@@ -1985,6 +2016,9 @@ class TeamProfileGenerator extends BaseCrawler {
       scheduleData,
       source
     );
+    if (options.update && dataSource !== 'final') {
+      throw new Error('刷新画像必须使用已有 squad-final 名单');
+    }
     if (!players || players.length === 0) {
       this.error(
         `无可用球员数据（序号 ${id}）。请确认存在 squad-final 名单或 output/player_center/${id}.json`
@@ -1993,7 +2027,8 @@ class TeamProfileGenerator extends BaseCrawler {
     }
 
     try {
-      const injuries = await this.mergeDongqiudiInjuries(team, injured, doubtful, manualSections);
+      const update = options.update ? this.readProfileMatch(team, scheduleData, manualSections) : undefined;
+      const injuries = await this.mergeDongqiudiInjuries(team, injured, doubtful, manualSections, update);
       const analyzerReport = useLeagueStyleAnalysis() ? this.loadAnalyzerReport(id) : null;
       const md = this.generateProfileMarkdown(team, players, {
         dataSource,
@@ -2007,7 +2042,7 @@ class TeamProfileGenerator extends BaseCrawler {
       });
       const mdPath = this.getTeamProfilePath(team, scheduleData);
       const { jsonPath, missingData } = this.writeProfile(team, scheduleData, players, { dataSource, finalPath, analyzerReport, injuryRecords: injuries.records }, md);
-      this.syncSquadFinalStatsAfterProfile(finalPath, players, dataSource);
+      if (!options.update) this.syncSquadFinalStatsAfterProfile(finalPath, players, dataSource);
       this.log(`单队画像完成: ${team.chineseName} → ${mdPath}（来源: ${dataSource}）`);
       if (missingData.length) this.log(`请补充 ${missingData.length} 项数据：见 ${mdPath} 末尾，然后重新生成。`);
       else this.log('无待补数据。');

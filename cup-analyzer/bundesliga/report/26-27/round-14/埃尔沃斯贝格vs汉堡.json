@@ -1365,7 +1365,7 @@
   "leagueName": "德甲",
   "time": "2026-12-19 22:30:00",
   "stadium": "帝王椴树林体育场",
-  "weather": "多云有雨",
+  "weather": "阴天",
   "dongqiudiMatchId": "54494511",
   "schemaVersion": 2,
   "asianOdds": {
@@ -1633,7 +1633,40 @@
         }
       }
     ],
-    "issues": []
+    "issues": [
+      {
+        "companyId": "1129",
+        "message": "沿用上次抓取数据（胜平负历史页主客队与本地赛程不一致）"
+      },
+      {
+        "companyId": "281",
+        "message": "沿用上次抓取数据（胜平负历史页主客队与本地赛程不一致）"
+      },
+      {
+        "companyId": "80",
+        "message": "沿用上次抓取数据（胜平负历史页主客队与本地赛程不一致）"
+      },
+      {
+        "companyId": "432",
+        "message": "沿用上次抓取数据（胜平负历史页主客队与本地赛程不一致）"
+      },
+      {
+        "companyId": "115",
+        "message": "沿用上次抓取数据（胜平负历史页主客队与本地赛程不一致）"
+      },
+      {
+        "companyId": "82",
+        "message": "沿用上次抓取数据（胜平负历史页主客队与本地赛程不一致）"
+      },
+      {
+        "companyId": "81",
+        "message": "沿用上次抓取数据（胜平负历史页主客队与本地赛程不一致）"
+      },
+      {
+        "companyId": "545",
+        "message": "沿用上次抓取数据（胜平负历史页主客队与本地赛程不一致）"
+      }
+    ]
   },
   "overUnder": {
     "matchId": "3018906",
@@ -1726,7 +1759,7 @@
       "matchId": "3018906",
       "kickoffTime": "2026-12-19 22:30:00"
     },
-    "collectedAt": "2026-12-18T15:37:42.039Z",
+    "collectedAt": "2026-12-19T12:11:49.174Z",
     "sources": {
       "asianHandicap": {
         "file": "data/l8.js",

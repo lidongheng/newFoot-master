@@ -1415,7 +1415,6 @@
   "leagueName": "德甲",
   "time": "2026-12-20 22:30:00",
   "stadium": "暂无信息",
-  "weather": "局部有云",
   "dongqiudiMatchId": "54494500",
   "schemaVersion": 2,
   "asianOdds": {
@@ -1662,7 +1661,35 @@
     "issues": [
       {
         "companyId": "1129",
-        "message": "公司记录数量为 0，要求唯一"
+        "message": "胜平负历史页主客队与本地赛程不一致"
+      },
+      {
+        "companyId": "281",
+        "message": "沿用上次抓取数据（胜平负历史页主客队与本地赛程不一致）"
+      },
+      {
+        "companyId": "80",
+        "message": "沿用上次抓取数据（胜平负历史页主客队与本地赛程不一致）"
+      },
+      {
+        "companyId": "432",
+        "message": "沿用上次抓取数据（胜平负历史页主客队与本地赛程不一致）"
+      },
+      {
+        "companyId": "115",
+        "message": "沿用上次抓取数据（胜平负历史页主客队与本地赛程不一致）"
+      },
+      {
+        "companyId": "82",
+        "message": "沿用上次抓取数据（胜平负历史页主客队与本地赛程不一致）"
+      },
+      {
+        "companyId": "81",
+        "message": "沿用上次抓取数据（胜平负历史页主客队与本地赛程不一致）"
+      },
+      {
+        "companyId": "545",
+        "message": "沿用上次抓取数据（胜平负历史页主客队与本地赛程不一致）"
       }
     ]
   },
@@ -1757,7 +1784,7 @@
       "matchId": "3018907",
       "kickoffTime": "2026-12-20 22:30:00"
     },
-    "collectedAt": "2026-12-18T15:39:32.431Z",
+    "collectedAt": "2026-12-19T12:13:01.990Z",
     "sources": {
       "asianHandicap": {
         "file": "data/l8.js",

@@ -1315,7 +1315,6 @@
   "leagueName": "英超",
   "time": "2026-12-21 00:30:00",
   "stadium": "酋长球场",
-  "weather": "阴",
   "dongqiudiMatchId": "54483754",
   "schemaVersion": 2,
   "asianOdds": {
@@ -1583,7 +1582,40 @@
         }
       }
     ],
-    "issues": []
+    "issues": [
+      {
+        "companyId": "1129",
+        "message": "沿用上次抓取数据（胜平负历史页主客队与本地赛程不一致）"
+      },
+      {
+        "companyId": "281",
+        "message": "沿用上次抓取数据（胜平负历史页主客队与本地赛程不一致）"
+      },
+      {
+        "companyId": "80",
+        "message": "沿用上次抓取数据（胜平负历史页主客队与本地赛程不一致）"
+      },
+      {
+        "companyId": "432",
+        "message": "沿用上次抓取数据（胜平负历史页主客队与本地赛程不一致）"
+      },
+      {
+        "companyId": "115",
+        "message": "沿用上次抓取数据（胜平负历史页主客队与本地赛程不一致）"
+      },
+      {
+        "companyId": "82",
+        "message": "沿用上次抓取数据（胜平负历史页主客队与本地赛程不一致）"
+      },
+      {
+        "companyId": "81",
+        "message": "沿用上次抓取数据（胜平负历史页主客队与本地赛程不一致）"
+      },
+      {
+        "companyId": "545",
+        "message": "沿用上次抓取数据（胜平负历史页主客队与本地赛程不一致）"
+      }
+    ]
   },
   "overUnder": {
     "matchId": "3004000",
@@ -1676,7 +1708,7 @@
       "matchId": "3004000",
       "kickoffTime": "2026-12-21 00:30:00"
     },
-    "collectedAt": "2026-12-18T16:30:46.174Z",
+    "collectedAt": "2026-12-19T12:17:38.125Z",
     "sources": {
       "asianHandicap": {
         "file": "data/l36.js",

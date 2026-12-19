@@ -1166,7 +1166,35 @@
       }
     ]
   },
-  "injured": [],
+  "injured": [
+    {
+      "number": "3",
+      "name": "林德洛夫",
+      "reason": "受伤",
+      "reasonClass": "reason_injured",
+      "personId": "83863",
+      "status": "injured",
+      "source": "dongqiudi"
+    },
+    {
+      "number": "27",
+      "name": "格雷茨卡",
+      "reason": "受伤",
+      "reasonClass": "reason_injured",
+      "personId": "136391",
+      "status": "injured",
+      "source": "dongqiudi"
+    },
+    {
+      "number": "24",
+      "name": "阿马杜-奥纳纳",
+      "reason": "受伤",
+      "reasonClass": "reason_injured",
+      "personId": "468652",
+      "status": "injured",
+      "source": "dongqiudi"
+    }
+  ],
   "doubtful": [],
   "sourceFiles": {
     "squad": "C:\\www\\newFoot-master\\cup-analyzer\\epl\\squad-final\\阿斯顿维拉.md",
