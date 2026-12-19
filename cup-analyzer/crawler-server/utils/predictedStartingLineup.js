@@ -265,6 +265,7 @@ function formatAnalyzerRecommendedLineup(recommendedLineup, mostUsedFormation, f
 }
 
 module.exports = {
+  FORMATION_MAPPINGS,
   normalizePositionCode,
   getPositionsForFormation,
   selectPredictedStartingLineupPlayers,

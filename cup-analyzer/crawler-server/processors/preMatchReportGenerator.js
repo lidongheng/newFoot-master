@@ -180,6 +180,12 @@ function renderMarkdown(report) {
   renderInjuries(lines, '客队伤病', report.awayTeam);
   renderPrediction(lines, '主队预测首发', report.homeTeam.sections);
   renderPrediction(lines, '客队预测首发', report.awayTeam.sections);
+  if (report.actualLineups) {
+    const { home, away } = report.actualLineups;
+    renderSection(lines, '主队实际首发', home, ['lineup', 'substitutes']);
+    renderSection(lines, '客队实际首发', away, ['lineup', 'substitutes']);
+    lines.push('## 实际阵容与预测阵容对比', '', '### 主队', '', home.summary, '', '### 客队', '', away.summary, '');
+  }
   renderAsianOdds(lines, report.asianOdds);
   if (report.overUnder) lines.push(renderOverUnder(report), '');
   renderOneXTwoOdds(lines, report.oneXTwoOdds);
