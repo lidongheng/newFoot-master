@@ -5,6 +5,36 @@ const path = require('node:path');
 const test = require('node:test');
 const { main } = require('../bin/cli');
 const { rankInjuries } = require('../src/injuries');
+const { renderInjuries, renderInjuriesHtml } = require('../src/renderInjuries');
+
+test('两种报表按字段计算覆盖人数，保留数值排序和明确的零值', (t) => {
+  const root = fs.mkdtempSync(path.join(os.tmpdir(), 'report-helper-test-'));
+  t.after(() => fs.rmSync(root, { recursive: true }));
+  const league = fixture(root, 'epl', 36, 16, [[101, 1, 2]]);
+  const directory = path.join(root, 'epl', 'teamProfile', 'A');
+  fs.mkdirSync(directory, { recursive: true });
+  const players = [
+    { name: '甲', appearances: 9, starts: 7, goals: 1, assists: 0, ability: '80', marketValue: 12.5 },
+    { name: '乙', number: 3, appearances: 2, starts: 0, goals: 0, assists: 2, ability: '-', marketValue: null },
+    { name: '乙', number: 4, ability: '99' },
+  ];
+  fs.writeFileSync(path.join(directory, 'A.json'), JSON.stringify({ teamId: 1, players }));
+  const injured = [
+    { personId: '11', name: '甲' }, { personId: 11, name: '甲' },
+    { personId: '12', name: '乙', number: '3' }, { personId: '13', name: '丙' },
+  ];
+  league.writeReport('101', { id: 1, name: '球队1', injuries: { injured } },
+    { id: 2, name: '球队2', injuries: { injured: [] } });
+  const result = rankInjuries([league.target]);
+  const markdown = renderInjuries(result);
+  assert.ok(markdown.includes('| 3 | 11（2/3） | 7（2/3） | 1（2/3） | 2（2/3） | 80（1/3） | 12.5（1/3） |'));
+  const html = renderInjuriesHtml(result);
+  const { rows } = JSON.parse(html.match(/const report = (.+);/)[1]);
+  assert.equal(rows[0].ability, 80);
+  assert.equal(rows[0].display.ability, '80（1/3）');
+  assert.equal(rows[1].display.marketValue, '0');
+  assert.match(html, /:prop="key"[^>]*\bsortable\b/);
+});
 
 function fixture(root, leagueSlug, cupSerial, round, games) {
   const leagueRoot = path.join(root, leagueSlug);

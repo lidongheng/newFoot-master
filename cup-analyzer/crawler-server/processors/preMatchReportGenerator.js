@@ -195,6 +195,15 @@ function renderMarkdown(report) {
     renderTeamOverview(lines, '客队概览', report.awayTeam);
   }
   renderMatchStatistics(lines, report.matchStatistics);
+  const comparisonTeams = [report.homeTeam, report.awayTeam].filter((team) =>
+    team.playerComparison?.length && (!isCup || team.playerComparisonSource));
+  renderPlayerComparisons(lines, report.homeTeam, comparisonTeams);
+  if ((!isCup || comparisonTeams.length === 2) && report.lineupMatchups?.length) {
+    lines.push('## 接下来是双方对位的比拼', '');
+    for (const { title, home, away } of report.lineupMatchups) {
+      lines.push([title, ...home, 'vs', ...away].join('  \n'), '');
+    }
+  }
   return `${lines.join('\n').trimEnd()}\n`;
 }
 
@@ -326,6 +335,28 @@ function formatBlackHorseCell(value, column) {
   if (column === '当前预期积分') return value.toFixed(2);
   if (column === '黑马指数') return `${value >= 0 ? '+' : ''}${(value * 100).toFixed(1)}%`;
   return String(value);
+}
+
+function renderPlayerComparisons(lines, homeTeam, teams) {
+  if (!teams.length) return;
+
+  lines.push('## 同位置球员对比', '');
+  for (const team of teams) {
+    const side = team === homeTeam ? '主队' : '客队';
+    lines.push(`### ${side}（${team.name}）`, '');
+    if (team.playerComparisonSource) {
+      const { league, season } = team.playerComparisonSource;
+      lines.push(`国内联赛来源：${league} ${season}`, '');
+    }
+    for (const { title, players } of team.playerComparison) {
+      lines.push(`${title}：  `);
+      for (const { detail, total, appearances } of players) {
+        if (total === null) lines.push(`${detail}，暂无数据  `);
+        else lines.push(`${detail}，${total}次，场均${(total / appearances).toFixed(2)}次  `);
+      }
+      lines.push('');
+    }
+  }
 }
 
 function renderBlackHorseIndexes(lines, homeTeam, awayTeam) {

@@ -55,7 +55,10 @@ const teamProcessors = [
   ['leagueBroadStrengthRanking.js', '--match-time'],
   ['leagueTeamOverview.js', '--match-time'],
   ['leagueBlackHorseIndex.js', '--match-time'],
+  ['leaguePlayerComparison.js', '--match-time'],
 ];
+
+const finalProcessors = [['leagueLineupMatchups.js', '--match-time']];
 
 function runSteps(match, processors, run) {
   const errors = [];
@@ -99,9 +102,17 @@ function generateBatch(items, run = runProcessor) {
     // 只有主报告成功后才能追加章节，避免误写上次运行留下的 JSON。
     const ready = shared.length === 0;
     if (ready) shared.push(...runSteps(match, matchProcessors, run));
-    for (const [teamSerial, team] of teams) {
+    const teamErrors = new Map();
+    if (ready) {
+      for (const [serial, team] of teams) {
+        teamErrors.set(serial, runSteps(team, teamProcessors, run));
+      }
+      // 双方对位属于整场比赛，所有球队步骤结束后只生成一次。
+      shared.push(...runSteps(match, finalProcessors, run));
+    }
+    for (const teamSerial of teams.keys()) {
       const errors = [...shared];
-      if (ready) errors.push(...runSteps(team, teamProcessors, run));
+      if (ready) errors.push(...teamErrors.get(teamSerial));
       const result = { leagueSlug, matchId, roundSerial, teamSerial, homeId, awayId, success: !errors.length };
       if (errors.length) result.error = errors.join('；');
       results.push(result);

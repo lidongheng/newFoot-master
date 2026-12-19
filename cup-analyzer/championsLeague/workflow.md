@@ -25,3 +25,29 @@ npx cross-env CUP_ANALYZER_CUP=championsLeague node processors/preMatchReportGen
 ```
 
 不要自动覆盖用户维护的伤停备注，也不要用国内联赛统计代替本杯赛basicData。画像中的未来赛程以生成时matchTime为基准；更新后再运行球队赛程报告。
+
+## 七、按比赛生成赛前报告
+
+在 `crawler-server` 目录执行。各命令使用本场任意一方的球探球队序号和赛程中的北京时间。先生成主报告，再按顺序追加各节。生成球队侧的报告节时，分别传入主队和客队的序号。
+
+```bash
+npx cross-env CUP_ANALYZER_CUP=championsLeague node processors/preMatchReportGenerator.js --team <球队序号> --time "<北京时间 YYYY-MM-DD HH:mm:ss>"
+npx cross-env CUP_ANALYZER_CUP=championsLeague node processors/asianOddsReportGenerator.js --team <球队序号> --time "<北京时间 YYYY-MM-DD HH:mm:ss>"
+npx cross-env CUP_ANALYZER_CUP=championsLeague node processors/oneXTwoOddsReportGenerator.js --team <球队序号> --time "<北京时间 YYYY-MM-DD HH:mm:ss>"
+npx cross-env CUP_ANALYZER_CUP=championsLeague node processors/overUnderReportGenerator.js --team <球队序号> --match-time "<北京时间 YYYY-MM-DD HH:mm:ss>"
+npx cross-env CUP_ANALYZER_CUP=championsLeague node processors/marketRankingsReportGenerator.js --team <球队序号> --match-time "<北京时间 YYYY-MM-DD HH:mm:ss>"
+npx cross-env CUP_ANALYZER_CUP=championsLeague node processors/matchStatisticsProcessor.js --team <球队序号> --match-time "<北京时间 YYYY-MM-DD HH:mm:ss>"
+npx cross-env CUP_ANALYZER_CUP=championsLeague node processors/leaguePointsRanking.js --team <球队序号> --match-time "<北京时间 YYYY-MM-DD HH:mm:ss>" # 杯赛积分比较榜（联赛阶段）
+npx cross-env CUP_ANALYZER_CUP=championsLeague node processors/sameTierOpponents.js --team <球队序号> --match-time "<北京时间 YYYY-MM-DD HH:mm:ss>" # 本队国内联赛同档次对手
+npx cross-env CUP_ANALYZER_CUP=championsLeague node processors/leagueBroadStrengthRanking.js --team <球队序号> --match-time "<北京时间 YYYY-MM-DD HH:mm:ss>" # 本队国内联赛广实
+npx cross-env CUP_ANALYZER_CUP=championsLeague node processors/leagueTeamOverview.js --team <球队序号> --match-time "<北京时间 YYYY-MM-DD HH:mm:ss>" # 本队国内联赛球队概览
+npx cross-env CUP_ANALYZER_CUP=championsLeague node processors/leaguePlayerComparison.js --team <球队序号> --match-time "<北京时间 YYYY-MM-DD HH:mm:ss>" # 主客队分别执行
+npx cross-env CUP_ANALYZER_CUP=championsLeague node processors/leagueLineupMatchups.js --team <球队序号> --match-time "<北京时间 YYYY-MM-DD HH:mm:ss>" # 双方对位，每场一次
+npm run crawl:team-news -- --league championsLeague --round G29090A --team "<中文队名>" --match-time "<北京时间 YYYY-MM-DD HH:mm:ss>" --side both
+```
+
+以上三项为必选步骤。新闻命令中的 `G29090A` 是本赛季联赛阶段示例，其他阶段用本场实际 G 键。新闻按运行时刻前 48 小时抓取，可用 `--start` 和 `--end` 指定北京时间，格式为 `YYYY-MM-DD HH:mm:ss`。主客队新闻独立写入报告目录的 `-home-news.md` 和 `-away-news.md`。
+
+球员对比按球探球队 ID 和赛季定位各自国内联赛，按本队球衣号汇总杯赛开球前已完赛的联赛数据。杯赛预测首发仅提供号码、位置和顺序，完整球员资料取自国内联赛大名单。缺少一方联赛数据时只展示另一方对比，双方均缺时跳过两节。双方对比生成后再运行对位命令。先更新比赛 JSON，再重建 Markdown，末尾依次展示同位置球员对比和双方对位。
+
+批处理 `node config/batchCupPreMatchReportGenerator.js` 按场去重，双方新闻独立执行。即使只配置一侧目标，也会检查两队国内联赛数据。

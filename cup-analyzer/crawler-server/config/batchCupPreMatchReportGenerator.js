@@ -3,6 +3,7 @@ const { spawnSync } = require('child_process');
 const { cups } = require('./index');
 const { targets } = require('./batchTeamProfileUpdater');
 const { resolveMatchInCompetition } = require('../utils/reportMatchResolver');
+const { supportsCupPlayerReports } = require('../utils/cupDomesticLeagueReport');
 
 const crawlerRoot = path.resolve(__dirname, '..');
 const matchProcessors = [
@@ -37,11 +38,8 @@ function resolveCupMatch(target) {
 
 function runProcessors(match, processors) {
   for (const [scriptName, timeArgument] of processors) {
-    const child = spawnSync(process.execPath, [
-      `processors/${scriptName}`,
-      '--team', match.teamSerial,
-      timeArgument, match.matchTime,
-    ], {
+    const args = processorArgs(match, scriptName, timeArgument);
+    const child = spawnSync(process.execPath, args, {
       cwd: crawlerRoot,
       env: { ...process.env, CUP_ANALYZER_CUP: match.leagueSlug },
       stdio: 'inherit',
@@ -54,7 +52,16 @@ function runProcessors(match, processors) {
   }
 }
 
-function generateBatch(items) {
+function processorArgs(match, script, flag) {
+  if (script === 'teamNewsCrawler.js') {
+    const home = match.schedule.arrTeam.find(([id]) => id === match.homeId);
+    return ['crawlers/teamNewsCrawler.js', '--league', match.leagueSlug, '--round', match.round,
+      '--team', home[1], '--match-time', match.matchTime, '--side', 'both'];
+  }
+  return ['processors/' + script, '--team', match.teamSerial, flag, match.matchTime];
+}
+
+function generateBatch(items, run = runProcessors) {
   if (!Array.isArray(items) || !items.length) throw new Error('没有配置杯赛目标');
   const fixtures = new Map();
   const results = [];
@@ -74,23 +81,59 @@ function generateBatch(items) {
   for (const { match, teams } of fixtures.values()) {
     const { leagueSlug, matchId, roundSerial, homeId, awayId } = match;
     const fixture = { leagueSlug, matchId, roundSerial, homeId, awayId };
+    const extended = supportsCupPlayerReports(leagueSlug);
+    const shared = [];
+    // 新闻只依赖赛程和球队映射，即使没有联赛资料也要独立执行。
+    if (extended) {
+      try {
+        run(match, [['teamNewsCrawler.js']]);
+      } catch (error) {
+        shared.push(error.message);
+      }
+    }
     try {
       // 主报告、赔率和比赛统计由双方共用，每场只执行一次。
-      runProcessors(match, matchProcessors);
+      run(match, matchProcessors);
     } catch (error) {
       for (const teamSerial of teams) {
-        results.push({ ...fixture, teamSerial, success: false, error: error.message });
+        results.push({ ...fixture, teamSerial, success: false, error: [...shared, error.message].join('；') });
       }
       continue;
     }
 
+    const errors = new Map();
     for (const teamSerial of teams) {
       try {
-        runProcessors({ ...match, teamSerial }, teamProcessors);
-        results.push({ ...fixture, teamSerial, success: true });
+        run({ ...match, teamSerial }, teamProcessors);
       } catch (error) {
-        results.push({ ...fixture, teamSerial, success: false, error: error.message });
+        errors.set(teamSerial, error.message);
       }
+    }
+    if (extended) {
+      // 即使 targets 只列一方，也按同一场比赛的双方重新确认国内联赛来源。
+      const failures = [];
+      for (const id of [homeId, awayId]) {
+        try {
+          run({ ...match, teamSerial: String(id) }, [['leaguePlayerComparison.js', '--match-time']]);
+        } catch (error) {
+          failures.push(error.message);
+        }
+      }
+      if (!failures.length) {
+        try {
+          run(match, [['leagueLineupMatchups.js', '--match-time']]);
+        } catch (error) {
+          failures.push(error.message);
+        }
+      }
+      shared.push(...failures);
+    }
+    for (const teamSerial of teams) {
+      const messages = [...shared];
+      if (errors.has(teamSerial)) messages.push(errors.get(teamSerial));
+      const result = { ...fixture, teamSerial, success: !messages.length };
+      if (messages.length) result.error = messages.join('；');
+      results.push(result);
     }
   }
 
@@ -108,4 +151,4 @@ if (require.main === module) {
   }
 }
 
-module.exports = { generateBatch };
+module.exports = { generateBatch, processorArgs };

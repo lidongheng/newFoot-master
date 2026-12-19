@@ -40,7 +40,16 @@ npx cross-env CUP_ANALYZER_CUP=uefaConferenceLeague node processors/leaguePoints
 npx cross-env CUP_ANALYZER_CUP=uefaConferenceLeague node processors/sameTierOpponents.js --team <球队序号> --match-time "<北京时间 YYYY-MM-DD HH:mm:ss>" # 本队国内联赛同档次对手
 npx cross-env CUP_ANALYZER_CUP=uefaConferenceLeague node processors/leagueBroadStrengthRanking.js --team <球队序号> --match-time "<北京时间 YYYY-MM-DD HH:mm:ss>" # 本队国内联赛广实
 npx cross-env CUP_ANALYZER_CUP=uefaConferenceLeague node processors/leagueTeamOverview.js --team <球队序号> --match-time "<北京时间 YYYY-MM-DD HH:mm:ss>" # 本队国内联赛球队概览
+npx cross-env CUP_ANALYZER_CUP=uefaConferenceLeague node processors/leaguePlayerComparison.js --team <球队序号> --match-time "<北京时间 YYYY-MM-DD HH:mm:ss>" # 主客队分别执行
+npx cross-env CUP_ANALYZER_CUP=uefaConferenceLeague node processors/leagueLineupMatchups.js --team <球队序号> --match-time "<北京时间 YYYY-MM-DD HH:mm:ss>" # 双方对位，每场一次
+npm run crawl:team-news -- --league uefaConferenceLeague --round G29095A --team "<中文队名>" --match-time "<北京时间 YYYY-MM-DD HH:mm:ss>" --side both
 ```
+
+以上三项为必选步骤。新闻命令中的 `G29095A` 是本赛季联赛阶段示例，其他阶段用本场实际 G 键。新闻按运行时刻前 48 小时抓取，可用 `--start` 和 `--end` 指定北京时间，格式为 `YYYY-MM-DD HH:mm:ss`。主客队新闻独立写入报告目录的 `-home-news.md` 和 `-away-news.md`。
+
+球员对比按球探球队 ID 和赛季定位各自国内联赛，按本队球衣号汇总杯赛开球前已完赛的联赛数据。杯赛预测首发仅提供号码、位置和顺序，完整球员资料取自国内联赛大名单。缺少一方联赛数据时只展示另一方对比，双方均缺时跳过两节。双方对比生成后再运行对位命令。先更新比赛 JSON，再重建 Markdown，末尾依次展示同位置球员对比和双方对位。
+
+批处理 `node config/batchCupPreMatchReportGenerator.js` 按场去重，双方新闻独立执行。即使只配置一侧目标，也会检查两队国内联赛数据。
 
 命令从 `data/c2187.js` 确定比赛及阶段。主客队写入 `report/<短赛季>/<G阶段键>/<主队>vs<客队>.json`，并从 JSON 重建同名 Markdown。同阶段出现同一主客队组合时，文件名加球探比赛 ID。
 

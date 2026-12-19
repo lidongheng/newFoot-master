@@ -77,4 +77,8 @@ function updateCupDomesticSection(match, section, collect) {
   return result;
 }
 
-module.exports = { updateCupDomesticSection };
+function supportsCupPlayerReports(slug) {
+  return ['championsLeague', 'uefaConferenceLeague'].includes(slug);
+}
+
+module.exports = { updateCupDomesticSection, findDomesticLeague, supportsCupPlayerReports };

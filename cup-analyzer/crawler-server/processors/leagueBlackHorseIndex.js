@@ -127,6 +127,17 @@ function createBlackHorseIndex(match, teamName) {
 }
 
 function writeReport(context, teamSerial, blackHorseIndex) {
+  updateTeamReport(context, teamSerial, (team) => {
+    team.blackHorseIndex = blackHorseIndex;
+  });
+}
+
+function updateTeamReport(context, teamSerial, update) {
+  const side = resolveReportTeam(context, teamSerial);
+  updateReport(context, (report) => update(report[side]));
+}
+
+function updateReport(context, update) {
   if (!fs.existsSync(context.jsonPath)) throw new Error(`主报告 JSON 不存在：${context.jsonPath}`);
 
   const lockPath = `${context.jsonPath}.lock`;
@@ -134,10 +145,8 @@ function writeReport(context, teamSerial, blackHorseIndex) {
   try {
     const report = JSON.parse(fs.readFileSync(context.jsonPath, 'utf8'));
     validateReport(report, context.expected);
-    const reportTeam = resolveReportTeam(context, teamSerial);
-
-    // 每次只更新当前球队，保留另一侧已写入的黑马指数。
-    report[reportTeam].blackHorseIndex = blackHorseIndex;
+    // 比赛级和球队级章节共用同一把锁，避免覆盖先前写入的内容。
+    update(report);
 
     const jsonTempPath = `${context.jsonPath}.${process.pid}.tmp`;
     fs.writeFileSync(jsonTempPath, `${JSON.stringify(report, null, 2)}\n`, 'utf8');
@@ -182,4 +191,4 @@ if (require.main === module) {
   }
 }
 
-module.exports = { main, parseArgs, getReportContext, validateReport, resolveReportTeam, createBlackHorseIndex, writeReport };
+module.exports = { main, parseArgs, getReportContext, validateReport, resolveReportTeam, createBlackHorseIndex, writeReport, updateTeamReport, updateReport };

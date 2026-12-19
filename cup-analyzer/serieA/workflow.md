@@ -62,6 +62,8 @@ npx cross-env CUP_ANALYZER_CUP=serieA node processors/leagueBroadStrengthRanking
 npx cross-env CUP_ANALYZER_CUP=serieA node processors/leagueTeamOverview.js --team <球队序号> --match-time "<北京时间 YYYY-MM-DD HH:mm:ss>" # 主队概览或客队概览
 npx cross-env CUP_ANALYZER_CUP=serieA node processors/leagueBlackHorseIndex.js --team <球队序号> --match-time "<北京时间 YYYY-MM-DD HH:mm:ss>" # 主队黑马指数或客队黑马指数
 # 概览与黑马指数命令按球队序号自动识别主客队；分别运行会保留另一队的已有数据，Markdown 固定先主队后客队。
+npx cross-env CUP_ANALYZER_CUP=serieA node processors/leaguePlayerComparison.js --team <球队序号> --match-time "<北京时间 YYYY-MM-DD HH:mm:ss>" # 主队或客队同位置球员对比（必选，写入 JSON 后重刷 Markdown）
+npx cross-env CUP_ANALYZER_CUP=serieA node processors/leagueLineupMatchups.js --team <球队序号> --match-time "<北京时间 YYYY-MM-DD HH:mm:ss>" # 双方预测首发对位（必选，每场一次，写入 JSON 后重刷 Markdown，置于报告末尾）
 npx cross-env CUP_ANALYZER_CUP=serieA node processors/lateGoalRanking.js
 # 默认不显示趋势图；需要时在命令末尾追加 --trend。
 npx cross-env CUP_ANALYZER_CUP=serieA node processors/asianHandicapRanking.js --round 6
