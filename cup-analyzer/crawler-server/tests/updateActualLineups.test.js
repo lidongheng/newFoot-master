@@ -7,7 +7,7 @@ const path = require('node:path');
 const os = require('node:os');
 const axios = require('axios');
 const config = require('../config');
-const { main } = require('../processors/updateActualLineups');
+const { main, buildSide } = require('../processors/updateActualLineups');
 const { renderMarkdown } = require('../processors/preMatchReportGenerator');
 
 const eleven = Array.from({ length: 11 }, (_, i) => i + 1);
@@ -20,6 +20,22 @@ function team(name) {
     predictedSubstitutes: '### 预测替补（2人）：\n中场：' + [12, 13].map(player).join('、'),
   } };
 }
+
+test('预测替补标题9人、正文10人时包含最后一人，空名单仍拒绝', (t) => {
+  const club = team('乙');
+  const warnings = t.mock.method(console, 'warn', () => {});
+  const subs = Array.from({ length: 10 }, (_, i) => ({ number: i + 12, name: '球员' }));
+  const actual = {
+    formation: '4-4-2', positions: Array(11).fill('CM'),
+    starting: eleven.map((number) => ({ number })), subs,
+  };
+  club.sections.predictedSubstitutes = '### 预测替补（9人）：\n中场：' +
+    subs.slice(0, 9).map((p) => p.number + '-乙(CM，80)').join('、') + '，21-乙(CM，80)';
+  assert.match(buildSide(club, actual).summary, /共涉及 0 名球员/);
+  assert.match(warnings.mock.calls[0].arguments[0], /标题为9人，实际10人/);
+  club.sections.predictedSubstitutes = '### 预测替补（9人）：';
+  assert.throws(() => buildSide(club, actual), /名单不完整/);
+});
 
 function page(home, bench) {
   function side(label, numbers, starter) {

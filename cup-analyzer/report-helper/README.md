@@ -1,12 +1,14 @@
 # report-helper
 
+四个命令都可追加 `--time-start '2026-12-21 00:30:00' --time-end '2026-12-21 23:59:59'`，按报告 JSON 顶层的 `time` 筛选，包含起止时刻。可只传一端。筛选时缺少报告或时间无效的比赛保留在缺失清单中，不参与统计。
+
 使用 Node.js 20.19 或更高版本。从 `cup-analyzer` 根目录运行：
 
 ```powershell
-node report-helper/bin/cli.js intenseSchdule --rounds 'epl:16,laLiga:17,serieA:16,bundesliga:14'
-node report-helper/bin/cli.js specificPlate --rounds 'epl:16,laLiga:17,serieA:16,bundesliga:14'
-node report-helper/bin/cli.js goodTeams --rounds 'epl:16,laLiga:17,serieA:16,bundesliga:14'
-node report-helper/bin/cli.js injuries --rounds 'epl:16,laLiga:17,serieA:16,bundesliga:14'
+node report-helper/bin/cli.js intenseSchdule --rounds 'epl:16,laLiga:17,serieA:16,bundesliga:14' --time-start '2026-12-20 18:00:00' --time-end '2026-12-21 06:00:00'
+node report-helper/bin/cli.js specificPlate --rounds 'epl:16,laLiga:17,serieA:16,bundesliga:14' --time-start '2026-12-20 18:00:00' --time-end '2026-12-21 06:00:00'
+node report-helper/bin/cli.js goodTeams --rounds 'epl:16,laLiga:17,serieA:16,bundesliga:14' --time-start '2026-12-20 18:00:00' --time-end '2026-12-21 06:00:00'
+node report-helper/bin/cli.js injuries --rounds 'epl:16,laLiga:17,serieA:16,bundesliga:14' --time-start '2026-12-20 18:00:00' --time-end '2026-12-21 06:00:00'
 node report-helper/bin/cli.js injuries --rounds 'epl:16,championsLeague:G29090A,uefaConferenceLeague:G29095A'
 ```
 

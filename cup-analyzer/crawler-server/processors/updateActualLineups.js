@@ -129,11 +129,16 @@ function buildSide(team, actual) {
   const roster = new Map(profiles.map((p) => [p.number, p]));
   const predicted = readPlayers(sections.predictedLineup, name + '预测首发');
   const bench = readPlayers(sections.predictedSubstitutes, name + '预测替补');
-  const expected = sections.predictedSubstitutes.match(/预测替补（(\d+)人）/)?.[1];
-  if (predicted.length !== 11 || bench.length !== Number(expected)) {
+  if (!predicted.length || !bench.length) {
     throw new Error(name + '预测首发或替补名单不完整');
   }
   validateNumbers([...predicted, ...bench], name + '预测名单');
+  // 手工回写允许人数与标题不符，按正文中的球衣号比对。
+  const expected = sections.predictedSubstitutes.match(/[（(]\s*(\d+)\s*人\s*[）)]/)?.[1];
+  if (predicted.length !== 11) console.warn(`警告：${name}预测首发有${predicted.length}人，按正文比对`);
+  if (expected !== undefined && bench.length !== Number(expected)) {
+    console.warn(`警告：${name}预测替补标题为${expected}人，实际${bench.length}人，按正文比对`);
+  }
 
   const { formation, positions } = actual;
   const starters = actual.starting.map((p, i) => formatPlayer(p, roster, positions[i]));

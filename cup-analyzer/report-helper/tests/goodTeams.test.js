@@ -41,6 +41,13 @@ test('无伤停名单也提取主客队，盘口仅取全场排名，保留不�
     },
   };
   fs.writeFileSync(path.join(directory, '甲vs乙.json'), JSON.stringify(report));
+  const filtered = (timeRange) => rankGoodTeams([{ leagueSlug: 'test', league, round: 2, timeRange }]);
+  const time = '2026-12-21 00:30:00';
+  assert.ok(filtered({ start: time }).missing.some(({ reason }) => reason.includes('time')));
+  fs.writeFileSync(path.join(directory, '甲vs乙.json'), JSON.stringify({ ...report, time }));
+  assert.equal(filtered({ start: time, end: time }).rounds[0].availableMatches, 1);
+  assert.equal(filtered({ start: '2026-12-21 00:30:01' }).rounds[0].availableMatches, 0);
+  assert.equal(filtered({ end: '2026-12-21 00:29:59' }).rounds[0].availableMatches, 0);
   const result = rankGoodTeams([{ leagueSlug: 'test', league, round: 2 }]);
   const md = renderMarkdown(result, 'goodTeams');
   assert.ok(md.includes('| 1 | 乙 | 测试联赛 | 第 2 轮 | -12.3% | 80% | — | — |'));

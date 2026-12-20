@@ -5,7 +5,14 @@ const path = require('node:path');
 const { readSchedule, seasonFolder } = require('../../crawler-server/utils/teamAgent');
 const { scheduleRows } = require('../../analysis-cli/src/scheduleRows');
 
-function indexRoundReports(directories) {
+function validReportTime(time) {
+  if (typeof time !== 'string' || !/^\d{4}-\d{2}-\d{2} \d{2}:\d{2}:\d{2}$/.test(time)) return false;
+  const iso = time.replace(' ', 'T') + '.000Z';
+  const date = new Date(iso);
+  return Number.isFinite(date.getTime()) && date.toISOString() === iso;
+}
+
+function indexRoundReports(directories, timeRange) {
   const files = new Map();
   const matches = new Map();
   const issues = [];
@@ -22,6 +29,19 @@ function indexRoundReports(directories) {
       const { matchId, report } = item;
       if (matches.has(matchId)) matches.set(matchId, { issue: '同一场比赛存在多份报告' });
       else matches.set(matchId, { report, file });
+    }
+  }
+  // 先识别重复报告，再按原始时间字符串比较，避免本机时区影响边界。
+  if (timeRange) {
+    const { start, end } = timeRange;
+    for (const entry of matches.values()) {
+      if (entry.issue) continue;
+      const { time } = entry.report;
+      if (!validReportTime(time)) {
+        entry.issue = '报告缺少有效的 time，无法筛选时间';
+        continue;
+      }
+      entry.excluded = (start !== undefined && time < start) || (end !== undefined && time > end);
     }
   }
   return { files, matches, issues };
@@ -82,6 +102,7 @@ function collectScheduledRound(scope, rounds, schedule, index, ranking, missing,
   const teamIds = new Set();
   const teams = new Map();
   const label = stage === undefined ? `第 ${round} 轮` : `阶段 ${stage}`;
+  let expectedMatches = rounds.length;
   let availableMatches = 0;
 
   // 赛程列出本轮应有的比赛，整场缺报告时仍能明确列出双方。
@@ -101,7 +122,11 @@ function collectScheduledRound(scope, rounds, schedule, index, ranking, missing,
     const away = names.get(awayId);
     const context = { ...scope, matchId, home, away };
     const entry = matches.get(matchId);
-    if (!entry?.report) {
+    if (entry?.excluded) {
+      expectedMatches -= 1;
+      continue;
+    }
+    if (!entry?.report || entry.issue) {
       const expected = stage === undefined ? files.get(`${home}vs${away}.json`) : undefined;
       let reason = '缺少比赛报告';
       if (entry?.issue) reason = entry.issue;
@@ -141,7 +166,7 @@ function collectScheduledRound(scope, rounds, schedule, index, ranking, missing,
     }
   }
   rankUniqueTeams(teams, scope, ranking, missing, recordTeam);
-  return { ...scope, expectedMatches: rounds.length, availableMatches };
+  return { ...scope, expectedMatches, availableMatches };
 }
 
 function collectReportsRound(scope, fullSeason, index, coverageReason, ranking, missing, { recordTeam, recordMatch }) {
@@ -153,6 +178,7 @@ function collectReportsRound(scope, fullSeason, index, coverageReason, ranking, 
   const teams = new Map();
   let availableMatches = 0;
   for (const [matchId, entry] of matches) {
+    if (entry.excluded) continue;
     if (entry.issue) {
       missing.push({ ...scope, matchId, reason: entry.issue });
       continue;
@@ -207,10 +233,10 @@ function collectRound(target, ranking, missing, handlers) {
 
   const seasonDirectories = isCup ? new Set([season, fullSeason]) : [season];
   const directories = [...seasonDirectories].flatMap((folder) => roundDirectories(path.join(league.paths.cupAnalyzer, 'report', folder), round, isCup, stage));
-  const index = indexRoundReports(directories);
+  const index = indexRoundReports(directories, target.timeRange);
   if (Array.isArray(rounds)) return collectScheduledRound(scope, rounds, schedule, index, ranking, missing, handlers);
   const reason = schedule ? '杯赛赛程未提供该数字轮次的完整对阵清单' : '缺少本地赛程，无法核对本轮完整对阵';
   return collectReportsRound(scope, fullSeason, index, reason, ranking, missing, handlers);
 }
 
-module.exports = { collectRound };
+module.exports = { collectRound, validReportTime };
