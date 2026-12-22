@@ -19,7 +19,7 @@
 
 1. **查阅和分析本场比赛的大名单、首发及替补阵容、赛后统计数据，挖掘有用的信息**
 2. **查阅和分析本场比赛的亚盘指数，确定哪个队赢下了指数**
-3. **查阅和分析本赛季联赛、主队在主场或客队在客场打同档次球队或同初赔球队的输赢**
+3. **读取本场赛前 report，分析球队分档和双方历史同盘口战绩**
 4. **取近6轮、近12轮主队和客队的联赛比赛结果和积分榜进行分析。涉及到球队换帅等其他因素时，还可以指定任意轮次**
 5. **查阅比赛事件，分析比赛走向和事件发生后推测球队可能的安排**
 
@@ -36,7 +36,7 @@
 
 - **俱乐部赛后数据**：从 `teamAgent/*/config.js` 按赛事、赛季和球队球探 ID 定位目录，输出为 `teamAgent/{球队目录}/basicData/{season-short}/{matchId}/`。使用 `teamPostMatchDataProcessor.js --config`，不读取 squadTarget.js，不依赖 `CUP_ANALYZER_CUP`。
 - **国家队赛后数据**：世界杯、欧国联、国际友谊赛沿用赛事级 `basicData/` 和原采集流程，通过 `CUP_ANALYZER_CUP` 选择赛事，不创建 teamAgent。
-- **历史同赔 / 自定义积分榜等（backend-server 脚本）**：仍读取 `backend-server/config/wudaconfig.js`，确认：
+- **自定义积分榜等（backend-server 脚本）**：仍读取 `backend-server/config/wudaconfig.js`，确认：
 
 | 字段 | 含义 | 示例 |
 |------|------|------|
@@ -59,8 +59,7 @@
 | 比赛信息 | 同上目录 `/matchInfo.json` | 比赛ID、**postMatchSummary（非空时原文保留；缺失时说明）** |
 | 进球概率 | 同上目录 `/goalProbability.json` | 各时段进球/失球概率 |
 | 大名单 | `cup-analyzer/{leagueSlug}/news/{season}/round-{轮次}/{对阵双方}/{球队名}大名单.md` | 球员出场、身价、位置等 |
-| 球队分档 | `.cursor/rules/dh-post-match-analysis/references/{leagueSlug}-team-strength.md` | 联赛球队分档与理论盘口 |
-| 球队分档JSON | `backend-server/league-team-strength.json` | 程序可读的分档数据 |
+| 球队分档与历史同赔 | `cup-analyzer/{leagueSlug}/report/{season-short}/{轮次或阶段目录}/{主队}vs{客队}.json` | 广实分档和同盘口战绩，详见第三步 |
 | 联赛赛程 | `cup-analyzer/{leagueSlug}/data/` 下对应赛程 JS（如英超 `s36.js`，见 crawler-server `config/index.js` 的 `cupScheduleData`） | 全赛季各轮次比赛数据 |
 | **报告输出** | `cup-analyzer/{leagueSlug}/postMatchSummary/{season-short}/round-{轮次}/{主队slug}_vs_{客队slug}/` | **分析报告保存目录** |
 
@@ -261,80 +260,25 @@ node -e "const fs=require('fs'); const path=require('path'); const {cups}=requir
   - 结果 = -0.25 → 主队输半
   - 结果 < -0.25 → 主队输盘
 
-#### 2.3 结合球队分档分析
-
-对照 `references/{leagueSlug}-team-strength.md` 中的球队分档和理论盘口：
-- 实际初盘与理论盘口是否一致？差异说明什么？
-- 比如理论上主让半一，实际开出主让一球——说明博彩公司更看好主队
-
-#### 2.4 运行历史同赔 + 同档次对阵分析
-
-```bash
-cd backend-server
-node crawlerHistoryHandicap.js
-```
-
-此脚本现在输出两部分内容：
-
-**Part 1: 历史同赔走势**
-- 主队在主场、同让球数的历史战绩和赢盘率
-- 客队在客场、同让球数的历史战绩和赢盘率
-
-**Part 2: 同档次对阵分析**（需要 `league-team-strength.json` 有对应联赛/赛季的分档数据）
-- 主队在主场 vs 客队所在档次的所有球队：逐场列出轮次、对手、比分、让球盘口、胜负和盘路
-- 客队在客场 vs 主队所在档次的所有球队：逐场列出轮次、对手、比分、让球盘口、胜负和盘路
-- 每组统计摘要包含：胜平负、进失球、胜率、不败率、盘口赢盘率
-
-**配置依赖**：
-- `config/wudaconfig.js`：`leagueSerial`、`leagueSlug`、`season`、`roundSerial`、`matchSerial`
-- `league-team-strength.json`：球队分档数据（格式：`{联赛slug: {赛季: {版本号: {档次: [球队名]}}}}`）
-
-分析要点：
-- 赢盘率 >60% 表示该队在同类盘口下表现稳定
-- 赢盘率 <40% 表示该队经常被打穿
-- 同档次对阵中，关注胜率和不败率——不败率高但胜率低说明平局多，打不穿盘口
-- 对比同档次的比赛结果和盘口输赢——比赛不输但盘口常输，说明赢得不够多
-
 ---
 
-## 第三步：查阅和分析本赛季联赛、主队在主场或客队在客场打同档次球队或同初赔球队的输赢
+## 第三步：从本场赛前 report 读取球队分档与历史同赔
 
-### 目标
-分析主队在主场对阵同级别对手的战绩，以及客队在客场对阵同级别对手的战绩，评估双方在特定环境下的真实竞争力。
+在目标赛事和赛季的 report 下按轮次（如 `round-16`）或杯赛阶段目录定位对阵 JSON。核对 `leagueSlug`、`season`、`matchId` 和双方身份及主客顺序，区分赛季全称与短名。记录文件路径，不能仅凭文件名认定本场。
 
-> **注意**：此步骤的数据已由 `crawlerHistoryHandicap.js` 的 Part 2 自动输出，无需额外操作。以下是分析方法说明。
+### 球队分档
 
-### 数据来源
+- 联赛核对「联赛广实排行榜」的 league、season，在 `leagueBroadStrengthRanking.tiers` 各档的 teams 中按已核验名称匹配双方，列出档名 name 和球队 score（保留两位小数）。
+- 杯赛分别读取 `homeTeam`、`awayTeam` 下的 `domesticLeague.broadStrength.data`（tier、score）。各栏目按自身 source 标明国内联赛和赛季，跨联赛不共用分档。
+- 无明确理论盘口依据时只写实际初盘和分档，不从档差推算理论盘口。
 
-球队分档定义在两处（内容一致，但文件可能只覆盖特定赛季）：
-- `references/{leagueSlug}-team-strength.md` — 人可读版本，含理论盘口
-- `backend-server/league-team-strength.json` — 程序可读版本，脚本自动加载
+### 历史同赔（同盘口）
 
-球队分档是赛季相关数据。只在本地分档文件明确覆盖目标赛季、且球队名单与目标赛事一致时使用；旧赛季名单不可直接沿用。该目录目前只包含部分联赛的分档文件；若目标联赛或赛季没有对应数据，注明该分析项不可用，不要推测球队档次。
+联赛分别读取 `homeTeam.sameTierOpponents`、`awayTeam.sameTierOpponents`，杯赛读取各队 `domesticLeague.sameTierOpponents.data`。直接引用「本赛季同档次对手较量」，不按广实档次另筛。
 
-### 筛选逻辑
-
-`crawlerHistoryHandicap.js` 中的同档次筛选规则：
-
-**主队主场打同档次**：
-- `homeTeamId === 目标主队ID`
-- `awayTeamId` 所在档次 === 目标客队所在档次
-- 比赛已完赛且在目标比赛之前
-
-**客队客场打同档次**：
-- `awayTeamId === 目标客队ID`
-- `homeTeamId` 所在档次 === 目标主队所在档次
-- 比赛已完赛且在目标比赛之前
-
-### 分析要点
-
-脚本输出的同档次表格包含每场比赛的：轮次、日期、主队、比分、客队、让球、胜负（比赛结果）、盘路（盘口输赢）、半场比分。
-
-从这些数据中分析：
-- 主队主场对同档次强不强？——反映主场优势程度
-- 客队客场对同档次稳不稳？——反映客场抗压能力
-- 每场比赛的具体盘口不同（因为对手不完全相同），注意区分让球大小的差异
-- 与全赛季总战绩对比，主客场是否有明显差异
+1. 注明本场澳彩亚盘初盘（bookmaker、initialHandicap.label 和 line）、历史盘口来源 historicalLineSource。样本为本赛季对应联赛与该初盘让球数相同、同主客场（venue）、本场开球前已完赛的比赛，不要求水位相同。
+2. 按 matches 逐场列出轮次 round、对手 opponent、比分 score（主队在前）和盘路 outcome。主队主场看比分左侧，客队客场看右侧，分别汇总样本数、胜平负以及赢盘、赢半、走盘、输半、输盘次数。盘路直接采用该队视角，不再反转。小样本注明局限。
+3. 有效的 `matches: []` 写「无符合条件的已完赛比赛」。报告缺失、身份不符或无法唯一确认时不引用该报告。单方或单项缺失、无效时只注明对应缺口，杯赛有 missing 时引用其原因。分档与同赔独立处理，不查旧分档文件、不运行历史同赔脚本，不影响其余复盘。
 
 ---
 
@@ -514,13 +458,13 @@ cup-analyzer/{leagueSlug}/postMatchSummary/{season-short}/round-{轮次}/{home_s
 
 ## 二、赛前形势
 ### 1、盘口分析
-（初盘让球、球队分档对比、理论盘口 vs 实际盘口）
-### 2、历史同赔
-（主队主场同赔战绩、客队客场同赔战绩）
+（实际初盘让球，有明确理论盘口依据时才比较）
+### 2、历史同赔（同盘口）
+（注明澳彩初盘、同盘口、同主客场、开球前已完赛，分别列出双方逐场结果、胜平负和盘路汇总）
 ### 3、近期状态
 （近6轮/近12轮积分排名、趋势判断）
-### 4、同档次战绩
-（主队主场vs同档次、客队客场vs同档次）
+### 4、球队分档
+（双方所属联赛、赛季、广实档次及评分）
 
 ## 三、比赛过程
 ### 1、技术统计对比
@@ -557,11 +501,11 @@ cup-analyzer/{leagueSlug}/postMatchSummary/{season-short}/round-{轮次}/{home_s
 | 俱乐部本场阵容补采 | 见「俱乐部：teamAgent 读取与自动补采」的定向命令 | 核心完整但实际阵容不可用时，复用 crawlSingleMatch 只重采本场，禁用自动重试 |
 | 俱乐部本地 HTML 解析 | 实例 `parseAndSave(html, directory, matchId)`，directory 为已确认的球队本场目录 | 解析已有 HTML，随后核验完整性 |
 | 国家队赛事级采集 / 本地解析 | 见「国家队：保留赛事级流程」及现有爬虫 CLI | 仅用于尚无 teamAgent 的国家队赛事 |
-| 历史同赔+同档次分析 | `cd backend-server` 后 `node crawlerHistoryHandicap.js` | 历史同赔走势 + 同档次对阵（含逐场胜负和盘口），需 `league-team-strength.json` |
+| 球队分档与历史同赔 | 直接读取本场赛前 report JSON，见第三步 | 广实档次、评分及双方同盘口战绩 |
 | 自定义积分榜 | `node crawlerCustomRank.js --rounds {X}-{Y}` | 输出指定轮次范围的积分榜 |
 | xG排行榜 | `node crawlerXG.js --rounds {X}-{Y}` | 输出指定轮次的xG、进球、差值、控球率排行 |
 
-俱乐部单队采集使用球队 **`config.js`**，不依赖 `CUP_ANALYZER_CUP`；国家队原赛事级流程使用 **`CUP_ANALYZER_CUP`**。`crawlerHistoryHandicap.js`、`crawlerCustomRank.js`、`crawlerXG.js` 等仍使用 **`backend-server/config/wudaconfig.js`**。
+俱乐部单队采集使用球队 **`config.js`**，不依赖 `CUP_ANALYZER_CUP`；国家队原赛事级流程使用 **`CUP_ANALYZER_CUP`**。`crawlerCustomRank.js`、`crawlerXG.js` 等仍使用 **`backend-server/config/wudaconfig.js`**。
 
 ---
 
