@@ -1090,6 +1090,15 @@
   },
   "injured": [
     {
+      "number": "9",
+      "name": "多夫比克",
+      "reason": "受伤",
+      "reasonClass": "reason_injured",
+      "personId": "219512",
+      "status": "injured",
+      "source": "dongqiudi"
+    },
+    {
       "number": "7",
       "name": "奥尔索利尼",
       "reason": "受伤",
@@ -1126,17 +1135,7 @@
       "source": "dongqiudi"
     }
   ],
-  "doubtful": [
-    {
-      "number": "33",
-      "name": "胡安-米兰达",
-      "reason": "待定",
-      "reasonClass": "reason_doubtful",
-      "personId": "411295",
-      "status": "doubtful",
-      "source": "dongqiudi"
-    }
-  ],
+  "doubtful": [],
   "sourceFiles": {
     "squad": "C:\\www\\newFoot-master\\cup-analyzer\\serieA\\squad-final\\博洛尼亚.md",
     "rawPlayers": "C:\\www\\newFoot-master\\cup-analyzer\\crawler-server\\output\\player_center\\185.json",

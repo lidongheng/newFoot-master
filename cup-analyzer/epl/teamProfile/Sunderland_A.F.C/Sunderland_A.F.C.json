@@ -1224,29 +1224,11 @@
       "source": "dongqiudi"
     },
     {
-      "number": "18",
-      "name": "伊西多尔",
-      "reason": "受伤",
-      "reasonClass": "reason_injured",
-      "personId": "403128",
-      "status": "injured",
-      "source": "dongqiudi"
-    },
-    {
       "number": "14",
       "name": "蒙德尔",
       "reason": "受伤",
       "reasonClass": "reason_injured",
       "personId": "527737",
-      "status": "injured",
-      "source": "dongqiudi"
-    },
-    {
-      "number": "27",
-      "name": "萨迪基",
-      "reason": "受伤",
-      "reasonClass": "reason_injured",
-      "personId": "778923",
       "status": "injured",
       "source": "dongqiudi"
     },
@@ -1260,7 +1242,26 @@
       "source": "dongqiudi"
     }
   ],
-  "doubtful": [],
+  "doubtful": [
+    {
+      "number": "18",
+      "name": "伊西多尔",
+      "reason": "待定",
+      "reasonClass": "reason_doubtful",
+      "personId": "403128",
+      "status": "doubtful",
+      "source": "dongqiudi"
+    },
+    {
+      "number": "27",
+      "name": "萨迪基",
+      "reason": "待定",
+      "reasonClass": "reason_doubtful",
+      "personId": "778923",
+      "status": "doubtful",
+      "source": "dongqiudi"
+    }
+  ],
   "sourceFiles": {
     "squad": "C:\\www\\newFoot-master\\cup-analyzer\\epl\\squad-final\\桑德兰.md",
     "rawPlayers": "C:\\www\\newFoot-master\\cup-analyzer\\crawler-server\\output\\player_center\\65.json",

@@ -1104,15 +1104,6 @@
       "source": "dongqiudi"
     },
     {
-      "number": "31",
-      "name": "马塔诺维奇",
-      "reason": "受伤",
-      "reasonClass": "reason_injured",
-      "personId": "588149",
-      "status": "injured",
-      "source": "dongqiudi"
-    },
-    {
       "number": "7",
       "name": "舍尔汉特",
       "reason": "受伤",
@@ -1120,9 +1111,28 @@
       "personId": "654798",
       "status": "injured",
       "source": "dongqiudi"
+    },
+    {
+      "number": "",
+      "name": "本-费尔哈特",
+      "reason": "受伤",
+      "reasonClass": "reason_injured",
+      "personId": "836165",
+      "status": "injured",
+      "source": "dongqiudi"
     }
   ],
-  "doubtful": [],
+  "doubtful": [
+    {
+      "number": "31",
+      "name": "马塔诺维奇",
+      "reason": "待定",
+      "reasonClass": "reason_doubtful",
+      "personId": "588149",
+      "status": "doubtful",
+      "source": "dongqiudi"
+    }
+  ],
   "sourceFiles": {
     "squad": "C:\\www\\newFoot-master\\cup-analyzer\\bundesliga\\squad-final\\弗赖堡.md",
     "rawPlayers": "C:\\www\\newFoot-master\\cup-analyzer\\crawler-server\\output\\player_center\\172.json",

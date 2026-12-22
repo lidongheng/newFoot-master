@@ -37,6 +37,22 @@ test('预测替补标题9人、正文10人时包含最后一人，空名单仍�
   assert.throws(() => buildSide(club, actual), /名单不完整/);
 });
 
+test('无号球员分别计入名单，只有号码的球员仍按号比对', (t) => {
+  const club = team('甲');
+  const warnings = t.mock.method(console, 'warn', () => {});
+  club.sections.predictedSubstitutes = '### 预测替补（3人）：\n前锋：27-甲(ST)、德托马斯(ST，74)、乙(ST)';
+  const result = buildSide(club, {
+    formation: '4-4-2', positions: Array(11).fill('CM'),
+    starting: eleven.map((number) => ({ number })),
+    subs: [{ number: 27, name: '' }, { number: null, name: '丙' }],
+  });
+  assert.equal(warnings.mock.callCount(), 0);
+  assert.match(result.substitutes, /实际替补（2人）：\n其他：27号、丙/);
+  assert.match(result.summary, /预测无球衣号，无法按号比对：德托马斯\(ST，74\)、乙\(ST\)/);
+  assert.match(result.summary, /实际无球衣号，无法按号比对：丙/);
+  assert.match(result.summary, /替补替换 0 处\*\*[\s\S]*共涉及 0 名球员/);
+});
+
 function page(home, bench) {
   function side(label, numbers, starter) {
     const items = numbers.map((n) => {
@@ -96,6 +112,9 @@ test('单场命令按队内号码比对，重复执行和失败时保护报告',
   assert.match(home.summary, /首发替换 1 处[\s\S]*替补替换 1 处，额外新增 1 人[\s\S]*共涉及 3 名/);
   assert.match(away.lineup, /4-3-3\)：\n1-乙1/);
   assert.match(away.summary, /首发替换 0 处[\s\S]*额外减少 1 人/);
+  data = page(eleven, ['', 27]).replace('<a>球探27</a>', '');
+  await run('1');
+  assert.match(JSON.parse(fs.readFileSync(json, 'utf8')).actualLineups.home.substitutes, /其他：球探、27号/);
   data = page([...eleven].reverse(), [13, 12]);
   await run('2');
   const before = [json, md].map((file) => fs.readFileSync(file, 'utf8'));
@@ -108,7 +127,8 @@ test('单场命令按队内号码比对，重复执行和失败时保护报告',
     [page(eleven.slice(1), [12]), /首发应为11人/],
     [page(eleven, []), /替补名单未公布/],
     [page(eleven, [1]), /号码重复|球衣号重复/],
-    [page(eleven, ['']), /球衣号缺失/],
+    [page(eleven, ['']).replace('<a>球探</a>', ''), /球衣号缺失/],
+    [page(eleven, ['x']), /球衣号缺失或无效/],
     [data.replace('/2.html', '/3.html'), /客队球探球队序号/],
   ]) {
     data = html;

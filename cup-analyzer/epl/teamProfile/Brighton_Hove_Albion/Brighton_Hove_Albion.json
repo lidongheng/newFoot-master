@@ -1244,6 +1244,15 @@
   },
   "injured": [
     {
+      "number": "5",
+      "name": "邓克",
+      "reason": "受伤",
+      "reasonClass": "reason_injured",
+      "personId": "85002",
+      "status": "injured",
+      "source": "dongqiudi"
+    },
+    {
       "number": "7",
       "name": "三笘薰",
       "reason": "受伤",
@@ -1262,7 +1271,17 @@
       "source": "dongqiudi"
     }
   ],
-  "doubtful": [],
+  "doubtful": [
+    {
+      "number": "4",
+      "name": "斯特鲁伊克",
+      "reason": "待定",
+      "reasonClass": "reason_doubtful",
+      "personId": "259324",
+      "status": "doubtful",
+      "source": "dongqiudi"
+    }
+  ],
   "sourceFiles": {
     "squad": "C:\\www\\newFoot-master\\cup-analyzer\\epl\\squad-final\\布莱顿.md",
     "rawPlayers": "C:\\www\\newFoot-master\\cup-analyzer\\crawler-server\\output\\player_center\\60.json",

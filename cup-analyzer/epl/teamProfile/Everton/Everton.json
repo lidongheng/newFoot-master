@@ -983,7 +983,17 @@
     ]
   },
   "injured": [],
-  "doubtful": [],
+  "doubtful": [
+    {
+      "number": "30",
+      "name": "哈克尼",
+      "reason": "待定",
+      "reasonClass": "reason_doubtful",
+      "personId": "476177",
+      "status": "doubtful",
+      "source": "dongqiudi"
+    }
+  ],
   "sourceFiles": {
     "squad": "C:\\www\\newFoot-master\\cup-analyzer\\epl\\squad-final\\埃弗顿.md",
     "rawPlayers": "C:\\www\\newFoot-master\\cup-analyzer\\crawler-server\\output\\player_center\\31.json",

@@ -1037,15 +1037,6 @@
   },
   "injured": [
     {
-      "number": "11",
-      "name": "卢克曼",
-      "reason": "受伤",
-      "reasonClass": "reason_injured",
-      "personId": "252348",
-      "status": "injured",
-      "source": "dongqiudi"
-    },
-    {
       "number": "10",
       "name": "巴埃纳",
       "reason": "受伤",
@@ -1062,18 +1053,19 @@
       "personId": "450487",
       "status": "injured",
       "source": "dongqiudi"
-    },
+    }
+  ],
+  "doubtful": [
     {
       "number": "19",
       "name": "胡利安-阿尔瓦雷斯",
-      "reason": "受伤",
-      "reasonClass": "reason_injured",
+      "reason": "待定",
+      "reasonClass": "reason_doubtful",
       "personId": "456786",
-      "status": "injured",
+      "status": "doubtful",
       "source": "dongqiudi"
     }
   ],
-  "doubtful": [],
   "sourceFiles": {
     "squad": "C:\\www\\newFoot-master\\cup-analyzer\\laLiga\\squad-final\\马德里竞技.md",
     "rawPlayers": "C:\\www\\newFoot-master\\cup-analyzer\\crawler-server\\output\\player_center\\109.json",

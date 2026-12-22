@@ -1066,20 +1066,29 @@
   },
   "injured": [
     {
-      "number": "22",
-      "name": "鲁文-桑切斯",
-      "reason": "受伤",
-      "reasonClass": "reason_injured",
-      "personId": "44570",
-      "status": "injured",
-      "source": "dongqiudi"
-    },
-    {
       "number": "18",
       "name": "勒马尔",
       "reason": "受伤",
       "reasonClass": "reason_injured",
       "personId": "135964",
+      "status": "injured",
+      "source": "dongqiudi"
+    },
+    {
+      "number": "7",
+      "name": "亚戈-圣地亚哥",
+      "reason": "受伤",
+      "reasonClass": "reason_injured",
+      "personId": "665281",
+      "status": "injured",
+      "source": "dongqiudi"
+    },
+    {
+      "number": "32",
+      "name": "博阿亚尔",
+      "reason": "受伤",
+      "reasonClass": "reason_injured",
+      "personId": "828455",
       "status": "injured",
       "source": "dongqiudi"
     },
@@ -1102,26 +1111,7 @@
       "source": "dongqiudi"
     }
   ],
-  "doubtful": [
-    {
-      "number": "6",
-      "name": "比加斯",
-      "reason": "待定",
-      "reasonClass": "reason_doubtful",
-      "personId": "96719",
-      "status": "doubtful",
-      "source": "dongqiudi"
-    },
-    {
-      "number": "12",
-      "name": "贡萨洛-比利亚尔",
-      "reason": "待定",
-      "reasonClass": "reason_doubtful",
-      "personId": "232231",
-      "status": "doubtful",
-      "source": "dongqiudi"
-    }
-  ],
+  "doubtful": [],
   "sourceFiles": {
     "squad": "C:\\www\\newFoot-master\\cup-analyzer\\laLiga\\squad-final\\埃尔切.md",
     "rawPlayers": "C:\\www\\newFoot-master\\cup-analyzer\\crawler-server\\output\\player_center\\126.json",

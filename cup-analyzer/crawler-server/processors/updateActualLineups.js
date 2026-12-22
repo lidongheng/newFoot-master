@@ -10,6 +10,7 @@ const { parseArgs, updateReport } = require('./leagueBlackHorseIndex');
 function validateNumbers(players, label) {
   const seen = new Set();
   for (const { number } of players) {
+    if (number === null) continue;
     if (!Number.isSafeInteger(number) || number <= 0) throw new Error(label + '球衣号缺失或无效');
     if (seen.has(number)) throw new Error(label + '球衣号重复：' + number);
     seen.add(number);
@@ -32,8 +33,10 @@ function readSide($, side, teamId) {
   function players(selector, numberSelector) {
     return $('#matchBox2 ' + selector).toArray().map((node) => {
       const raw = $(node).find(numberSelector).first().text().trim();
+      const name = $(node).find('.name a').first().text().trim();
+      if (!raw && name) return { number: null, name };
       if (!/^\d+$/.test(raw)) throw new Error(label + '球衣号缺失或无效：' + raw);
-      return { number: Number(raw), name: $(node).find('.name a').first().text().trim() };
+      return { number: Number(raw), name };
     });
   }
 
@@ -64,17 +67,20 @@ async function fetchLineups(match) {
 function readPlayers(section, label) {
   if (!section) throw new Error('缺少' + label);
   const players = [];
-  for (const [detail, number, name, info] of section.matchAll(/(\d+)-([^()、，/\n]+)\(([^()\n]*)\)/g)) {
-    players.push({ number: Number(number), name, detail, fields: info.split('，') });
+  // 号码可缺省，排除阵型标题和位置分组，避免将它们计为球员。
+  const pattern = /(?:^|[：、，/])[ \t]*((?:(\d+)-)?([^#()：、，/\r\n]+)\(([^()\n]*)\))(?!：)/gm;
+  for (const [, detail, number, name, info] of section.matchAll(pattern)) {
+    players.push({ number: number === undefined ? null : Number(number), name, detail, fields: info.split('，') });
   }
   validateNumbers(players, label);
   return players;
 }
 
 function formatPlayer(player, roster, position) {
+  if (player.number === null) return { number: null, detail: player.name };
   const profile = roster.get(player.number);
   if (!profile) {
-    if (!player.name) throw new Error(player.number + '号未收录且球探缺少姓名');
+    if (!player.name) return { number: player.number, detail: player.number + '号' };
     return { number: player.number, detail: player.number + '-' + player.name };
   }
   if (!position) return profile;
@@ -105,7 +111,8 @@ function formatBench(subs) {
 }
 
 function compare(label, predicted, actual, involved) {
-  const only = (left, right) => left.filter((p) => !right.some((q) => q.number === p.number));
+  // 无号球员保留在名单中，不参与号码匹配或替换统计。
+  const only = (left, right) => left.filter((p) => p.number !== null && !right.some((q) => q.number === p.number));
   const missing = only(predicted, actual);
   const added = only(actual, predicted);
   // 不根据名单顺序推断谁替换了谁，跨首发和替补的同一号码只计一人。
@@ -115,6 +122,10 @@ function compare(label, predicted, actual, involved) {
   if (delta > 0) title += '，额外新增 ' + delta + ' 人';
   if (delta < 0) title += '，额外减少 ' + -delta + ' 人';
   const lines = ['**' + title + '**'];
+  for (const [source, players] of [['预测', predicted], ['实际', actual]]) {
+    const unnumbered = players.filter((p) => p.number === null);
+    if (unnumbered.length) lines.push('- ' + source + '无球衣号，无法按号比对：' + unnumbered.map((p) => p.detail).join('、'));
+  }
   for (const [prefix, players] of [['预测有、实际无', missing], ['实际有、预测无', added]]) {
     if (!players.length) continue;
     players.forEach((player) => involved.add(player.number));
@@ -126,7 +137,7 @@ function compare(label, predicted, actual, involved) {
 function buildSide(team, actual) {
   const { sections, name } = team;
   const profiles = readPlayers(sections.roster, name + '大名单');
-  const roster = new Map(profiles.map((p) => [p.number, p]));
+  const roster = new Map(profiles.filter((p) => p.number !== null).map((p) => [p.number, p]));
   const predicted = readPlayers(sections.predictedLineup, name + '预测首发');
   const bench = readPlayers(sections.predictedSubstitutes, name + '预测替补');
   if (!predicted.length || !bench.length) {

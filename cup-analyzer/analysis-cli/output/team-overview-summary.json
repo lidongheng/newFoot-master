@@ -1,509 +1,534 @@
 {
-  "league": "eredivisie",
+  "league": "laLiga",
   "season": "2026-2027",
   "scope": "沿用现有报告；画像文案与关键指标可能来自不同统计范围，均不重算。",
   "sources": [
     {
-      "file": "C:\\www\\newFoot-master\\cup-analyzer\\eredivisie\\data\\球队概览球员关联.json",
-      "sources": {
-        "234": "阿尔克马尔本地球队画像、懂球帝名单及球探逐场名单",
-        "237": "乌德勒支本地球队画像、懂球帝名单及球探逐场名单",
-        "273": "鹿特丹斯巴达本地球队画像与球探逐场名单用于核对身份，球衣号采用 https://www.fotmob.com/teams/8614/squad/sparta-rotterdam 的阵容快照，并与 https://www.doelpunten.nl/competities/eredivisie/club/sparta-rotterdam 交叉核对",
-        "279": "特尔斯达本地球队画像、懂球帝名单及球探逐场名单，玛尔塔另核对 https://theanalyst.com/players/6590/arjany-martha"
-      }
+      "file": "C:\\www\\newFoot-master\\cup-analyzer\\laLiga\\teamAgent\\xG告诉我们的故事.html",
+      "description": "西甲（laLiga） · 2026-2027；数据来源：leagueRanking/26-27/teams 下的 standings、averageXg、averageShots、goalsMinusXg JSON。指标直接引用源值；统计范围及有效场次以源榜单为准。总亚盘排名、总亚盘赢盘率（%）直接读取 data/l31.js 的 TotalPanLu 下标 0、10；总大小盘排名、大球率（%）直接读取 data/bs31.js 的 TotalBs 下标 0、6，通过下标 1 的球队ID关联。四列沿用本地源文件的总盘统计范围，不随轮次、日期或阶段筛选重算；杯赛源总盘可能包含资格赛，不代表仅正赛范围。"
     },
     {
-      "file": "C:\\www\\newFoot-master\\cup-analyzer\\eredivisie\\teamAgent\\xG告诉我们的故事.html",
-      "description": "荷甲（eredivisie） · 2026-2027；数据来源：leagueRanking/26-27/teams 下的 standings、averageXg、averageShots、goalsMinusXg JSON。指标直接引用源值；统计范围及有效场次以源榜单为准。总亚盘排名、总亚盘赢盘率（%）直接读取 data/l16.js 的 TotalPanLu 下标 0、10；总大小盘排名、大球率（%）直接读取 data/bs16.js 的 TotalBs 下标 0、6，通过下标 1 的球队ID关联。四列沿用本地源文件的总盘统计范围，不随轮次、日期或阶段筛选重算；杯赛源总盘可能包含资格赛，不代表仅正赛范围。"
+      "file": "C:\\www\\newFoot-master\\cup-analyzer\\laLiga\\teamAgent\\球队战力.html",
+      "description": "西甲（laLiga） · 2026-2027；数据来源：leagueRanking/26-27/teams 下的 standings、homeStandings、totalMarketValue JSON。指标直接引用源值；统计范围及有效场次以源榜单为准。积分排名沿用总积分榜；胜场、主场胜场按数量降序排名，同值并列（1、1、3）。球队总身价排名及总身价（万）直接引用 totalMarketValue JSON，源值为 null 时显示缺失。"
     },
     {
-      "file": "C:\\www\\newFoot-master\\cup-analyzer\\eredivisie\\teamAgent\\球队战力.html",
-      "description": "荷甲（eredivisie） · 2026-2027；数据来源：leagueRanking/26-27/teams 下的 standings、homeStandings、totalMarketValue JSON。指标直接引用源值；统计范围及有效场次以源榜单为准。积分排名沿用总积分榜；胜场、主场胜场按数量降序排名，同值并列（1、1、3）。球队总身价排名及总身价（万）直接引用 totalMarketValue JSON，源值为 null 时显示缺失。"
+      "file": "C:\\www\\newFoot-master\\cup-analyzer\\laLiga\\teamAgent\\赛程难度排行榜.html",
+      "description": "laLiga · 2026-2027；统计时刻：北京时间2026/12/22 10:46:49。每队取状态为0、开赛时间晚于统计时刻的最近5场联赛比赛。赛程来源：data/s31.js；对手排名来源：leagueRanking/26-27/teams/standings/standings.json。难度值＝所选对手总积分榜名次之和÷实际比赛数，值越低越凶险、排名越靠前。同值并列；不足指定场数时按实际场数计算，无未来比赛者不计算难度和排名并置于表尾。平均排名显示两位小数，排序使用未舍入值。"
     },
     {
-      "file": "C:\\www\\newFoot-master\\cup-analyzer\\eredivisie\\teamAgent\\赛程难度排行榜.html",
-      "description": "eredivisie · 2026-2027；统计时刻：北京时间2026/12/12 16:17:38。每队取状态为0、开赛时间晚于统计时刻的最近5场联赛比赛。赛程来源：data/s16.js；对手排名来源：leagueRanking/26-27/teams/standings/standings.json。难度值＝所选对手总积分榜名次之和÷实际比赛数，值越低越凶险、排名越靠前。同值并列；不足指定场数时按实际场数计算，无未来比赛者不计算难度和排名并置于表尾。平均排名显示两位小数，排序使用未舍入值。"
-    },
-    {
-      "file": "C:\\www\\newFoot-master\\cup-analyzer\\eredivisie\\data\\冠军赔率.json",
-      "league": "eredivisie",
+      "file": "C:\\www\\newFoot-master\\cup-analyzer\\laLiga\\data\\冠军赔率.json",
+      "league": "laLiga",
       "market": "winner",
       "season": "2026/27",
-      "collectedAt": "2026-12-12",
+      "collectedAt": "2026-11-29",
       "collectionTimezone": "Asia/Shanghai",
       "oddsFormat": "decimal",
-      "oddsBasis": "Betfans 转录的 bet365 荷甲全季冠军市场报价，十进制赔率，含本金。",
-      "quoteTimeNote": "2026-12-09（来源赔率表标注，未注明具体时刻或时区）。",
-      "sourceUrl": "https://betfans.nl/blog/eredivisie-kampioen-odds/",
+      "oddsBasis": "Sky Bet 单一博彩公司页面报价，分数赔率按“分子 ÷ 分母 + 1”换算为含本金的十进制赔率，保留两位小数；不代表跨公司最高赔率。",
+      "quoteTimeNote": "来源页面未提供报价更新时间，以下为本次联网取得的页面快照。",
+      "sourceUrl": "https://skybet.com/football/spanish-la-liga/outright-winner/mwe-930.384993628",
       "notes": [
-        "覆盖本地赛程全部 18 队。采集日期与来源报价日期分别记录。"
+        "采集日期不等于报价日期；各公司报价可能不同步，以下保留来源报价，不视为市场共识。"
       ]
     },
     {
-      "file": "C:\\www\\newFoot-master\\cup-analyzer\\eredivisie\\data\\降级赔率.json",
-      "league": "eredivisie",
+      "file": "C:\\www\\newFoot-master\\cup-analyzer\\laLiga\\data\\降级赔率.json",
+      "league": "laLiga",
       "market": "relegation",
       "season": "2026/27",
-      "collectedAt": "2026-12-12",
+      "collectedAt": "2026-11-29",
       "collectionTimezone": "Asia/Shanghai",
       "oddsFormat": "decimal",
-      "oddsBasis": "Statz 的 Best price 栏所列降级市场报价，十进制赔率，含本金。",
-      "quoteTimeNote": "2026-12-10（Statz 页面标注的更新日期，未注明具体时刻或时区）。",
-      "sourceUrl": "https://statz.ai/projections/outrights/eredivisie/relegation",
+      "oddsBasis": "Sky Bet 单一博彩公司页面报价，分数赔率按“分子 ÷ 分母 + 1”换算为含本金的十进制赔率，保留两位小数；不代表跨公司最高赔率。",
+      "quoteTimeNote": "来源页面未提供报价更新时间，以下为本次联网取得的页面快照。",
+      "sourceUrl": "https://skybet.com/football/spanish-la-liga/to-be-relegated/mwe-930.384993636",
       "notes": [
-        "埃因霍温、阿贾克斯、特温特的市场报价栏为空。排序范围为有报价的 15 队。",
-        "来源未逐一注明各公司的附加赛结算规则，按原站降级市场记录。"
+        "采集日期不等于报价日期；各公司报价可能不同步，以下保留来源报价，不视为市场共识。"
       ]
     }
   ],
   "results": [
     {
-      "team": "威廉二世",
-      "teamId": "225",
+      "team": "皇家马德里",
+      "teamId": "82",
       "status": "generated",
       "files": [
-        "C:\\www\\newFoot-master\\cup-analyzer\\eredivisie\\teamAgent\\Willem_II\\球队概览.md",
-        "C:\\www\\newFoot-master\\cup-analyzer\\eredivisie\\teamAgent\\Willem_II\\球队概览.html"
+        "C:\\www\\newFoot-master\\cup-analyzer\\laLiga\\teamAgent\\Real_Madrid\\球队概览.md",
+        "C:\\www\\newFoot-master\\cup-analyzer\\laLiga\\teamAgent\\Real_Madrid\\球队概览.html"
       ],
       "sources": [
         {
-          "file": "C:\\www\\newFoot-master\\cup-analyzer\\eredivisie\\teamAgent\\Willem_II\\关键球员不首发时球队的表现.html",
-          "description": "威廉二世 · eredivisie · 2026-2027；统计范围：本赛季本地赛程全部已完赛比赛。关键球员取同范围 players 榜 goals、assists、tackles、clearances、successfulPasses、headersWon、interceptions、shotsBlocked 的本队正数最高值，最高值为0的指标不选人，跨队球员按本队期间拆分；正数最高值并列全取，同一球员合并指标。进球沿用 Goal＋Penalty、不含乌龙的榜单口径；headersWon 为争顶成功次数。球队比分取赛程，首发取比赛 lineup.json 的11人名单；不首发包含替补及未出场。球衣号按球员ID取逐场统计或首发、替补名单中的号码，缺失或冲突显示“-”。共15场，首发可判定8场，未知7场。胜3分、平1分、负0分；场次为0表示该组没有可统计比赛。两组样本量可能不同，表格只描述比赛结果，不推断因果。数据缺口：抢断：埃斯东克（333321）缺少本队有效数据，未参与最高值选择；解围次数：埃斯东克（333321）缺少本队有效数据，未参与最高值选择；传球成功次数：埃斯东克（333321）缺少本队有效数据，未参与最高值选择；争顶成功：埃斯东克（333321）缺少本队有效数据，未参与最高值选择；拦截：埃斯东克（333321）缺少本队有效数据，未参与最高值选择；封堵：埃斯东克（333321）缺少本队有效数据，未参与最高值选择；2026-12-05 23:30 C:\\www\\newFoot-master\\cup-analyzer\\eredivisie\\teamAgent\\Willem_II\\basicData\\26-27\\2996232\\lineup.json：homeStarting缺少有效的11人首发；未纳入首发/不首发统计；2026-11-28 03:00 C:\\www\\newFoot-master\\cup-analyzer\\eredivisie\\teamAgent\\Groningen\\basicData\\26-27\\2996219\\lineup.json：guestStarting缺少有效的11人首发；未纳入首发/不首发统计；2026-11-22 19:15 C:\\www\\newFoot-master\\cup-analyzer\\eredivisie\\teamAgent\\FC_Twente_Enschede\\basicData\\26-27\\2996213\\lineup.json：guestStarting缺少有效的11人首发；未纳入首发/不首发统计；2026-09-06 03:00 C:\\www\\newFoot-master\\cup-analyzer\\eredivisie\\teamAgent\\Willem_II\\basicData\\26-27\\2996138\\lineup.json：homeStarting缺少有效的11人首发；未纳入首发/不首发统计；2026-08-30 20:30 C:\\www\\newFoot-master\\cup-analyzer\\eredivisie\\teamAgent\\Willem_II\\basicData\\26-27\\2996131\\lineup.json：homeStarting缺少有效的11人首发；未纳入首发/不首发统计；2026-08-15 22:30 C:\\www\\newFoot-master\\cup-analyzer\\eredivisie\\teamAgent\\Willem_II\\basicData\\26-27\\2996108\\lineup.json：homeStarting缺少有效的11人首发；未纳入首发/不首发统计；2026-08-09 00:45 C:\\www\\newFoot-master\\cup-analyzer\\eredivisie\\teamAgent\\Go_Ahead_Eagles\\basicData\\26-27\\2996100\\lineup.json：guestStarting缺少有效的11人首发；未纳入首发/不首发统计。"
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\laLiga\\teamAgent\\Real_Madrid\\关键球员不首发时球队的表现.html",
+          "description": "皇家马德里 · laLiga · 2026-2027；统计范围：本赛季本地赛程全部已完赛比赛。关键球员取同范围 players 榜 goals、assists、tackles、clearances、successfulPasses、headersWon、interceptions、shotsBlocked 的本队正数最高值，最高值为0的指标不选人，跨队球员按本队期间拆分；正数最高值并列全取，同一球员合并指标。进球沿用 Goal＋Penalty、不含乌龙的榜单口径；headersWon 为争顶成功次数。球队比分取赛程，首发取比赛 lineup.json 的11人名单；不首发包含替补及未出场。球衣号按球员ID取逐场统计或首发、替补名单中的号码，缺失或冲突显示“-”。共18场，首发可判定18场，未知0场。胜3分、平1分、负0分；场次为0表示该组没有可统计比赛。两组样本量可能不同，表格只描述比赛结果，不推断因果。"
         },
         {
-          "file": "C:\\www\\newFoot-master\\cup-analyzer\\eredivisie\\teamAgent\\Willem_II\\球队未来一个月赛程.html",
-          "description": "威廉二世 · eredivisie · 2026-2027；来源：../../teamProfile/Willem_II/Willem_II.json。基准比赛时间（matchTime）：2026-12-13 21:30:00；截止时间：2027-01-12 21:30:00，均为北京时间。本场距上一场：190小时。展示最近3场已完赛、本场及之后30天内（含截止时刻）的全部赛事，共6场。按开球时间排序，间隔为距上一场开球的小时数；最早一场无上一场记录，间隔和等级留空。危险：≤66小时；警告：>66且≤92小时；良好：>92且≤120小时；一周一赛：>120小时。小时数最多显示两位小数。连续三场首尾≤144小时标6天3场，>144且≤168小时标7天3场，备注写在第三场，重叠窗口分别保留。"
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\laLiga\\teamAgent\\Real_Madrid\\球队未来一个月赛程.html",
+          "description": "皇家马德里 · laLiga · 2026-2027；来源：../../teamProfile/Real_Madrid/Real_Madrid.json。基准比赛时间（matchTime）：2026-12-21 04:00:00；截止时间：2027-01-20 04:00:00，均为北京时间。本场距上一场：72小时。展示最近3场已完赛、本场及之后30天内（含截止时刻）的全部赛事，共8场。按开球时间排序，间隔为距上一场开球的小时数；最早一场无上一场记录，间隔和等级留空。危险：≤66小时；警告：>66且≤92小时；良好：>92且≤120小时；一周一赛：>120小时。小时数最多显示两位小数。连续三场首尾≤144小时标6天3场，>144且≤168小时标7天3场，备注写在第三场，重叠窗口分别保留。"
         },
         {
-          "file": "C:\\www\\newFoot-master\\cup-analyzer\\eredivisie\\teamProfile\\Willem_II\\Willem_II.json"
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\laLiga\\teamProfile\\Real_Madrid\\Real_Madrid.json"
         },
         {
-          "file": "C:\\www\\newFoot-master\\cup-analyzer\\eredivisie\\teamProfile\\Willem_II\\威廉二世.md"
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\laLiga\\teamProfile\\Real_Madrid\\皇家马德里.md"
         }
       ]
     },
     {
-      "team": "阿尔克马尔",
-      "teamId": "234",
+      "team": "巴塞罗那",
+      "teamId": "84",
       "status": "generated",
       "files": [
-        "C:\\www\\newFoot-master\\cup-analyzer\\eredivisie\\teamAgent\\AZ_Alkmaar\\球队概览.md",
-        "C:\\www\\newFoot-master\\cup-analyzer\\eredivisie\\teamAgent\\AZ_Alkmaar\\球队概览.html"
+        "C:\\www\\newFoot-master\\cup-analyzer\\laLiga\\teamAgent\\Barcelona\\球队概览.md",
+        "C:\\www\\newFoot-master\\cup-analyzer\\laLiga\\teamAgent\\Barcelona\\球队概览.html"
       ],
       "sources": [
         {
-          "file": "C:\\www\\newFoot-master\\cup-analyzer\\eredivisie\\teamAgent\\AZ_Alkmaar\\关键球员不首发时球队的表现.html",
-          "description": "阿尔克马尔 · eredivisie · 2026-2027；统计范围：本赛季本地赛程全部已完赛比赛。关键球员取同范围 players 榜 goals、assists、tackles、clearances、successfulPasses、headersWon、interceptions、shotsBlocked 的本队正数最高值，最高值为0的指标不选人，跨队球员按本队期间拆分；正数最高值并列全取，同一球员合并指标。进球沿用 Goal＋Penalty、不含乌龙的榜单口径；headersWon 为争顶成功次数。球队比分取赛程，首发取比赛 lineup.json 的11人名单；不首发包含替补及未出场。球衣号按球员ID取逐场统计或首发、替补名单中的号码，缺失或冲突显示“-”。共15场，首发可判定15场，未知0场。胜3分、平1分、负0分；场次为0表示该组没有可统计比赛。两组样本量可能不同，表格只描述比赛结果，不推断因果。"
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\laLiga\\teamAgent\\Barcelona\\关键球员不首发时球队的表现.html",
+          "description": "巴塞罗那 · laLiga · 2026-2027；统计范围：本赛季本地赛程全部已完赛比赛。关键球员取同范围 players 榜 goals、assists、tackles、clearances、successfulPasses、headersWon、interceptions、shotsBlocked 的本队正数最高值，最高值为0的指标不选人，跨队球员按本队期间拆分；正数最高值并列全取，同一球员合并指标。进球沿用 Goal＋Penalty、不含乌龙的榜单口径；headersWon 为争顶成功次数。球队比分取赛程，首发取比赛 lineup.json 的11人名单；不首发包含替补及未出场。球衣号按球员ID取逐场统计或首发、替补名单中的号码，缺失或冲突显示“-”。共18场，首发可判定18场，未知0场。胜3分、平1分、负0分；场次为0表示该组没有可统计比赛。两组样本量可能不同，表格只描述比赛结果，不推断因果。"
         },
         {
-          "file": "C:\\www\\newFoot-master\\cup-analyzer\\eredivisie\\teamAgent\\AZ_Alkmaar\\球队未来一个月赛程.html",
-          "description": "阿尔克马尔 · eredivisie · 2026-2027；来源：../../teamProfile/AZ_Alkmaar/AZ_Alkmaar.json。基准比赛时间（matchTime）：2026-12-13 23:45:00；截止时间：2027-01-12 23:45:00，均为北京时间。本场距上一场：70小时。展示最近3场已完赛、本场及之后30天内（含截止时刻）的全部赛事，共7场。按开球时间排序，间隔为距上一场开球的小时数；最早一场无上一场记录，间隔和等级留空。危险：≤66小时；警告：>66且≤92小时；良好：>92且≤120小时；一周一赛：>120小时。小时数最多显示两位小数。连续三场首尾≤144小时标6天3场，>144且≤168小时标7天3场，备注写在第三场，重叠窗口分别保留。"
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\laLiga\\teamAgent\\Barcelona\\球队未来一个月赛程.html",
+          "description": "巴塞罗那 · laLiga · 2026-2027；来源：../../teamProfile/Barcelona/Barcelona.json。基准比赛时间（matchTime）：2026-12-20 04:00:00；截止时间：2027-01-19 04:00:00，均为北京时间。本场距上一场：96小时。展示最近3场已完赛、本场及之后30天内（含截止时刻）的全部赛事，共7场。按开球时间排序，间隔为距上一场开球的小时数；最早一场无上一场记录，间隔和等级留空。危险：≤66小时；警告：>66且≤92小时；良好：>92且≤120小时；一周一赛：>120小时。小时数最多显示两位小数。连续三场首尾≤144小时标6天3场，>144且≤168小时标7天3场，备注写在第三场，重叠窗口分别保留。"
         },
         {
-          "file": "C:\\www\\newFoot-master\\cup-analyzer\\eredivisie\\teamProfile\\AZ_Alkmaar\\AZ_Alkmaar.json"
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\laLiga\\teamProfile\\Barcelona\\Barcelona.json"
         },
         {
-          "file": "C:\\www\\newFoot-master\\cup-analyzer\\eredivisie\\teamProfile\\AZ_Alkmaar\\阿尔克马尔.md"
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\laLiga\\teamProfile\\Barcelona\\巴塞罗那.md"
         }
       ]
     },
     {
-      "team": "海伦芬",
-      "teamId": "235",
+      "team": "塞维利亚",
+      "teamId": "86",
       "status": "generated",
       "files": [
-        "C:\\www\\newFoot-master\\cup-analyzer\\eredivisie\\teamAgent\\SC_Heerenveen\\球队概览.md",
-        "C:\\www\\newFoot-master\\cup-analyzer\\eredivisie\\teamAgent\\SC_Heerenveen\\球队概览.html"
+        "C:\\www\\newFoot-master\\cup-analyzer\\laLiga\\teamAgent\\Sevilla\\球队概览.md",
+        "C:\\www\\newFoot-master\\cup-analyzer\\laLiga\\teamAgent\\Sevilla\\球队概览.html"
       ],
       "sources": [
         {
-          "file": "C:\\www\\newFoot-master\\cup-analyzer\\eredivisie\\teamAgent\\SC_Heerenveen\\关键球员不首发时球队的表现.html",
-          "description": "海伦芬 · eredivisie · 2026-2027；统计范围：本赛季本地赛程全部已完赛比赛。关键球员取同范围 players 榜 goals、assists、tackles、clearances、successfulPasses、headersWon、interceptions、shotsBlocked 的本队正数最高值，最高值为0的指标不选人，跨队球员按本队期间拆分；正数最高值并列全取，同一球员合并指标。进球沿用 Goal＋Penalty、不含乌龙的榜单口径；headersWon 为争顶成功次数。球队比分取赛程，首发取比赛 lineup.json 的11人名单；不首发包含替补及未出场。球衣号按球员ID取逐场统计或首发、替补名单中的号码，缺失或冲突显示“-”。共15场，首发可判定14场，未知1场。胜3分、平1分、负0分；场次为0表示该组没有可统计比赛。两组样本量可能不同，表格只描述比赛结果，不推断因果。数据缺口：2026-11-29 21:30 C:\\www\\newFoot-master\\cup-analyzer\\eredivisie\\teamAgent\\Fortuna_Sittard\\basicData\\26-27\\2996222\\lineup.json：guestStarting缺少有效的11人首发；未纳入首发/不首发统计。"
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\laLiga\\teamAgent\\Sevilla\\关键球员不首发时球队的表现.html",
+          "description": "塞维利亚 · laLiga · 2026-2027；统计范围：本赛季本地赛程全部已完赛比赛。关键球员取同范围 players 榜 goals、assists、tackles、clearances、successfulPasses、headersWon、interceptions、shotsBlocked 的本队正数最高值，最高值为0的指标不选人，跨队球员按本队期间拆分；正数最高值并列全取，同一球员合并指标。进球沿用 Goal＋Penalty、不含乌龙的榜单口径；headersWon 为争顶成功次数。球队比分取赛程，首发取比赛 lineup.json 的11人名单；不首发包含替补及未出场。球衣号按球员ID取逐场统计或首发、替补名单中的号码，缺失或冲突显示“-”。共17场，首发可判定17场，未知0场。胜3分、平1分、负0分；场次为0表示该组没有可统计比赛。两组样本量可能不同，表格只描述比赛结果，不推断因果。"
         },
         {
-          "file": "C:\\www\\newFoot-master\\cup-analyzer\\eredivisie\\teamAgent\\SC_Heerenveen\\球队未来一个月赛程.html",
-          "description": "海伦芬 · eredivisie · 2026-2027；来源：../../teamProfile/SC_Heerenveen/SC_Heerenveen.json。基准比赛时间（matchTime）：2026-12-13 01:45:00；截止时间：2027-01-12 01:45:00，均为北京时间。本场距上一场：150.5小时。展示最近3场已完赛、本场及之后30天内（含截止时刻）的全部赛事，共6场。按开球时间排序，间隔为距上一场开球的小时数；最早一场无上一场记录，间隔和等级留空。危险：≤66小时；警告：>66且≤92小时；良好：>92且≤120小时；一周一赛：>120小时。小时数最多显示两位小数。连续三场首尾≤144小时标6天3场，>144且≤168小时标7天3场，备注写在第三场，重叠窗口分别保留。"
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\laLiga\\teamAgent\\Sevilla\\球队未来一个月赛程.html",
+          "description": "塞维利亚 · laLiga · 2026-2027；来源：../../teamProfile/Sevilla/Sevilla.json。基准比赛时间（matchTime）：2026-12-19 21:00:00；截止时间：2027-01-18 21:00:00，均为北京时间。本场距上一场：89小时。展示最近3场已完赛、本场及之后30天内（含截止时刻）的全部赛事，共7场。按开球时间排序，间隔为距上一场开球的小时数；最早一场无上一场记录，间隔和等级留空。危险：≤66小时；警告：>66且≤92小时；良好：>92且≤120小时；一周一赛：>120小时。小时数最多显示两位小数。连续三场首尾≤144小时标6天3场，>144且≤168小时标7天3场，备注写在第三场，重叠窗口分别保留。"
         },
         {
-          "file": "C:\\www\\newFoot-master\\cup-analyzer\\eredivisie\\teamProfile\\SC_Heerenveen\\SC_Heerenveen.json"
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\laLiga\\teamProfile\\Sevilla\\Sevilla.json"
         },
         {
-          "file": "C:\\www\\newFoot-master\\cup-analyzer\\eredivisie\\teamProfile\\SC_Heerenveen\\海伦芬.md"
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\laLiga\\teamProfile\\Sevilla\\塞维利亚.md"
         }
       ]
     },
     {
-      "team": "格罗宁根",
-      "teamId": "236",
+      "team": "巴伦西亚",
+      "teamId": "91",
       "status": "generated",
       "files": [
-        "C:\\www\\newFoot-master\\cup-analyzer\\eredivisie\\teamAgent\\Groningen\\球队概览.md",
-        "C:\\www\\newFoot-master\\cup-analyzer\\eredivisie\\teamAgent\\Groningen\\球队概览.html"
+        "C:\\www\\newFoot-master\\cup-analyzer\\laLiga\\teamAgent\\Valencia\\球队概览.md",
+        "C:\\www\\newFoot-master\\cup-analyzer\\laLiga\\teamAgent\\Valencia\\球队概览.html"
       ],
       "sources": [
         {
-          "file": "C:\\www\\newFoot-master\\cup-analyzer\\eredivisie\\teamAgent\\Groningen\\关键球员不首发时球队的表现.html",
-          "description": "格罗宁根 · eredivisie · 2026-2027；统计范围：本赛季本地赛程全部已完赛比赛。关键球员取同范围 players 榜 goals、assists、tackles、clearances、successfulPasses、headersWon、interceptions、shotsBlocked 的本队正数最高值，最高值为0的指标不选人，跨队球员按本队期间拆分；正数最高值并列全取，同一球员合并指标。进球沿用 Goal＋Penalty、不含乌龙的榜单口径；headersWon 为争顶成功次数。球队比分取赛程，首发取比赛 lineup.json 的11人名单；不首发包含替补及未出场。球衣号按球员ID取逐场统计或首发、替补名单中的号码，缺失或冲突显示“-”。共15场，首发可判定15场，未知0场。胜3分、平1分、负0分；场次为0表示该组没有可统计比赛。两组样本量可能不同，表格只描述比赛结果，不推断因果。"
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\laLiga\\teamAgent\\Valencia\\关键球员不首发时球队的表现.html",
+          "description": "巴伦西亚 · laLiga · 2026-2027；统计范围：本赛季本地赛程全部已完赛比赛。关键球员取同范围 players 榜 goals、assists、tackles、clearances、successfulPasses、headersWon、interceptions、shotsBlocked 的本队正数最高值，最高值为0的指标不选人，跨队球员按本队期间拆分；正数最高值并列全取，同一球员合并指标。进球沿用 Goal＋Penalty、不含乌龙的榜单口径；headersWon 为争顶成功次数。球队比分取赛程，首发取比赛 lineup.json 的11人名单；不首发包含替补及未出场。球衣号按球员ID取逐场统计或首发、替补名单中的号码，缺失或冲突显示“-”。共17场，首发可判定17场，未知0场。胜3分、平1分、负0分；场次为0表示该组没有可统计比赛。两组样本量可能不同，表格只描述比赛结果，不推断因果。"
         },
         {
-          "file": "C:\\www\\newFoot-master\\cup-analyzer\\eredivisie\\teamAgent\\Groningen\\球队未来一个月赛程.html",
-          "description": "格罗宁根 · eredivisie · 2026-2027；来源：../../teamProfile/Groningen/Groningen.json。基准比赛时间（matchTime）：2026-12-13 21:30:00；截止时间：2027-01-12 21:30:00，均为北京时间。本场距上一场：210.5小时。展示最近3场已完赛、本场及之后30天内（含截止时刻）的全部赛事，共6场。按开球时间排序，间隔为距上一场开球的小时数；最早一场无上一场记录，间隔和等级留空。危险：≤66小时；警告：>66且≤92小时；良好：>92且≤120小时；一周一赛：>120小时。小时数最多显示两位小数。连续三场首尾≤144小时标6天3场，>144且≤168小时标7天3场，备注写在第三场，重叠窗口分别保留。"
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\laLiga\\teamAgent\\Valencia\\球队未来一个月赛程.html",
+          "description": "巴伦西亚 · laLiga · 2026-2027；来源：../../teamProfile/Valencia/Valencia.json。基准比赛时间（matchTime）：2026-12-19 23:15:00；截止时间：2027-01-18 23:15:00，均为北京时间。本场距上一场：67.25小时。展示最近3场已完赛、本场及之后30天内（含截止时刻）的全部赛事，共7场。按开球时间排序，间隔为距上一场开球的小时数；最早一场无上一场记录，间隔和等级留空。危险：≤66小时；警告：>66且≤92小时；良好：>92且≤120小时；一周一赛：>120小时。小时数最多显示两位小数。连续三场首尾≤144小时标6天3场，>144且≤168小时标7天3场，备注写在第三场，重叠窗口分别保留。"
         },
         {
-          "file": "C:\\www\\newFoot-master\\cup-analyzer\\eredivisie\\teamProfile\\Groningen\\Groningen.json"
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\laLiga\\teamProfile\\Valencia\\Valencia.json"
         },
         {
-          "file": "C:\\www\\newFoot-master\\cup-analyzer\\eredivisie\\teamProfile\\Groningen\\格罗宁根.md"
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\laLiga\\teamProfile\\Valencia\\巴伦西亚.md"
         }
       ]
     },
     {
-      "team": "乌德勒支",
-      "teamId": "237",
-      "status": "generated",
-      "files": [
-        "C:\\www\\newFoot-master\\cup-analyzer\\eredivisie\\teamAgent\\FC_Utrecht\\球队概览.md",
-        "C:\\www\\newFoot-master\\cup-analyzer\\eredivisie\\teamAgent\\FC_Utrecht\\球队概览.html"
-      ],
+      "team": "毕尔巴鄂竞技",
+      "teamId": "92",
+      "status": "failed",
+      "reason": "球员129444缺少有效球衣号。",
       "sources": [
         {
-          "file": "C:\\www\\newFoot-master\\cup-analyzer\\eredivisie\\teamAgent\\FC_Utrecht\\关键球员不首发时球队的表现.html",
-          "description": "乌德勒支 · eredivisie · 2026-2027；统计范围：本赛季本地赛程全部已完赛比赛。关键球员取同范围 players 榜 goals、assists、tackles、clearances、successfulPasses、headersWon、interceptions、shotsBlocked 的本队正数最高值，最高值为0的指标不选人，跨队球员按本队期间拆分；正数最高值并列全取，同一球员合并指标。进球沿用 Goal＋Penalty、不含乌龙的榜单口径；headersWon 为争顶成功次数。球队比分取赛程，首发取比赛 lineup.json 的11人名单；不首发包含替补及未出场。球衣号按球员ID取逐场统计或首发、替补名单中的号码，缺失或冲突显示“-”。共15场，首发可判定15场，未知0场。胜3分、平1分、负0分；场次为0表示该组没有可统计比赛。两组样本量可能不同，表格只描述比赛结果，不推断因果。"
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\laLiga\\teamAgent\\Athletic_Bilbao\\关键球员不首发时球队的表现.html",
+          "description": "毕尔巴鄂竞技 · laLiga · 2026-2027；统计范围：本赛季本地赛程全部已完赛比赛。关键球员取同范围 players 榜 goals、assists、tackles、clearances、successfulPasses、headersWon、interceptions、shotsBlocked 的本队正数最高值，最高值为0的指标不选人，跨队球员按本队期间拆分；正数最高值并列全取，同一球员合并指标。进球沿用 Goal＋Penalty、不含乌龙的榜单口径；headersWon 为争顶成功次数。球队比分取赛程，首发取比赛 lineup.json 的11人名单；不首发包含替补及未出场。球衣号按球员ID取逐场统计或首发、替补名单中的号码，缺失或冲突显示“-”。共17场，首发可判定15场，未知2场。胜3分、平1分、负0分；场次为0表示该组没有可统计比赛。两组样本量可能不同，表格只描述比赛结果，不推断因果。数据缺口：2026-12-22 04:00 C:\\www\\newFoot-master\\cup-analyzer\\laLiga\\teamAgent\\Real_Betis\\basicData\\26-27\\3013803\\lineup.json：主客队与赛程不符；未纳入首发/不首发统计；2026-10-22 02:00 C:\\www\\newFoot-master\\cup-analyzer\\laLiga\\teamAgent\\Levante\\basicData\\26-27\\3013698\\lineup.json：guestStarting缺少有效的11人首发；未纳入首发/不首发统计。"
         },
         {
-          "file": "C:\\www\\newFoot-master\\cup-analyzer\\eredivisie\\teamAgent\\FC_Utrecht\\球队未来一个月赛程.html",
-          "description": "乌德勒支 · eredivisie · 2026-2027；来源：../../teamProfile/FC_Utrecht/FC_Utrecht.json。基准比赛时间（matchTime）：2026-12-12 23:30:00；截止时间：2027-01-11 23:30:00，均为北京时间。本场距上一场：146小时。展示最近3场已完赛、本场及之后30天内（含截止时刻）的全部赛事，共6场。按开球时间排序，间隔为距上一场开球的小时数；最早一场无上一场记录，间隔和等级留空。危险：≤66小时；警告：>66且≤92小时；良好：>92且≤120小时；一周一赛：>120小时。小时数最多显示两位小数。连续三场首尾≤144小时标6天3场，>144且≤168小时标7天3场，备注写在第三场，重叠窗口分别保留。"
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\laLiga\\teamAgent\\Athletic_Bilbao\\球队未来一个月赛程.html",
+          "description": "毕尔巴鄂竞技 · laLiga · 2026-2027；来源：../../teamProfile/Athletic_Bilbao/Athletic_Bilbao.json。基准比赛时间（matchTime）：2026-12-22 04:00:00；截止时间：2027-01-21 04:00:00，均为北京时间。本场距上一场：96小时。展示最近3场已完赛、本场及之后30天内（含截止时刻）的全部赛事，共7场。按开球时间排序，间隔为距上一场开球的小时数；最早一场无上一场记录，间隔和等级留空。危险：≤66小时；警告：>66且≤92小时；良好：>92且≤120小时；一周一赛：>120小时。小时数最多显示两位小数。连续三场首尾≤144小时标6天3场，>144且≤168小时标7天3场，备注写在第三场，重叠窗口分别保留。"
         },
         {
-          "file": "C:\\www\\newFoot-master\\cup-analyzer\\eredivisie\\teamProfile\\FC_Utrecht\\FC_Utrecht.json"
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\laLiga\\teamProfile\\Athletic_Bilbao\\Athletic_Bilbao.json"
         },
         {
-          "file": "C:\\www\\newFoot-master\\cup-analyzer\\eredivisie\\teamProfile\\FC_Utrecht\\乌德勒支.md"
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\laLiga\\teamProfile\\Athletic_Bilbao\\毕尔巴鄂竞技.md"
         }
       ]
     },
     {
-      "team": "奈梅亨",
-      "teamId": "239",
+      "team": "拉科鲁尼亚",
+      "teamId": "93",
       "status": "generated",
       "files": [
-        "C:\\www\\newFoot-master\\cup-analyzer\\eredivisie\\teamAgent\\NEC_Nijmegen\\球队概览.md",
-        "C:\\www\\newFoot-master\\cup-analyzer\\eredivisie\\teamAgent\\NEC_Nijmegen\\球队概览.html"
+        "C:\\www\\newFoot-master\\cup-analyzer\\laLiga\\teamAgent\\Deportivo_La_Coruna\\球队概览.md",
+        "C:\\www\\newFoot-master\\cup-analyzer\\laLiga\\teamAgent\\Deportivo_La_Coruna\\球队概览.html"
       ],
       "sources": [
         {
-          "file": "C:\\www\\newFoot-master\\cup-analyzer\\eredivisie\\teamAgent\\NEC_Nijmegen\\关键球员不首发时球队的表现.html",
-          "description": "奈梅亨 · eredivisie · 2026-2027；统计范围：本赛季本地赛程全部已完赛比赛。关键球员取同范围 players 榜 goals、assists、tackles、clearances、successfulPasses、headersWon、interceptions、shotsBlocked 的本队正数最高值，最高值为0的指标不选人，跨队球员按本队期间拆分；正数最高值并列全取，同一球员合并指标。进球沿用 Goal＋Penalty、不含乌龙的榜单口径；headersWon 为争顶成功次数。球队比分取赛程，首发取比赛 lineup.json 的11人名单；不首发包含替补及未出场。球衣号按球员ID取逐场统计或首发、替补名单中的号码，缺失或冲突显示“-”。共15场，首发可判定15场，未知0场。胜3分、平1分、负0分；场次为0表示该组没有可统计比赛。两组样本量可能不同，表格只描述比赛结果，不推断因果。"
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\laLiga\\teamAgent\\Deportivo_La_Coruna\\关键球员不首发时球队的表现.html",
+          "description": "拉科鲁尼亚 · laLiga · 2026-2027；统计范围：本赛季本地赛程全部已完赛比赛。关键球员取同范围 players 榜 goals、assists、tackles、clearances、successfulPasses、headersWon、interceptions、shotsBlocked 的本队正数最高值，最高值为0的指标不选人，跨队球员按本队期间拆分；正数最高值并列全取，同一球员合并指标。进球沿用 Goal＋Penalty、不含乌龙的榜单口径；headersWon 为争顶成功次数。球队比分取赛程，首发取比赛 lineup.json 的11人名单；不首发包含替补及未出场。球衣号按球员ID取逐场统计或首发、替补名单中的号码，缺失或冲突显示“-”。共17场，首发可判定17场，未知0场。胜3分、平1分、负0分；场次为0表示该组没有可统计比赛。两组样本量可能不同，表格只描述比赛结果，不推断因果。"
         },
         {
-          "file": "C:\\www\\newFoot-master\\cup-analyzer\\eredivisie\\teamAgent\\NEC_Nijmegen\\球队未来一个月赛程.html",
-          "description": "奈梅亨 · eredivisie · 2026-2027；来源：../../teamProfile/NEC_Nijmegen/NEC_Nijmegen.json。基准比赛时间（matchTime）：2026-12-13 23:45:00；截止时间：2027-01-12 23:45:00，均为北京时间。本场距上一场：70小时。展示最近3场已完赛、本场及之后30天内（含截止时刻）的全部赛事，共7场。按开球时间排序，间隔为距上一场开球的小时数；最早一场无上一场记录，间隔和等级留空。危险：≤66小时；警告：>66且≤92小时；良好：>92且≤120小时；一周一赛：>120小时。小时数最多显示两位小数。连续三场首尾≤144小时标6天3场，>144且≤168小时标7天3场，备注写在第三场，重叠窗口分别保留。"
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\laLiga\\teamAgent\\Deportivo_La_Coruna\\球队未来一个月赛程.html",
+          "description": "拉科鲁尼亚 · laLiga · 2026-2027；来源：../../teamProfile/Deportivo_La_Coruna/Deportivo_La_Coruna.json。基准比赛时间（matchTime）：2026-12-21 04:00:00；截止时间：2027-01-20 04:00:00，均为北京时间。本场距上一场：96小时。展示最近3场已完赛、本场及之后30天内（含截止时刻）的全部赛事，共7场。按开球时间排序，间隔为距上一场开球的小时数；最早一场无上一场记录，间隔和等级留空。危险：≤66小时；警告：>66且≤92小时；良好：>92且≤120小时；一周一赛：>120小时。小时数最多显示两位小数。连续三场首尾≤144小时标6天3场，>144且≤168小时标7天3场，备注写在第三场，重叠窗口分别保留。"
         },
         {
-          "file": "C:\\www\\newFoot-master\\cup-analyzer\\eredivisie\\teamProfile\\NEC_Nijmegen\\NEC_Nijmegen.json"
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\laLiga\\teamProfile\\Deportivo_La_Coruna\\Deportivo_La_Coruna.json"
         },
         {
-          "file": "C:\\www\\newFoot-master\\cup-analyzer\\eredivisie\\teamProfile\\NEC_Nijmegen\\奈梅亨.md"
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\laLiga\\teamProfile\\Deportivo_La_Coruna\\拉科鲁尼亚.md"
         }
       ]
     },
     {
-      "team": "特温特",
-      "teamId": "250",
+      "team": "奥萨苏纳",
+      "teamId": "94",
       "status": "generated",
       "files": [
-        "C:\\www\\newFoot-master\\cup-analyzer\\eredivisie\\teamAgent\\FC_Twente_Enschede\\球队概览.md",
-        "C:\\www\\newFoot-master\\cup-analyzer\\eredivisie\\teamAgent\\FC_Twente_Enschede\\球队概览.html"
+        "C:\\www\\newFoot-master\\cup-analyzer\\laLiga\\teamAgent\\Osasuna\\球队概览.md",
+        "C:\\www\\newFoot-master\\cup-analyzer\\laLiga\\teamAgent\\Osasuna\\球队概览.html"
       ],
       "sources": [
         {
-          "file": "C:\\www\\newFoot-master\\cup-analyzer\\eredivisie\\teamAgent\\FC_Twente_Enschede\\关键球员不首发时球队的表现.html",
-          "description": "特温特 · eredivisie · 2026-2027；统计范围：本赛季本地赛程全部已完赛比赛。关键球员取同范围 players 榜 goals、assists、tackles、clearances、successfulPasses、headersWon、interceptions、shotsBlocked 的本队正数最高值，最高值为0的指标不选人，跨队球员按本队期间拆分；正数最高值并列全取，同一球员合并指标。进球沿用 Goal＋Penalty、不含乌龙的榜单口径；headersWon 为争顶成功次数。球队比分取赛程，首发取比赛 lineup.json 的11人名单；不首发包含替补及未出场。球衣号按球员ID取逐场统计或首发、替补名单中的号码，缺失或冲突显示“-”。共15场，首发可判定15场，未知0场。胜3分、平1分、负0分；场次为0表示该组没有可统计比赛。两组样本量可能不同，表格只描述比赛结果，不推断因果。"
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\laLiga\\teamAgent\\Osasuna\\关键球员不首发时球队的表现.html",
+          "description": "奥萨苏纳 · laLiga · 2026-2027；统计范围：本赛季本地赛程全部已完赛比赛。关键球员取同范围 players 榜 goals、assists、tackles、clearances、successfulPasses、headersWon、interceptions、shotsBlocked 的本队正数最高值，最高值为0的指标不选人，跨队球员按本队期间拆分；正数最高值并列全取，同一球员合并指标。进球沿用 Goal＋Penalty、不含乌龙的榜单口径；headersWon 为争顶成功次数。球队比分取赛程，首发取比赛 lineup.json 的11人名单；不首发包含替补及未出场。球衣号按球员ID取逐场统计或首发、替补名单中的号码，缺失或冲突显示“-”。共17场，首发可判定17场，未知0场。胜3分、平1分、负0分；场次为0表示该组没有可统计比赛。两组样本量可能不同，表格只描述比赛结果，不推断因果。"
         },
         {
-          "file": "C:\\www\\newFoot-master\\cup-analyzer\\eredivisie\\teamAgent\\FC_Twente_Enschede\\球队未来一个月赛程.html",
-          "description": "特温特 · eredivisie · 2026-2027；来源：../../teamProfile/FC_Twente_Enschede/FC_Twente_Enschede.json。基准比赛时间（matchTime）：2026-12-20 21:30:00；截止时间：2027-01-19 21:30:00，均为北京时间。本场距上一场：233.5小时。展示最近3场已完赛、本场及之后30天内（含截止时刻）的全部赛事，共6场。按开球时间排序，间隔为距上一场开球的小时数；最早一场无上一场记录，间隔和等级留空。危险：≤66小时；警告：>66且≤92小时；良好：>92且≤120小时；一周一赛：>120小时。小时数最多显示两位小数。连续三场首尾≤144小时标6天3场，>144且≤168小时标7天3场，备注写在第三场，重叠窗口分别保留。"
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\laLiga\\teamAgent\\Osasuna\\球队未来一个月赛程.html",
+          "description": "奥萨苏纳 · laLiga · 2026-2027；来源：../../teamProfile/Osasuna/Osasuna.json。基准比赛时间（matchTime）：2026-12-20 01:30:00；截止时间：2027-01-19 01:30:00，均为北京时间。本场距上一场：69.5小时。展示最近3场已完赛、本场及之后30天内（含截止时刻）的全部赛事，共7场。按开球时间排序，间隔为距上一场开球的小时数；最早一场无上一场记录，间隔和等级留空。危险：≤66小时；警告：>66且≤92小时；良好：>92且≤120小时；一周一赛：>120小时。小时数最多显示两位小数。连续三场首尾≤144小时标6天3场，>144且≤168小时标7天3场，备注写在第三场，重叠窗口分别保留。"
         },
         {
-          "file": "C:\\www\\newFoot-master\\cup-analyzer\\eredivisie\\teamProfile\\FC_Twente_Enschede\\FC_Twente_Enschede.json"
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\laLiga\\teamProfile\\Osasuna\\Osasuna.json"
         },
         {
-          "file": "C:\\www\\newFoot-master\\cup-analyzer\\eredivisie\\teamProfile\\FC_Twente_Enschede\\特温特.md"
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\laLiga\\teamProfile\\Osasuna\\奥萨苏纳.md"
         }
       ]
     },
     {
-      "team": "费耶诺德",
-      "teamId": "252",
+      "team": "皇家贝蒂斯",
+      "teamId": "96",
       "status": "generated",
       "files": [
-        "C:\\www\\newFoot-master\\cup-analyzer\\eredivisie\\teamAgent\\Feyenoord\\球队概览.md",
-        "C:\\www\\newFoot-master\\cup-analyzer\\eredivisie\\teamAgent\\Feyenoord\\球队概览.html"
+        "C:\\www\\newFoot-master\\cup-analyzer\\laLiga\\teamAgent\\Real_Betis\\球队概览.md",
+        "C:\\www\\newFoot-master\\cup-analyzer\\laLiga\\teamAgent\\Real_Betis\\球队概览.html"
       ],
       "sources": [
         {
-          "file": "C:\\www\\newFoot-master\\cup-analyzer\\eredivisie\\teamAgent\\Feyenoord\\关键球员不首发时球队的表现.html",
-          "description": "费耶诺德 · eredivisie · 2026-2027；统计范围：本赛季本地赛程全部已完赛比赛。关键球员取同范围 players 榜 goals、assists、tackles、clearances、successfulPasses、headersWon、interceptions、shotsBlocked 的本队正数最高值，最高值为0的指标不选人，跨队球员按本队期间拆分；正数最高值并列全取，同一球员合并指标。进球沿用 Goal＋Penalty、不含乌龙的榜单口径；headersWon 为争顶成功次数。球队比分取赛程，首发取比赛 lineup.json 的11人名单；不首发包含替补及未出场。球衣号按球员ID取逐场统计或首发、替补名单中的号码，缺失或冲突显示“-”。共15场，首发可判定15场，未知0场。胜3分、平1分、负0分；场次为0表示该组没有可统计比赛。两组样本量可能不同，表格只描述比赛结果，不推断因果。"
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\laLiga\\teamAgent\\Real_Betis\\关键球员不首发时球队的表现.html",
+          "description": "皇家贝蒂斯 · laLiga · 2026-2027；统计范围：本赛季本地赛程全部已完赛比赛。关键球员取同范围 players 榜 goals、assists、tackles、clearances、successfulPasses、headersWon、interceptions、shotsBlocked 的本队正数最高值，最高值为0的指标不选人，跨队球员按本队期间拆分；正数最高值并列全取，同一球员合并指标。进球沿用 Goal＋Penalty、不含乌龙的榜单口径；headersWon 为争顶成功次数。球队比分取赛程，首发取比赛 lineup.json 的11人名单；不首发包含替补及未出场。球衣号按球员ID取逐场统计或首发、替补名单中的号码，缺失或冲突显示“-”。共17场，首发可判定16场，未知1场。胜3分、平1分、负0分；场次为0表示该组没有可统计比赛。两组样本量可能不同，表格只描述比赛结果，不推断因果。数据缺口：2026-12-22 04:00 C:\\www\\newFoot-master\\cup-analyzer\\laLiga\\teamAgent\\Real_Betis\\basicData\\26-27\\3013803\\lineup.json：主客队与赛程不符；未纳入首发/不首发统计。"
         },
         {
-          "file": "C:\\www\\newFoot-master\\cup-analyzer\\eredivisie\\teamAgent\\Feyenoord\\球队未来一个月赛程.html",
-          "description": "费耶诺德 · eredivisie · 2026-2027；来源：../../teamProfile/Feyenoord/Feyenoord.json。基准比赛时间（matchTime）：2026-12-13 21:30:00；截止时间：2027-01-12 21:30:00，均为北京时间。本场距上一场：115.75小时。展示最近3场已完赛、本场及之后30天内（含截止时刻）的全部赛事，共7场。按开球时间排序，间隔为距上一场开球的小时数；最早一场无上一场记录，间隔和等级留空。危险：≤66小时；警告：>66且≤92小时；良好：>92且≤120小时；一周一赛：>120小时。小时数最多显示两位小数。连续三场首尾≤144小时标6天3场，>144且≤168小时标7天3场，备注写在第三场，重叠窗口分别保留。"
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\laLiga\\teamAgent\\Real_Betis\\球队未来一个月赛程.html",
+          "description": "皇家贝蒂斯 · laLiga · 2026-2027；来源：../../teamProfile/Real_Betis/Real_Betis.json。基准比赛时间（matchTime）：2026-12-22 04:00:00；截止时间：2027-01-21 04:00:00，均为北京时间。本场距上一场：146小时。展示最近3场已完赛、本场及之后30天内（含截止时刻）的全部赛事，共8场。按开球时间排序，间隔为距上一场开球的小时数；最早一场无上一场记录，间隔和等级留空。危险：≤66小时；警告：>66且≤92小时；良好：>92且≤120小时；一周一赛：>120小时。小时数最多显示两位小数。连续三场首尾≤144小时标6天3场，>144且≤168小时标7天3场，备注写在第三场，重叠窗口分别保留。"
         },
         {
-          "file": "C:\\www\\newFoot-master\\cup-analyzer\\eredivisie\\teamProfile\\Feyenoord\\Feyenoord.json"
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\laLiga\\teamProfile\\Real_Betis\\Real_Betis.json"
         },
         {
-          "file": "C:\\www\\newFoot-master\\cup-analyzer\\eredivisie\\teamProfile\\Feyenoord\\费耶诺德.md"
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\laLiga\\teamProfile\\Real_Betis\\皇家贝蒂斯.md"
         }
       ]
     },
     {
-      "team": "阿贾克斯",
-      "teamId": "253",
+      "team": "赫塔菲",
+      "teamId": "98",
       "status": "generated",
       "files": [
-        "C:\\www\\newFoot-master\\cup-analyzer\\eredivisie\\teamAgent\\AFC_Ajax\\球队概览.md",
-        "C:\\www\\newFoot-master\\cup-analyzer\\eredivisie\\teamAgent\\AFC_Ajax\\球队概览.html"
+        "C:\\www\\newFoot-master\\cup-analyzer\\laLiga\\teamAgent\\Getafe\\球队概览.md",
+        "C:\\www\\newFoot-master\\cup-analyzer\\laLiga\\teamAgent\\Getafe\\球队概览.html"
       ],
       "sources": [
         {
-          "file": "C:\\www\\newFoot-master\\cup-analyzer\\eredivisie\\teamAgent\\AFC_Ajax\\关键球员不首发时球队的表现.html",
-          "description": "阿贾克斯 · eredivisie · 2026-2027；统计范围：本赛季本地赛程全部已完赛比赛。关键球员取同范围 players 榜 goals、assists、tackles、clearances、successfulPasses、headersWon、interceptions、shotsBlocked 的本队正数最高值，最高值为0的指标不选人，跨队球员按本队期间拆分；正数最高值并列全取，同一球员合并指标。进球沿用 Goal＋Penalty、不含乌龙的榜单口径；headersWon 为争顶成功次数。球队比分取赛程，首发取比赛 lineup.json 的11人名单；不首发包含替补及未出场。球衣号按球员ID取逐场统计或首发、替补名单中的号码，缺失或冲突显示“-”。共15场，首发可判定15场，未知0场。胜3分、平1分、负0分；场次为0表示该组没有可统计比赛。两组样本量可能不同，表格只描述比赛结果，不推断因果。"
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\laLiga\\teamAgent\\Getafe\\关键球员不首发时球队的表现.html",
+          "description": "赫塔菲 · laLiga · 2026-2027；统计范围：本赛季本地赛程全部已完赛比赛。关键球员取同范围 players 榜 goals、assists、tackles、clearances、successfulPasses、headersWon、interceptions、shotsBlocked 的本队正数最高值，最高值为0的指标不选人，跨队球员按本队期间拆分；正数最高值并列全取，同一球员合并指标。进球沿用 Goal＋Penalty、不含乌龙的榜单口径；headersWon 为争顶成功次数。球队比分取赛程，首发取比赛 lineup.json 的11人名单；不首发包含替补及未出场。球衣号按球员ID取逐场统计或首发、替补名单中的号码，缺失或冲突显示“-”。共17场，首发可判定17场，未知0场。胜3分、平1分、负0分；场次为0表示该组没有可统计比赛。两组样本量可能不同，表格只描述比赛结果，不推断因果。"
         },
         {
-          "file": "C:\\www\\newFoot-master\\cup-analyzer\\eredivisie\\teamAgent\\AFC_Ajax\\球队未来一个月赛程.html",
-          "description": "阿贾克斯 · eredivisie · 2026-2027；来源：../../teamProfile/AFC_Ajax/AFC_Ajax.json。基准比赛时间（matchTime）：2026-12-14 03:00:00；截止时间：2027-01-13 03:00:00，均为北京时间。本场距上一场：71小时。展示最近3场已完赛、本场及之后30天内（含截止时刻）的全部赛事，共7场。按开球时间排序，间隔为距上一场开球的小时数；最早一场无上一场记录，间隔和等级留空。危险：≤66小时；警告：>66且≤92小时；良好：>92且≤120小时；一周一赛：>120小时。小时数最多显示两位小数。连续三场首尾≤144小时标6天3场，>144且≤168小时标7天3场，备注写在第三场，重叠窗口分别保留。"
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\laLiga\\teamAgent\\Getafe\\球队未来一个月赛程.html",
+          "description": "赫塔菲 · laLiga · 2026-2027；来源：../../teamProfile/Getafe/Getafe.json。基准比赛时间（matchTime）：2026-12-21 01:30:00；截止时间：2027-01-20 01:30:00，均为北京时间。本场距上一场：69.5小时。展示最近3场已完赛、本场及之后30天内（含截止时刻）的全部赛事，共7场。按开球时间排序，间隔为距上一场开球的小时数；最早一场无上一场记录，间隔和等级留空。危险：≤66小时；警告：>66且≤92小时；良好：>92且≤120小时；一周一赛：>120小时。小时数最多显示两位小数。连续三场首尾≤144小时标6天3场，>144且≤168小时标7天3场，备注写在第三场，重叠窗口分别保留。"
         },
         {
-          "file": "C:\\www\\newFoot-master\\cup-analyzer\\eredivisie\\teamProfile\\AFC_Ajax\\AFC_Ajax.json"
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\laLiga\\teamProfile\\Getafe\\Getafe.json"
         },
         {
-          "file": "C:\\www\\newFoot-master\\cup-analyzer\\eredivisie\\teamProfile\\AFC_Ajax\\阿贾克斯.md"
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\laLiga\\teamProfile\\Getafe\\赫塔菲.md"
         }
       ]
     },
     {
-      "team": "埃因霍温",
-      "teamId": "254",
-      "status": "generated",
-      "files": [
-        "C:\\www\\newFoot-master\\cup-analyzer\\eredivisie\\teamAgent\\PSV_Eindhoven\\球队概览.md",
-        "C:\\www\\newFoot-master\\cup-analyzer\\eredivisie\\teamAgent\\PSV_Eindhoven\\球队概览.html"
-      ],
+      "team": "西班牙人",
+      "teamId": "100",
+      "status": "failed",
+      "reason": "球员312888缺少有效球衣号。",
       "sources": [
         {
-          "file": "C:\\www\\newFoot-master\\cup-analyzer\\eredivisie\\teamAgent\\PSV_Eindhoven\\关键球员不首发时球队的表现.html",
-          "description": "埃因霍温 · eredivisie · 2026-2027；统计范围：本赛季本地赛程全部已完赛比赛。关键球员取同范围 players 榜 goals、assists、tackles、clearances、successfulPasses、headersWon、interceptions、shotsBlocked 的本队正数最高值，最高值为0的指标不选人，跨队球员按本队期间拆分；正数最高值并列全取，同一球员合并指标。进球沿用 Goal＋Penalty、不含乌龙的榜单口径；headersWon 为争顶成功次数。球队比分取赛程，首发取比赛 lineup.json 的11人名单；不首发包含替补及未出场。球衣号按球员ID取逐场统计或首发、替补名单中的号码，缺失或冲突显示“-”。共15场，首发可判定15场，未知0场。胜3分、平1分、负0分；场次为0表示该组没有可统计比赛。两组样本量可能不同，表格只描述比赛结果，不推断因果。"
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\laLiga\\teamAgent\\RCD_Espanyol\\关键球员不首发时球队的表现.html",
+          "description": "西班牙人 · laLiga · 2026-2027；统计范围：本赛季本地赛程全部已完赛比赛。关键球员取同范围 players 榜 goals、assists、tackles、clearances、successfulPasses、headersWon、interceptions、shotsBlocked 的本队正数最高值，最高值为0的指标不选人，跨队球员按本队期间拆分；正数最高值并列全取，同一球员合并指标。进球沿用 Goal＋Penalty、不含乌龙的榜单口径；headersWon 为争顶成功次数。球队比分取赛程，首发取比赛 lineup.json 的11人名单；不首发包含替补及未出场。球衣号按球员ID取逐场统计或首发、替补名单中的号码，缺失或冲突显示“-”。共17场，首发可判定17场，未知0场。胜3分、平1分、负0分；场次为0表示该组没有可统计比赛。两组样本量可能不同，表格只描述比赛结果，不推断因果。"
         },
         {
-          "file": "C:\\www\\newFoot-master\\cup-analyzer\\eredivisie\\teamAgent\\PSV_Eindhoven\\球队未来一个月赛程.html",
-          "description": "埃因霍温 · eredivisie · 2026-2027；来源：../../teamProfile/PSV_Eindhoven/PSV_Eindhoven.json。基准比赛时间（matchTime）：2026-12-13 19:15:00；截止时间：2027-01-12 19:15:00，均为北京时间。本场距上一场：87.25小时。展示最近3场已完赛、本场及之后30天内（含截止时刻）的全部赛事，共7场。按开球时间排序，间隔为距上一场开球的小时数；最早一场无上一场记录，间隔和等级留空。危险：≤66小时；警告：>66且≤92小时；良好：>92且≤120小时；一周一赛：>120小时。小时数最多显示两位小数。连续三场首尾≤144小时标6天3场，>144且≤168小时标7天3场，备注写在第三场，重叠窗口分别保留。"
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\laLiga\\teamAgent\\RCD_Espanyol\\球队未来一个月赛程.html",
+          "description": "西班牙人 · laLiga · 2026-2027；来源：../../teamProfile/RCD_Espanyol/RCD_Espanyol.json。基准比赛时间（matchTime）：2026-12-19 23:15:00；截止时间：2027-01-18 23:15:00，均为北京时间。本场距上一场：115.25小时。展示最近3场已完赛、本场及之后30天内（含截止时刻）的全部赛事，共7场。按开球时间排序，间隔为距上一场开球的小时数；最早一场无上一场记录，间隔和等级留空。危险：≤66小时；警告：>66且≤92小时；良好：>92且≤120小时；一周一赛：>120小时。小时数最多显示两位小数。连续三场首尾≤144小时标6天3场，>144且≤168小时标7天3场，备注写在第三场，重叠窗口分别保留。"
         },
         {
-          "file": "C:\\www\\newFoot-master\\cup-analyzer\\eredivisie\\teamProfile\\PSV_Eindhoven\\PSV_Eindhoven.json"
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\laLiga\\teamProfile\\RCD_Espanyol\\RCD_Espanyol.json"
         },
         {
-          "file": "C:\\www\\newFoot-master\\cup-analyzer\\eredivisie\\teamProfile\\PSV_Eindhoven\\埃因霍温.md"
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\laLiga\\teamProfile\\RCD_Espanyol\\西班牙人.md"
         }
       ]
     },
     {
-      "team": "海牙",
-      "teamId": "256",
+      "team": "马拉加",
+      "teamId": "102",
       "status": "generated",
       "files": [
-        "C:\\www\\newFoot-master\\cup-analyzer\\eredivisie\\teamAgent\\ADO_Den_Haag\\球队概览.md",
-        "C:\\www\\newFoot-master\\cup-analyzer\\eredivisie\\teamAgent\\ADO_Den_Haag\\球队概览.html"
+        "C:\\www\\newFoot-master\\cup-analyzer\\laLiga\\teamAgent\\Malaga\\球队概览.md",
+        "C:\\www\\newFoot-master\\cup-analyzer\\laLiga\\teamAgent\\Malaga\\球队概览.html"
       ],
       "sources": [
         {
-          "file": "C:\\www\\newFoot-master\\cup-analyzer\\eredivisie\\teamAgent\\ADO_Den_Haag\\关键球员不首发时球队的表现.html",
-          "description": "海牙 · eredivisie · 2026-2027；统计范围：本赛季本地赛程全部已完赛比赛。关键球员取同范围 players 榜 goals、assists、tackles、clearances、successfulPasses、headersWon、interceptions、shotsBlocked 的本队正数最高值，最高值为0的指标不选人，跨队球员按本队期间拆分；正数最高值并列全取，同一球员合并指标。进球沿用 Goal＋Penalty、不含乌龙的榜单口径；headersWon 为争顶成功次数。球队比分取赛程，首发取比赛 lineup.json 的11人名单；不首发包含替补及未出场。球衣号按球员ID取逐场统计或首发、替补名单中的号码，缺失或冲突显示“-”。共14场，首发可判定14场，未知0场。胜3分、平1分、负0分；场次为0表示该组没有可统计比赛。两组样本量可能不同，表格只描述比赛结果，不推断因果。"
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\laLiga\\teamAgent\\Malaga\\关键球员不首发时球队的表现.html",
+          "description": "马拉加 · laLiga · 2026-2027；统计范围：本赛季本地赛程全部已完赛比赛。关键球员取同范围 players 榜 goals、assists、tackles、clearances、successfulPasses、headersWon、interceptions、shotsBlocked 的本队正数最高值，最高值为0的指标不选人，跨队球员按本队期间拆分；正数最高值并列全取，同一球员合并指标。进球沿用 Goal＋Penalty、不含乌龙的榜单口径；headersWon 为争顶成功次数。球队比分取赛程，首发取比赛 lineup.json 的11人名单；不首发包含替补及未出场。球衣号按球员ID取逐场统计或首发、替补名单中的号码，缺失或冲突显示“-”。共17场，首发可判定17场，未知0场。胜3分、平1分、负0分；场次为0表示该组没有可统计比赛。两组样本量可能不同，表格只描述比赛结果，不推断因果。"
         },
         {
-          "file": "C:\\www\\newFoot-master\\cup-analyzer\\eredivisie\\teamAgent\\ADO_Den_Haag\\球队未来一个月赛程.html",
-          "description": "海牙 · eredivisie · 2026-2027；来源：../../teamProfile/ADO_Den_Haag/ADO_Den_Haag.json。基准比赛时间（matchTime）：2026-12-13 21:30:00；截止时间：2027-01-12 21:30:00，均为北京时间。本场距上一场：338.25小时。展示最近3场已完赛、本场及之后30天内（含截止时刻）的全部赛事，共5场。按开球时间排序，间隔为距上一场开球的小时数；最早一场无上一场记录，间隔和等级留空。危险：≤66小时；警告：>66且≤92小时；良好：>92且≤120小时；一周一赛：>120小时。小时数最多显示两位小数。连续三场首尾≤144小时标6天3场，>144且≤168小时标7天3场，备注写在第三场，重叠窗口分别保留。"
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\laLiga\\teamAgent\\Malaga\\球队未来一个月赛程.html",
+          "description": "马拉加 · laLiga · 2026-2027；来源：../../teamProfile/Malaga/Malaga.json。基准比赛时间（matchTime）：2026-12-20 21:00:00；截止时间：2027-01-19 21:00:00，均为北京时间。本场距上一场：115小时。展示最近3场已完赛、本场及之后30天内（含截止时刻）的全部赛事，共7场。按开球时间排序，间隔为距上一场开球的小时数；最早一场无上一场记录，间隔和等级留空。危险：≤66小时；警告：>66且≤92小时；良好：>92且≤120小时；一周一赛：>120小时。小时数最多显示两位小数。连续三场首尾≤144小时标6天3场，>144且≤168小时标7天3场，备注写在第三场，重叠窗口分别保留。"
         },
         {
-          "file": "C:\\www\\newFoot-master\\cup-analyzer\\eredivisie\\teamProfile\\ADO_Den_Haag\\ADO_Den_Haag.json"
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\laLiga\\teamProfile\\Malaga\\Malaga.json"
         },
         {
-          "file": "C:\\www\\newFoot-master\\cup-analyzer\\eredivisie\\teamProfile\\ADO_Den_Haag\\海牙.md"
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\laLiga\\teamProfile\\Malaga\\马拉加.md"
         }
       ]
     },
     {
-      "team": "SBV精英",
-      "teamId": "270",
-      "status": "generated",
-      "files": [
-        "C:\\www\\newFoot-master\\cup-analyzer\\eredivisie\\teamAgent\\Excelsior_SBV\\球队概览.md",
-        "C:\\www\\newFoot-master\\cup-analyzer\\eredivisie\\teamAgent\\Excelsior_SBV\\球队概览.html"
-      ],
+      "team": "莱万特",
+      "teamId": "103",
+      "status": "failed",
+      "reason": "球员161107缺少有效球衣号。",
       "sources": [
         {
-          "file": "C:\\www\\newFoot-master\\cup-analyzer\\eredivisie\\teamAgent\\Excelsior_SBV\\关键球员不首发时球队的表现.html",
-          "description": "SBV精英 · eredivisie · 2026-2027；统计范围：本赛季本地赛程全部已完赛比赛。关键球员取同范围 players 榜 goals、assists、tackles、clearances、successfulPasses、headersWon、interceptions、shotsBlocked 的本队正数最高值，最高值为0的指标不选人，跨队球员按本队期间拆分；正数最高值并列全取，同一球员合并指标。进球沿用 Goal＋Penalty、不含乌龙的榜单口径；headersWon 为争顶成功次数。球队比分取赛程，首发取比赛 lineup.json 的11人名单；不首发包含替补及未出场。球衣号按球员ID取逐场统计或首发、替补名单中的号码，缺失或冲突显示“-”。共14场，首发可判定14场，未知0场。胜3分、平1分、负0分；场次为0表示该组没有可统计比赛。两组样本量可能不同，表格只描述比赛结果，不推断因果。"
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\laLiga\\teamAgent\\Levante\\关键球员不首发时球队的表现.html",
+          "description": "莱万特 · laLiga · 2026-2027；统计范围：本赛季本地赛程全部已完赛比赛。关键球员取同范围 players 榜 goals、assists、tackles、clearances、successfulPasses、headersWon、interceptions、shotsBlocked 的本队正数最高值，最高值为0的指标不选人，跨队球员按本队期间拆分；正数最高值并列全取，同一球员合并指标。进球沿用 Goal＋Penalty、不含乌龙的榜单口径；headersWon 为争顶成功次数。球队比分取赛程，首发取比赛 lineup.json 的11人名单；不首发包含替补及未出场。球衣号按球员ID取逐场统计或首发、替补名单中的号码，缺失或冲突显示“-”。共17场，首发可判定16场，未知1场。胜3分、平1分、负0分；场次为0表示该组没有可统计比赛。两组样本量可能不同，表格只描述比赛结果，不推断因果。数据缺口：抢断：雷克纳（299140）缺少本队有效数据，未参与最高值选择；解围次数：雷克纳（299140）缺少本队有效数据，未参与最高值选择；传球成功次数：雷克纳（299140）缺少本队有效数据，未参与最高值选择；争顶成功：雷克纳（299140）缺少本队有效数据，未参与最高值选择；拦截：雷克纳（299140）缺少本队有效数据，未参与最高值选择；封堵：雷克纳（299140）缺少本队有效数据，未参与最高值选择；2026-10-22 02:00 C:\\www\\newFoot-master\\cup-analyzer\\laLiga\\teamAgent\\Levante\\basicData\\26-27\\3013698\\lineup.json：homeStarting缺少有效的11人首发；未纳入首发/不首发统计。"
         },
         {
-          "file": "C:\\www\\newFoot-master\\cup-analyzer\\eredivisie\\teamAgent\\Excelsior_SBV\\球队未来一个月赛程.html",
-          "description": "SBV精英 · eredivisie · 2026-2027；来源：../../teamProfile/Excelsior_SBV/Excelsior_SBV.json。基准比赛时间（matchTime）：2026-12-13 04:00:00；截止时间：2027-01-12 04:00:00，均为北京时间。本场距上一场：265小时。展示最近3场已完赛、本场及之后30天内（含截止时刻）的全部赛事，共6场。按开球时间排序，间隔为距上一场开球的小时数；最早一场无上一场记录，间隔和等级留空。危险：≤66小时；警告：>66且≤92小时；良好：>92且≤120小时；一周一赛：>120小时。小时数最多显示两位小数。连续三场首尾≤144小时标6天3场，>144且≤168小时标7天3场，备注写在第三场，重叠窗口分别保留。"
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\laLiga\\teamAgent\\Levante\\球队未来一个月赛程.html",
+          "description": "莱万特 · laLiga · 2026-2027；来源：../../teamProfile/Levante/Levante.json。基准比赛时间（matchTime）：2026-12-21 01:30:00；截止时间：2027-01-20 01:30:00，均为北京时间。本场距上一场：196.5小时。展示最近3场已完赛、本场及之后30天内（含截止时刻）的全部赛事，共7场。按开球时间排序，间隔为距上一场开球的小时数；最早一场无上一场记录，间隔和等级留空。危险：≤66小时；警告：>66且≤92小时；良好：>92且≤120小时；一周一赛：>120小时。小时数最多显示两位小数。连续三场首尾≤144小时标6天3场，>144且≤168小时标7天3场，备注写在第三场，重叠窗口分别保留。"
         },
         {
-          "file": "C:\\www\\newFoot-master\\cup-analyzer\\eredivisie\\teamProfile\\Excelsior_SBV\\Excelsior_SBV.json"
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\laLiga\\teamProfile\\Levante\\Levante.json"
         },
         {
-          "file": "C:\\www\\newFoot-master\\cup-analyzer\\eredivisie\\teamProfile\\Excelsior_SBV\\SBV精英.md"
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\laLiga\\teamProfile\\Levante\\莱万特.md"
         }
       ]
     },
     {
-      "team": "鹿特丹斯巴达",
-      "teamId": "273",
+      "team": "桑坦德竞技",
+      "teamId": "104",
       "status": "generated",
       "files": [
-        "C:\\www\\newFoot-master\\cup-analyzer\\eredivisie\\teamAgent\\Sparta_Rotterdam\\球队概览.md",
-        "C:\\www\\newFoot-master\\cup-analyzer\\eredivisie\\teamAgent\\Sparta_Rotterdam\\球队概览.html"
+        "C:\\www\\newFoot-master\\cup-analyzer\\laLiga\\teamAgent\\Racing_Santander\\球队概览.md",
+        "C:\\www\\newFoot-master\\cup-analyzer\\laLiga\\teamAgent\\Racing_Santander\\球队概览.html"
       ],
       "sources": [
         {
-          "file": "C:\\www\\newFoot-master\\cup-analyzer\\eredivisie\\teamAgent\\Sparta_Rotterdam\\关键球员不首发时球队的表现.html",
-          "description": "鹿特丹斯巴达 · eredivisie · 2026-2027；统计范围：本赛季本地赛程全部已完赛比赛。关键球员取同范围 players 榜 goals、assists、tackles、clearances、successfulPasses、headersWon、interceptions、shotsBlocked 的本队正数最高值，最高值为0的指标不选人，跨队球员按本队期间拆分；正数最高值并列全取，同一球员合并指标。进球沿用 Goal＋Penalty、不含乌龙的榜单口径；headersWon 为争顶成功次数。球队比分取赛程，首发取比赛 lineup.json 的11人名单；不首发包含替补及未出场。球衣号按球员ID取逐场统计或首发、替补名单中的号码，缺失或冲突显示“-”。共15场，首发可判定15场，未知0场。胜3分、平1分、负0分；场次为0表示该组没有可统计比赛。两组样本量可能不同，表格只描述比赛结果，不推断因果。"
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\laLiga\\teamAgent\\Racing_Santander\\关键球员不首发时球队的表现.html",
+          "description": "桑坦德竞技 · laLiga · 2026-2027；统计范围：本赛季本地赛程全部已完赛比赛。关键球员取同范围 players 榜 goals、assists、tackles、clearances、successfulPasses、headersWon、interceptions、shotsBlocked 的本队正数最高值，最高值为0的指标不选人，跨队球员按本队期间拆分；正数最高值并列全取，同一球员合并指标。进球沿用 Goal＋Penalty、不含乌龙的榜单口径；headersWon 为争顶成功次数。球队比分取赛程，首发取比赛 lineup.json 的11人名单；不首发包含替补及未出场。球衣号按球员ID取逐场统计或首发、替补名单中的号码，缺失或冲突显示“-”。共17场，首发可判定17场，未知0场。胜3分、平1分、负0分；场次为0表示该组没有可统计比赛。两组样本量可能不同，表格只描述比赛结果，不推断因果。"
         },
         {
-          "file": "C:\\www\\newFoot-master\\cup-analyzer\\eredivisie\\teamAgent\\Sparta_Rotterdam\\球队未来一个月赛程.html",
-          "description": "鹿特丹斯巴达 · eredivisie · 2026-2027；来源：../../teamProfile/Sparta_Rotterdam/Sparta_Rotterdam.json。基准比赛时间（matchTime）：2026-12-20 01:45:00；截止时间：2027-01-19 01:45:00，均为北京时间。本场距上一场：336小时。展示最近3场已完赛、本场及之后30天内（含截止时刻）的全部赛事，共6场。按开球时间排序，间隔为距上一场开球的小时数；最早一场无上一场记录，间隔和等级留空。危险：≤66小时；警告：>66且≤92小时；良好：>92且≤120小时；一周一赛：>120小时。小时数最多显示两位小数。连续三场首尾≤144小时标6天3场，>144且≤168小时标7天3场，备注写在第三场，重叠窗口分别保留。"
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\laLiga\\teamAgent\\Racing_Santander\\球队未来一个月赛程.html",
+          "description": "桑坦德竞技 · laLiga · 2026-2027；来源：../../teamProfile/Racing_Santander/Racing_Santander.json。基准比赛时间（matchTime）：2026-12-19 21:00:00；截止时间：2027-01-18 21:00:00，均为北京时间。本场距上一场：161小时。展示最近3场已完赛、本场及之后30天内（含截止时刻）的全部赛事，共7场。按开球时间排序，间隔为距上一场开球的小时数；最早一场无上一场记录，间隔和等级留空。危险：≤66小时；警告：>66且≤92小时；良好：>92且≤120小时；一周一赛：>120小时。小时数最多显示两位小数。连续三场首尾≤144小时标6天3场，>144且≤168小时标7天3场，备注写在第三场，重叠窗口分别保留。"
         },
         {
-          "file": "C:\\www\\newFoot-master\\cup-analyzer\\eredivisie\\teamProfile\\Sparta_Rotterdam\\Sparta_Rotterdam.json"
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\laLiga\\teamProfile\\Racing_Santander\\Racing_Santander.json"
         },
         {
-          "file": "C:\\www\\newFoot-master\\cup-analyzer\\eredivisie\\teamProfile\\Sparta_Rotterdam\\鹿特丹斯巴达.md"
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\laLiga\\teamProfile\\Racing_Santander\\桑坦德竞技.md"
         }
       ]
     },
     {
-      "team": "福图纳锡塔德",
-      "teamId": "274",
-      "status": "generated",
-      "files": [
-        "C:\\www\\newFoot-master\\cup-analyzer\\eredivisie\\teamAgent\\Fortuna_Sittard\\球队概览.md",
-        "C:\\www\\newFoot-master\\cup-analyzer\\eredivisie\\teamAgent\\Fortuna_Sittard\\球队概览.html"
-      ],
+      "team": "皇家社会",
+      "teamId": "106",
+      "status": "failed",
+      "reason": "球员241893缺少有效球衣号。",
       "sources": [
         {
-          "file": "C:\\www\\newFoot-master\\cup-analyzer\\eredivisie\\teamAgent\\Fortuna_Sittard\\关键球员不首发时球队的表现.html",
-          "description": "福图纳锡塔德 · eredivisie · 2026-2027；统计范围：本赛季本地赛程全部已完赛比赛。关键球员取同范围 players 榜 goals、assists、tackles、clearances、successfulPasses、headersWon、interceptions、shotsBlocked 的本队正数最高值，最高值为0的指标不选人，跨队球员按本队期间拆分；正数最高值并列全取，同一球员合并指标。进球沿用 Goal＋Penalty、不含乌龙的榜单口径；headersWon 为争顶成功次数。球队比分取赛程，首发取比赛 lineup.json 的11人名单；不首发包含替补及未出场。球衣号按球员ID取逐场统计或首发、替补名单中的号码，缺失或冲突显示“-”。共15场，首发可判定15场，未知0场。胜3分、平1分、负0分；场次为0表示该组没有可统计比赛。两组样本量可能不同，表格只描述比赛结果，不推断因果。"
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\laLiga\\teamAgent\\Real_Sociedad\\关键球员不首发时球队的表现.html",
+          "description": "皇家社会 · laLiga · 2026-2027；统计范围：本赛季本地赛程全部已完赛比赛。关键球员取同范围 players 榜 goals、assists、tackles、clearances、successfulPasses、headersWon、interceptions、shotsBlocked 的本队正数最高值，最高值为0的指标不选人，跨队球员按本队期间拆分；正数最高值并列全取，同一球员合并指标。进球沿用 Goal＋Penalty、不含乌龙的榜单口径；headersWon 为争顶成功次数。球队比分取赛程，首发取比赛 lineup.json 的11人名单；不首发包含替补及未出场。球衣号按球员ID取逐场统计或首发、替补名单中的号码，缺失或冲突显示“-”。共18场，首发可判定18场，未知0场。胜3分、平1分、负0分；场次为0表示该组没有可统计比赛。两组样本量可能不同，表格只描述比赛结果，不推断因果。"
         },
         {
-          "file": "C:\\www\\newFoot-master\\cup-analyzer\\eredivisie\\teamAgent\\Fortuna_Sittard\\球队未来一个月赛程.html",
-          "description": "福图纳锡塔德 · eredivisie · 2026-2027；来源：../../teamProfile/Fortuna_Sittard/Fortuna_Sittard.json。基准比赛时间（matchTime）：2026-12-12 23:30:00；截止时间：2027-01-11 23:30:00，均为北京时间。本场距上一场：163.5小时。展示最近3场已完赛、本场及之后30天内（含截止时刻）的全部赛事，共6场。按开球时间排序，间隔为距上一场开球的小时数；最早一场无上一场记录，间隔和等级留空。危险：≤66小时；警告：>66且≤92小时；良好：>92且≤120小时；一周一赛：>120小时。小时数最多显示两位小数。连续三场首尾≤144小时标6天3场，>144且≤168小时标7天3场，备注写在第三场，重叠窗口分别保留。"
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\laLiga\\teamAgent\\Real_Sociedad\\球队未来一个月赛程.html",
+          "description": "皇家社会 · laLiga · 2026-2027；来源：../../teamProfile/Real_Sociedad/Real_Sociedad.json。基准比赛时间（matchTime）：2026-12-20 04:00:00；截止时间：2027-01-19 04:00:00，均为北京时间。本场距上一场：74小时。展示最近3场已完赛、本场及之后30天内（含截止时刻）的全部赛事，共7场。按开球时间排序，间隔为距上一场开球的小时数；最早一场无上一场记录，间隔和等级留空。危险：≤66小时；警告：>66且≤92小时；良好：>92且≤120小时；一周一赛：>120小时。小时数最多显示两位小数。连续三场首尾≤144小时标6天3场，>144且≤168小时标7天3场，备注写在第三场，重叠窗口分别保留。"
         },
         {
-          "file": "C:\\www\\newFoot-master\\cup-analyzer\\eredivisie\\teamProfile\\Fortuna_Sittard\\Fortuna_Sittard.json"
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\laLiga\\teamProfile\\Real_Sociedad\\Real_Sociedad.json"
         },
         {
-          "file": "C:\\www\\newFoot-master\\cup-analyzer\\eredivisie\\teamProfile\\Fortuna_Sittard\\福图纳锡塔德.md"
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\laLiga\\teamProfile\\Real_Sociedad\\皇家社会.md"
         }
       ]
     },
     {
-      "team": "特尔斯达",
-      "teamId": "279",
+      "team": "比利亚雷亚尔",
+      "teamId": "107",
       "status": "generated",
       "files": [
-        "C:\\www\\newFoot-master\\cup-analyzer\\eredivisie\\teamAgent\\SC_Telstar\\球队概览.md",
-        "C:\\www\\newFoot-master\\cup-analyzer\\eredivisie\\teamAgent\\SC_Telstar\\球队概览.html"
+        "C:\\www\\newFoot-master\\cup-analyzer\\laLiga\\teamAgent\\Villarreal\\球队概览.md",
+        "C:\\www\\newFoot-master\\cup-analyzer\\laLiga\\teamAgent\\Villarreal\\球队概览.html"
       ],
       "sources": [
         {
-          "file": "C:\\www\\newFoot-master\\cup-analyzer\\eredivisie\\teamAgent\\SC_Telstar\\关键球员不首发时球队的表现.html",
-          "description": "特尔斯达 · eredivisie · 2026-2027；统计范围：本赛季本地赛程全部已完赛比赛。关键球员取同范围 players 榜 goals、assists、tackles、clearances、successfulPasses、headersWon、interceptions、shotsBlocked 的本队正数最高值，最高值为0的指标不选人，跨队球员按本队期间拆分；正数最高值并列全取，同一球员合并指标。进球沿用 Goal＋Penalty、不含乌龙的榜单口径；headersWon 为争顶成功次数。球队比分取赛程，首发取比赛 lineup.json 的11人名单；不首发包含替补及未出场。球衣号按球员ID取逐场统计或首发、替补名单中的号码，缺失或冲突显示“-”。共15场，首发可判定15场，未知0场。胜3分、平1分、负0分；场次为0表示该组没有可统计比赛。两组样本量可能不同，表格只描述比赛结果，不推断因果。"
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\laLiga\\teamAgent\\Villarreal\\关键球员不首发时球队的表现.html",
+          "description": "比利亚雷亚尔 · laLiga · 2026-2027；统计范围：本赛季本地赛程全部已完赛比赛。关键球员取同范围 players 榜 goals、assists、tackles、clearances、successfulPasses、headersWon、interceptions、shotsBlocked 的本队正数最高值，最高值为0的指标不选人，跨队球员按本队期间拆分；正数最高值并列全取，同一球员合并指标。进球沿用 Goal＋Penalty、不含乌龙的榜单口径；headersWon 为争顶成功次数。球队比分取赛程，首发取比赛 lineup.json 的11人名单；不首发包含替补及未出场。球衣号按球员ID取逐场统计或首发、替补名单中的号码，缺失或冲突显示“-”。共17场，首发可判定17场，未知0场。胜3分、平1分、负0分；场次为0表示该组没有可统计比赛。两组样本量可能不同，表格只描述比赛结果，不推断因果。"
         },
         {
-          "file": "C:\\www\\newFoot-master\\cup-analyzer\\eredivisie\\teamAgent\\SC_Telstar\\球队未来一个月赛程.html",
-          "description": "特尔斯达 · eredivisie · 2026-2027；来源：../../teamProfile/SC_Telstar/SC_Telstar.json。基准比赛时间（matchTime）：2026-12-13 19:15:00；截止时间：2027-01-12 19:15:00，均为北京时间。本场距上一场：208.25小时。展示最近3场已完赛、本场及之后30天内（含截止时刻）的全部赛事，共6场。按开球时间排序，间隔为距上一场开球的小时数；最早一场无上一场记录，间隔和等级留空。危险：≤66小时；警告：>66且≤92小时；良好：>92且≤120小时；一周一赛：>120小时。小时数最多显示两位小数。连续三场首尾≤144小时标6天3场，>144且≤168小时标7天3场，备注写在第三场，重叠窗口分别保留。"
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\laLiga\\teamAgent\\Villarreal\\球队未来一个月赛程.html",
+          "description": "比利亚雷亚尔 · laLiga · 2026-2027；来源：../../teamProfile/Villarreal/Villarreal.json。基准比赛时间（matchTime）：2026-12-20 01:30:00；截止时间：2027-01-19 01:30:00，均为北京时间。本场距上一场：93.5小时。展示最近3场已完赛、本场及之后30天内（含截止时刻）的全部赛事，共7场。按开球时间排序，间隔为距上一场开球的小时数；最早一场无上一场记录，间隔和等级留空。危险：≤66小时；警告：>66且≤92小时；良好：>92且≤120小时；一周一赛：>120小时。小时数最多显示两位小数。连续三场首尾≤144小时标6天3场，>144且≤168小时标7天3场，备注写在第三场，重叠窗口分别保留。"
         },
         {
-          "file": "C:\\www\\newFoot-master\\cup-analyzer\\eredivisie\\teamProfile\\SC_Telstar\\SC_Telstar.json"
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\laLiga\\teamProfile\\Villarreal\\Villarreal.json"
         },
         {
-          "file": "C:\\www\\newFoot-master\\cup-analyzer\\eredivisie\\teamProfile\\SC_Telstar\\特尔斯达.md"
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\laLiga\\teamProfile\\Villarreal\\比利亚雷亚尔.md"
         }
       ]
     },
     {
-      "team": "前进之鹰",
-      "teamId": "280",
+      "team": "马德里竞技",
+      "teamId": "109",
       "status": "generated",
       "files": [
-        "C:\\www\\newFoot-master\\cup-analyzer\\eredivisie\\teamAgent\\Go_Ahead_Eagles\\球队概览.md",
-        "C:\\www\\newFoot-master\\cup-analyzer\\eredivisie\\teamAgent\\Go_Ahead_Eagles\\球队概览.html"
+        "C:\\www\\newFoot-master\\cup-analyzer\\laLiga\\teamAgent\\Atletico_Madrid\\球队概览.md",
+        "C:\\www\\newFoot-master\\cup-analyzer\\laLiga\\teamAgent\\Atletico_Madrid\\球队概览.html"
       ],
       "sources": [
         {
-          "file": "C:\\www\\newFoot-master\\cup-analyzer\\eredivisie\\teamAgent\\Go_Ahead_Eagles\\关键球员不首发时球队的表现.html",
-          "description": "前进之鹰 · eredivisie · 2026-2027；统计范围：本赛季本地赛程全部已完赛比赛。关键球员取同范围 players 榜 goals、assists、tackles、clearances、successfulPasses、headersWon、interceptions、shotsBlocked 的本队正数最高值，最高值为0的指标不选人，跨队球员按本队期间拆分；正数最高值并列全取，同一球员合并指标。进球沿用 Goal＋Penalty、不含乌龙的榜单口径；headersWon 为争顶成功次数。球队比分取赛程，首发取比赛 lineup.json 的11人名单；不首发包含替补及未出场。球衣号按球员ID取逐场统计或首发、替补名单中的号码，缺失或冲突显示“-”。共15场，首发可判定15场，未知0场。胜3分、平1分、负0分；场次为0表示该组没有可统计比赛。两组样本量可能不同，表格只描述比赛结果，不推断因果。"
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\laLiga\\teamAgent\\Atletico_Madrid\\关键球员不首发时球队的表现.html",
+          "description": "马德里竞技 · laLiga · 2026-2027；统计范围：本赛季本地赛程全部已完赛比赛。关键球员取同范围 players 榜 goals、assists、tackles、clearances、successfulPasses、headersWon、interceptions、shotsBlocked 的本队正数最高值，最高值为0的指标不选人，跨队球员按本队期间拆分；正数最高值并列全取，同一球员合并指标。进球沿用 Goal＋Penalty、不含乌龙的榜单口径；headersWon 为争顶成功次数。球队比分取赛程，首发取比赛 lineup.json 的11人名单；不首发包含替补及未出场。球衣号按球员ID取逐场统计或首发、替补名单中的号码，缺失或冲突显示“-”。共18场，首发可判定18场，未知0场。胜3分、平1分、负0分；场次为0表示该组没有可统计比赛。两组样本量可能不同，表格只描述比赛结果，不推断因果。"
         },
         {
-          "file": "C:\\www\\newFoot-master\\cup-analyzer\\eredivisie\\teamAgent\\Go_Ahead_Eagles\\球队未来一个月赛程.html",
-          "description": "前进之鹰 · eredivisie · 2026-2027；来源：../../teamProfile/Go_Ahead_Eagles/Go_Ahead_Eagles.json。基准比赛时间（matchTime）：2026-12-13 01:45:00；截止时间：2027-01-12 01:45:00，均为北京时间。本场距上一场：148.25小时。展示最近3场已完赛、本场及之后30天内（含截止时刻）的全部赛事，共6场。按开球时间排序，间隔为距上一场开球的小时数；最早一场无上一场记录，间隔和等级留空。危险：≤66小时；警告：>66且≤92小时；良好：>92且≤120小时；一周一赛：>120小时。小时数最多显示两位小数。连续三场首尾≤144小时标6天3场，>144且≤168小时标7天3场，备注写在第三场，重叠窗口分别保留。"
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\laLiga\\teamAgent\\Atletico_Madrid\\球队未来一个月赛程.html",
+          "description": "马德里竞技 · laLiga · 2026-2027；来源：../../teamProfile/Atletico_Madrid/Atletico_Madrid.json。基准比赛时间（matchTime）：2026-12-20 23:15:00；截止时间：2027-01-19 23:15:00，均为北京时间。本场距上一场：91.25小时。展示最近3场已完赛、本场及之后30天内（含截止时刻）的全部赛事，共7场。按开球时间排序，间隔为距上一场开球的小时数；最早一场无上一场记录，间隔和等级留空。危险：≤66小时；警告：>66且≤92小时；良好：>92且≤120小时；一周一赛：>120小时。小时数最多显示两位小数。连续三场首尾≤144小时标6天3场，>144且≤168小时标7天3场，备注写在第三场，重叠窗口分别保留。"
         },
         {
-          "file": "C:\\www\\newFoot-master\\cup-analyzer\\eredivisie\\teamProfile\\Go_Ahead_Eagles\\Go_Ahead_Eagles.json"
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\laLiga\\teamProfile\\Atletico_Madrid\\Atletico_Madrid.json"
         },
         {
-          "file": "C:\\www\\newFoot-master\\cup-analyzer\\eredivisie\\teamProfile\\Go_Ahead_Eagles\\前进之鹰.md"
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\laLiga\\teamProfile\\Atletico_Madrid\\马德里竞技.md"
         }
       ]
     },
     {
-      "team": "坎布尔",
-      "teamId": "288",
-      "status": "generated",
-      "files": [
-        "C:\\www\\newFoot-master\\cup-analyzer\\eredivisie\\teamAgent\\SC_Cambuur\\球队概览.md",
-        "C:\\www\\newFoot-master\\cup-analyzer\\eredivisie\\teamAgent\\SC_Cambuur\\球队概览.html"
-      ],
+      "team": "塞尔塔",
+      "teamId": "114",
+      "status": "failed",
+      "reason": "球员241885缺少有效球衣号。",
       "sources": [
         {
-          "file": "C:\\www\\newFoot-master\\cup-analyzer\\eredivisie\\teamAgent\\SC_Cambuur\\关键球员不首发时球队的表现.html",
-          "description": "坎布尔 · eredivisie · 2026-2027；统计范围：本赛季本地赛程全部已完赛比赛。关键球员取同范围 players 榜 goals、assists、tackles、clearances、successfulPasses、headersWon、interceptions、shotsBlocked 的本队正数最高值，最高值为0的指标不选人，跨队球员按本队期间拆分；正数最高值并列全取，同一球员合并指标。进球沿用 Goal＋Penalty、不含乌龙的榜单口径；headersWon 为争顶成功次数。球队比分取赛程，首发取比赛 lineup.json 的11人名单；不首发包含替补及未出场。球衣号按球员ID取逐场统计或首发、替补名单中的号码，缺失或冲突显示“-”。共15场，首发可判定15场，未知0场。胜3分、平1分、负0分；场次为0表示该组没有可统计比赛。两组样本量可能不同，表格只描述比赛结果，不推断因果。"
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\laLiga\\teamAgent\\Celta_Vigo\\关键球员不首发时球队的表现.html",
+          "description": "塞尔塔 · laLiga · 2026-2027；统计范围：本赛季本地赛程全部已完赛比赛。关键球员取同范围 players 榜 goals、assists、tackles、clearances、successfulPasses、headersWon、interceptions、shotsBlocked 的本队正数最高值，最高值为0的指标不选人，跨队球员按本队期间拆分；正数最高值并列全取，同一球员合并指标。进球沿用 Goal＋Penalty、不含乌龙的榜单口径；headersWon 为争顶成功次数。球队比分取赛程，首发取比赛 lineup.json 的11人名单；不首发包含替补及未出场。球衣号按球员ID取逐场统计或首发、替补名单中的号码，缺失或冲突显示“-”。共17场，首发可判定17场，未知0场。胜3分、平1分、负0分；场次为0表示该组没有可统计比赛。两组样本量可能不同，表格只描述比赛结果，不推断因果。"
         },
         {
-          "file": "C:\\www\\newFoot-master\\cup-analyzer\\eredivisie\\teamAgent\\SC_Cambuur\\球队未来一个月赛程.html",
-          "description": "坎布尔 · eredivisie · 2026-2027；来源：../../teamProfile/SC_Cambuur/SC_Cambuur.json。基准比赛时间（matchTime）：2026-12-14 03:00:00；截止时间：2027-01-13 03:00:00，均为北京时间。本场距上一场：175.75小时。展示最近3场已完赛、本场及之后30天内（含截止时刻）的全部赛事，共6场。按开球时间排序，间隔为距上一场开球的小时数；最早一场无上一场记录，间隔和等级留空。危险：≤66小时；警告：>66且≤92小时；良好：>92且≤120小时；一周一赛：>120小时。小时数最多显示两位小数。连续三场首尾≤144小时标6天3场，>144且≤168小时标7天3场，备注写在第三场，重叠窗口分别保留。"
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\laLiga\\teamAgent\\Celta_Vigo\\球队未来一个月赛程.html",
+          "description": "塞尔塔 · laLiga · 2026-2027；来源：../../teamProfile/Celta_Vigo/Celta_Vigo.json。基准比赛时间（matchTime）：2026-12-20 23:15:00；截止时间：2027-01-19 23:15:00，均为北京时间。本场距上一场：139.25小时。展示最近3场已完赛、本场及之后30天内（含截止时刻）的全部赛事，共7场。按开球时间排序，间隔为距上一场开球的小时数；最早一场无上一场记录，间隔和等级留空。危险：≤66小时；警告：>66且≤92小时；良好：>92且≤120小时；一周一赛：>120小时。小时数最多显示两位小数。连续三场首尾≤144小时标6天3场，>144且≤168小时标7天3场，备注写在第三场，重叠窗口分别保留。"
         },
         {
-          "file": "C:\\www\\newFoot-master\\cup-analyzer\\eredivisie\\teamProfile\\SC_Cambuur\\SC_Cambuur.json"
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\laLiga\\teamProfile\\Celta_Vigo\\Celta_Vigo.json"
         },
         {
-          "file": "C:\\www\\newFoot-master\\cup-analyzer\\eredivisie\\teamProfile\\SC_Cambuur\\坎布尔.md"
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\laLiga\\teamProfile\\Celta_Vigo\\塞尔塔.md"
         }
       ]
     },
     {
-      "team": "兹沃勒",
-      "teamId": "414",
+      "team": "埃尔切",
+      "teamId": "126",
       "status": "generated",
       "files": [
-        "C:\\www\\newFoot-master\\cup-analyzer\\eredivisie\\teamAgent\\PEC_Zwolle\\球队概览.md",
-        "C:\\www\\newFoot-master\\cup-analyzer\\eredivisie\\teamAgent\\PEC_Zwolle\\球队概览.html"
+        "C:\\www\\newFoot-master\\cup-analyzer\\laLiga\\teamAgent\\Elche\\球队概览.md",
+        "C:\\www\\newFoot-master\\cup-analyzer\\laLiga\\teamAgent\\Elche\\球队概览.html"
       ],
       "sources": [
         {
-          "file": "C:\\www\\newFoot-master\\cup-analyzer\\eredivisie\\teamAgent\\PEC_Zwolle\\关键球员不首发时球队的表现.html",
-          "description": "兹沃勒 · eredivisie · 2026-2027；统计范围：本赛季本地赛程全部已完赛比赛。关键球员取同范围 players 榜 goals、assists、tackles、clearances、successfulPasses、headersWon、interceptions、shotsBlocked 的本队正数最高值，最高值为0的指标不选人，跨队球员按本队期间拆分；正数最高值并列全取，同一球员合并指标。进球沿用 Goal＋Penalty、不含乌龙的榜单口径；headersWon 为争顶成功次数。球队比分取赛程，首发取比赛 lineup.json 的11人名单；不首发包含替补及未出场。球衣号按球员ID取逐场统计或首发、替补名单中的号码，缺失或冲突显示“-”。共15场，首发可判定15场，未知0场。胜3分、平1分、负0分；场次为0表示该组没有可统计比赛。两组样本量可能不同，表格只描述比赛结果，不推断因果。"
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\laLiga\\teamAgent\\Elche\\关键球员不首发时球队的表现.html",
+          "description": "埃尔切 · laLiga · 2026-2027；统计范围：本赛季本地赛程全部已完赛比赛。关键球员取同范围 players 榜 goals、assists、tackles、clearances、successfulPasses、headersWon、interceptions、shotsBlocked 的本队正数最高值，最高值为0的指标不选人，跨队球员按本队期间拆分；正数最高值并列全取，同一球员合并指标。进球沿用 Goal＋Penalty、不含乌龙的榜单口径；headersWon 为争顶成功次数。球队比分取赛程，首发取比赛 lineup.json 的11人名单；不首发包含替补及未出场。球衣号按球员ID取逐场统计或首发、替补名单中的号码，缺失或冲突显示“-”。共17场，首发可判定17场，未知0场。胜3分、平1分、负0分；场次为0表示该组没有可统计比赛。两组样本量可能不同，表格只描述比赛结果，不推断因果。"
         },
         {
-          "file": "C:\\www\\newFoot-master\\cup-analyzer\\eredivisie\\teamAgent\\PEC_Zwolle\\球队未来一个月赛程.html",
-          "description": "兹沃勒 · eredivisie · 2026-2027；来源：../../teamProfile/PEC_Zwolle/PEC_Zwolle.json。基准比赛时间（matchTime）：2026-12-13 04:00:00；截止时间：2027-01-12 04:00:00，均为北京时间。本场距上一场：168小时。展示最近3场已完赛、本场及之后30天内（含截止时刻）的全部赛事，共6场。按开球时间排序，间隔为距上一场开球的小时数；最早一场无上一场记录，间隔和等级留空。危险：≤66小时；警告：>66且≤92小时；良好：>92且≤120小时；一周一赛：>120小时。小时数最多显示两位小数。连续三场首尾≤144小时标6天3场，>144且≤168小时标7天3场，备注写在第三场，重叠窗口分别保留。"
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\laLiga\\teamAgent\\Elche\\球队未来一个月赛程.html",
+          "description": "埃尔切 · laLiga · 2026-2027；来源：../../teamProfile/Elche/Elche.json。基准比赛时间（matchTime）：2026-12-21 01:30:00；截止时间：2027-01-20 01:30:00，均为北京时间。本场距上一场：213.5小时。展示最近3场已完赛、本场及之后30天内（含截止时刻）的全部赛事，共7场。按开球时间排序，间隔为距上一场开球的小时数；最早一场无上一场记录，间隔和等级留空。危险：≤66小时；警告：>66且≤92小时；良好：>92且≤120小时；一周一赛：>120小时。小时数最多显示两位小数。连续三场首尾≤144小时标6天3场，>144且≤168小时标7天3场，备注写在第三场，重叠窗口分别保留。"
         },
         {
-          "file": "C:\\www\\newFoot-master\\cup-analyzer\\eredivisie\\teamProfile\\PEC_Zwolle\\PEC_Zwolle.json"
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\laLiga\\teamProfile\\Elche\\Elche.json"
         },
         {
-          "file": "C:\\www\\newFoot-master\\cup-analyzer\\eredivisie\\teamProfile\\PEC_Zwolle\\兹沃勒.md"
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\laLiga\\teamProfile\\Elche\\埃尔切.md"
+        }
+      ]
+    },
+    {
+      "team": "阿拉维斯",
+      "teamId": "137",
+      "status": "generated",
+      "files": [
+        "C:\\www\\newFoot-master\\cup-analyzer\\laLiga\\teamAgent\\Alaves\\球队概览.md",
+        "C:\\www\\newFoot-master\\cup-analyzer\\laLiga\\teamAgent\\Alaves\\球队概览.html"
+      ],
+      "sources": [
+        {
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\laLiga\\teamAgent\\Alaves\\关键球员不首发时球队的表现.html",
+          "description": "阿拉维斯 · laLiga · 2026-2027；统计范围：本赛季本地赛程全部已完赛比赛。关键球员取同范围 players 榜 goals、assists、tackles、clearances、successfulPasses、headersWon、interceptions、shotsBlocked 的本队正数最高值，最高值为0的指标不选人，跨队球员按本队期间拆分；正数最高值并列全取，同一球员合并指标。进球沿用 Goal＋Penalty、不含乌龙的榜单口径；headersWon 为争顶成功次数。球队比分取赛程，首发取比赛 lineup.json 的11人名单；不首发包含替补及未出场。球衣号按球员ID取逐场统计或首发、替补名单中的号码，缺失或冲突显示“-”。共17场，首发可判定17场，未知0场。胜3分、平1分、负0分；场次为0表示该组没有可统计比赛。两组样本量可能不同，表格只描述比赛结果，不推断因果。"
+        },
+        {
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\laLiga\\teamAgent\\Alaves\\球队未来一个月赛程.html",
+          "description": "阿拉维斯 · laLiga · 2026-2027；来源：../../teamProfile/Alaves/Alaves.json。基准比赛时间（matchTime）：2026-12-21 01:30:00；截止时间：2027-01-20 01:30:00，均为北京时间。本场距上一场：95.5小时。展示最近3场已完赛、本场及之后30天内（含截止时刻）的全部赛事，共7场。按开球时间排序，间隔为距上一场开球的小时数；最早一场无上一场记录，间隔和等级留空。危险：≤66小时；警告：>66且≤92小时；良好：>92且≤120小时；一周一赛：>120小时。小时数最多显示两位小数。连续三场首尾≤144小时标6天3场，>144且≤168小时标7天3场，备注写在第三场，重叠窗口分别保留。"
+        },
+        {
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\laLiga\\teamProfile\\Alaves\\Alaves.json"
+        },
+        {
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\laLiga\\teamProfile\\Alaves\\阿拉维斯.md"
+        }
+      ]
+    },
+    {
+      "team": "巴列卡诺",
+      "teamId": "994",
+      "status": "generated",
+      "files": [
+        "C:\\www\\newFoot-master\\cup-analyzer\\laLiga\\teamAgent\\Rayo_Vallecano\\球队概览.md",
+        "C:\\www\\newFoot-master\\cup-analyzer\\laLiga\\teamAgent\\Rayo_Vallecano\\球队概览.html"
+      ],
+      "sources": [
+        {
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\laLiga\\teamAgent\\Rayo_Vallecano\\关键球员不首发时球队的表现.html",
+          "description": "巴列卡诺 · laLiga · 2026-2027；统计范围：本赛季本地赛程全部已完赛比赛。关键球员取同范围 players 榜 goals、assists、tackles、clearances、successfulPasses、headersWon、interceptions、shotsBlocked 的本队正数最高值，最高值为0的指标不选人，跨队球员按本队期间拆分；正数最高值并列全取，同一球员合并指标。进球沿用 Goal＋Penalty、不含乌龙的榜单口径；headersWon 为争顶成功次数。球队比分取赛程，首发取比赛 lineup.json 的11人名单；不首发包含替补及未出场。球衣号按球员ID取逐场统计或首发、替补名单中的号码，缺失或冲突显示“-”。共17场，首发可判定17场，未知0场。胜3分、平1分、负0分；场次为0表示该组没有可统计比赛。两组样本量可能不同，表格只描述比赛结果，不推断因果。"
+        },
+        {
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\laLiga\\teamAgent\\Rayo_Vallecano\\球队未来一个月赛程.html",
+          "description": "巴列卡诺 · laLiga · 2026-2027；来源：../../teamProfile/Rayo_Vallecano/Rayo_Vallecano.json。基准比赛时间（matchTime）：2026-12-20 21:00:00；截止时间：2027-01-19 21:00:00，均为北京时间。本场距上一场：189.75小时。展示最近3场已完赛、本场及之后30天内（含截止时刻）的全部赛事，共7场。按开球时间排序，间隔为距上一场开球的小时数；最早一场无上一场记录，间隔和等级留空。危险：≤66小时；警告：>66且≤92小时；良好：>92且≤120小时；一周一赛：>120小时。小时数最多显示两位小数。连续三场首尾≤144小时标6天3场，>144且≤168小时标7天3场，备注写在第三场，重叠窗口分别保留。"
+        },
+        {
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\laLiga\\teamProfile\\Rayo_Vallecano\\Rayo_Vallecano.json"
+        },
+        {
+          "file": "C:\\www\\newFoot-master\\cup-analyzer\\laLiga\\teamProfile\\Rayo_Vallecano\\巴列卡诺.md"
         }
       ]
     }
