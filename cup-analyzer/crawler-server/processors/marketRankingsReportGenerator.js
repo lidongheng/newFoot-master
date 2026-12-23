@@ -195,6 +195,7 @@ function writeReport(paths, expected, marketRankings) {
     const markdownTempPath = `${paths.markdownPath}.${process.pid}.tmp`;
     fs.writeFileSync(markdownTempPath, markdown, 'utf8');
     fs.renameSync(markdownTempPath, paths.markdownPath);
+    require('../memory/report').personalFiles(paths, savedReport, renderMarkdown);
   } finally {
     fs.closeSync(lockDescriptor);
     fs.unlinkSync(lockPath);

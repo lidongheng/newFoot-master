@@ -1,0 +1,235 @@
+{
+  "matchId": 3073800,
+  "homeName": "马赛",
+  "awayName": "塞尔塔",
+  "events": [
+    {
+      "time": "29'",
+      "kind": "AWAY",
+      "process": "Regular"
+    },
+    {
+      "time": "",
+      "kind": "OTHER",
+      "process": "HalfTime",
+      "type": "matchProcess",
+      "score": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "time": "46'",
+      "kind": "AWAY",
+      "process": "Regular",
+      "type": "substitution",
+      "playerOn": {
+        "id": 196127,
+        "name": "费伦·尤特拉·布兰奇"
+      },
+      "playerOff": {
+        "id": 133940,
+        "name": "伊格莱西亚斯"
+      }
+    },
+    {
+      "time": "46'",
+      "kind": "AWAY",
+      "process": "Regular",
+      "type": "substitution",
+      "playerOn": {
+        "id": 219742,
+        "name": "H.阿尔瓦雷斯"
+      },
+      "playerOff": {
+        "id": 215704,
+        "name": "维勒特·斯维贝里"
+      }
+    },
+    {
+      "time": "53'",
+      "kind": "HOME",
+      "process": "Regular",
+      "type": "yellowCard",
+      "player": {
+        "id": 227379,
+        "name": "T.纳迪"
+      }
+    },
+    {
+      "time": "67'",
+      "kind": "HOME",
+      "process": "Regular",
+      "type": "substitution",
+      "playerOn": {
+        "id": 105404,
+        "name": "莫派"
+      },
+      "playerOff": {
+        "id": 155025,
+        "name": "古伊里"
+      }
+    },
+    {
+      "time": "67'",
+      "kind": "HOME",
+      "process": "Regular",
+      "type": "substitution",
+      "playerOn": {
+        "id": 218210,
+        "name": "B·梅特"
+      },
+      "playerOff": {
+        "id": 167324,
+        "name": "阿格尔德"
+      }
+    },
+    {
+      "time": "67'",
+      "kind": "HOME",
+      "process": "Regular",
+      "type": "substitution",
+      "playerOn": {
+        "id": 185314,
+        "name": "伊戈尔·派尚"
+      },
+      "playerOff": {
+        "id": 145330,
+        "name": "A·哈里特"
+      }
+    },
+    {
+      "time": "70'",
+      "kind": "AWAY",
+      "process": "Regular",
+      "type": "goal",
+      "player": {
+        "id": 219742,
+        "name": "H.阿尔瓦雷斯"
+      },
+      "assist": {
+        "id": 230237,
+        "name": "杜兰"
+      },
+      "score": {
+        "home": 0,
+        "away": 1
+      }
+    },
+    {
+      "time": "74'",
+      "kind": "HOME",
+      "process": "Regular"
+    },
+    {
+      "time": "79'",
+      "kind": "AWAY",
+      "process": "Regular",
+      "type": "substitution",
+      "playerOn": {
+        "id": 242510,
+        "name": "鲁埃达"
+      },
+      "playerOff": {
+        "id": 182351,
+        "name": "塞尔吉奥·卡雷拉"
+      }
+    },
+    {
+      "time": "79'",
+      "kind": "AWAY",
+      "process": "Regular",
+      "type": "substitution",
+      "playerOn": {
+        "id": 314719,
+        "name": "安塔农"
+      },
+      "playerOff": {
+        "id": 230237,
+        "name": "杜兰"
+      }
+    },
+    {
+      "time": "84'",
+      "kind": "HOME",
+      "process": "Regular",
+      "type": "substitution",
+      "playerOn": {
+        "id": 166839,
+        "name": "维阿"
+      },
+      "playerOff": {
+        "id": 272905,
+        "name": "阿卜杜拉"
+      }
+    },
+    {
+      "time": "88'",
+      "kind": "HOME",
+      "process": "Regular",
+      "type": "substitution",
+      "playerOn": {
+        "id": 344671,
+        "name": "卡德米里"
+      },
+      "playerOff": {
+        "id": 170674,
+        "name": "阿得利"
+      }
+    },
+    {
+      "time": "90+2'",
+      "kind": "HOME",
+      "process": "Regular",
+      "type": "yellowCard",
+      "player": {
+        "id": 342416,
+        "name": "贝扎哈夫"
+      }
+    },
+    {
+      "time": "",
+      "kind": "OTHER",
+      "process": "FullTime",
+      "type": "matchProcess",
+      "score": {
+        "home": 1,
+        "away": 1
+      }
+    }
+  ],
+  "cornerEvents": {
+    "homeId": 211,
+    "guestId": 114,
+    "home": 3,
+    "homeHalf": 0,
+    "guest": 3,
+    "guestHalf": 2,
+    "detail": [
+      {
+        "min": "30",
+        "ifHome": false
+      },
+      {
+        "min": "40",
+        "ifHome": false
+      },
+      {
+        "min": "54",
+        "ifHome": true
+      },
+      {
+        "min": "66",
+        "ifHome": true
+      },
+      {
+        "min": "84",
+        "ifHome": true
+      },
+      {
+        "min": "90",
+        "ifHome": false
+      }
+    ]
+  }
+}

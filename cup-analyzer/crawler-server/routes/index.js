@@ -30,4 +30,7 @@ for (const leagueKey of ['serieA', 'laLiga', 'bundesliga', 'eredivisie']) {
   router.use(`/${leagueKey}`, rankingsRouter.routes(), rankingsRouter.allowedMethods());
 }
 
+const memory = require('../memory/router')();
+router.use(memory.routes(), memory.allowedMethods());
+
 module.exports = router;

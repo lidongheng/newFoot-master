@@ -51,3 +51,8 @@ npm run crawl:team-news -- --league championsLeague --round G29090A --team "<中
 球员对比按球探球队 ID 和赛季定位各自国内联赛，按本队球衣号汇总杯赛开球前已完赛的联赛数据。杯赛预测首发仅提供号码、位置和顺序，完整球员资料取自国内联赛大名单。缺少一方联赛数据时只展示另一方对比，双方均缺时跳过两节。双方对比生成后再运行对位命令。先更新比赛 JSON，再重建 Markdown，末尾依次展示同位置球员对比和双方对位。
 
 批处理 `node config/batchCupPreMatchReportGenerator.js` 按场去重，双方新闻独立执行。即使只配置一侧目标，也会检查两队国内联赛数据。
+
+
+## 球队记忆与双版本报告
+
+按[足球记忆工作流](../crawler-server/memory/README.md)初始化全局 SQLite。生成赛前报告会检查本赛季跨赛事完赛资料，并分别输出普通版和同轮 personal/ 下的个人版。仅在普通 Markdown 手工调整预测阵容，回写后下次重建同步两版。赛后运行记忆 review 命令，或在下次赛前自动补查。资料不足与推理失败按报告标记处理。

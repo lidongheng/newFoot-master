@@ -11,6 +11,7 @@ const { activePage } = useTeamWorkspace();
       <el-tab-pane label="球队未来一个月赛程" name="FutureSchedule" />
       <el-tab-pane label="球队最近赛程" name="RecentSchedule" />
       <el-tab-pane label="单场球员表现" name="PlayerMatchRankings" />
+      <el-tab-pane label="球队记忆" name="FootballMemory" />
     </el-tabs>
     <component :is="activePage" />
   </div>

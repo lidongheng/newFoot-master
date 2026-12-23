@@ -216,6 +216,7 @@ function writeReport(context, teamSerial, comparison) {
     fs.writeFileSync(markdownTempPath, markdown, 'utf8');
     fs.renameSync(jsonTempPath, context.jsonPath);
     fs.renameSync(markdownTempPath, context.markdownPath);
+    require('../memory/report').personalFiles(context, report, renderMarkdown);
   } finally {
     fs.closeSync(lockDescriptor);
     fs.unlinkSync(lockPath);

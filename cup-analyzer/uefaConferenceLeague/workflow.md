@@ -69,3 +69,8 @@ node config/batchCupPreMatchReportGenerator.js
 ```
 
 脚本从 `config/batchTeamProfileUpdater.js` 的 `targets` 读取杯赛球队。它用赛事、赛季、球队序号和开球时间核对本地赛程，并自动取得实际的 `G` 阶段键。每场比赛的主报告、赔率和比赛统计只执行一次，积分和国内联赛资料按已配置的主客队分别更新。失败会列在汇总中，其他比赛和可独立执行的球队继续处理。
+
+
+## 球队记忆与双版本报告
+
+按[足球记忆工作流](../crawler-server/memory/README.md)初始化全局 SQLite。生成赛前报告会检查本赛季跨赛事完赛资料，并分别输出普通版和同轮 personal/ 下的个人版。仅在普通 Markdown 手工调整预测阵容，回写后下次重建同步两版。赛后运行记忆 review 命令，或在下次赛前自动补查。资料不足与推理失败按报告标记处理。

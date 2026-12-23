@@ -1,3 +1,5 @@
+import FootballMemory from '../../../football-memory-ui/FootballMemory.vue';
+import identity from 'virtual:serieA-team-identity';
 import * as Vue from 'vue';
 import { loadSharedAssets } from './sharedAssets.js';
 import PlayerOverview from './pages/PlayerOverview.vue';
@@ -15,6 +17,8 @@ export async function mountTeamApp(component) {
   app.component('FutureSchedule', FutureSchedule);
   app.component('RecentSchedule', RecentSchedule);
   app.component('PlayerMatchRankings', PlayerMatchRankings);
+  app.provide('footballTeam', { ...identity, league: 'serieA' });
+  app.component('FootballMemory', FootballMemory);
   app.mount('#app');
   return app;
 }

@@ -4,6 +4,7 @@ const { cups } = require('./index');
 const { targets } = require('./batchTeamProfileUpdater');
 const { resolveMatchInLeague } = require('../utils/reportMatchResolver');
 
+const memoryErrors = new Set();
 const crawlerRoot = path.resolve(__dirname, '..');
 
 function resolveMatch(target, schedules) {
@@ -35,6 +36,9 @@ function runProcessor(match, scriptName, timeArgument) {
   });
   if (child.stderr) process.stderr.write(child.stderr);
   if (child.error) throw child.error;
+  for (const line of child.stderr.split(/\r?\n/)) {
+    if (line.startsWith('[记忆失败]')) memoryErrors.add(line);
+  }
   if (child.status !== 0) {
     if (child.stderr.trim()) throw new Error(child.stderr.trim());
     throw new Error(`退出码：${child.status}，信号：${child.signal}`);
@@ -120,6 +124,8 @@ function generateBatch(items, run = runProcessor) {
   }
 
   console.table(results);
+  if (memoryErrors.size) console.warn('记忆更新失败汇总\n' + [...memoryErrors].join('\n'));
+  memoryErrors.clear();
   return results;
 }
 

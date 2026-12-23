@@ -1,0 +1,1228 @@
+TAP version 13
+# Subtest: 自动指定、冻结盘口、置顶不改成绩、无报价保留方向
+ok 1 - 自动指定、冻结盘口、置顶不改成绩、无报价保留方向
+  ---
+  duration_ms: 245.4198
+  type: 'test'
+  ...
+# Subtest: 公开层不读取个人原因，赛前排序复用，模型证据归属校验
+ok 2 - 公开层不读取个人原因，赛前排序复用，模型证据归属校验
+  ---
+  duration_ms: 249.6116
+  type: 'test'
+  ...
+# Subtest: report-helper 只索引普通版
+ok 3 - report-helper 只索引普通版
+  ---
+  duration_ms: 8.8182
+  type: 'test'
+  ...
+# Subtest: 森林对曼联：失败时保留指定原话、反证和阵型核验，普通回写不修改个人版
+ok 4 - 森林对曼联：失败时保留指定原话、反证和阵型核验，普通回写不修改个人版
+  ---
+  duration_ms: 295.2969
+  type: 'test'
+  ...
+# Subtest: 切尔西时间隔离，曼联漏采、重复请求、失败重试及历史修正
+ok 5 - 切尔西时间隔离，曼联漏采、重复请求、失败重试及历史修正
+  ---
+  duration_ms: 283.7118
+  type: 'test'
+  ...
+# Subtest: 两种玩法，改判，回忆，独立下注及跨队样本边界
+ok 6 - 两种玩法，改判，回忆，独立下注及跨队样本边界
+  ---
+  duration_ms: 3.3267
+  type: 'test'
+  ...
+# Subtest: 已有版本零数据库迁移前备份，重复初始化不覆盖
+ok 7 - 已有版本零数据库迁移前备份，重复初始化不覆盖
+  ---
+  duration_ms: 90.3437
+  type: 'test'
+  ...
+# Subtest: 同源跨赛事、双连接修订、重复证据、导出及恢复
+ok 8 - 同源跨赛事、双连接修订、重复证据、导出及恢复
+  ---
+  duration_ms: 382.1745
+  type: 'test'
+  ...
+# 布鲁日：1 页，1 条，C:\\Users\\Administrator\\AppData\\Local\\Temp\\cup-news-eotoGU\\report\\26-27\\G29090A\\布鲁日vs阿斯顿维拉-home-news.md
+# 阿斯顿维拉：1 页，1 条，C:\\Users\\Administrator\\AppData\\Local\\Temp\\cup-news-eotoGU\\report\\26-27\\G29090A\\布鲁日vs阿斯顿维拉-away-news.md
+# 斯普利特海杜克：1 页，1 条，C:\\Users\\Administrator\\AppData\\Local\\Temp\\cup-news-SGKn4v\\report\\26-27\\G29095A\\斯普利特海杜克vs阿贾克斯-home-news.md
+# 阿贾克斯：1 页，1 条，C:\\Users\\Administrator\\AppData\\Local\\Temp\\cup-news-SGKn4v\\report\\26-27\\G29095A\\斯普利特海杜克vs阿贾克斯-away-news.md
+# Subtest: championsLeague 新闻按比赛阶段输出到临时目录，拒绝错误阶段和球队
+ok 9 - championsLeague 新闻按比赛阶段输出到临时目录，拒绝错误阶段和球队
+  ---
+  duration_ms: 46.1769
+  type: 'test'
+  ...
+# Subtest: championsLeague 批处理去重，新闻失败仍执行双方对比和对位
+ok 10 - championsLeague 批处理去重，新闻失败仍执行双方对比和对位
+  ---
+  duration_ms: 23.9746
+  type: 'test'
+  ...
+# Subtest: uefaConferenceLeague 新闻按比赛阶段输出到临时目录，拒绝错误阶段和球队
+ok 11 - uefaConferenceLeague 新闻按比赛阶段输出到临时目录，拒绝错误阶段和球队
+  ---
+  duration_ms: 65.3204
+  type: 'test'
+  ...
+# Subtest: uefaConferenceLeague 批处理去重，新闻失败仍执行双方对比和对位
+ok 12 - uefaConferenceLeague 批处理去重，新闻失败仍执行双方对比和对位
+  ---
+  duration_ms: 20.5837
+  type: 'test'
+  ...
+# Subtest: 杯赛首发只提供号码与位置，资料取自各自联赛，缺一侧时清除旧对位
+ok 13 - 杯赛首发只提供号码与位置，资料取自各自联赛，缺一侧时清除旧对位
+  ---
+  duration_ms: 500.8848
+  type: 'test'
+  ...
+# Subtest: 北京时间默认窗口在11点切换，独立于系统时区
+ok 14 - 北京时间默认窗口在11点切换，独立于系统时区
+  ---
+  duration_ms: 2.515
+  type: 'test'
+  ...
+# Subtest: 拒绝无效日期、参数、联赛及重复参数
+ok 15 - 拒绝无效日期、参数、联赛及重复参数
+  ---
+  duration_ms: 0.6747
+  type: 'test'
+  ...
+# Subtest: 赛程窗口左闭右开，重复比赛去重，冲突记录报错
+ok 16 - 赛程窗口左闭右开，重复比赛去重，冲突记录报错
+  ---
+  duration_ms: 1.1798
+  type: 'test'
+  ...
+# Subtest: 杯赛递归解析两回合比赛，不把汇总数组或统计表当作比赛
+ok 17 - 杯赛递归解析两回合比赛，不把汇总数组或统计表当作比赛
+  ---
+  duration_ms: 0.2281
+  type: 'test'
+  ...
+# Subtest: 四大联赛78条名称完整、唯一，与赛程球队一一对应
+ok 18 - 四大联赛78条名称完整、唯一，与赛程球队一一对应
+  ---
+  duration_ms: 17.5865
+  type: 'test'
+  ...
+# Subtest: 默认包含欧冠和欧协联，支持杯赛单独或与联赛组合运行
+ok 19 - 默认包含欧冠和欧协联，支持杯赛单独或与联赛组合运行
+  ---
+  duration_ms: 0.3602
+  type: 'test'
+  ...
+# Subtest: 欧冠36条映射覆盖正赛球队，资格赛阶段在校验前已排除
+ok 20 - 欧冠36条映射覆盖正赛球队，资格赛阶段在校验前已排除
+  ---
+  duration_ms: 4.7013
+  type: 'test'
+  ...
+# Subtest: 欧冠正赛保留后续淘汰赛，排除资格赛和积分统计并递归去重
+ok 21 - 欧冠正赛保留后续淘汰赛，排除资格赛和积分统计并递归去重
+  ---
+  duration_ms: 10.2896
+  type: 'test'
+  ...
+# Subtest: 官方覆盖日期、结构、业务状态、重复记录、总数均校验
+ok 22 - 官方覆盖日期、结构、业务状态、重复记录、总数均校验
+  ---
+  duration_ms: 2.1128
+  type: 'test'
+  ...
+# Subtest: 胜平负和让球胜平负分别判断单关、过关与未开售
+ok 23 - 胜平负和让球胜平负分别判断单关、过关与未开售
+  ---
+  duration_ms: 1.065
+  type: 'test'
+  ...
+# Subtest: 名称映射后匹配成功，官方未列出场次分别列入两玩法未开售
+ok 24 - 名称映射后匹配成功，官方未列出场次分别列入两玩法未开售
+  ---
+  duration_ms: 5.018
+  type: 'test'
+  ...
+# Subtest: 未知名称、时间冲突、已开球及异常状态不误报未开售
+ok 25 - 未知名称、时间冲突、已开球及异常状态不误报未开售
+  ---
+  duration_ms: 0.6476
+  type: 'test'
+  ...
+# Subtest: 请求失败、业务失败、日期未覆盖均不覆盖已有报告；成功原子替换
+ok 26 - 请求失败、业务失败、日期未覆盖均不覆盖已有报告；成功原子替换
+  ---
+  duration_ms: 5.4007
+  type: 'test'
+  ...
+# Subtest: GB18030解码、赛事与完整开球时间解析，排除窗口外比赛
+ok 27 - GB18030解码、赛事与完整开球时间解析，排除窗口外比赛
+  ---
+  duration_ms: 55.9934
+  type: 'test'
+  ...
+# Subtest: 页面、编号、让球值及开球字段缺失时拒绝解析，不把空值转为0
+ok 28 - 页面、编号、让球值及开球字段缺失时拒绝解析，不把空值转为0
+  ---
+  duration_ms: 16.4346
+  type: 'test'
+  ...
+# Subtest: 只检查竞彩绝对值大于1，统一正负号后识别主让与客让差异
+ok 29 - 只检查竞彩绝对值大于1，统一正负号后识别主让与客让差异
+  ---
+  duration_ms: 14.3419
+  type: 'test'
+  ...
+# Subtest: 缺失或无效的本地盘口列为待核对，数值0保持有效
+ok 30 - 缺失或无效的本地盘口列为待核对，数值0保持有效
+  ---
+  duration_ms: 3.8211
+  type: 'test'
+  ...
+# Subtest: 澳客记录缺失、重复、时间冲突或本地匹配冲突均不产生确定异常
+ok 31 - 澳客记录缺失、重复、时间冲突或本地匹配冲突均不产生确定异常
+  ---
+  duration_ms: 2.2028
+  type: 'test'
+  ...
+# Subtest: 报告展示澳客来源、盘口差值；未完成时不会显示无异常
+ok 32 - 报告展示澳客来源、盘口差值；未完成时不会显示无异常
+  ---
+  duration_ms: 2.5069
+  type: 'test'
+  ...
+# Subtest: 澳客失败或页面异常仍生成原有结果，标记整份报告不完整
+ok 33 - 澳客失败或页面异常仍生成原有结果，标记整份报告不完整
+  ---
+  duration_ms: 38.1481
+  type: 'test'
+  ...
+# Subtest: 从实际脚本引用提取URL并保留查询参数，拒绝缺失、重复及错场
+ok 34 - 从实际脚本引用提取URL并保留查询参数，拒绝缺失、重复及错场
+  ---
+  duration_ms: 10.3459
+  type: 'test'
+  ...
+# Subtest: 解析官方赔率ID并核对比赛、主客队及UTC开球时间，不执行脚本
+ok 35 - 解析官方赔率ID并核对比赛、主客队及UTC开球时间，不执行脚本
+  ---
+  duration_ms: 3.0543
+  type: 'test'
+  ...
+# Subtest: 只用标注初盘的一行，汉堡最新主胜0.80不能令初盘命中
+ok 36 - 只用标注初盘的一行，汉堡最新主胜0.80不能令初盘命中
+  ---
+  duration_ms: 20.0048
+  type: 'test'
+  ...
+# Subtest: 缺项、空值、无效数值、初盘重复或缺失、错场和登录页均明确失败
+ok 37 - 缺项、空值、无效数值、初盘重复或缺失、错场和登录页均明确失败
+  ---
+  duration_ms: 12.3346
+  type: 'test'
+  ...
+# Subtest: 顺序请求、传递Cookie和Referer；失败继续，未列出比赛不请求
+ok 38 - 顺序请求、传递Cookie和Referer；失败继续，未列出比赛不请求
+  ---
+  duration_ms: 8.6579
+  type: 'test'
+  ...
+# Subtest: Cookie不可用时不请求，不把失败标成无命中；无目标不读取Cookie
+ok 39 - Cookie不可用时不请求，不把失败标成无命中；无目标不读取Cookie
+  ---
+  duration_ms: 0.3597
+  type: 'test'
+  ...
+# Subtest: 请求按声明解码，HTTP失败及站外地址拒绝，禁止重定向
+not ok 40 - 请求按声明解码，HTTP失败及站外地址拒绝，禁止重定向
+  ---
+  duration_ms: 43.3449
+  type: 'test'
+  location: 'C:\\www\\newFoot-master\\cup-analyzer\\crawler-server\\tests\\jingcaiKelly.test.js:104:1'
+  failureType: 'testCodeFailure'
+  error: 'connect EACCES 198.18.5.188:443'
+  code: 'ERR_TEST_FAILURE'
+  stack: |-
+    AxiosError.from (C:\www\newFoot-master\node_modules\axios\dist\node\axios.cjs:1577:24)
+    ClientRequest.handleRequestError (C:\www\newFoot-master\node_modules\axios\dist\node\axios.cjs:4792:25)
+    ClientRequest.emit (node:events:519:28)
+    emitErrorEvent (node:_http_client:108:11)
+    TLSSocket.socketErrorListener (node:_http_client:575:5)
+    TLSSocket.emit (node:events:531:35)
+    emitErrorNT (node:internal/streams/destroy:170:8)
+    emitErrorCloseNT (node:internal/streams/destroy:129:3)
+    process.processTicksAndRejections (node:internal/process/task_queues:89:21)
+    Axios.request (C:\www\newFoot-master\node_modules\axios\dist\node\axios.cjs:6308:43)
+    process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    async requestTitan (C:\www\newFoot-master\cup-analyzer\crawler-server\utils\jingcaiKelly.js:27:20)
+    async TestContext.<anonymous> (C:\www\newFoot-master\cup-analyzer\crawler-server\tests\jingcaiKelly.test.js:113:20)
+    async Test.run (node:internal/test_runner/test:1054:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: 报告保留两位小数和全部命中项，不完整时不会宣称无命中
+ok 41 - 报告保留两位小数和全部命中项，不完整时不会宣称无命中
+  ---
+  duration_ms: 9.2953
+  type: 'test'
+  ...
+# Subtest: run返回凯利结果并合并问题，生成报告时保持原有竞彩分类
+not ok 42 - run返回凯利结果并合并问题，生成报告时保持原有竞彩分类
+  ---
+  duration_ms: 14.3081
+  type: 'test'
+  location: 'C:\\www\\newFoot-master\\cup-analyzer\\crawler-server\\tests\\jingcaiKelly.test.js:136:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly equal:
+
+    0 !== 1
+
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 1
+  actual: 0
+  operator: 'strictEqual'
+  stack: |-
+    TestContext.<anonymous> (C:\www\newFoot-master\cup-analyzer\crawler-server\tests\jingcaiKelly.test.js:149:12)
+    process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    async Test.run (node:internal/test_runner/test:1054:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: 429 按秒数和 HTTP 日期等待，恢复后停止重试
+ok 43 - 429 按秒数和 HTTP 日期等待，恢复后停止重试
+  ---
+  duration_ms: 3.3791
+  type: 'test'
+  ...
+# Subtest: 持续限流最多重试两次，其他错误不重试
+ok 44 - 持续限流最多重试两次，其他错误不重试
+  ---
+  duration_ms: 0.3181
+  type: 'test'
+  ...
+# Subtest: 同场只采一次，限流后继续两队章节，球队错误只记本队
+ok 45 - 同场只采一次，限流后继续两队章节，球队错误只记本队
+  ---
+  duration_ms: 12.8277
+  type: 'test'
+  ...
+# Subtest: 对位失败记入双方，仅影响本场比赛
+ok 46 - 对位失败记入双方，仅影响本场比赛
+  ---
+  duration_ms: 3.2721
+  type: 'test'
+  ...
+# Subtest: 主报告失败时跳过该场追加步骤，不影响下一场
+ok 47 - 主报告失败时跳过该场追加步骤，不影响下一场
+  ---
+  duration_ms: 3.2821
+  type: 'test'
+  ...
+# Subtest: 八组按指定顺序，按号码补全国籍，保留首发顺序和多人对位
+ok 48 - 八组按指定顺序，按号码补全国籍，保留首发顺序和多人对位
+  ---
+  duration_ms: 3.9902
+  type: 'test'
+  ...
+# Subtest: 缺前腰合并中场，单侧缺人只合并对应边路，另一侧保持攻防两组
+ok 49 - 缺前腰合并中场，单侧缺人只合并对应边路，另一侧保持攻防两组
+  ---
+  duration_ms: 0.4476
+  type: 'test'
+  ...
+# Subtest: 整侧、锋线或中场无人时跳过，不按阵型猜测站位
+ok 50 - 整侧、锋线或中场无人时跳过，不按阵型猜测站位
+  ---
+  duration_ms: 0.2835
+  type: 'test'
+  ...
+# Subtest: 按阵型行取并集，按累计、未舍入场均、大名单顺序排列，零值在缺失之前
+ok 51 - 按阵型行取并集，按累计、未舍入场均、大名单顺序排列，零值在缺失之前
+  ---
+  duration_ms: 2.7344
+  type: 'test'
+  ...
+# Subtest: 联赛按球衣号跨译名关联，限本队赛前已完赛场次，冬窗加盟后按实际出场计算
+ok 52 - 联赛按球衣号跨译名关联，限本队赛前已完赛场次，冬窗加盟后按实际出场计算
+  ---
+  duration_ms: 12.4397
+  type: 'test'
+  ...
+# Subtest: 跨场同号不同 ID 合并事件和技术统计，场均按号码实际出场计算
+ok 53 - 跨场同号不同 ID 合并事件和技术统计，场均按号码实际出场计算
+  ---
+  duration_ms: 0.3411
+  type: 'test'
+  ...
+# Subtest: 同号记录中缺失事件时保留缺失，不补零
+ok 54 - 同号记录中缺失事件时保留缺失，不补零
+  ---
+  duration_ms: 0.3298
+  type: 'test'
+  ...
+# 对赛往绩（盘路按本场主队视角）
+# 2026-11-01 测试 甲 1-0 乙 0赢 2小
+# 2026-11-01 测试 甲 1-0 乙 0赢 2小
+# 2026-11-01 测试 甲 1-0 乙 0赢 2小
+# 2026-11-01 测试 甲 1-0 乙 0赢 2小
+# 2026-11-01 测试 甲 1-0 乙 0赢 2小
+# 2026-11-01 测试 甲 1-0 乙 0赢 2小
+# 2026-11-01 测试 甲 1-0 乙 0赢 2小
+# 2026-11-01 测试 甲 1-0 乙 0赢 2小
+# 2026-11-01 测试 甲 1-0 乙 0赢 2小
+# 2026-11-01 测试 甲 1-0 乙 0赢 2小
+# 主队近期战绩（甲，盘路按该队视角）
+# 客队近期战绩（乙，盘路按该队视角）
+# 未来比赛
+# 甲
+# 2026-12-01 测试 甲vs乙 7天
+# 2026-12-01 测试 甲vs乙 7天
+# 2026-12-01 测试 甲vs乙 7天
+# 2026-12-01 测试 甲vs乙 7天
+# 2026-12-01 测试 甲vs乙 7天
+# 乙
+# 对赛往绩（盘路按本场主队视角）
+# 2026-11-01 测试 甲 1-0 乙 0赢 2小
+# 2026-11-01 测试 甲 1-0 乙 0赢 2小
+# 2026-11-01 测试 甲 1-0 乙 0赢 2小
+# 2026-11-01 测试 甲 1-0 乙 0赢 2小
+# 2026-11-01 测试 甲 1-0 乙 0赢 2小
+# 2026-11-01 测试 甲 1-0 乙 0赢 2小
+# 2026-11-01 测试 甲 1-0 乙 0赢 2小
+# 2026-11-01 测试 甲 1-0 乙 0赢 2小
+# 2026-11-01 测试 甲 1-0 乙 0赢 2小
+# 2026-11-01 测试 甲 1-0 乙 0赢 2小
+# 主队近期战绩（甲，盘路按该队视角）
+# 客队近期战绩（乙，盘路按该队视角）
+# 未来比赛
+# 甲
+# 2026-12-01 测试 甲vs乙 7天
+# 2026-12-01 测试 甲vs乙 7天
+# 2026-12-01 测试 甲vs乙 7天
+# 2026-12-01 测试 甲vs乙 7天
+# 2026-12-01 测试 甲vs乙 7天
+# 乙
+# 对赛往绩（盘路按本场主队视角）
+# 主队近期战绩（甲，盘路按该队视角）
+# 客队近期战绩（乙，盘路按该队视角）
+# 未来比赛
+# 甲
+# 乙
+# Subtest: 赛程定位校验赛事和赛季，排除非 R_* 数据并去重
+ok 55 - 赛程定位校验赛事和赛季，排除非 R_* 数据并去重
+  ---
+  duration_ms: 11.3013
+  type: 'test'
+  ...
+# Subtest: 下半场积分正确相减、按球队 ID 比较全场榜，不把当前轮次当完赛轮数
+ok 56 - 下半场积分正确相减、按球队 ID 比较全场榜，不把当前轮次当完赛轮数
+  ---
+  duration_ms: 12.4772
+  type: 'test'
+  ...
+# Subtest: 自定义轮次支持单轮/范围，拒绝非法输入，胜平负及主客战绩正确
+ok 57 - 自定义轮次支持单轮/范围，拒绝非法输入，胜平负及主客战绩正确
+  ---
+  duration_ms: 7.6832
+  type: 'test'
+  ...
+# Subtest: 历史同盘口只取目标开赛之前，盘路支持半赢/半输及走水，缺同季分档不套旧档
+ok 58 - 历史同盘口只取目标开赛之前，盘路支持半赢/半输及走水，缺同季分档不套旧档
+  ---
+  duration_ms: 20.8433
+  type: 'test'
+  ...
+# Subtest: 单场统计复用解析结果，默认 squadTarget ID，显式 ID 优先，无网络验证 10/5 场上限
+ok 59 - 单场统计复用解析结果，默认 squadTarget ID，显式 ID 优先，无网络验证 10/5 场上限
+  ---
+  duration_ms: 475.2453
+  type: 'test'
+  ...
+# Subtest: 球队 --config 可与 --rounds 配合，单场统计只读取配置的本轮本队未开打比赛
+ok 60 - 球队 --config 可与 --rounds 配合，单场统计只读取配置的本轮本队未开打比赛
+  ---
+  duration_ms: 49.6225
+  type: 'test'
+  ...
+# Subtest: 英超单场排行按本场有效数值计算并只返回当前范围前五名
+ok 61 - 英超单场排行按本场有效数值计算并只返回当前范围前五名
+  ---
+  duration_ms: 9.8582
+  type: 'test'
+  ...
+# Subtest: 意甲单场排行按本场有效数值计算并只返回当前范围前五名
+ok 62 - 意甲单场排行按本场有效数值计算并只返回当前范围前五名
+  ---
+  duration_ms: 3.6941
+  type: 'test'
+  ...
+# Subtest: 西甲单场排行按本场有效数值计算并只返回当前范围前五名
+ok 63 - 西甲单场排行按本场有效数值计算并只返回当前范围前五名
+  ---
+  duration_ms: 1.903
+  type: 'test'
+  ...
+# Subtest: 德甲单场排行按本场有效数值计算并只返回当前范围前五名
+ok 64 - 德甲单场排行按本场有效数值计算并只返回当前范围前五名
+  ---
+  duration_ms: 1.7883
+  type: 'test'
+  ...
+# Subtest: 只有玩法导航时保留缺盘状态，异常页仍报错
+ok 65 - 只有玩法导航时保留缺盘状态，异常页仍报错
+  ---
+  duration_ms: 16.832
+  type: 'test'
+  ...
+# Subtest: 伤病标题后直接输出画像中的球员明细，主客队间空一行
+ok 66 - 伤病标题后直接输出画像中的球员明细，主客队间空一行
+  ---
+  duration_ms: 34.353
+  type: 'test'
+  ...
+# Subtest: round 默认为 6，仅接受一个正整数参数
+ok 67 - round 默认为 6，仅接受一个正整数参数
+  ---
+  duration_ms: 1.866
+  type: 'test'
+  ...
+# Subtest: 趋势默认隐藏，--trend 可独立使用或与 --round 前后组合
+ok 68 - 趋势默认隐藏，--trend 可独立使用或与 --round 前后组合
+  ---
+  duration_ms: 1.7351
+  type: 'test'
+  ...
+# Subtest: 亚盘正负让球、平手、全赢全输、半赢半输和全走，客队反向
+ok 69 - 亚盘正负让球、平手、全赢全输、半赢半输和全走，客队反向
+  ---
+  duration_ms: 0.8039
+  type: 'test'
+  ...
+# Subtest: 大小球支持整球、半球、拆分盘口和数字字符串四分之一盘口
+ok 70 - 大小球支持整球、半球、拆分盘口和数字字符串四分之一盘口
+  ---
+  duration_ms: 0.4877
+  type: 'test'
+  ...
+# Subtest: 用户提供的曼城比赛结算为主输、客赢、小球
+ok 71 - 用户提供的曼城比赛结算为主输、客赢、小球
+  ---
+  duration_ms: 0.2631
+  type: 'test'
+  ...
+# Subtest: 按实际时间取最近比赛，忽略未结束比赛，走势按最远到最近累计
+ok 72 - 按实际时间取最近比赛，忽略未结束比赛，走势按最远到最近累计
+  ---
+  duration_ms: 1.1744
+  type: 'test'
+  ...
+# Subtest: 总、主、客场各自独立取 N 场，同一时间稳定取样
+ok 73 - 总、主、客场各自独立取 N 场，同一时间稳定取样
+  ---
+  duration_ms: 1.6371
+  type: 'test'
+  ...
+# Subtest: 不足 N 场按实际计算，走盘计入分母，排序并列遵循 arrTeam
+ok 74 - 不足 N 场按实际计算，走盘计入分母，排序并列遵循 arrTeam
+  ---
+  duration_ms: 7.8866
+  type: 'test'
+  ...
+# Subtest: 按赢盘率或大球率排序，与累计分无关
+ok 75 - 按赢盘率或大球率排序，与累计分无关
+  ---
+  duration_ms: 1.405
+  type: 'test'
+  ...
+# Subtest: 缺盘口不补值、不用更早比赛替代，仅校验当前榜单所需盘口
+ok 76 - 缺盘口不补值、不用更早比赛替代，仅校验当前榜单所需盘口
+  ---
+  duration_ms: 1.1498
+  type: 'test'
+  ...
+# Subtest: 非法比分、时间、球队、盘口明确报错
+ok 77 - 非法比分、时间、球队、盘口明确报错
+  ---
+  duration_ms: 1.519
+  type: 'test'
+  ...
+# Subtest: 空赛程与零场球队不产生伪造百分比
+ok 78 - 空赛程与零场球队不产生伪造百分比
+  ---
+  duration_ms: 0.3354
+  type: 'test'
+  ...
+# Subtest: 折线节点包含零点，连续升降、水平线及最终累计分正确
+ok 79 - 折线节点包含零点，连续升降、水平线及最终累计分正确
+  ---
+  duration_ms: 0.441
+  type: 'test'
+  ...
+# Subtest: 表格按中文宽度对齐，所有球队使用统一纵轴，零点全走仍显示
+ok 80 - 表格按中文宽度对齐，所有球队使用统一纵轴，零点全走仍显示
+  ---
+  duration_ms: 0.988
+  type: 'test'
+  ...
+# Subtest: 命令行错误退出码非零，不默默回退到默认赛事
+ok 81 - 命令行错误退出码非零，不默默回退到默认赛事
+  ---
+  duration_ms: 535.0293
+  type: 'test'
+  ...
+# 比赛 123 A 请求失败，沿用报告 JSON：socket hang up
+# Subtest: 网络失败仅复用同场同公司报价，成功时以新报价为准
+ok 82 - 网络失败仅复用同场同公司报价，成功时以新报价为准
+  ---
+  duration_ms: 2.0751
+  type: 'test'
+  ...
+# Subtest: 无历史、场次或公司不符、报价缺失、解析异常均不能伪造成功
+ok 83 - 无历史、场次或公司不符、报价缺失、解析异常均不能伪造成功
+  ---
+  duration_ms: 1.045
+  type: 'test'
+  ...
+# Subtest: 胜平负仅补失败公司，保留新报价及未恢复的问题，按配置顺序输出
+ok 84 - 胜平负仅补失败公司，保留新报价及未恢复的问题，按配置顺序输出
+  ---
+  duration_ms: 1.2623
+  type: 'test'
+  ...
+# 巴塞罗那 2026-2027：成功 0，跳过 1，失败 0。
+# 比赛 1 采集失败：离线测试
+# 巴塞罗那 2026-2027：成功 0，跳过 0，失败 1。
+#   [写入] C:\\www\\newFoot-master\\cup-analyzer\\crawler-server\\tests\\.team-agent-test-1RsgLZ\\teamAgent\\A\\basicData\\26-27\\1\\matchInfo.json
+#   [写入] C:\\www\\newFoot-master\\cup-analyzer\\crawler-server\\tests\\.team-agent-test-1RsgLZ\\teamAgent\\A\\basicData\\26-27\\1\\matchEvents.json
+#   [写入] C:\\www\\newFoot-master\\cup-analyzer\\crawler-server\\tests\\.team-agent-test-1RsgLZ\\teamAgent\\A\\basicData\\26-27\\1\\techStats.json
+#   [写入] C:\\www\\newFoot-master\\cup-analyzer\\crawler-server\\tests\\.team-agent-test-1RsgLZ\\teamAgent\\A\\basicData\\26-27\\1\\goalProbability.json
+# Subtest: 初始化复用 Barcelona、保留原 workflow，重跑不覆盖文件或数据
+ok 85 - 初始化复用 Barcelona、保留原 workflow，重跑不覆盖文件或数据
+  ---
+  duration_ms: 62.1559
+  type: 'test'
+  ...
+# Subtest: 已有配置与赛程冲突时报告且不覆盖
+ok 86 - 已有配置与赛程冲突时报告且不覆盖
+  ---
+  duration_ms: 41.856
+  type: 'test'
+  ...
+# Subtest: 缺赛程和 HTML 赛程仅生成阻塞说明，国家队不初始化
+ok 87 - 缺赛程和 HTML 赛程仅生成阻塞说明，国家队不初始化
+  ---
+  duration_ms: 9.1223
+  type: 'test'
+  ...
+# Subtest: 英文名 Windows 字符处理、大小写重名加 ID、高 ID 球队保留
+ok 88 - 英文名 Windows 字符处理、大小写重名加 ID、高 ID 球队保留
+  ---
+  duration_ms: 24.1707
+  type: 'test'
+  ...
+# Subtest: 联赛过滤主客队、未完赛及其他赛事结构，按比赛 ID 去重
+ok 89 - 联赛过滤主客队、未完赛及其他赛事结构，按比赛 ID 去重
+  ---
+  duration_ms: 0.9448
+  type: 'test'
+  ...
+# Subtest: 杯赛支持普通列表和两回合，排除 S 积分榜且不把对阵当作比赛
+ok 90 - 杯赛支持普通列表和两回合，排除 S 积分榜且不把对阵当作比赛
+  ---
+  duration_ms: 34.9999
+  type: 'test'
+  ...
+# Subtest: 单队完整性判断排除错 ID、缺文件、缺终场、空统计和半成品
+ok 91 - 单队完整性判断排除错 ID、缺文件、缺终场、空统计和半成品
+  ---
+  duration_ms: 12.4427
+  type: 'test'
+  ...
+# Subtest: 完整数据跳过、不完整数据重采、请求串行间隔、失败继续且返回非零码
+ok 92 - 完整数据跳过、不完整数据重采、请求串行间隔、失败继续且返回非零码
+  ---
+  duration_ms: 57.3371
+  type: 'test'
+  ...
+# Subtest: 核心数据完整但总结为空时仅补总结，失败保留原文件且继续，已有总结跳过
+ok 93 - 核心数据完整但总结为空时仅补总结，失败保留原文件且继续，已有总结跳过
+  ---
+  duration_ms: 132.2269
+  type: 'test'
+  ...
+# Subtest: 总结接口覆盖桌面Host并解析真实返回结构中的多段正文
+ok 94 - 总结接口覆盖桌面Host并解析真实返回结构中的多段正文
+  ---
+  duration_ms: 17.6279
+  type: 'test'
+  ...
+# Subtest: 复用采集器解析本地 HTML 并写到球队赛季比赛目录，不发送网络请求
+ok 95 - 复用采集器解析本地 HTML 并写到球队赛季比赛目录，不发送网络请求
+  ---
+  duration_ms: 17.7871
+  type: 'test'
+  ...
+# Subtest: CLI 缺 --config 时非零退出，不发起网络请求
+ok 96 - CLI 缺 --config 时非零退出，不发起网络请求
+  ---
+  duration_ms: 642.7978
+  type: 'test'
+  ...
+# Subtest: 单队采集的页面和总结请求失败各只请求一次，不更改共享重试配置
+ok 97 - 单队采集的页面和总结请求失败各只请求一次，不更改共享重试配置
+  ---
+  duration_ms: 2.5111
+  type: 'test'
+  ...
+# Subtest: 初始化生成有效空库，不创建业务表
+ok 98 - 初始化生成有效空库，不创建业务表
+  ---
+  duration_ms: 27.4021
+  type: 'test'
+  ...
+# Subtest: 重复初始化保留数据，球队数据库相互隔离，事务失败回滚
+ok 99 - 重复初始化保留数据，球队数据库相互隔离，事务失败回滚
+  ---
+  duration_ms: 43.2771
+  type: 'test'
+  ...
+# Subtest: 访问未初始化数据库或非登记联赛配置时明确报错，不自动创建文件
+ok 100 - 访问未初始化数据库或非登记联赛配置时明确报错，不自动创建文件
+  ---
+  duration_ms: 21.4247
+  type: 'test'
+  ...
+# Subtest: 单场球员接口只列本队已完赛比赛并保留本场双方数据与缺失状态
+ok 101 - 单场球员接口只列本队已完赛比赛并保留本场双方数据与缺失状态
+  ---
+  duration_ms: 342.3887
+  type: 'test'
+  ...
+# Subtest: 意甲路由以本地赛程赛季为准，全局配置赛季不一致仍正常返回
+ok 102 - 意甲路由以本地赛程赛季为准，全局配置赛季不一致仍正常返回
+  ---
+  duration_ms: 83.7604
+  type: 'test'
+  ...
+# 甲：1 页，1 条，C:\\Users\\Administrator\\AppData\\Local\\Temp\\team-news-xE76Vc\\report\\26-27\\round-3\\甲vs乙-home-news.md
+# 乙：1 页，1 条，C:\\Users\\Administrator\\AppData\\Local\\Temp\\team-news-xE76Vc\\report\\26-27\\round-3\\甲vs乙-away-news.md
+# 甲：1 页，0 条，C:\\Users\\Administrator\\AppData\\Local\\Temp\\team-news-xE76Vc\\report\\26-27\\round-3\\甲vs乙-home-news.md
+# 甲：1 页，0 条，C:\\Users\\Administrator\\AppData\\Local\\Temp\\team-news-xE76Vc\\report\\26-27\\round-3\\甲vs乙-home-news.md
+# Subtest: 四种时间组合，默认截到分钟，跨夏令时仍为 48 小时
+ok 103 - 四种时间组合，默认截到分钟，跨夏令时仍为 48 小时
+  ---
+  duration_ms: 5.1148
+  type: 'test'
+  ...
+# Subtest: 缺失、重复、未知、非法时间和反向时段均拒绝
+ok 104 - 缺失、重复、未知、非法时间和反向时段均拒绝
+  ---
+  duration_ms: 1.0437
+  type: 'test'
+  ...
+# Subtest: 跨页、空页、乱序、首尾秒、同秒排序和正文去重
+ok 105 - 跨页、空页、乱序、首尾秒、同秒排序和正文去重
+  ---
+  duration_ms: 1.7563
+  type: 'test'
+  ...
+# Subtest: 拒绝跨队、跨域、循环、冲突、超时和业务错误
+ok 106 - 拒绝跨队、跨域、循环、冲突、超时和业务错误
+  ---
+  duration_ms: 2.8549
+  type: 'test'
+  ...
+# Subtest: 第 50 页完整结束才允许输出
+ok 107 - 第 50 页完整结束才允许输出
+  ---
+  duration_ms: 5.2399
+  type: 'test'
+  ...
+# Subtest: 按轮次和主客队名定位，单队覆盖、失败隔离、无新闻 JSON
+ok 108 - 按轮次和主客队名定位，单队覆盖、失败隔离、无新闻 JSON
+  ---
+  duration_ms: 39.909
+  type: 'test'
+  ...
+# Subtest: 名单保留主教练与球员，排除管理人员，保留字符串含义并校验重复冲突
+ok 109 - 名单保留主教练与球员，排除管理人员，保留字符串含义并校验重复冲突
+  ---
+  duration_ms: 2.8196
+  type: 'test'
+  ...
+# Subtest: 临时主教练归入主教练岗位，缺失不补，出现多名仍拒绝采集
+ok 110 - 临时主教练归入主教练岗位，缺失不补，出现多名仍拒绝采集
+  ---
+  duration_ms: 0.6691
+  type: 'test'
+  ...
+# Subtest: 统计只累计指定赛季与联赛的不同记录，门将扑救单独处理，不以零代替缺失
+ok 111 - 统计只累计指定赛季与联赛的不同记录，门将扑救单独处理，不以零代替缺失
+  ---
+  duration_ms: 1.6132
+  type: 'test'
+  ...
+# Subtest: 球衣号码缺失保留 NULL，纪念分组排除，未知分组仍报错
+ok 112 - 球衣号码缺失保留 NULL，纪念分组排除，未知分组仍报错
+  ---
+  duration_ms: 0.2851
+  type: 'test'
+  ...
+# Subtest: 能力仅比较 _f，最高分同分保留首项；资料缺失时明确失败
+ok 113 - 能力仅比较 _f，最高分同分保留首项；资料缺失时明确失败
+  ---
+  duration_ms: 0.8614
+  type: 'test'
+  ...
+# Subtest: 19 列表结构，重复同步替换离队人员，保留其他表并隔离球队
+ok 114 - 19 列表结构，重复同步替换离队人员，保留其他表并隔离球队
+  ---
+  duration_ms: 66.0341
+  type: 'test'
+  ...
+# Subtest: 写入中途失败回滚；结构不一致不迁移、不删除旧数据
+ok 115 - 写入中途失败回滚；结构不一致不迁移、不删除旧数据
+  ---
+  duration_ms: 58.9085
+  type: 'test'
+  ...
+# Subtest: 20 队映射及单队选择，单队失败继续其他球队并汇总
+ok 116 - 20 队映射及单队选择，单队失败继续其他球队并汇总
+  ---
+  duration_ms: 30.9726
+  type: 'test'
+  ...
+# Subtest: 意甲、西甲、德甲按各自配置映射球队与懂球帝 ID
+ok 117 - 意甲、西甲、德甲按各自配置映射球队与懂球帝 ID
+  ---
+  duration_ms: 80.3815
+  type: 'test'
+  ...
+# Subtest: 只读 HTTP 接口保留全部 19 列及 NULL/0，隔离球队并处理错误状态
+ok 118 - 只读 HTTP 接口保留全部 19 列及 NULL/0，隔离球队并处理错误状态
+  ---
+  duration_ms: 212.9602
+  type: 'test'
+  ...
+# Subtest: 未来一个月赛程接口按联赛校验报告身份，意甲目录匹配意甲报告
+ok 119 - 未来一个月赛程接口按联赛校验报告身份，意甲目录匹配意甲报告
+  ---
+  duration_ms: 45.2371
+  type: 'test'
+  ...
+#   [写入] C:\\www\\newFoot-master\\cup-analyzer\\crawler-server\\tests\\.profile-data-5n1L2n\\teamProfile\\Barcelona\\巴塞罗那.md
+# [TeamProfileGenerator] 待补数据 1 项：见 C:\\www\\newFoot-master\\cup-analyzer\\crawler-server\\tests\\.profile-data-5n1L2n\\teamProfile\\Barcelona\\巴塞罗那.md 末尾；补齐后重新运行画像命令。
+#   [写入] C:\\www\\newFoot-master\\cup-analyzer\\crawler-server\\tests\\.profile-data-5n1L2n\\teamProfile\\Barcelona\\巴塞罗那.md
+# [TeamProfileGenerator] 无待补数据。
+#   [写入] C:\\www\\newFoot-master\\cup-analyzer\\crawler-server\\tests\\.profile-data-jUwzh3\\squad\\测试队.md
+# Subtest: 表头全部导出，转会和人工列不丢失，真实0和未知统计分开
+ok 120 - 表头全部导出，转会和人工列不丢失，真实0和未知统计分开
+  ---
+  duration_ms: 8.8979
+  type: 'test'
+  ...
+# Subtest: 目录迁移哈希校验、工作流更新、重跑不变、冲突不覆盖
+ok 121 - 目录迁移哈希校验、工作流更新、重跑不变、冲突不覆盖
+  ---
+  duration_ms: 23.5559
+  type: 'test'
+  ...
+# Subtest: 单队和批量共用画像写入，保留人工章节，缺失补齐后消失
+ok 122 - 单队和批量共用画像写入，保留人工章节，缺失补齐后消失
+  ---
+  duration_ms: 34.2003
+  type: 'test'
+  ...
+# Subtest: 未来赛程随初选、最终名单、画像MD透传，并写入画像JSON；重跑不丢失
+not ok 123 - 未来赛程随初选、最终名单、画像MD透传，并写入画像JSON；重跑不丢失
+  ---
+  duration_ms: 19.8419
+  type: 'test'
+  location: 'C:\\www\\newFoot-master\\cup-analyzer\\crawler-server\\tests\\teamProfileData.test.js:99:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly deep-equal:
+    + actual - expected
+    ... Skipped lines
+
+      {
+        anchorTime: '2026-11-28 20:00:00',
+        currentMatch: {
+          awayTeamId: '102',
+          awayTeamName: '对手',
+    ...
+          opponentName: '对手',
+    -     opponentPenaltyScore: undefined,
+    -     opponentScore: undefined,
+          startTime: '2026-11-28 20:00:00',
+          status: 'fixture',
+    -     teamPenaltyScore: undefined,
+    -     teamScore: undefined,
+          venue: 'home'
+        },
+        matches: [
+          {
+            awayTeamId: '102',
+    ...
+            opponentName: '对手',
+    -       opponentPenaltyScore: undefined,
+    -       opponentScore: undefined,
+            startTime: '2026-12-01 20:00:00',
+            status: 'fixture',
+    -       teamPenaltyScore: undefined,
+    -       teamScore: undefined,
+            venue: 'home'
+          }
+        ],
+        recentMatches: [
+          {
+    ...
+            opponentName: '对手',
+    -       opponentPenaltyScore: undefined,
+    -       opponentScore: undefined,
+            startTime: '2026-11-25 20:00:00',
+            status: 'Played',
+    -       teamPenaltyScore: undefined,
+    -       teamScore: undefined,
+            venue: 'home'
+          }
+        ],
+        recentWindowDays: 30,
+        source: 'dongqiudi',
+
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected:
+    teamId: '84'
+    source: 'dongqiudi'
+    sourceTeamId: '101'
+    anchorTime: '2026-11-28 20:00:00'
+    timezone: 'Asia/Shanghai'
+    windowDays: 30
+    recentWindowDays: 30
+    recentMatches:
+      0:
+        matchId: '900'
+        competitionId: '1'
+        competitionName: '测试联赛'
+        gameweek: '15'
+        matchTitle: '测试联赛 第15轮'
+        homeTeamId: '101'
+        homeTeamName: '测试队'
+        awayTeamId: '102'
+        awayTeamName: '对手'
+        opponentId: '102'
+        opponentName: '对手'
+        venue: 'home'
+        startTime: '2026-11-25 20:00:00'
+        status: 'Played'
+    currentMatch:
+      matchId: '1000'
+      competitionId: '1'
+      competitionName: '测试联赛'
+      gameweek: '15'
+      matchTitle: '测试联赛 第15轮'
+      homeTeamId: '101'
+      homeTeamName: '测试队'
+      awayTeamId: '102'
+      awayTeamName: '对手'
+      opponentId: '102'
+      opponentName: '对手'
+      venue: 'home'
+      startTime: '2026-11-28 20:00:00'
+      status: 'fixture'
+    matches:
+      0:
+        matchId: '1001'
+        competitionId: '1'
+        competitionName: '测试联赛'
+        gameweek: '15'
+        matchTitle: '测试联赛 第15轮'
+        homeTeamId: '101'
+        homeTeamName: '测试队'
+        awayTeamId: '102'
+        awayTeamName: '对手'
+        opponentId: '102'
+        opponentName: '对手'
+        venue: 'home'
+        startTime: '2026-12-01 20:00:00'
+        status: 'fixture'
+  actual:
+    teamId: '84'
+    source: 'dongqiudi'
+    sourceTeamId: '101'
+    anchorTime: '2026-11-28 20:00:00'
+    timezone: 'Asia/Shanghai'
+    windowDays: 30
+    recentWindowDays: 30
+    recentMatches:
+      0:
+        matchId: '900'
+        competitionId: '1'
+        competitionName: '测试联赛'
+        gameweek: '15'
+        matchTitle: '测试联赛 第15轮'
+        homeTeamId: '101'
+        homeTeamName: '测试队'
+        awayTeamId: '102'
+        awayTeamName: '对手'
+        opponentId: '102'
+        opponentName: '对手'
+        venue: 'home'
+        startTime: '2026-11-25 20:00:00'
+        status: 'Played'
+    currentMatch:
+      matchId: '1000'
+      competitionId: '1'
+      competitionName: '测试联赛'
+      gameweek: '15'
+      matchTitle: '测试联赛 第15轮'
+      homeTeamId: '101'
+      homeTeamName: '测试队'
+      awayTeamId: '102'
+      awayTeamName: '对手'
+      opponentId: '102'
+      opponentName: '对手'
+      venue: 'home'
+      startTime: '2026-11-28 20:00:00'
+      status: 'fixture'
+    matches:
+      0:
+        matchId: '1001'
+        competitionId: '1'
+        competitionName: '测试联赛'
+        gameweek: '15'
+        matchTitle: '测试联赛 第15轮'
+        homeTeamId: '101'
+        homeTeamName: '测试队'
+        awayTeamId: '102'
+        awayTeamName: '对手'
+        opponentId: '102'
+        opponentName: '对手'
+        venue: 'home'
+        startTime: '2026-12-01 20:00:00'
+        status: 'fixture'
+  operator: 'deepStrictEqual'
+  stack: |-
+    TestContext.<anonymous> (C:\www\newFoot-master\cup-analyzer\crawler-server\tests\teamProfileData.test.js:129:10)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: 旧版只有赛程文字时提示刷新，不把缺失当成空赛程；损坏数据报错
+ok 124 - 旧版只有赛程文字时提示刷新，不把缺失当成空赛程；损坏数据报错
+  ---
+  duration_ms: 0.3858
+  type: 'test'
+  ...
+# [TeamProfileGenerator] 已请求懂球帝阵容 1234
+# Subtest: 同场两队只请求一次，按主客分别合并伤停和伤疑
+ok 125 - 同场两队只请求一次，按主客分别合并伤停和伤疑
+  ---
+  duration_ms: 11.2065
+  type: 'test'
+  ...
+# Subtest: 接口失败时终止刷新，不写画像和最终名单
+ok 126 - 接口失败时终止刷新，不写画像和最终名单
+  ---
+  duration_ms: 1.472
+  type: 'test'
+  ...
+# [TeamScheduleProcessor] 正在请求懂球帝最新球队赛程...
+#   [写入] C:\\www\\newFoot-master\\cup-analyzer\\crawler-server\\tests\\.team-schedule-aga8LC\\league\\squad\\赛程名.md
+# [TeamScheduleProcessor] 已写入赛程区块: C:\\www\\newFoot-master\\cup-analyzer\\crawler-server\\tests\\.team-schedule-aga8LC\\league\\squad\\赛程名.md
+#   [写入] C:\\www\\newFoot-master\\cup-analyzer\\crawler-server\\tests\\.team-schedule-aga8LC\\league\\squad-final\\赛程名.md
+# [TeamScheduleProcessor] 已同步赛程区块至最终名单: C:\\www\\newFoot-master\\cup-analyzer\\crawler-server\\tests\\.team-schedule-aga8LC\\league\\squad-final\\赛程名.md
+#   [写入] C:\\www\\newFoot-master\\cup-analyzer\\crawler-server\\tests\\.team-schedule-aga8LC\\league\\teamProfile\\Team\\赛程名.md
+# [TeamScheduleProcessor] 已同步赛程区块至球队画像: C:\\www\\newFoot-master\\cup-analyzer\\crawler-server\\tests\\.team-schedule-aga8LC\\league\\teamProfile\\Team\\赛程名.md
+# [TeamScheduleProcessor] 已同步未来赛程至球队画像JSON: C:\\www\\newFoot-master\\cup-analyzer\\crawler-server\\tests\\.team-schedule-aga8LC\\league\\teamProfile\\Team\\Team.json
+# [TeamScheduleProcessor] 正在请求懂球帝最新球队赛程...
+#   [写入] C:\\www\\newFoot-master\\cup-analyzer\\crawler-server\\tests\\.team-schedule-aga8LC\\league\\squad\\赛程名.md
+# [TeamScheduleProcessor] 已写入赛程区块: C:\\www\\newFoot-master\\cup-analyzer\\crawler-server\\tests\\.team-schedule-aga8LC\\league\\squad\\赛程名.md
+#   [写入] C:\\www\\newFoot-master\\cup-analyzer\\crawler-server\\tests\\.team-schedule-aga8LC\\league\\squad-final\\赛程名.md
+# [TeamScheduleProcessor] 已同步赛程区块至最终名单: C:\\www\\newFoot-master\\cup-analyzer\\crawler-server\\tests\\.team-schedule-aga8LC\\league\\squad-final\\赛程名.md
+#   [写入] C:\\www\\newFoot-master\\cup-analyzer\\crawler-server\\tests\\.team-schedule-aga8LC\\league\\teamProfile\\Team\\赛程名.md
+# [TeamScheduleProcessor] 已同步赛程区块至球队画像: C:\\www\\newFoot-master\\cup-analyzer\\crawler-server\\tests\\.team-schedule-aga8LC\\league\\teamProfile\\Team\\赛程名.md
+# [TeamScheduleProcessor] 已同步未来赛程至球队画像JSON: C:\\www\\newFoot-master\\cup-analyzer\\crawler-server\\tests\\.team-schedule-aga8LC\\league\\teamProfile\\Team\\Team.json
+# [TeamScheduleProcessor] 正在请求懂球帝最新球队赛程...
+# Subtest: 三种名称不一致时，仅更新赛程名对应的名单、终选和画像，重跑不重复插入
+ok 127 - 三种名称不一致时，仅更新赛程名对应的名单、终选和画像，重跑不重复插入
+  ---
+  duration_ms: 575.1217
+  type: 'test'
+  ...
+# Subtest: 联网刷新失败时不改写名单或画像
+ok 128 - 联网刷新失败时不改写名单或画像
+  ---
+  duration_ms: 19.6351
+  type: 'test'
+  ...
+# 已更新双方实际阵容与预测对比：C:\\Users\\Administrator\\AppData\\Local\\Temp\\actual-lineups-IMpR1l\\report\\26-27\\round-1\\甲vs乙.md
+# 已更新双方实际阵容与预测对比：C:\\Users\\Administrator\\AppData\\Local\\Temp\\actual-lineups-IMpR1l\\report\\26-27\\round-1\\甲vs乙.md
+# 已更新双方实际阵容与预测对比：C:\\Users\\Administrator\\AppData\\Local\\Temp\\actual-lineups-IMpR1l\\report\\26-27\\round-1\\甲vs乙.md
+# Subtest: 预测替补标题9人、正文10人时包含最后一人，空名单仍拒绝
+ok 129 - 预测替补标题9人、正文10人时包含最后一人，空名单仍拒绝
+  ---
+  duration_ms: 4.2624
+  type: 'test'
+  ...
+# Subtest: 无号球员分别计入名单，只有号码的球员仍按号比对
+ok 130 - 无号球员分别计入名单，只有号码的球员仍按号比对
+  ---
+  duration_ms: 3.2782
+  type: 'test'
+  ...
+# Subtest: 单场命令按队内号码比对，重复执行和失败时保护报告
+ok 131 - 单场命令按队内号码比对，重复执行和失败时保护报告
+  ---
+  duration_ms: 165.1234
+  type: 'test'
+  ...
+# Subtest: 主队人数异常照录，仅更新两个字段，Markdown 保持原样
+ok 132 - 主队人数异常照录，仅更新两个字段，Markdown 保持原样
+  ---
+  duration_ms: 17.234
+  type: 'test'
+  ...
+# Subtest: 客队人数异常照录，仅更新两个字段，Markdown 保持原样
+ok 133 - 客队人数异常照录，仅更新两个字段，Markdown 保持原样
+  ---
+  duration_ms: 7.4174
+  type: 'test'
+  ...
+# Subtest: 重复或空白章节拒绝回写
+ok 134 - 重复或空白章节拒绝回写
+  ---
+  duration_ms: 0.4407
+  type: 'test'
+  ...
+# Subtest: 伤病报告保留零伤停和缺失比赛，不统计伤疑
+ok 135 - 伤病报告保留零伤停和缺失比赛，不统计伤疑
+  ---
+  duration_ms: 2.2701
+  type: 'test'
+  ...
+# Subtest: 按北京时间跨日命名，同一脚本和日期更新同一个 Markdown 文件
+ok 136 - 按北京时间跨日命名，同一脚本和日期更新同一个 Markdown 文件
+  ---
+  duration_ms: 9.617
+  type: 'test'
+  ...
+# Subtest: goodTeams 拒绝杯赛数字轮次和阶段键
+ok 137 - goodTeams 拒绝杯赛数字轮次和阶段键
+  ---
+  duration_ms: 8.6733
+  type: 'test'
+  ...
+# Subtest: 正负数和零按数值排序，两个方向都将缺失置底
+ok 138 - 正负数和零按数值排序，两个方向都将缺失置底
+  ---
+  duration_ms: 1.1257
+  type: 'test'
+  ...
+# Subtest: 无伤停名单也提取主客队，盘口仅取全场排名，保留不完整的球队
+ok 139 - 无伤停名单也提取主客队，盘口仅取全场排名，保留不完整的球队
+  ---
+  duration_ms: 16.9493
+  type: 'test'
+  ...
+# Subtest: 两种报表按字段计算覆盖人数，保留数值排序和明确的零值
+ok 140 - 两种报表按字段计算覆盖人数，保留数值排序和明确的零值
+  ---
+  duration_ms: 37.0973
+  type: 'test'
+  ...
+# Subtest: 跨联赛按伤停人数排序，保留明确的零值并列出缺报告、缺数据和旧版报告
+ok 141 - 跨联赛按伤停人数排序，保留明确的零值并列出缺报告、缺数据和旧版报告
+  ---
+  duration_ms: 17.7737
+  type: 'test'
+  ...
+# Subtest: 拒绝重复的联赛和多个 --rounds 参数
+ok 142 - 拒绝重复的联赛和多个 --rounds 参数
+  ---
+  duration_ms: 2.0415
+  type: 'test'
+  ...
+# Subtest: 从杯赛阶段目录读取指定数字轮次，只统计该轮报告并标记赛程覆盖未知
+ok 143 - 从杯赛阶段目录读取指定数字轮次，只统计该轮报告并标记赛程覆盖未知
+  ---
+  duration_ms: 17.7116
+  type: 'test'
+  ...
+# Subtest: 首尾都计入，各组按上限和指定顺序选择
+ok 144 - 首尾都计入，各组按上限和指定顺序选择
+  ---
+  duration_ms: 2.9417
+  type: 'test'
+  ...
+# Subtest: 本场可在首中末，排除纯历史或纯未来的密集赛程
+ok 145 - 本场可在首中末，排除纯历史或纯未来的密集赛程
+  ---
+  duration_ms: 0.5019
+  type: 'test'
+  ...
+# Subtest: 同一组先选天数最少的，再选最早开始的
+ok 146 - 同一组先选天数最少的，再选最早开始的
+  ---
+  duration_ms: 0.2486
+  type: 'test'
+  ...
+# Subtest: UTC 跨年换日后计算自然日，只有本场整行加粗
+ok 147 - UTC 跨年换日后计算自然日，只有本场整行加粗
+  ---
+  duration_ms: 0.5786
+  type: 'test'
+  ...
+# Subtest: 不使用重复比赛和无效日期拼出密集赛程
+ok 148 - 不使用重复比赛和无效日期拼出密集赛程
+  ---
+  duration_ms: 3.0348
+  type: 'test'
+  ...
+# Subtest: 六组条件均可由任意一侧单独命中，客队按客场比分判断
+ok 149 - 六组条件均可由任意一侧单独命中，客队按客场比分判断
+  ---
+  duration_ms: 4.5585
+  type: 'test'
+  ...
+# Subtest: 跨赛事跳过相反场地，合并多个命中并在首次中断处停止
+ok 150 - 跨赛事跳过相反场地，合并多个命中并在首次中断处停止
+  ---
+  duration_ms: 0.7013
+  type: 'test'
+  ...
+# Subtest: 反向投注合并一致方向，冲突时跳过，盘口按所选球队展示
+ok 151 - 反向投注合并一致方向，冲突时跳过，盘口按所选球队展示
+  ---
+  duration_ms: 1.0081
+  type: 'test'
+  ...
+# Subtest: 第⑥组遇平局即中断，不能跳过近期比赛或把两场算成三场
+ok 152 - 第⑥组遇平局即中断，不能跳过近期比赛或把两场算成三场
+  ---
+  duration_ms: 1.7531
+  type: 'test'
+  ...
+# Subtest: 只接受唯一 Crown 初盘，不混用即时盘和相邻盘口
+ok 153 - 只接受唯一 Crown 初盘，不混用即时盘和相邻盘口
+  ---
+  duration_ms: 0.4364
+  type: 'test'
+  ...
+1..153
+# tests 153
+# suites 0
+# pass 150
+# fail 3
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 3901.5167

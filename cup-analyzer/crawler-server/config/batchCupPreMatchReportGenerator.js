@@ -5,6 +5,7 @@ const { targets } = require('./batchTeamProfileUpdater');
 const { resolveMatchInCompetition } = require('../utils/reportMatchResolver');
 const { supportsCupPlayerReports } = require('../utils/cupDomesticLeagueReport');
 
+const memoryErrors = new Set();
 const crawlerRoot = path.resolve(__dirname, '..');
 const matchProcessors = [
   ['preMatchReportGenerator.js', '--time'],
@@ -42,10 +43,15 @@ function runProcessors(match, processors) {
     const child = spawnSync(process.execPath, args, {
       cwd: crawlerRoot,
       env: { ...process.env, CUP_ANALYZER_CUP: match.leagueSlug },
-      stdio: 'inherit',
+      stdio: ['ignore', 'inherit', 'pipe'],
+      encoding: 'utf8',
       windowsHide: true,
     });
+    if (child.stderr) process.stderr.write(child.stderr);
     if (child.error) throw child.error;
+    for (const line of child.stderr.split(/\r?\n/)) {
+      if (line.startsWith('[记忆失败]')) memoryErrors.add(line);
+    }
     if (child.status !== 0) {
       throw new Error(`${scriptName} 执行失败，退出码：${child.status}，信号：${child.signal}`);
     }
@@ -138,6 +144,8 @@ function generateBatch(items, run = runProcessors) {
   }
 
   console.table(results);
+  if (memoryErrors.size) console.warn('记忆更新失败汇总\n' + [...memoryErrors].join('\n'));
+  memoryErrors.clear();
   return results;
 }
 

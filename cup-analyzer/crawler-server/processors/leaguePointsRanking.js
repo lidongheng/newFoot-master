@@ -152,6 +152,7 @@ function writeReport(context, teamSerial, records, stages) {
     const markdownTempPath = `${context.markdownPath}.${process.pid}.tmp`;
     fs.writeFileSync(markdownTempPath, markdown, 'utf8');
     fs.renameSync(markdownTempPath, context.markdownPath);
+    require('../memory/report').personalFiles(context, savedReport, renderMarkdown);
   } finally {
     fs.closeSync(lockDescriptor);
     fs.unlinkSync(lockPath);

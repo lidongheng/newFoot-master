@@ -174,6 +174,7 @@ function renderMarkdown(report) {
       `- 天气：${report.weather === undefined ? '未获取' : report.weather}`, '',
     );
   }
+  require('../memory/report').renderMemory(lines, report);
   renderSection(lines, '主队大名单', report.homeTeam.sections, ['roster']);
   renderSection(lines, '客队大名单', report.awayTeam.sections, ['roster']);
   renderInjuries(lines, '主队伤病', report.homeTeam);
@@ -573,6 +574,7 @@ function writeReportFiles(jsonPath, markdownPath, report) {
   const markdown = renderMarkdown(savedReport);
   fs.writeFileSync(markdownPath, '', 'utf8');
   fs.writeFileSync(markdownPath, markdown, 'utf8');
+  require('../memory/report').personalFiles({ jsonPath, markdownPath }, report, renderMarkdown);
 }
 
 function rebuildMarkdownFromJson(jsonPath, markdownPath) {
@@ -582,6 +584,7 @@ function rebuildMarkdownFromJson(jsonPath, markdownPath) {
     const markdown = renderMarkdown(report);
     fs.writeFileSync(markdownPath, '', 'utf8');
     fs.writeFileSync(markdownPath, markdown, 'utf8');
+    require('../memory/report').personalFiles({ jsonPath, markdownPath }, report, renderMarkdown);
   });
 }
 
@@ -648,6 +651,7 @@ function writeReport(options) {
 
     if (options.matchDetails) {
       const { leagueName, time, homeId, awayId, stadium, weather, dongqiudiMatchId, homeInjuries, awayInjuries } = options.matchDetails;
+      if (options.footballMemory) report.footballMemory = options.footballMemory;
       report.leagueName = leagueName;
       report.time = time;
       report.stadium = stadium;
@@ -804,6 +808,7 @@ async function generateMatchReport(match) {
     'away-profile': awayProfile,
     update: 'both',
     matchDetails,
+    footballMemory: await require('../memory/report').analyzeMatch(match),
   });
 }
 

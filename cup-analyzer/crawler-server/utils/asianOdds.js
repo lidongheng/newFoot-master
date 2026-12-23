@@ -144,6 +144,7 @@ function parseAsianOdds(html, matchId, company) {
     if (status !== '即' && status !== '早') return [];
     const quote = readQuote(row, columns, $);
     if (!quote) return [];
+    Object.defineProperty(quote, 'changeTime', { value: $(cells[columns.changeTime]).text().trim() });
     return [{ quote }];
   });
   if (preMatchRecords.length === 0) return null;
@@ -245,4 +246,8 @@ function isEmptyOddsPage($) {
   return body.text().replace(/\s+/g, '') === '亚让胜平负进球数半场亚让半场进球数';
 }
 
-module.exports = { crownAnalysis, fetchAsianOdds, isEmptyOddsPage, parseAsianOdds, waterLevel };
+async function fetchCrown(matchId, leagueSlug) {
+  return fetchCompanyAsianOdds(matchId, leagueSlug, COMPANY_RULES.find(c => c.companyId === '3'), readCookie());
+}
+
+module.exports = { fetchCrown, crownAnalysis, fetchAsianOdds, isEmptyOddsPage, parseAsianOdds, waterLevel };

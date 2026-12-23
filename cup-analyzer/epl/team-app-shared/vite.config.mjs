@@ -96,7 +96,7 @@ export function createTeamConfig(directory) {
       watch: { ignored: ['**/basicData/**', '**/database/**', '**/*.md'] },
       fs: {
         // Vite 的源码目录同时存放数据，禁止通过开发服务器读取这些数据。
-        deny: ['.env', '.env.*', '*.{crt,pem}', '**/.git/**', '**/basicData/**', '**/database/**', '**/config.js', '**/workflow.md'],
+        deny: ['**/personal/**', '**/memory/local/**', '.env', '.env.*', '*.{crt,pem}', '**/.git/**', '**/basicData/**', '**/database/**', '**/config.js', '**/workflow.md'],
       },
     },
     preview: { host: '127.0.0.1', proxy: apiProxy },

@@ -1,0 +1,309 @@
+TAP version 13
+# Subtest: 从实际脚本引用提取URL并保留查询参数，拒绝缺失、重复及错场
+ok 1 - 从实际脚本引用提取URL并保留查询参数，拒绝缺失、重复及错场
+  ---
+  duration_ms: 11.4573
+  type: 'test'
+  ...
+# Subtest: 解析官方赔率ID并核对比赛、主客队及UTC开球时间，不执行脚本
+ok 2 - 解析官方赔率ID并核对比赛、主客队及UTC开球时间，不执行脚本
+  ---
+  duration_ms: 3.317
+  type: 'test'
+  ...
+# Subtest: 只用标注初盘的一行，汉堡最新主胜0.80不能令初盘命中
+ok 3 - 只用标注初盘的一行，汉堡最新主胜0.80不能令初盘命中
+  ---
+  duration_ms: 16.133
+  type: 'test'
+  ...
+# Subtest: 缺项、空值、无效数值、初盘重复或缺失、错场和登录页均明确失败
+ok 4 - 缺项、空值、无效数值、初盘重复或缺失、错场和登录页均明确失败
+  ---
+  duration_ms: 11.3785
+  type: 'test'
+  ...
+# Subtest: 顺序请求、传递Cookie和Referer；失败继续，未列出比赛不请求
+ok 5 - 顺序请求、传递Cookie和Referer；失败继续，未列出比赛不请求
+  ---
+  duration_ms: 2.3495
+  type: 'test'
+  ...
+# Subtest: Cookie不可用时不请求，不把失败标成无命中；无目标不读取Cookie
+ok 6 - Cookie不可用时不请求，不把失败标成无命中；无目标不读取Cookie
+  ---
+  duration_ms: 0.2769
+  type: 'test'
+  ...
+# Subtest: 请求按声明解码，HTTP失败及站外地址拒绝，禁止重定向
+not ok 7 - 请求按声明解码，HTTP失败及站外地址拒绝，禁止重定向
+  ---
+  duration_ms: 31.6419
+  type: 'test'
+  location: 'C:\\Users\\Administrator\\AppData\\Local\\Temp\\base-052fdc4e-a5b4-4b2e-a237-77e65cc45c5d\\crawler-server\\tests\\jingcaiKelly.test.js:104:1'
+  failureType: 'testCodeFailure'
+  error: 'connect EACCES 198.18.5.188:443'
+  code: 'ERR_TEST_FAILURE'
+  stack: |-
+    AxiosError.from (C:\www\newFoot-master\node_modules\axios\dist\node\axios.cjs:1577:24)
+    ClientRequest.handleRequestError (C:\www\newFoot-master\node_modules\axios\dist\node\axios.cjs:4792:25)
+    ClientRequest.emit (node:events:519:28)
+    emitErrorEvent (node:_http_client:108:11)
+    TLSSocket.socketErrorListener (node:_http_client:575:5)
+    TLSSocket.emit (node:events:531:35)
+    emitErrorNT (node:internal/streams/destroy:170:8)
+    emitErrorCloseNT (node:internal/streams/destroy:129:3)
+    process.processTicksAndRejections (node:internal/process/task_queues:89:21)
+    Axios.request (C:\www\newFoot-master\node_modules\axios\dist\node\axios.cjs:6308:43)
+    process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    async requestTitan (C:\Users\Administrator\AppData\Local\Temp\base-052fdc4e-a5b4-4b2e-a237-77e65cc45c5d\crawler-server\utils\jingcaiKelly.js:27:20)
+    async TestContext.<anonymous> (C:\Users\Administrator\AppData\Local\Temp\base-052fdc4e-a5b4-4b2e-a237-77e65cc45c5d\crawler-server\tests\jingcaiKelly.test.js:113:20)
+    async Test.run (node:internal/test_runner/test:1054:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: 报告保留两位小数和全部命中项，不完整时不会宣称无命中
+ok 8 - 报告保留两位小数和全部命中项，不完整时不会宣称无命中
+  ---
+  duration_ms: 3.3175
+  type: 'test'
+  ...
+# Subtest: run返回凯利结果并合并问题，生成报告时保持原有竞彩分类
+not ok 9 - run返回凯利结果并合并问题，生成报告时保持原有竞彩分类
+  ---
+  duration_ms: 13.0058
+  type: 'test'
+  location: 'C:\\Users\\Administrator\\AppData\\Local\\Temp\\base-052fdc4e-a5b4-4b2e-a237-77e65cc45c5d\\crawler-server\\tests\\jingcaiKelly.test.js:136:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly equal:
+
+    0 !== 1
+
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 1
+  actual: 0
+  operator: 'strictEqual'
+  stack: |-
+    TestContext.<anonymous> (C:\Users\Administrator\AppData\Local\Temp\base-052fdc4e-a5b4-4b2e-a237-77e65cc45c5d\crawler-server\tests\jingcaiKelly.test.js:149:12)
+    process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    async Test.run (node:internal/test_runner/test:1054:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+#   [写入] C:\\Users\\Administrator\\AppData\\Local\\Temp\\base-052fdc4e-a5b4-4b2e-a237-77e65cc45c5d\\crawler-server\\tests\\.profile-data-hTgKtr\\teamProfile\\Barcelona\\巴塞罗那.md
+# [TeamProfileGenerator] 待补数据 1 项：见 C:\\Users\\Administrator\\AppData\\Local\\Temp\\base-052fdc4e-a5b4-4b2e-a237-77e65cc45c5d\\crawler-server\\tests\\.profile-data-hTgKtr\\teamProfile\\Barcelona\\巴塞罗那.md 末尾；补齐后重新运行画像命令。
+#   [写入] C:\\Users\\Administrator\\AppData\\Local\\Temp\\base-052fdc4e-a5b4-4b2e-a237-77e65cc45c5d\\crawler-server\\tests\\.profile-data-hTgKtr\\teamProfile\\Barcelona\\巴塞罗那.md
+# [TeamProfileGenerator] 无待补数据。
+#   [写入] C:\\Users\\Administrator\\AppData\\Local\\Temp\\base-052fdc4e-a5b4-4b2e-a237-77e65cc45c5d\\crawler-server\\tests\\.profile-data-fLZVG2\\squad\\测试队.md
+# Subtest: 表头全部导出，转会和人工列不丢失，真实0和未知统计分开
+ok 10 - 表头全部导出，转会和人工列不丢失，真实0和未知统计分开
+  ---
+  duration_ms: 6.1271
+  type: 'test'
+  ...
+# Subtest: 目录迁移哈希校验、工作流更新、重跑不变、冲突不覆盖
+ok 11 - 目录迁移哈希校验、工作流更新、重跑不变、冲突不覆盖
+  ---
+  duration_ms: 14.4564
+  type: 'test'
+  ...
+# Subtest: 单队和批量共用画像写入，保留人工章节，缺失补齐后消失
+ok 12 - 单队和批量共用画像写入，保留人工章节，缺失补齐后消失
+  ---
+  duration_ms: 17.7375
+  type: 'test'
+  ...
+# Subtest: 未来赛程随初选、最终名单、画像MD透传，并写入画像JSON；重跑不丢失
+not ok 13 - 未来赛程随初选、最终名单、画像MD透传，并写入画像JSON；重跑不丢失
+  ---
+  duration_ms: 15.0299
+  type: 'test'
+  location: 'C:\\Users\\Administrator\\AppData\\Local\\Temp\\base-052fdc4e-a5b4-4b2e-a237-77e65cc45c5d\\crawler-server\\tests\\teamProfileData.test.js:99:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly deep-equal:
+    + actual - expected
+    ... Skipped lines
+
+      {
+        anchorTime: '2026-11-28 20:00:00',
+        currentMatch: {
+          awayTeamId: '102',
+          awayTeamName: '对手',
+    ...
+          opponentName: '对手',
+    -     opponentPenaltyScore: undefined,
+    -     opponentScore: undefined,
+          startTime: '2026-11-28 20:00:00',
+          status: 'fixture',
+    -     teamPenaltyScore: undefined,
+    -     teamScore: undefined,
+          venue: 'home'
+        },
+        matches: [
+          {
+            awayTeamId: '102',
+    ...
+            opponentName: '对手',
+    -       opponentPenaltyScore: undefined,
+    -       opponentScore: undefined,
+            startTime: '2026-12-01 20:00:00',
+            status: 'fixture',
+    -       teamPenaltyScore: undefined,
+    -       teamScore: undefined,
+            venue: 'home'
+          }
+        ],
+        recentMatches: [
+          {
+    ...
+            opponentName: '对手',
+    -       opponentPenaltyScore: undefined,
+    -       opponentScore: undefined,
+            startTime: '2026-11-25 20:00:00',
+            status: 'Played',
+    -       teamPenaltyScore: undefined,
+    -       teamScore: undefined,
+            venue: 'home'
+          }
+        ],
+        recentWindowDays: 30,
+        source: 'dongqiudi',
+
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected:
+    teamId: '84'
+    source: 'dongqiudi'
+    sourceTeamId: '101'
+    anchorTime: '2026-11-28 20:00:00'
+    timezone: 'Asia/Shanghai'
+    windowDays: 30
+    recentWindowDays: 30
+    recentMatches:
+      0:
+        matchId: '900'
+        competitionId: '1'
+        competitionName: '测试联赛'
+        gameweek: '15'
+        matchTitle: '测试联赛 第15轮'
+        homeTeamId: '101'
+        homeTeamName: '测试队'
+        awayTeamId: '102'
+        awayTeamName: '对手'
+        opponentId: '102'
+        opponentName: '对手'
+        venue: 'home'
+        startTime: '2026-11-25 20:00:00'
+        status: 'Played'
+    currentMatch:
+      matchId: '1000'
+      competitionId: '1'
+      competitionName: '测试联赛'
+      gameweek: '15'
+      matchTitle: '测试联赛 第15轮'
+      homeTeamId: '101'
+      homeTeamName: '测试队'
+      awayTeamId: '102'
+      awayTeamName: '对手'
+      opponentId: '102'
+      opponentName: '对手'
+      venue: 'home'
+      startTime: '2026-11-28 20:00:00'
+      status: 'fixture'
+    matches:
+      0:
+        matchId: '1001'
+        competitionId: '1'
+        competitionName: '测试联赛'
+        gameweek: '15'
+        matchTitle: '测试联赛 第15轮'
+        homeTeamId: '101'
+        homeTeamName: '测试队'
+        awayTeamId: '102'
+        awayTeamName: '对手'
+        opponentId: '102'
+        opponentName: '对手'
+        venue: 'home'
+        startTime: '2026-12-01 20:00:00'
+        status: 'fixture'
+  actual:
+    teamId: '84'
+    source: 'dongqiudi'
+    sourceTeamId: '101'
+    anchorTime: '2026-11-28 20:00:00'
+    timezone: 'Asia/Shanghai'
+    windowDays: 30
+    recentWindowDays: 30
+    recentMatches:
+      0:
+        matchId: '900'
+        competitionId: '1'
+        competitionName: '测试联赛'
+        gameweek: '15'
+        matchTitle: '测试联赛 第15轮'
+        homeTeamId: '101'
+        homeTeamName: '测试队'
+        awayTeamId: '102'
+        awayTeamName: '对手'
+        opponentId: '102'
+        opponentName: '对手'
+        venue: 'home'
+        startTime: '2026-11-25 20:00:00'
+        status: 'Played'
+    currentMatch:
+      matchId: '1000'
+      competitionId: '1'
+      competitionName: '测试联赛'
+      gameweek: '15'
+      matchTitle: '测试联赛 第15轮'
+      homeTeamId: '101'
+      homeTeamName: '测试队'
+      awayTeamId: '102'
+      awayTeamName: '对手'
+      opponentId: '102'
+      opponentName: '对手'
+      venue: 'home'
+      startTime: '2026-11-28 20:00:00'
+      status: 'fixture'
+    matches:
+      0:
+        matchId: '1001'
+        competitionId: '1'
+        competitionName: '测试联赛'
+        gameweek: '15'
+        matchTitle: '测试联赛 第15轮'
+        homeTeamId: '101'
+        homeTeamName: '测试队'
+        awayTeamId: '102'
+        awayTeamName: '对手'
+        opponentId: '102'
+        opponentName: '对手'
+        venue: 'home'
+        startTime: '2026-12-01 20:00:00'
+        status: 'fixture'
+  operator: 'deepStrictEqual'
+  stack: |-
+    TestContext.<anonymous> (C:\Users\Administrator\AppData\Local\Temp\base-052fdc4e-a5b4-4b2e-a237-77e65cc45c5d\crawler-server\tests\teamProfileData.test.js:129:10)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: 旧版只有赛程文字时提示刷新，不把缺失当成空赛程；损坏数据报错
+ok 14 - 旧版只有赛程文字时提示刷新，不把缺失当成空赛程；损坏数据报错
+  ---
+  duration_ms: 0.3178
+  type: 'test'
+  ...
+1..14
+# tests 14
+# suites 0
+# pass 11
+# fail 3
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 572.6331

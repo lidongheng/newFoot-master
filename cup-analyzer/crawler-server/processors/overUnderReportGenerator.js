@@ -218,6 +218,7 @@ function parseOverUnder(html, matchId, company) {
     if (rows.length === 0) continue;
     const headers = $(rows[0]).children('td, th').toArray().map((cell) => $(cell).text().trim());
     const columns = {
+      time: headers.indexOf('变化时间'),
       big: headers.indexOf('大球'),
       line: headers.indexOf('进球数'),
       small: headers.indexOf('小球'),
@@ -235,6 +236,9 @@ function parseOverUnder(html, matchId, company) {
 
   // 详情页按时间倒序排列；首条是即时盘，末条是初盘。
   const current = readQuote($(records[0]).children('td'), columns, $);
+  if (current && columns.time >= 0) {
+    Object.defineProperty(current, 'changeTime', { value: $(records[0]).children('td').eq(columns.time).text().trim() });
+  }
   const initial = readQuote($(records[records.length - 1]).children('td'), columns, $);
   const absentFields = [
     ...missingFields(initial, '初盘'),
@@ -391,6 +395,7 @@ function writeReport(paths, expected, overUnder) {
     // Markdown 每次都先清空，再完整地从更新后的 JSON 重建。
     fs.writeFileSync(paths.markdownPath, '', 'utf8');
     fs.writeFileSync(paths.markdownPath, markdown, 'utf8');
+    require('../memory/report').personalFiles(paths, savedReport, renderReport);
   } finally {
     fs.closeSync(lockDescriptor);
     fs.unlinkSync(lockPath);
@@ -457,6 +462,7 @@ if (require.main === module) {
 }
 
 module.exports = {
+  fetchCrown: matchId => fetchCompanyOverUnder(matchId, COMPANIES.find(c => c.companyId === '3')),
   analyzeCrown,
   fetchOverUnder,
   findMatch,

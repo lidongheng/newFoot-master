@@ -1,0 +1,40 @@
+const test = require('node:test');
+const assert = require('node:assert/strict');
+const { init,sync,history } = require('./store');
+const { collect,sources } = require('./collect');
+const { review,schedule } = require('./review');
+test('切尔西时间隔离，曼联漏采、重复请求、失败重试及历史修正', async () => {
+  const db = await init(':memory:');
+  const catalog = sync(db,true);
+  const villa = catalog.matchesById.get(3004003);
+  assert.equal(schedule(catalog,24,villa,villa.kick).at(-1).id,3003997);
+  const before = schedule(catalog,24,villa,villa.kick);
+  assert.ok(!before.some(g => g.id === villa.id));
+  const after = schedule(catalog,24,undefined,villa.kick+86400000);
+  assert.equal(after.at(-1).id,villa.id);
+  const m = catalog.matchesById.get(3004000);
+  let calls = 0;
+  const fetch = () => collect(m,{ async crawlSingleMatch() { calls++; throw new Error('模拟缺阵容'); } },() => ({ stats:{},events:[],summary:'x' }));
+  const [r] = await Promise.all([fetch(),fetch()]);
+  assert.equal(calls,1);
+  assert.match(r.gaps.join(),/lineup/);
+  let changed = false;
+  const load = async game => ({ data:{ stats:{ n:changed && game.id === m.id } }, gaps:[] });
+  let batches = 0;
+  const mock = async input => {
+    batches++;
+    if (batches === 2) throw new Error('模拟失败');
+    return { changes:[{ id:null, text:'测试',reason:'样例',condition:'主场',priority:50,status:'待验证',important:false,
+      evidence:[{ match:input.games[0].id, sign:'支持', detail:'样例' }] }] };
+  };
+  const run = () => review(db,catalog,27,undefined,mock,load);
+  await assert.rejects(run,/模拟失败/);
+  assert.equal(history(db,27).length,0);
+  assert.equal((await run()).processed,22);
+  assert.equal(batches,4);
+  assert.equal((await run()).processed,0);
+  changed = true;
+  assert.equal((await run()).processed,1);
+  assert.ok(sources(m).lineup);
+  db.close();
+});
