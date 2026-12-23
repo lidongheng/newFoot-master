@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="1262" viewBox="0 0 980 1262" font-family="Microsoft YaHei, PingFang SC, sans-serif" role="img" aria-label="添加猜想后，谁会使用它？">
+<title>添加猜想后，谁会使用它？</title>
+<rect width="100%" height="100%" fill="#f3f7fa"/>
+<text x="50" y="42" text-anchor="start" font-size="17" font-weight="700" fill="#096d66">FOOTBALL MEMORY    /    01     ·     操作指引</text>
+<text x="50" y="83" text-anchor="start" font-size="32" font-weight="700" fill="#102b43">添加猜想后，谁会使用它？</text>
+<rect x="48" y="110" width="884" height="86" rx="15" fill="#14334b"/>
+<text x="490" y="144" text-anchor="middle" font-size="23" font-weight="700" fill="white">你的新猜想</text>
+<text x="490" y="175" text-anchor="middle" font-size="18" font-weight="400" fill="#d5e6ee">例如，阿森纳冬季是否主动降低主力负荷？</text>
+<path d="M108 196 v114" stroke="#617c91" stroke-width="3"/><path d="M100 307 h16 l-8 13Z" fill="#617c91"/>
+<path d="M108 236 h44" stroke="#097567" stroke-width="2"/><circle cx="108" cy="236" r="5" fill="#097567"/><rect x="152" y="220" width="108" height="32" rx="8" fill="#097567"/>
+<text x="206" y="242" text-anchor="middle" font-size="17" font-weight="700" fill="white">AI 对话</text>
+<text x="276" y="243" text-anchor="start" font-size="19" font-weight="400" fill="#193650">「请记录我对阿森纳的猜想……」</text>
+<path d="M108 280 h44" stroke="#7245ac" stroke-width="2"/><circle cx="108" cy="280" r="5" fill="#7245ac"/><rect x="152" y="264" width="108" height="32" rx="8" fill="#7245ac"/>
+<text x="206" y="286" text-anchor="middle" font-size="17" font-weight="700" fill="white">页面</text>
+<text x="276" y="287" text-anchor="start" font-size="19" font-weight="400" fill="#193650">球队记忆 → 新增记录 → 保存记录</text>
+<rect x="48" y="320" width="884" height="86" rx="15" fill="#14334b"/>
+<text x="490" y="354" text-anchor="middle" font-size="23" font-weight="700" fill="white">共享记忆库  ·  待验证</text>
+<text x="490" y="385" text-anchor="middle" font-size="18" font-weight="400" fill="#d5e6ee">保留原话、时间和球队编号，跨赛事共用</text>
+<path d="M108 406 v114" stroke="#617c91" stroke-width="3"/><path d="M100 517 h16 l-8 13Z" fill="#617c91"/>
+<path d="M108 446 h44" stroke="#7245ac" stroke-width="2"/><circle cx="108" cy="446" r="5" fill="#7245ac"/><rect x="152" y="430" width="108" height="32" rx="8" fill="#7245ac"/>
+<text x="206" y="452" text-anchor="middle" font-size="17" font-weight="700" fill="white">页面</text>
+<text x="276" y="453" text-anchor="start" font-size="19" font-weight="400" fill="#193650">球队记忆 → 时间线，查看原话和证据</text>
+<path d="M108 490 h44" stroke="#185fb2" stroke-width="2"/><circle cx="108" cy="490" r="5" fill="#185fb2"/><rect x="152" y="474" width="108" height="32" rx="8" fill="#185fb2"/>
+<text x="206" y="496" text-anchor="middle" font-size="17" font-weight="700" fill="white">命令 ①</text>
+<text x="276" y="497" text-anchor="start" font-size="19" font-weight="400" fill="#193650">snapshot → Git 提交、推送 → 其他设备拉取</text>
+<rect x="48" y="530" width="884" height="86" rx="15" fill="#14334b"/>
+<text x="490" y="564" text-anchor="middle" font-size="23" font-weight="700" fill="white">需要复核时，选择一种方式</text>
+<text x="490" y="595" text-anchor="middle" font-size="18" font-weight="400" fill="#d5e6ee">生成下一场赛前主报告，或只更新球队记忆</text>
+<path d="M108 616 v158" stroke="#617c91" stroke-width="3"/><path d="M100 771 h16 l-8 13Z" fill="#617c91"/>
+<path d="M108 656 h44" stroke="#097567" stroke-width="2"/><circle cx="108" cy="656" r="5" fill="#097567"/><rect x="152" y="640" width="108" height="32" rx="8" fill="#097567"/>
+<text x="206" y="662" text-anchor="middle" font-size="17" font-weight="700" fill="white">AI 对话</text>
+<text x="276" y="663" text-anchor="start" font-size="19" font-weight="400" fill="#193650">「请生成阿森纳下一场赛前主报告」</text>
+<path d="M108 700 h44" stroke="#185fb2" stroke-width="2"/><circle cx="108" cy="700" r="5" fill="#185fb2"/><rect x="152" y="684" width="108" height="32" rx="8" fill="#185fb2"/>
+<text x="206" y="706" text-anchor="middle" font-size="17" font-weight="700" fill="white">命令 ②</text>
+<text x="276" y="707" text-anchor="start" font-size="19" font-weight="400" fill="#193650">preMatchReportGenerator.js 生成主报告</text>
+<path d="M108 744 h44" stroke="#185fb2" stroke-width="2"/><circle cx="108" cy="744" r="5" fill="#185fb2"/><rect x="152" y="728" width="108" height="32" rx="8" fill="#185fb2"/>
+<text x="206" y="750" text-anchor="middle" font-size="17" font-weight="700" fill="white">命令 ③</text>
+<text x="276" y="751" text-anchor="start" font-size="19" font-weight="400" fill="#193650">node crawler-server/memory/cli.js review 19</text>
+<rect x="48" y="784" width="884" height="86" rx="15" fill="#14334b"/>
+<text x="490" y="818" text-anchor="middle" font-size="23" font-weight="700" fill="white">系统复核完赛资料  ·  详见图 02</text>
+<text x="490" y="849" text-anchor="middle" font-size="18" font-weight="400" fill="#d5e6ee">单独运行 review 到此结束，不重写报告</text>
+<path d="M108 870 v70" stroke="#617c91" stroke-width="3"/><path d="M100 937 h16 l-8 13Z" fill="#617c91"/>
+<path d="M108 910 h44" stroke="#465f76" stroke-width="2"/><circle cx="108" cy="910" r="5" fill="#465f76"/><rect x="152" y="894" width="108" height="32" rx="8" fill="#465f76"/>
+<text x="206" y="916" text-anchor="middle" font-size="17" font-weight="700" fill="white">自动</text>
+<text x="276" y="917" text-anchor="start" font-size="19" font-weight="400" fill="#193650">生成主报告时，筛选本场相关内容并保存快照</text>
+<rect x="48" y="950" width="884" height="86" rx="15" fill="#14334b"/>
+<text x="490" y="984" text-anchor="middle" font-size="23" font-weight="700" fill="white">两版赛前报告</text>
+<text x="490" y="1015" text-anchor="middle" font-size="18" font-weight="400" fill="#d5e6ee">个人版含原话和证据  /  普通版只展示独立的 AI 球队观察</text>
+<path d="M108 1036 v70" stroke="#617c91" stroke-width="3"/><path d="M100 1103 h16 l-8 13Z" fill="#617c91"/>
+<path d="M108 1076 h44" stroke="#185fb2" stroke-width="2"/><circle cx="108" cy="1076" r="5" fill="#185fb2"/><rect x="152" y="1060" width="108" height="32" rx="8" fill="#185fb2"/>
+<text x="206" y="1082" text-anchor="middle" font-size="17" font-weight="700" fill="white">命令 ④</text>
+<text x="276" y="1083" text-anchor="start" font-size="19" font-weight="400" fill="#193650">首发公布后运行 updateActualLineups.js</text>
+<rect x="48" y="1116" width="884" height="86" rx="15" fill="#14334b"/>
+<text x="490" y="1150" text-anchor="middle" font-size="23" font-weight="700" fill="white">核对首发条件，同步重建两版</text>
+<text x="490" y="1181" text-anchor="middle" font-size="18" font-weight="400" fill="#d5e6ee">阵型和球衣号可核对，主动退守仍未知。观点状态不变。</text>
+<text x="48" y="1237" text-anchor="start" font-size="16" font-weight="400" fill="#405e73">同一组操作任选一种  ·  命令编号对应 memory/README.md  ·  自动步骤无需手动执行</text>
+</svg>

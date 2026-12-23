@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="1218" viewBox="0 0 980 1218" font-family="Microsoft YaHei, PingFang SC, sans-serif" role="img" aria-label="猜想状态什么时候改变？">
+<title>猜想状态什么时候改变？</title>
+<rect width="100%" height="100%" fill="#f3f7fa"/>
+<text x="50" y="42" text-anchor="start" font-size="17" font-weight="700" fill="#096d66">FOOTBALL MEMORY    /    02     ·     操作指引</text>
+<text x="50" y="83" text-anchor="start" font-size="32" font-weight="700" fill="#102b43">猜想状态什么时候改变？</text>
+<rect x="48" y="110" width="884" height="86" rx="15" fill="#14334b"/>
+<text x="490" y="144" text-anchor="middle" font-size="23" font-weight="700" fill="white">比赛结束  ·  本地赛程已确认完赛</text>
+<text x="490" y="175" text-anchor="middle" font-size="18" font-weight="400" fill="#d5e6ee">终场哨不会自动触发状态变化</text>
+<path d="M108 196 v158" stroke="#617c91" stroke-width="3"/><path d="M100 351 h16 l-8 13Z" fill="#617c91"/>
+<path d="M108 236 h44" stroke="#097567" stroke-width="2"/><circle cx="108" cy="236" r="5" fill="#097567"/><rect x="152" y="220" width="108" height="32" rx="8" fill="#097567"/>
+<text x="206" y="242" text-anchor="middle" font-size="17" font-weight="700" fill="white">AI 对话</text>
+<text x="276" y="243" text-anchor="start" font-size="19" font-weight="400" fill="#193650">「请复核阿森纳记忆，重点看观点 #8」</text>
+<path d="M108 280 h44" stroke="#185fb2" stroke-width="2"/><circle cx="108" cy="280" r="5" fill="#185fb2"/><rect x="152" y="264" width="108" height="32" rx="8" fill="#185fb2"/>
+<text x="206" y="286" text-anchor="middle" font-size="17" font-weight="700" fill="white">命令 ③</text>
+<text x="276" y="287" text-anchor="start" font-size="19" font-weight="400" fill="#193650">node crawler-server/memory/cli.js review 19</text>
+<path d="M108 324 h44" stroke="#185fb2" stroke-width="2"/><circle cx="108" cy="324" r="5" fill="#185fb2"/><rect x="152" y="308" width="108" height="32" rx="8" fill="#185fb2"/>
+<text x="206" y="330" text-anchor="middle" font-size="17" font-weight="700" fill="white">命令 ②</text>
+<text x="276" y="331" text-anchor="start" font-size="19" font-weight="400" fill="#193650">生成下一场赛前主报告时自动复核</text>
+<rect x="48" y="364" width="884" height="86" rx="15" fill="#14334b"/>
+<text x="490" y="398" text-anchor="middle" font-size="23" font-weight="700" fill="white">有新增、遗漏或变化的完赛资料吗？</text>
+<text x="490" y="429" text-anchor="middle" font-size="18" font-weight="400" fill="#d5e6ee">没有 → 保留原状态</text>
+<path d="M108 450 v70" stroke="#617c91" stroke-width="3"/><path d="M100 517 h16 l-8 13Z" fill="#617c91"/>
+<path d="M108 490 h44" stroke="#465f76" stroke-width="2"/><circle cx="108" cy="490" r="5" fill="#465f76"/><rect x="152" y="474" width="108" height="32" rx="8" fill="#465f76"/>
+<text x="206" y="496" text-anchor="middle" font-size="17" font-weight="700" fill="white">自动</text>
+<text x="276" y="497" text-anchor="start" font-size="19" font-weight="400" fill="#193650">有 → 检查开球时间和原记录关联的比赛</text>
+<rect x="48" y="530" width="884" height="86" rx="15" fill="#14334b"/>
+<text x="490" y="564" text-anchor="middle" font-size="23" font-weight="700" fill="white">比赛在记录后开球，或与原记录直接关联？</text>
+<text x="490" y="595" text-anchor="middle" font-size="18" font-weight="400" fill="#d5e6ee">不符合 → 跳过该场，不改变观点状态</text>
+<path d="M108 616 v70" stroke="#617c91" stroke-width="3"/><path d="M100 683 h16 l-8 13Z" fill="#617c91"/>
+<path d="M108 656 h44" stroke="#465f76" stroke-width="2"/><circle cx="108" cy="656" r="5" fill="#465f76"/><rect x="152" y="640" width="108" height="32" rx="8" fill="#465f76"/>
+<text x="206" y="662" text-anchor="middle" font-size="17" font-weight="700" fill="white">自动</text>
+<text x="276" y="663" text-anchor="start" font-size="19" font-weight="400" fill="#193650">符合 → 调用 Codex 对照原话、条件和赛后资料</text>
+<rect x="48" y="696" width="884" height="86" rx="15" fill="#14334b"/>
+<text x="490" y="730" text-anchor="middle" font-size="23" font-weight="700" fill="white">AI 是否提出更新，并通过程序校验？</text>
+<text x="490" y="761" text-anchor="middle" font-size="18" font-weight="400" fill="#d5e6ee">没有更新、调用失败、证据无效或版本冲突 → 保留原状态</text>
+<path d="M108 782 v70" stroke="#617c91" stroke-width="3"/><path d="M100 849 h16 l-8 13Z" fill="#617c91"/>
+<path d="M108 822 h44" stroke="#465f76" stroke-width="2"/><circle cx="108" cy="822" r="5" fill="#465f76"/><rect x="152" y="806" width="108" height="32" rx="8" fill="#465f76"/>
+<text x="206" y="828" text-anchor="middle" font-size="17" font-weight="700" fill="white">自动</text>
+<text x="276" y="829" text-anchor="start" font-size="19" font-weight="400" fill="#193650">通过 → 追加版本，记录逐场证据和变更理由</text>
+<rect x="48" y="862" width="884" height="86" rx="15" fill="#14334b"/>
+<text x="490" y="896" text-anchor="middle" font-size="23" font-weight="700" fill="white">新状态与原状态是否不同？</text>
+<text x="490" y="927" text-anchor="middle" font-size="18" font-weight="400" fill="#d5e6ee">相同 → 只更新证据和版本  /  不同 → 状态改变，保留原话</text>
+<path d="M108 948 v114" stroke="#617c91" stroke-width="3"/><path d="M100 1059 h16 l-8 13Z" fill="#617c91"/>
+<path d="M108 988 h44" stroke="#7245ac" stroke-width="2"/><circle cx="108" cy="988" r="5" fill="#7245ac"/><rect x="152" y="972" width="108" height="32" rx="8" fill="#7245ac"/>
+<text x="206" y="994" text-anchor="middle" font-size="17" font-weight="700" fill="white">页面</text>
+<text x="276" y="995" text-anchor="start" font-size="19" font-weight="400" fill="#193650">球队记忆 → 时间线 → 找到观点 #8</text>
+<path d="M108 1032 h44" stroke="#185fb2" stroke-width="2"/><circle cx="108" cy="1032" r="5" fill="#185fb2"/><rect x="152" y="1016" width="108" height="32" rx="8" fill="#185fb2"/>
+<text x="206" y="1038" text-anchor="middle" font-size="17" font-weight="700" fill="white">命令</text>
+<text x="276" y="1039" text-anchor="start" font-size="19" font-weight="400" fill="#193650">node crawler-server/memory/cli.js list 19</text>
+<rect x="48" y="1072" width="884" height="86" rx="15" fill="#14334b"/>
+<text x="490" y="1106" text-anchor="middle" font-size="23" font-weight="700" fill="white">查看证据、状态和变化原因</text>
+<text x="490" y="1137" text-anchor="middle" font-size="18" font-weight="400" fill="#d5e6ee">没有固定晋级顺序。失效或归档必须有反驳证据。</text>
+<text x="48" y="1193" text-anchor="start" font-size="16" font-weight="400" fill="#405e73">同一组操作任选一种  ·  命令编号对应 memory/README.md  ·  自动步骤无需手动执行</text>
+</svg>
