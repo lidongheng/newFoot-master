@@ -95,7 +95,7 @@ function buildComparison(roster, appearances) {
   const formation = roster.split(/^### 阵型.*$/m)[1];
   if (!formation) throw new Error('大名单缺少阵型');
   for (const line of formation.split(/^#/m)[0].split(/\r?\n/)) {
-    if (!line.trim()) continue;
+    if (!line.trim() || line.startsWith('> 请在 `squad-final`')) continue;
     const row = line.trim().match(/^([^（(：]+)(?:\(([^)]+)\))?：(.*)$/);
     if (!row) throw new Error('无法解析阵型行：' + line);
     if (!row[3] || row[2] === 'GK') continue;

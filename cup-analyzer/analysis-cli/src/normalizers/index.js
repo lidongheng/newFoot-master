@@ -24,6 +24,7 @@ function normalize(context, dataset) {
     if (!lineup || !lineup.homeStarting?.length || !lineup.guestStarting?.length || !lineup.homeFormation || !lineup.guestFormation) issue('incompleteLineup', match.id, {});
     for (const [side, teamId, opponentId] of [['home', match.homeId, match.awayId], ['away', match.awayId, match.homeId]]) {
       const team = context.teams.find((item) => item.id === teamId);
+      if (!team && context.opponents?.has(teamId)) continue;
       if (!team) throw new Error(`比赛 ${match.id} 的球队 ${teamId} 不在 arrTeam。`);
       const periods = {};
       for (const period of ['fullMatch', 'firstHalf', 'secondHalf']) {

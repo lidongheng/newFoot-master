@@ -201,6 +201,13 @@ function main(args) {
   const options = parseArgs(args);
   const match = resolveMatchInCompetition(config.activeCupKey, options.team, options['match-time']);
   const teamName = getLeagueTeamName(match);
+  if (match.league.knockoutStart) {
+    const { updateCupDomesticSection } = require('../utils/cupDomesticLeagueReport');
+    return updateCupDomesticSection(match, 'points', domestic => {
+      const records = getLeagueRankingRows({ ...match, league: domestic.league }, domestic.teamRow[1]);
+      return formatRankingTable(domestic.teamRow[1], records);
+    });
+  }
   const isCup = match.league.type === 'cup';
   const rounds = isCup ? leagueStageRounds(match.schedule) : undefined;
   const records = isCup ? getCupRankingRows(match, teamName, rounds) : getLeagueRankingRows(match, teamName);

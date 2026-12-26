@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>亚盘周期盈亏 — 埃弗顿 vs 桑德兰</title>
+  <script src="https://cdn.jsdelivr.net/npm/echarts@5/dist/echarts.min.js"></script>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      margin: 0; padding: 16px 20px 40px; background: #f5f5f5; color: #222; }
+    h1 { font-size: 1.25rem; margin: 0 0 8px; }
+    .meta { color: #666; font-size: 0.9rem; margin-bottom: 20px; }
+    .section { background: #fff; border-radius: 8px; padding: 16px; margin-bottom: 20px; box-shadow: 0 1px 3px rgba(0,0,0,.08); }
+    .section h2 { margin: 0 0 12px; font-size: 1.05rem; border-bottom: 1px solid #eee; padding-bottom: 8px; }
+    .chart-wrap { margin-bottom: 24px; }
+    .chart { width: 100%; height: 360px; }
+    .hint { font-size: 12px; color: #888; margin: 6px 0 0; }
+    .note { font-size: 13px; color: #555; line-height: 1.5; margin-top: 8px; }
+  </style>
+</head>
+<body>
+  <h1>霍华德·马克斯周期视角 · 亚盘模拟盈亏</h1>
+  <div class="meta">
+    场次序号 matchSerial：3004012 ｜ 赛季 26-27 ｜ 第 17 轮<br/>
+    主队：埃弗顿 ｜ 客队：桑德兰<br/>
+    模拟规则：每场投注 1000 元、买己方盘、固定水位 0.9（港盘）、初盘盘口来自球探分析页。
+  </div>
+
+  <div class="section">
+    <h2>埃弗顿（本场主场）</h2>
+    <p class="note">「主或客场」图仅包含该队历史<strong>主场</strong>比赛，便于对照本场主场节奏。</p>
+    
+    <div class="chart-wrap">
+      <div id="chart_home_0" class="chart"></div>
+      <p class="hint">全部近期 · 共 30 场。</p>
+    </div>
+
+    <div class="chart-wrap">
+      <div id="chart_home_1" class="chart"></div>
+      <p class="hint">仅主场 · 共 11 场。</p>
+    </div>
+
+    <div class="chart-wrap">
+      <div id="chart_home_2" class="chart"></div>
+      <p class="hint">同赛事（英超） · 共 19 场。</p>
+    </div>
+  </div>
+
+  <div class="section">
+    <h2>桑德兰（本场客场）</h2>
+    <p class="note">「主或客场」图仅包含该队历史<strong>客场</strong>比赛，便于对照本场客场节奏。</p>
+    
+    <div class="chart-wrap">
+      <div id="chart_away_0" class="chart"></div>
+      <p class="hint">全部近期 · 共 29 场。</p>
+    </div>
+
+    <div class="chart-wrap">
+      <div id="chart_away_1" class="chart"></div>
+      <p class="hint">仅客场 · 共 14 场。</p>
+    </div>
+
+    <div class="chart-wrap">
+      <div id="chart_away_2" class="chart"></div>
+      <p class="hint">同赛事（英超） · 共 16 场。</p>
+    </div>
+  </div>
+
+  <script>
+    (function() {
+      var configs = [{"id":"chart_home_0","option":{"title":{"text":"埃弗顿 — 全部近期（30 场）","left":"center","textStyle":{"fontSize":14}},"tooltip":{"trigger":"axis"},"grid":{"left":56,"right":24,"top":48,"bottom":72},"xAxis":{"type":"category","data":["26-05-10 水晶宫","26-05-17 桑德兰","26-05-24 托特纳姆热刺","26-07-18 邓迪FC","26-07-25 博尔顿","26-07-29 斯托克城","26-08-01 汉堡","26-08-08 斯图加特","26-08-13 纽卡斯尔联","26-08-15 里尔","26-08-22 水晶宫","26-08-27 普雷斯顿","26-08-29 伯恩茅斯","26-09-06 曼彻斯特联","26-09-13 托特纳姆热刺","26-09-17 狼队","26-09-19 伊普斯维奇","26-10-11 赫尔城","26-10-17 切尔西","26-10-24 阿森纳","26-10-30 纽卡斯尔联","26-11-03 纽卡斯尔联","26-11-07 考文垂","26-11-24 布伦特福德","26-11-29 利物浦","26-12-03 阿斯顿维拉","26-12-06 富勒姆","26-12-13 布莱顿","26-12-18 弗利特伍德","26-12-20 诺丁汉森林"],"axisLabel":{"rotate":35,"fontSize":10}},"yAxis":{"type":"value","name":"累计盈亏(元)","splitLine":{"show":true},"axisLine":{"onZero":true}},"series":[{"name":"累计盈亏","type":"line","smooth":true,"data":[0,-1000,-2000,-1100,-2100,-3100,-2200,-3200,-2300,-3300,-2400,-1500,-600,-150,750,1200,1650,1150,150,-850,50,950,1850,850,1300,300,-200,-200,700,-300],"symbol":"circle","symbolSize":6,"lineStyle":{"width":2},"areaStyle":{"color":{"type":"linear","x":0,"y":0,"x2":0,"y2":1,"colorStops":[{"offset":0,"color":"rgba(82, 196, 26, 0.35)"},{"offset":0.5,"color":"rgba(200, 200, 200, 0.1)"},{"offset":1,"color":"rgba(245, 34, 45, 0.25)"}]}},"markLine":{"symbol":"none","data":[{"yAxis":0,"lineStyle":{"color":"#999","type":"dashed"}}],"label":{"formatter":"保本线"}},"markPoint":{"data":[{"name":"当前位置","coord":[29,-300],"value":-300}]}}]}},{"id":"chart_home_1","option":{"title":{"text":"埃弗顿 — 仅主场（11 场）","left":"center","textStyle":{"fontSize":14}},"tooltip":{"trigger":"axis"},"grid":{"left":56,"right":24,"top":48,"bottom":72},"xAxis":{"type":"category","data":["26-05-17 桑德兰","26-08-15 里尔","26-08-22 水晶宫","26-09-06 曼彻斯特联","26-09-17 狼队","26-09-19 伊普斯维奇","26-10-17 切尔西","26-10-30 纽卡斯尔联","26-11-07 考文垂","26-11-29 利物浦","26-12-06 富勒姆"],"axisLabel":{"rotate":35,"fontSize":10}},"yAxis":{"type":"value","name":"累计盈亏(元)","splitLine":{"show":true},"axisLine":{"onZero":true}},"series":[{"name":"累计盈亏","type":"line","smooth":true,"data":[-1000,-2000,-1100,-650,-200,250,-750,150,1050,1500,1000],"symbol":"circle","symbolSize":6,"lineStyle":{"width":2},"areaStyle":{"color":{"type":"linear","x":0,"y":0,"x2":0,"y2":1,"colorStops":[{"offset":0,"color":"rgba(82, 196, 26, 0.35)"},{"offset":0.5,"color":"rgba(200, 200, 200, 0.1)"},{"offset":1,"color":"rgba(245, 34, 45, 0.25)"}]}},"markLine":{"symbol":"none","data":[{"yAxis":0,"lineStyle":{"color":"#999","type":"dashed"}}],"label":{"formatter":"保本线"}},"markPoint":{"data":[{"name":"当前位置","coord":[10,1000],"value":1000}]}}]}},{"id":"chart_home_2","option":{"title":{"text":"埃弗顿 — 同赛事（英超）（19 场）","left":"center","textStyle":{"fontSize":14}},"tooltip":{"trigger":"axis"},"grid":{"left":56,"right":24,"top":48,"bottom":72},"xAxis":{"type":"category","data":["26-05-10 水晶宫","26-05-17 桑德兰","26-05-24 托特纳姆热刺","26-08-22 水晶宫","26-08-29 伯恩茅斯","26-09-06 曼彻斯特联","26-09-13 托特纳姆热刺","26-09-19 伊普斯维奇","26-10-11 赫尔城","26-10-17 切尔西","26-10-24 阿森纳","26-11-03 纽卡斯尔联","26-11-07 考文垂","26-11-24 布伦特福德","26-11-29 利物浦","26-12-03 阿斯顿维拉","26-12-06 富勒姆","26-12-13 布莱顿","26-12-20 诺丁汉森林"],"axisLabel":{"rotate":35,"fontSize":10}},"yAxis":{"type":"value","name":"累计盈亏(元)","splitLine":{"show":true},"axisLine":{"onZero":true}},"series":[{"name":"累计盈亏","type":"line","smooth":true,"data":[0,-1000,-2000,-1100,-200,250,1150,1600,1100,100,-900,0,900,-100,350,-650,-1150,-1150,-2150],"symbol":"circle","symbolSize":6,"lineStyle":{"width":2},"areaStyle":{"color":{"type":"linear","x":0,"y":0,"x2":0,"y2":1,"colorStops":[{"offset":0,"color":"rgba(82, 196, 26, 0.35)"},{"offset":0.5,"color":"rgba(200, 200, 200, 0.1)"},{"offset":1,"color":"rgba(245, 34, 45, 0.25)"}]}},"markLine":{"symbol":"none","data":[{"yAxis":0,"lineStyle":{"color":"#999","type":"dashed"}}],"label":{"formatter":"保本线"}},"markPoint":{"data":[{"name":"当前位置","coord":[18,-2150],"value":-2150}]}}]}},{"id":"chart_away_0","option":{"title":{"text":"桑德兰 — 全部近期（29 场）","left":"center","textStyle":{"fontSize":14}},"tooltip":{"trigger":"axis"},"grid":{"left":56,"right":24,"top":48,"bottom":72},"xAxis":{"type":"category","data":["26-07-31 利兹联","26-08-03 雷克瑟姆(中)","26-08-08 朗斯","26-08-15 雷恩","26-08-22 伊普斯维奇","26-08-30 富勒姆","26-09-05 布伦特福德","26-09-09 赫尔城","26-09-13 阿森纳","26-09-17 阿尔克马尔","26-09-20 曼彻斯特城","26-10-10 布莱顿","26-10-16 杜连斯(中)","26-10-18 伯恩茅斯","26-10-23 波兹南莱赫","26-10-26 利兹联","26-10-29 布伦特福德","26-10-31 考文垂","26-11-06 萨格勒布迪纳摩","26-11-08 切尔西","26-11-21 阿斯顿维拉","26-11-27 比亚韦斯托克雅盖隆","26-11-29 托特纳姆热刺","26-12-03 利物浦","26-12-06 纽卡斯尔联","26-12-11 AC米兰","26-12-13 诺丁汉森林","26-12-17 水晶宫","26-12-20 水晶宫"],"axisLabel":{"rotate":35,"fontSize":10}},"yAxis":{"type":"value","name":"累计盈亏(元)","splitLine":{"show":true},"axisLine":{"onZero":true}},"series":[{"name":"累计盈亏","type":"line","smooth":true,"data":[-1000,-100,800,1700,700,1600,2500,2950,1950,2400,1900,900,900,-100,-1100,-1100,-200,-1200,-2200,-1300,-400,-1400,-2400,-2400,-1500,-2500,-2500,-3500,-4000],"symbol":"circle","symbolSize":6,"lineStyle":{"width":2},"areaStyle":{"color":{"type":"linear","x":0,"y":0,"x2":0,"y2":1,"colorStops":[{"offset":0,"color":"rgba(82, 196, 26, 0.35)"},{"offset":0.5,"color":"rgba(200, 200, 200, 0.1)"},{"offset":1,"color":"rgba(245, 34, 45, 0.25)"}]}},"markLine":{"symbol":"none","data":[{"yAxis":0,"lineStyle":{"color":"#999","type":"dashed"}}],"label":{"formatter":"保本线"}},"markPoint":{"data":[{"name":"当前位置","coord":[28,-4000],"value":-4000}]}}]}},{"id":"chart_away_1","option":{"title":{"text":"桑德兰 — 仅客场（14 场）","left":"center","textStyle":{"fontSize":14}},"tooltip":{"trigger":"axis"},"grid":{"left":56,"right":24,"top":48,"bottom":72},"xAxis":{"type":"category","data":["26-08-03 雷克瑟姆(中)","26-08-08 朗斯","26-08-22 伊普斯维奇","26-09-05 布伦特福德","26-09-20 曼彻斯特城","26-10-16 杜连斯(中)","26-10-18 伯恩茅斯","26-10-23 波兹南莱赫","26-10-31 考文垂","26-11-21 阿斯顿维拉","26-12-03 利物浦","26-12-06 纽卡斯尔联","26-12-11 AC米兰","26-12-17 水晶宫"],"axisLabel":{"rotate":35,"fontSize":10}},"yAxis":{"type":"value","name":"累计盈亏(元)","splitLine":{"show":true},"axisLine":{"onZero":true}},"series":[{"name":"累计盈亏","type":"line","smooth":true,"data":[900,1800,800,1700,1200,1200,200,-800,-1800,-900,-900,0,-1000,-2000],"symbol":"circle","symbolSize":6,"lineStyle":{"width":2},"areaStyle":{"color":{"type":"linear","x":0,"y":0,"x2":0,"y2":1,"colorStops":[{"offset":0,"color":"rgba(82, 196, 26, 0.35)"},{"offset":0.5,"color":"rgba(200, 200, 200, 0.1)"},{"offset":1,"color":"rgba(245, 34, 45, 0.25)"}]}},"markLine":{"symbol":"none","data":[{"yAxis":0,"lineStyle":{"color":"#999","type":"dashed"}}],"label":{"formatter":"保本线"}},"markPoint":{"data":[{"name":"当前位置","coord":[13,-2000],"value":-2000}]}}]}},{"id":"chart_away_2","option":{"title":{"text":"桑德兰 — 同赛事（英超）（16 场）","left":"center","textStyle":{"fontSize":14}},"tooltip":{"trigger":"axis"},"grid":{"left":56,"right":24,"top":48,"bottom":72},"xAxis":{"type":"category","data":["26-08-22 伊普斯维奇","26-08-30 富勒姆","26-09-05 布伦特福德","26-09-13 阿森纳","26-09-20 曼彻斯特城","26-10-10 布莱顿","26-10-18 伯恩茅斯","26-10-26 利兹联","26-10-31 考文垂","26-11-08 切尔西","26-11-21 阿斯顿维拉","26-11-29 托特纳姆热刺","26-12-03 利物浦","26-12-06 纽卡斯尔联","26-12-13 诺丁汉森林","26-12-20 水晶宫"],"axisLabel":{"rotate":35,"fontSize":10}},"yAxis":{"type":"value","name":"累计盈亏(元)","splitLine":{"show":true},"axisLine":{"onZero":true}},"series":[{"name":"累计盈亏","type":"line","smooth":true,"data":[-1000,-100,800,-200,-700,-1700,-2700,-2700,-3700,-2800,-1900,-2900,-2900,-2000,-2000,-2500],"symbol":"circle","symbolSize":6,"lineStyle":{"width":2},"areaStyle":{"color":{"type":"linear","x":0,"y":0,"x2":0,"y2":1,"colorStops":[{"offset":0,"color":"rgba(82, 196, 26, 0.35)"},{"offset":0.5,"color":"rgba(200, 200, 200, 0.1)"},{"offset":1,"color":"rgba(245, 34, 45, 0.25)"}]}},"markLine":{"symbol":"none","data":[{"yAxis":0,"lineStyle":{"color":"#999","type":"dashed"}}],"label":{"formatter":"保本线"}},"markPoint":{"data":[{"name":"当前位置","coord":[15,-2500],"value":-2500}]}}]}}];
+      configs.forEach(function(item) {
+        var el = document.getElementById(item.id);
+        if (!el) return;
+        var chart = echarts.init(el);
+        chart.setOption(item.option);
+        window.addEventListener('resize', function() { chart.resize(); });
+      });
+    })();
+  </script>
+</body>
+</html>

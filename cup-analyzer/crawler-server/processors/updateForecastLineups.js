@@ -2,7 +2,7 @@
 
 const fs = require('node:fs');
 const config = require('../config');
-const { resolveMatchInLeague, reportContext } = require('../utils/reportMatchResolver');
+const { resolveMatchInCompetition, reportContext } = require('../utils/reportMatchResolver');
 const { parseArgs, resolveReportTeam, validateReport } = require('./leagueBlackHorseIndex');
 
 function section(lines, heading, boundary, label) {
@@ -63,7 +63,7 @@ function writeForecast(context, team) {
 
 function main(args) {
   const options = parseArgs(args);
-  const match = resolveMatchInLeague(config.activeCupKey, options.team, options['match-time']);
+  const match = resolveMatchInCompetition(config.activeCupKey, options.team, options['match-time']);
   const context = reportContext(match);
   writeForecast(context, options.team);
   console.log('已回写球队 ' + options.team + ' 的预测首发和替补：' + context.jsonPath);

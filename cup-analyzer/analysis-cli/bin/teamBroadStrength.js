@@ -77,11 +77,11 @@ function escapeHtml(text) {
 }
 
 function writeReport(context, inputs, sources) {
-  const rows = buildRows(inputs);
+  const rows = context.type === 'cup' ? require('../src/englishCup').domesticRows(context.league, 'broad') : buildRows(inputs);
   const expected = new Set(context.teams.map((team) => team.name));
-  if (rows.length !== expected.size || rows.some((row) => !expected.has(row['球队']))) throw new Error('榜单球队与本赛季赛程球队不一致。');
-  const paragraphs = summaries(rows);
-  const description = `${context.league} · ${context.season}；读取本地 leagueRanking/${context.shortSeason}/teams 的现有JSON，不刷新上游。统计范围及有效场次沿用各源榜单，请先确保五项输入采用相同范围。进攻指标平均排名＝（场均xG排名＋场均射门排名＋实际进球-xG排名）÷3，再按该均值升序生成进攻效率排名；防守效率按积分榜失球数升序排名。广实排名分＝（联赛排名＋身价排名＋进攻效率排名＋防守效率排名）÷4，按分数升序生成广实排名。同值并列（1、1、3），计算不提前舍入，均值和分数显示两位小数。`;
+  if ((context.type !== 'cup' && rows.length !== expected.size) || rows.some((row) => !expected.has(row['球队']))) throw new Error('榜单球队与本赛季赛程球队不一致。');
+  const paragraphs = context.type === 'cup' ? ['仅列已有所属联赛广实数据，无跨联赛分档。'] : summaries(rows);
+  const description = context.type === 'cup' ? context.league + ' · ' + context.season + '，所属联赛原榜名次。' : `${context.league} · ${context.season}；读取本地 leagueRanking/${context.shortSeason}/teams 的现有JSON，不刷新上游。统计范围及有效场次沿用各源榜单，请先确保五项输入采用相同范围。进攻指标平均排名＝（场均xG排名＋场均射门排名＋实际进球-xG排名）÷3，再按该均值升序生成进攻效率排名；防守效率按积分榜失球数升序排名。广实排名分＝（联赛排名＋身价排名＋进攻效率排名＋防守效率排名）÷4，按分数升序生成广实排名。同值并列（1、1、3），计算不提前舍入，均值和分数显示两位小数。`;
   const destination = path.join(context.directory, 'teamAgent');
   const assets = path.resolve(__dirname, '../../../shared-assets');
   for (const file of ['vue/vue.global.prod.js', 'element-plus/index.full.min.js', 'element-plus/index.css', 'element-plus/zh-cn.min.js', 'ranking-table/useRankingTable.js', 'ranking-table/main.js', 'ranking-table/table.css']) {
@@ -104,6 +104,7 @@ function writeReport(context, inputs, sources) {
 function main(args) {
   parseArgs({ args, strict: true, allowPositionals: false, options: { league: { type: 'string' }, season: { type: 'string' } } });
   const options = parseOptions(args);
+  if (['faCup', 'eflCup'].includes(options.league)) return writeReport(loadContext(options), null, ['所属联赛球队广实排行榜.json']);
   if (!leagues.includes(options.league)) throw new Error('球队广实排行榜仅支持英超、西甲、意甲、德甲、荷甲。');
   const context = loadContext(options);
   const inputs = {};

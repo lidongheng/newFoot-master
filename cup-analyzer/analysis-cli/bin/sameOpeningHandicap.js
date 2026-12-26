@@ -43,6 +43,9 @@ function buildRows(context, team, selected, rawRows) {
   const groups = new Map();
   const issues = [];
   const teams = new Map(context.teams.map((item) => [item.id, item]));
+  if (context.opponents) {
+    for (const [id, opponent] of context.opponents) if (!teams.has(id)) teams.set(id, opponent);
+  }
   const matches = [...selected].map((id) => context.matches.get(id)).sort((a, b) => a.timestamp - b.timestamp || a.id.localeCompare(b.id, 'en', { numeric: true }));
   for (const match of matches) {
     const row = rawRows.get(match.id);

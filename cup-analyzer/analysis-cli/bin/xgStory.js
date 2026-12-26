@@ -16,7 +16,7 @@ const metrics = [
 
 function loadMarketInputs(options) {
   const league = cups[options.league];
-  const inputs = {};
+  const inputs = { knockout: Boolean(league.knockoutStart) };
   for (const [prefix, key] of [['l', 'TotalPanLu'], ['bs', 'TotalBs']]) {
     const file = path.join(league.paths.cupAnalyzer, 'data', prefix + league.cupSerial + '.js');
     const data = {};
@@ -69,7 +69,7 @@ function buildRows(inputs) {
     const id = row['球队ID'];
     if (typeof id !== 'string' || !/^[1-9]\d*$/.test(id) || teamIds.has(id)) throw new Error(`averageXg ${name} 球队ID缺失、无效或重复。`);
     teamIds.add(id);
-    if (!panLu.has(id) || !bigSmall.has(id)) throw new Error(`${name}（${id}）无法关联 TotalPanLu 或 TotalBs。`);
+    if (!inputs.knockout && (!panLu.has(id) || !bigSmall.has(id))) throw new Error(`${name}（${id}）无法关联 TotalPanLu 或 TotalBs。`);
   }
   // 行顺序沿用总积分榜，各指标排名直接引用源榜单，不重新计算。
   return [...standings.values()].sort((a, b) => a['名次'] - b['名次']).map((standing) => {
@@ -79,13 +79,13 @@ function buildRows(inputs) {
     });
     // 通过源榜单球队ID关联总盘数组；保留源排名，不按比率或正赛子集重新排名。
     const id = indexes[0].get(standing['球队'])['球队ID'];
-    row['总亚盘排名'] = panLu.get(id)[0];
-    row['总大小盘排名'] = bigSmall.get(id)[0];
+    row['总亚盘排名'] = panLu.has(id) ? panLu.get(id)[0] : null;
+    row['总大小盘排名'] = bigSmall.has(id) ? bigSmall.get(id)[0] : null;
     metrics.forEach(([, field, column], index) => {
       row[column] = indexes[index].get(standing['球队'])[field];
     });
-    row['总亚盘赢盘率（%）'] = panLu.get(id)[10];
-    row['大球率（%）'] = bigSmall.get(id)[6];
+    row['总亚盘赢盘率（%）'] = panLu.has(id) ? panLu.get(id)[10] : null;
+    row['大球率（%）'] = bigSmall.has(id) ? bigSmall.get(id)[6] : null;
     return row;
   });
 }

@@ -1,6 +1,6 @@
 const { history, current, save, sync, check } = require('./store');
 const { collect } = require('./collect');
-const { hash, infer, model, prompt, selectionPrompt } = require('./model');
+const { hash, infer, fingerprint, prompt, selectionPrompt } = require('./model');
 const active = new Map();
 const states = ['待验证','获得支持','相对稳定','出现反证','暂时休眠','已失效','归档'];
 
@@ -35,7 +35,7 @@ function validate(result, input) {
 }
 
 async function ask(db, input, call) {
-  const key = hash([model,input.selection ? selectionPrompt : prompt,input]);
+  const key = hash([fingerprint(),input.selection ? selectionPrompt : prompt,input]);
   const scope = db.name + ':' + key;
   if (active.has(scope)) return active.get(scope);
   const job = (async () => {
@@ -89,7 +89,12 @@ async function review(db, catalog, team, target, call = infer, load = collect) {
   const dirty = [];
   const recent = [];
   const ranking = new Map();
-  const gaps = [...catalog.gaps];
+  // 赛程同步会检查所有已配置赛事；报告只保留本队实际参加或本场所属赛事的缺口。
+  const slugs = new Set([db.prepare('SELECT league FROM teams WHERE id=?').get(team)?.league, target?.slug].filter(Boolean));
+  for (const m of catalog.matchesById.values()) if (m.home === team || m.away === team) slugs.add(m.slug);
+  const gaps = catalog.gapsBySlug
+    ? [...slugs].flatMap(slug => catalog.gapsBySlug.get(slug) ?? [])
+    : [...catalog.gaps];
   for (const m of schedule(catalog,team,target,until)) {
     const { data, gaps: issues } = await load(m);
     gaps.push(...issues);

@@ -10,7 +10,7 @@ function getTeamDatabasePath(teamDirectory) {
   const directory = fs.realpathSync(teamDirectory);
   const config = require(path.join(directory, 'config.js'));
   const league = cups[config.leagueSlug];
-  if (!league || league.type !== 'league' || String(config.leagueSerial) !== String(league.cupSerial)) {
+  if (!league || (league.type !== 'league' && !league.knockoutStart) || String(config.leagueSerial) !== String(league.cupSerial)) {
     throw new Error(`当前仅支持已登记联赛的球队数据库：${directory}`);
   }
   return path.join(directory, 'database', 'team.sqlite');

@@ -11,7 +11,7 @@ function buildAll() {
   const results = [];
   // 单个联赛的数据问题不阻断其他联赛，各自保留明确失败原因。
   for (const [league, definition] of Object.entries(cups)) {
-    if (definition.type !== 'league') continue;
+    if (definition.type !== 'league' && !definition.knockoutStart) continue;
     try {
       const season = scheduleSeason(definition.paths.cupScheduleData);
       results.push({ status: 'generated', ...main(['--league', league, '--season', season]) });

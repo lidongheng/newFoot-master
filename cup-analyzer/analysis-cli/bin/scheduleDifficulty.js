@@ -76,12 +76,12 @@ function main(args) {
   const options = parseOptions(args);
   const now = Date.now();
   const context = loadContext(options);
-  if (!/^s.*\.js$/i.test(path.basename(context.scheduleFile)) || path.dirname(context.scheduleFile) !== path.join(context.directory, 'data')) throw new Error('赛程必须是本联赛data目录下配置的s开头JS文件。');
+  if (!/^[sc]\d+.*\.js$/i.test(path.basename(context.scheduleFile)) || path.dirname(context.scheduleFile) !== path.join(context.directory, 'data')) throw new Error('赛程必须是本联赛data目录下配置的s开头JS文件。');
   const source = path.join(context.directory, 'leagueRanking', context.shortSeason, 'teams/standings/standings.json');
   const standings = JSON.parse(fs.readFileSync(source, 'utf8'));
   const rows = buildRows(context, standings, options.next, now);
   const asOf = new Date(now).toLocaleString('zh-CN', { timeZone: 'Asia/Shanghai', hour12: false });
-  const description = `${context.league} · ${context.season}；统计时刻：北京时间${asOf}。每队取状态为0、开赛时间晚于统计时刻的最近${options.next}场联赛比赛。赛程来源：data/${path.basename(context.scheduleFile)}；对手排名来源：leagueRanking/${context.shortSeason}/teams/standings/standings.json。`;
+  const description = `${context.league} · ${context.season}；统计时刻：北京时间${asOf}。每队取状态为0、开赛时间晚于统计时刻的最近${options.next}场${context.type === 'cup' ? '杯赛' : '联赛'}比赛。赛程来源：data/${path.basename(context.scheduleFile)}；对手排名来源：leagueRanking/${context.shortSeason}/teams/standings/standings.json。`;
   const note = '难度值＝所选对手总积分榜名次之和÷实际比赛数，值越低越凶险、排名越靠前。同值并列；不足指定场数时按实际场数计算，无未来比赛者不计算难度和排名并置于表尾。平均排名显示两位小数，排序使用未舍入值。';
   return { ...writeStory({ destination: path.join(context.directory, 'teamAgent'), description }, '赛程难度排行榜', rows, columns, ['对手平均排名'], note), next: options.next };
 }

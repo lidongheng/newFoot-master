@@ -5,7 +5,7 @@ const { crawlTeamPlayers } = require('../crawlers/teamPlayersCrawler');
 const { replacePlayers } = require('../utils/teamPlayersRepository');
 
 // 支持同步球员数据库的联赛及其球队数量；数量来自各联赛本地赛程。
-const leagueTeamCounts = { epl: 20, serieA: 20, laLiga: 20, bundesliga: 18, eredivisie: 18 };
+const leagueTeamCounts = { epl: 20, serieA: 20, laLiga: 20, bundesliga: 18, eredivisie: 18, faCup: 64, eflCup: 4 };
 
 function loadTargets(leagueSlug) {
   const league = cups[leagueSlug];

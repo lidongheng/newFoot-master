@@ -293,6 +293,7 @@ function renderOverview(paragraphs) {
 }
 
 function generateLeague(context, season) {
+  const knockout = ['faCup', 'eflCup'].includes(context.league);
   const results = [];
   const sources = [];
   let xg;
@@ -315,12 +316,12 @@ function generateLeague(context, season) {
     const story = readReport(path.join(root, 'xG告诉我们的故事.html'), 'xG告诉我们的故事', context.league, season);
     const power = readReport(path.join(root, '球队战力.html'), '球队战力', context.league, season);
     const difficulty = readReport(path.join(root, '赛程难度排行榜.html'), '赛程难度排行榜', context.league, season);
-    if (!difficulty.source.description.includes('每队取状态为0、开赛时间晚于统计时刻的最近5场联赛比赛。')) throw new Error('第四步报告范围不是按开球时间选择的未来5场联赛比赛。');
+    if (!knockout && !difficulty.source.description.includes('每队取状态为0、开赛时间晚于统计时刻的最近5场联赛比赛。')) throw new Error('第四步报告范围不是按开球时间选择的未来5场联赛比赛。');
     const winnerFile = path.join(context.directory, 'data', '冠军赔率.json');
     const relegationFile = path.join(context.directory, 'data', '降级赔率.json');
     const allowMissingOdds = context.league === 'eredivisie';
-    const winner = readOptionalOdds(winnerFile, context.league, season, 'winner', context.teams, allowMissingOdds);
-    const relegation = readOptionalOdds(relegationFile, context.league, season, 'relegation', context.teams, allowMissingOdds);
+    const winner = knockout ? null : readOptionalOdds(winnerFile, context.league, season, 'winner', context.teams, allowMissingOdds);
+    const relegation = knockout ? null : readOptionalOdds(relegationFile, context.league, season, 'relegation', context.teams, allowMissingOdds);
     xg = indexTeams(story.rows, 'xG告诉我们的故事');
     strength = indexTeams(power.rows, '球队战力');
     schedule = indexTeams(difficulty.rows, '赛程难度排行榜');
@@ -352,7 +353,12 @@ function generateLeague(context, season) {
       const profileMarkdownFile = path.join(profileRoot, team.name + '.md');
       teamSources.push({ file: profileFile }, { file: profileMarkdownFile });
       const profile = JSON.parse(fs.readFileSync(profileFile, 'utf8'));
-      const paragraphs = buildOverview(team, season, xg.get(team.name), strength.get(team.name), keyReport.rows, profile, fs.readFileSync(profileMarkdownFile, 'utf8'), winnerOdds, relegationOdds, schedule.get(team.name), monthlyReport, context.league, playerLinks?.[team.id]);
+      let sections;
+      if (knockout) {
+        sections = require('./englishCup').cupOverview(context, team, xg.get(team.name), strength.get(team.name), keyReport.rows, schedule.get(team.name), monthlyReport.rows);
+        fs.writeFileSync(path.join(directory, '球队概览.json'), JSON.stringify(sections, null, 2) + '\n');
+      }
+      const paragraphs = knockout ? sections.paragraphs : buildOverview(team, season, xg.get(team.name), strength.get(team.name), keyReport.rows, profile, fs.readFileSync(profileMarkdownFile, 'utf8'), winnerOdds, relegationOdds, schedule.get(team.name), monthlyReport, context.league, playerLinks?.[team.id]);
       const rendered = renderOverview(paragraphs);
       const files = [path.join(directory, '球队概览.md'), path.join(directory, '球队概览.html')];
       // 关联、数值校验和两种格式渲染全部完成后，才覆盖该队报告。

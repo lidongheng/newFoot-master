@@ -243,7 +243,11 @@ function isEmptyOddsPage($) {
   if ($('table').length !== 1) return false;
   const body = $('body').clone();
   body.find('script,style').remove();
-  return body.text().replace(/\s+/g, '') === '亚让胜平负进球数半场亚让半场进球数';
+  // 仅识别已核实的纯导航页面，登录提示和未知页面仍由解析器报错。
+  const nav = body.text().replace(/\s+/g, '');
+  return nav === '亚让胜平负进球数半场亚让半场进球数' ||
+    nav === '亚让胜平负进球数三合一半场亚让半场进球数角球指数' ||
+    nav === '亚让胜平负进球数三合一半场亚让半场胜平负半场进球数角球指数';
 }
 
 async function fetchCrown(matchId, leagueSlug) {

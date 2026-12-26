@@ -1,9 +1,11 @@
 'use strict';
 
 // 只从本地阶段元数据确定正赛起点，保留其后的联赛/分组阶段和淘汰赛。
-function mainStageSchedule(schedule) {
+function mainStageSchedule(schedule, knockoutStart) {
   if (!Array.isArray(schedule.stageKinds)) throw new Error('杯赛缺少arrCupKind，无法确定正赛起点。');
-  const start = schedule.stageKinds.findIndex((row) => row[1] === 1);
+  // 纯淘汰赛以本赛季配置的轮次名定位，阶段编号随赛季变化。
+  const start = schedule.stageKinds.findIndex((row) => knockoutStart ? row[2] === knockoutStart : row[1] === 1);
+  if (knockoutStart && start < 0) throw new Error('赛程缺少指定阶段：' + knockoutStart);
   if (start < 0) throw new Error('杯赛尚无已确认的联赛或分组阶段。');
   const stages = new Set(schedule.stageKinds.slice(start).map((row) => String(row[0])));
   const rounds = {};

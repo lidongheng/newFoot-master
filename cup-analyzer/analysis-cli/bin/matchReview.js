@@ -15,8 +15,8 @@ function buildReview(context, matchId) {
   const dataset = readMatches({ ...context, matches: new Map([[matchId, match]]) }, path.resolve(__dirname, '../repairs/history'));
   if (dataset.matches.length !== 1) throw new Error(`本场核心数据未通过校验：${JSON.stringify(dataset.quality)}`);
   const files = dataset.matches[0].files;
-  const home = context.teams.find((team) => team.id === match.homeId);
-  const away = context.teams.find((team) => team.id === match.awayId);
+  const home = context.teams.find((team) => team.id === match.homeId) ?? context.opponents?.get(match.homeId);
+  const away = context.teams.find((team) => team.id === match.awayId) ?? context.opponents?.get(match.awayId);
   for (const team of [home, away]) {
     const xi = readStartingXI(context, match, team.id);
     if (xi.issue) throw new Error(`实际首发不可用，暂不生成完整复盘资料：${xi.issue}`);

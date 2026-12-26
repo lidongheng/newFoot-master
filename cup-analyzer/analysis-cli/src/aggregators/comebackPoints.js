@@ -80,7 +80,7 @@ function buildComebackPoints(context, selected, metric) {
       const opponentId = home ? match.awayId : match.homeId;
       if (result.reason) {
         item.missingSamples++;
-        ranking.missing.push({ metric: metric.id, teamId: team.id, team: team.name, matchId, date: match.time, opponent: context.teams.find((entry) => entry.id === opponentId).name, field: 'events/goal/score、FullTime', files: result.files, reason: result.reason });
+        ranking.missing.push({ metric: metric.id, teamId: team.id, team: team.name, matchId, date: match.time, opponent: (context.teams.find((entry) => entry.id === opponentId) ?? context.opponents?.get(opponentId)).name, field: 'events/goal/score、FullTime', files: result.files, reason: result.reason });
         continue;
       }
       item.validSamples++;
@@ -120,7 +120,7 @@ function buildComebackPoints(context, selected, metric) {
       } else item.lostFromBehind++;
       if (!dropped) item.behindCount++;
       total += points;
-      if (points) ranking.details.push({ '球队': team.name, '比赛ID': matchId, '轮次': match.round, '日期': match.time, '主队': context.teams.find((entry) => entry.id === match.homeId).name, '客队': context.teams.find((entry) => entry.id === match.awayId).name, '终场比分': match.score, '结果': outcome, [dropped ? '丢掉分数' : '追回分数']: points });
+      if (points) ranking.details.push({ '球队': team.name, '比赛ID': matchId, '轮次': match.round, '日期': match.time, '主队': (context.teams.find((entry) => entry.id === match.homeId) ?? context.opponents?.get(match.homeId)).name, '客队': (context.teams.find((entry) => entry.id === match.awayId) ?? context.opponents?.get(match.awayId)).name, '终场比分': match.score, '结果': outcome, [dropped ? '丢掉分数' : '追回分数']: points });
     }
     // 无有效样本保持缺失；有效比赛没有追回或丢分时才是实际的 0。
     if (item.validSamples) item.value = total;

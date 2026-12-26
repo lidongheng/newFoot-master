@@ -3,7 +3,7 @@
 const axios = require('axios');
 const cheerio = require('cheerio');
 const config = require('../config');
-const { resolveMatchInLeague, reportContext } = require('../utils/reportMatchResolver');
+const { resolveMatchInCompetition, reportContext } = require('../utils/reportMatchResolver');
 const { FORMATION_MAPPINGS, KNOWN_POSITION_CODES } = require('../utils/predictedStartingLineup');
 const { parseArgs, updateReport } = require('./leagueBlackHorseIndex');
 
@@ -171,7 +171,7 @@ function buildSide(team, actual) {
 
 async function main(args) {
   const options = parseArgs(args);
-  const match = resolveMatchInLeague(config.activeCupKey, options.team, options['match-time']);
+  const match = resolveMatchInCompetition(config.activeCupKey, options.team, options['match-time']);
   const context = reportContext(match);
   const actual = await fetchLineups(match);
   updateReport(context, (report) => {

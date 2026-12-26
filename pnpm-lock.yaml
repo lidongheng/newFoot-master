@@ -336,6 +336,84 @@ importers:
         specifier: ^3.1.10
         version: 3.1.14
 
+  cup-analyzer/eflCup/team-app-shared:
+    dependencies:
+      vue:
+        specifier: 3.5.46
+        version: 3.5.46
+    devDependencies:
+      '@vitejs/plugin-vue':
+        specifier: 6.1.1
+        version: 6.1.1(vite@7.3.8(@types/node@26.5.0)(less@4.9.1)(terser@5.51.2))(vue@3.5.46)
+      vite:
+        specifier: 7.3.8
+        version: 7.3.8(@types/node@26.5.0)(less@4.9.1)(terser@5.51.2)
+
+  cup-analyzer/eflCup/teamAgent:
+    dependencies:
+      vue:
+        specifier: 3.5.46
+        version: 3.5.46
+    devDependencies:
+      '@vitejs/plugin-vue':
+        specifier: 6.1.1
+        version: 6.1.1(vite@7.3.8(@types/node@26.5.0)(less@4.9.1)(terser@5.51.2))(vue@3.5.46)
+      vite:
+        specifier: 7.3.8
+        version: 7.3.8(@types/node@26.5.0)(less@4.9.1)(terser@5.51.2)
+
+  cup-analyzer/eflCup/teamAgent/Crystal_Palace:
+    dependencies:
+      '@efl-cup/team-app-shared':
+        specifier: workspace:*
+        version: link:../../team-app-shared
+      vue:
+        specifier: 3.5.46
+        version: 3.5.46
+    devDependencies:
+      vite:
+        specifier: 7.3.8
+        version: 7.3.8(@types/node@26.5.0)(less@4.9.1)(terser@5.51.2)
+
+  cup-analyzer/eflCup/teamAgent/Everton:
+    dependencies:
+      '@efl-cup/team-app-shared':
+        specifier: workspace:*
+        version: link:../../team-app-shared
+      vue:
+        specifier: 3.5.46
+        version: 3.5.46
+    devDependencies:
+      vite:
+        specifier: 7.3.8
+        version: 7.3.8(@types/node@26.5.0)(less@4.9.1)(terser@5.51.2)
+
+  cup-analyzer/eflCup/teamAgent/Liverpool:
+    dependencies:
+      '@efl-cup/team-app-shared':
+        specifier: workspace:*
+        version: link:../../team-app-shared
+      vue:
+        specifier: 3.5.46
+        version: 3.5.46
+    devDependencies:
+      vite:
+        specifier: 7.3.8
+        version: 7.3.8(@types/node@26.5.0)(less@4.9.1)(terser@5.51.2)
+
+  cup-analyzer/eflCup/teamAgent/Manchester_City:
+    dependencies:
+      '@efl-cup/team-app-shared':
+        specifier: workspace:*
+        version: link:../../team-app-shared
+      vue:
+        specifier: 3.5.46
+        version: 3.5.46
+    devDependencies:
+      vite:
+        specifier: 7.3.8
+        version: 7.3.8(@types/node@26.5.0)(less@4.9.1)(terser@5.51.2)
+
   cup-analyzer/epl/team-app-shared:
     dependencies:
       vue:
@@ -872,6 +950,864 @@ importers:
   cup-analyzer/eredivisie/teamAgent/Willem_II:
     dependencies:
       '@eredivisie/team-app-shared':
+        specifier: workspace:*
+        version: link:../../team-app-shared
+      vue:
+        specifier: 3.5.46
+        version: 3.5.46
+    devDependencies:
+      vite:
+        specifier: 7.3.8
+        version: 7.3.8(@types/node@26.5.0)(less@4.9.1)(terser@5.51.2)
+
+  cup-analyzer/faCup/team-app-shared:
+    dependencies:
+      vue:
+        specifier: 3.5.46
+        version: 3.5.46
+    devDependencies:
+      '@vitejs/plugin-vue':
+        specifier: 6.1.1
+        version: 6.1.1(vite@7.3.8(@types/node@26.5.0)(less@4.9.1)(terser@5.51.2))(vue@3.5.46)
+      vite:
+        specifier: 7.3.8
+        version: 7.3.8(@types/node@26.5.0)(less@4.9.1)(terser@5.51.2)
+
+  cup-analyzer/faCup/teamAgent:
+    dependencies:
+      vue:
+        specifier: 3.5.46
+        version: 3.5.46
+    devDependencies:
+      '@vitejs/plugin-vue':
+        specifier: 6.1.1
+        version: 6.1.1(vite@7.3.8(@types/node@26.5.0)(less@4.9.1)(terser@5.51.2))(vue@3.5.46)
+      vite:
+        specifier: 7.3.8
+        version: 7.3.8(@types/node@26.5.0)(less@4.9.1)(terser@5.51.2)
+
+  cup-analyzer/faCup/teamAgent/AFC_Bournemouth:
+    dependencies:
+      '@fa-cup/team-app-shared':
+        specifier: workspace:*
+        version: link:../../team-app-shared
+      vue:
+        specifier: 3.5.46
+        version: 3.5.46
+    devDependencies:
+      vite:
+        specifier: 7.3.8
+        version: 7.3.8(@types/node@26.5.0)(less@4.9.1)(terser@5.51.2)
+
+  cup-analyzer/faCup/teamAgent/Arsenal:
+    dependencies:
+      '@fa-cup/team-app-shared':
+        specifier: workspace:*
+        version: link:../../team-app-shared
+      vue:
+        specifier: 3.5.46
+        version: 3.5.46
+    devDependencies:
+      vite:
+        specifier: 7.3.8
+        version: 7.3.8(@types/node@26.5.0)(less@4.9.1)(terser@5.51.2)
+
+  cup-analyzer/faCup/teamAgent/Aston_Villa:
+    dependencies:
+      '@fa-cup/team-app-shared':
+        specifier: workspace:*
+        version: link:../../team-app-shared
+      vue:
+        specifier: 3.5.46
+        version: 3.5.46
+    devDependencies:
+      vite:
+        specifier: 7.3.8
+        version: 7.3.8(@types/node@26.5.0)(less@4.9.1)(terser@5.51.2)
+
+  cup-analyzer/faCup/teamAgent/Barnet:
+    dependencies:
+      '@fa-cup/team-app-shared':
+        specifier: workspace:*
+        version: link:../../team-app-shared
+      vue:
+        specifier: 3.5.46
+        version: 3.5.46
+    devDependencies:
+      vite:
+        specifier: 7.3.8
+        version: 7.3.8(@types/node@26.5.0)(less@4.9.1)(terser@5.51.2)
+
+  cup-analyzer/faCup/teamAgent/Barrow:
+    dependencies:
+      '@fa-cup/team-app-shared':
+        specifier: workspace:*
+        version: link:../../team-app-shared
+      vue:
+        specifier: 3.5.46
+        version: 3.5.46
+    devDependencies:
+      vite:
+        specifier: 7.3.8
+        version: 7.3.8(@types/node@26.5.0)(less@4.9.1)(terser@5.51.2)
+
+  cup-analyzer/faCup/teamAgent/Birmingham_City:
+    dependencies:
+      '@fa-cup/team-app-shared':
+        specifier: workspace:*
+        version: link:../../team-app-shared
+      vue:
+        specifier: 3.5.46
+        version: 3.5.46
+    devDependencies:
+      vite:
+        specifier: 7.3.8
+        version: 7.3.8(@types/node@26.5.0)(less@4.9.1)(terser@5.51.2)
+
+  cup-analyzer/faCup/teamAgent/Blackburn_Rovers:
+    dependencies:
+      '@fa-cup/team-app-shared':
+        specifier: workspace:*
+        version: link:../../team-app-shared
+      vue:
+        specifier: 3.5.46
+        version: 3.5.46
+    devDependencies:
+      vite:
+        specifier: 7.3.8
+        version: 7.3.8(@types/node@26.5.0)(less@4.9.1)(terser@5.51.2)
+
+  cup-analyzer/faCup/teamAgent/Blackpool:
+    dependencies:
+      '@fa-cup/team-app-shared':
+        specifier: workspace:*
+        version: link:../../team-app-shared
+      vue:
+        specifier: 3.5.46
+        version: 3.5.46
+    devDependencies:
+      vite:
+        specifier: 7.3.8
+        version: 7.3.8(@types/node@26.5.0)(less@4.9.1)(terser@5.51.2)
+
+  cup-analyzer/faCup/teamAgent/Bolton_Wanderers:
+    dependencies:
+      '@fa-cup/team-app-shared':
+        specifier: workspace:*
+        version: link:../../team-app-shared
+      vue:
+        specifier: 3.5.46
+        version: 3.5.46
+    devDependencies:
+      vite:
+        specifier: 7.3.8
+        version: 7.3.8(@types/node@26.5.0)(less@4.9.1)(terser@5.51.2)
+
+  cup-analyzer/faCup/teamAgent/Bradford_City:
+    dependencies:
+      '@fa-cup/team-app-shared':
+        specifier: workspace:*
+        version: link:../../team-app-shared
+      vue:
+        specifier: 3.5.46
+        version: 3.5.46
+    devDependencies:
+      vite:
+        specifier: 7.3.8
+        version: 7.3.8(@types/node@26.5.0)(less@4.9.1)(terser@5.51.2)
+
+  cup-analyzer/faCup/teamAgent/Brentford:
+    dependencies:
+      '@fa-cup/team-app-shared':
+        specifier: workspace:*
+        version: link:../../team-app-shared
+      vue:
+        specifier: 3.5.46
+        version: 3.5.46
+    devDependencies:
+      vite:
+        specifier: 7.3.8
+        version: 7.3.8(@types/node@26.5.0)(less@4.9.1)(terser@5.51.2)
+
+  cup-analyzer/faCup/teamAgent/Brighton_Hove_Albion:
+    dependencies:
+      '@fa-cup/team-app-shared':
+        specifier: workspace:*
+        version: link:../../team-app-shared
+      vue:
+        specifier: 3.5.46
+        version: 3.5.46
+    devDependencies:
+      vite:
+        specifier: 7.3.8
+        version: 7.3.8(@types/node@26.5.0)(less@4.9.1)(terser@5.51.2)
+
+  cup-analyzer/faCup/teamAgent/Bristol_City:
+    dependencies:
+      '@fa-cup/team-app-shared':
+        specifier: workspace:*
+        version: link:../../team-app-shared
+      vue:
+        specifier: 3.5.46
+        version: 3.5.46
+    devDependencies:
+      vite:
+        specifier: 7.3.8
+        version: 7.3.8(@types/node@26.5.0)(less@4.9.1)(terser@5.51.2)
+
+  cup-analyzer/faCup/teamAgent/Burnley:
+    dependencies:
+      '@fa-cup/team-app-shared':
+        specifier: workspace:*
+        version: link:../../team-app-shared
+      vue:
+        specifier: 3.5.46
+        version: 3.5.46
+    devDependencies:
+      vite:
+        specifier: 7.3.8
+        version: 7.3.8(@types/node@26.5.0)(less@4.9.1)(terser@5.51.2)
+
+  cup-analyzer/faCup/teamAgent/Cardiff_City:
+    dependencies:
+      '@fa-cup/team-app-shared':
+        specifier: workspace:*
+        version: link:../../team-app-shared
+      vue:
+        specifier: 3.5.46
+        version: 3.5.46
+    devDependencies:
+      vite:
+        specifier: 7.3.8
+        version: 7.3.8(@types/node@26.5.0)(less@4.9.1)(terser@5.51.2)
+
+  cup-analyzer/faCup/teamAgent/Charlton_Athletic:
+    dependencies:
+      '@fa-cup/team-app-shared':
+        specifier: workspace:*
+        version: link:../../team-app-shared
+      vue:
+        specifier: 3.5.46
+        version: 3.5.46
+    devDependencies:
+      vite:
+        specifier: 7.3.8
+        version: 7.3.8(@types/node@26.5.0)(less@4.9.1)(terser@5.51.2)
+
+  cup-analyzer/faCup/teamAgent/Chelsea:
+    dependencies:
+      '@fa-cup/team-app-shared':
+        specifier: workspace:*
+        version: link:../../team-app-shared
+      vue:
+        specifier: 3.5.46
+        version: 3.5.46
+    devDependencies:
+      vite:
+        specifier: 7.3.8
+        version: 7.3.8(@types/node@26.5.0)(less@4.9.1)(terser@5.51.2)
+
+  cup-analyzer/faCup/teamAgent/Chesterfield:
+    dependencies:
+      '@fa-cup/team-app-shared':
+        specifier: workspace:*
+        version: link:../../team-app-shared
+      vue:
+        specifier: 3.5.46
+        version: 3.5.46
+    devDependencies:
+      vite:
+        specifier: 7.3.8
+        version: 7.3.8(@types/node@26.5.0)(less@4.9.1)(terser@5.51.2)
+
+  cup-analyzer/faCup/teamAgent/Coventry_City:
+    dependencies:
+      '@fa-cup/team-app-shared':
+        specifier: workspace:*
+        version: link:../../team-app-shared
+      vue:
+        specifier: 3.5.46
+        version: 3.5.46
+    devDependencies:
+      vite:
+        specifier: 7.3.8
+        version: 7.3.8(@types/node@26.5.0)(less@4.9.1)(terser@5.51.2)
+
+  cup-analyzer/faCup/teamAgent/Crewe_Alexandra:
+    dependencies:
+      '@fa-cup/team-app-shared':
+        specifier: workspace:*
+        version: link:../../team-app-shared
+      vue:
+        specifier: 3.5.46
+        version: 3.5.46
+    devDependencies:
+      vite:
+        specifier: 7.3.8
+        version: 7.3.8(@types/node@26.5.0)(less@4.9.1)(terser@5.51.2)
+
+  cup-analyzer/faCup/teamAgent/Crystal_Palace:
+    dependencies:
+      '@fa-cup/team-app-shared':
+        specifier: workspace:*
+        version: link:../../team-app-shared
+      vue:
+        specifier: 3.5.46
+        version: 3.5.46
+    devDependencies:
+      vite:
+        specifier: 7.3.8
+        version: 7.3.8(@types/node@26.5.0)(less@4.9.1)(terser@5.51.2)
+
+  cup-analyzer/faCup/teamAgent/Derby_County:
+    dependencies:
+      '@fa-cup/team-app-shared':
+        specifier: workspace:*
+        version: link:../../team-app-shared
+      vue:
+        specifier: 3.5.46
+        version: 3.5.46
+    devDependencies:
+      vite:
+        specifier: 7.3.8
+        version: 7.3.8(@types/node@26.5.0)(less@4.9.1)(terser@5.51.2)
+
+  cup-analyzer/faCup/teamAgent/Everton:
+    dependencies:
+      '@fa-cup/team-app-shared':
+        specifier: workspace:*
+        version: link:../../team-app-shared
+      vue:
+        specifier: 3.5.46
+        version: 3.5.46
+    devDependencies:
+      vite:
+        specifier: 7.3.8
+        version: 7.3.8(@types/node@26.5.0)(less@4.9.1)(terser@5.51.2)
+
+  cup-analyzer/faCup/teamAgent/Exeter_City:
+    dependencies:
+      '@fa-cup/team-app-shared':
+        specifier: workspace:*
+        version: link:../../team-app-shared
+      vue:
+        specifier: 3.5.46
+        version: 3.5.46
+    devDependencies:
+      vite:
+        specifier: 7.3.8
+        version: 7.3.8(@types/node@26.5.0)(less@4.9.1)(terser@5.51.2)
+
+  cup-analyzer/faCup/teamAgent/Fulham:
+    dependencies:
+      '@fa-cup/team-app-shared':
+        specifier: workspace:*
+        version: link:../../team-app-shared
+      vue:
+        specifier: 3.5.46
+        version: 3.5.46
+    devDependencies:
+      vite:
+        specifier: 7.3.8
+        version: 7.3.8(@types/node@26.5.0)(less@4.9.1)(terser@5.51.2)
+
+  cup-analyzer/faCup/teamAgent/Grimsby_Town:
+    dependencies:
+      '@fa-cup/team-app-shared':
+        specifier: workspace:*
+        version: link:../../team-app-shared
+      vue:
+        specifier: 3.5.46
+        version: 3.5.46
+    devDependencies:
+      vite:
+        specifier: 7.3.8
+        version: 7.3.8(@types/node@26.5.0)(less@4.9.1)(terser@5.51.2)
+
+  cup-analyzer/faCup/teamAgent/Hull_City:
+    dependencies:
+      '@fa-cup/team-app-shared':
+        specifier: workspace:*
+        version: link:../../team-app-shared
+      vue:
+        specifier: 3.5.46
+        version: 3.5.46
+    devDependencies:
+      vite:
+        specifier: 7.3.8
+        version: 7.3.8(@types/node@26.5.0)(less@4.9.1)(terser@5.51.2)
+
+  cup-analyzer/faCup/teamAgent/Ipswich_Town:
+    dependencies:
+      '@fa-cup/team-app-shared':
+        specifier: workspace:*
+        version: link:../../team-app-shared
+      vue:
+        specifier: 3.5.46
+        version: 3.5.46
+    devDependencies:
+      vite:
+        specifier: 7.3.8
+        version: 7.3.8(@types/node@26.5.0)(less@4.9.1)(terser@5.51.2)
+
+  cup-analyzer/faCup/teamAgent/Leeds_United:
+    dependencies:
+      '@fa-cup/team-app-shared':
+        specifier: workspace:*
+        version: link:../../team-app-shared
+      vue:
+        specifier: 3.5.46
+        version: 3.5.46
+    devDependencies:
+      vite:
+        specifier: 7.3.8
+        version: 7.3.8(@types/node@26.5.0)(less@4.9.1)(terser@5.51.2)
+
+  cup-analyzer/faCup/teamAgent/Leicester_City:
+    dependencies:
+      '@fa-cup/team-app-shared':
+        specifier: workspace:*
+        version: link:../../team-app-shared
+      vue:
+        specifier: 3.5.46
+        version: 3.5.46
+    devDependencies:
+      vite:
+        specifier: 7.3.8
+        version: 7.3.8(@types/node@26.5.0)(less@4.9.1)(terser@5.51.2)
+
+  cup-analyzer/faCup/teamAgent/Leyton_Orient:
+    dependencies:
+      '@fa-cup/team-app-shared':
+        specifier: workspace:*
+        version: link:../../team-app-shared
+      vue:
+        specifier: 3.5.46
+        version: 3.5.46
+    devDependencies:
+      vite:
+        specifier: 7.3.8
+        version: 7.3.8(@types/node@26.5.0)(less@4.9.1)(terser@5.51.2)
+
+  cup-analyzer/faCup/teamAgent/Lincoln_City:
+    dependencies:
+      '@fa-cup/team-app-shared':
+        specifier: workspace:*
+        version: link:../../team-app-shared
+      vue:
+        specifier: 3.5.46
+        version: 3.5.46
+    devDependencies:
+      vite:
+        specifier: 7.3.8
+        version: 7.3.8(@types/node@26.5.0)(less@4.9.1)(terser@5.51.2)
+
+  cup-analyzer/faCup/teamAgent/Liverpool:
+    dependencies:
+      '@fa-cup/team-app-shared':
+        specifier: workspace:*
+        version: link:../../team-app-shared
+      vue:
+        specifier: 3.5.46
+        version: 3.5.46
+    devDependencies:
+      vite:
+        specifier: 7.3.8
+        version: 7.3.8(@types/node@26.5.0)(less@4.9.1)(terser@5.51.2)
+
+  cup-analyzer/faCup/teamAgent/Luton_Town:
+    dependencies:
+      '@fa-cup/team-app-shared':
+        specifier: workspace:*
+        version: link:../../team-app-shared
+      vue:
+        specifier: 3.5.46
+        version: 3.5.46
+    devDependencies:
+      vite:
+        specifier: 7.3.8
+        version: 7.3.8(@types/node@26.5.0)(less@4.9.1)(terser@5.51.2)
+
+  cup-analyzer/faCup/teamAgent/Manchester_City:
+    dependencies:
+      '@fa-cup/team-app-shared':
+        specifier: workspace:*
+        version: link:../../team-app-shared
+      vue:
+        specifier: 3.5.46
+        version: 3.5.46
+    devDependencies:
+      vite:
+        specifier: 7.3.8
+        version: 7.3.8(@types/node@26.5.0)(less@4.9.1)(terser@5.51.2)
+
+  cup-analyzer/faCup/teamAgent/Manchester_United:
+    dependencies:
+      '@fa-cup/team-app-shared':
+        specifier: workspace:*
+        version: link:../../team-app-shared
+      vue:
+        specifier: 3.5.46
+        version: 3.5.46
+    devDependencies:
+      vite:
+        specifier: 7.3.8
+        version: 7.3.8(@types/node@26.5.0)(less@4.9.1)(terser@5.51.2)
+
+  cup-analyzer/faCup/teamAgent/Mansfield_Town:
+    dependencies:
+      '@fa-cup/team-app-shared':
+        specifier: workspace:*
+        version: link:../../team-app-shared
+      vue:
+        specifier: 3.5.46
+        version: 3.5.46
+    devDependencies:
+      vite:
+        specifier: 7.3.8
+        version: 7.3.8(@types/node@26.5.0)(less@4.9.1)(terser@5.51.2)
+
+  cup-analyzer/faCup/teamAgent/Middlesbrough:
+    dependencies:
+      '@fa-cup/team-app-shared':
+        specifier: workspace:*
+        version: link:../../team-app-shared
+      vue:
+        specifier: 3.5.46
+        version: 3.5.46
+    devDependencies:
+      vite:
+        specifier: 7.3.8
+        version: 7.3.8(@types/node@26.5.0)(less@4.9.1)(terser@5.51.2)
+
+  cup-analyzer/faCup/teamAgent/Millwall:
+    dependencies:
+      '@fa-cup/team-app-shared':
+        specifier: workspace:*
+        version: link:../../team-app-shared
+      vue:
+        specifier: 3.5.46
+        version: 3.5.46
+    devDependencies:
+      vite:
+        specifier: 7.3.8
+        version: 7.3.8(@types/node@26.5.0)(less@4.9.1)(terser@5.51.2)
+
+  cup-analyzer/faCup/teamAgent/Milton_Keynes_Dons:
+    dependencies:
+      '@fa-cup/team-app-shared':
+        specifier: workspace:*
+        version: link:../../team-app-shared
+      vue:
+        specifier: 3.5.46
+        version: 3.5.46
+    devDependencies:
+      vite:
+        specifier: 7.3.8
+        version: 7.3.8(@types/node@26.5.0)(less@4.9.1)(terser@5.51.2)
+
+  cup-analyzer/faCup/teamAgent/Newcastle_United:
+    dependencies:
+      '@fa-cup/team-app-shared':
+        specifier: workspace:*
+        version: link:../../team-app-shared
+      vue:
+        specifier: 3.5.46
+        version: 3.5.46
+    devDependencies:
+      vite:
+        specifier: 7.3.8
+        version: 7.3.8(@types/node@26.5.0)(less@4.9.1)(terser@5.51.2)
+
+  cup-analyzer/faCup/teamAgent/Newport_County:
+    dependencies:
+      '@fa-cup/team-app-shared':
+        specifier: workspace:*
+        version: link:../../team-app-shared
+      vue:
+        specifier: 3.5.46
+        version: 3.5.46
+    devDependencies:
+      vite:
+        specifier: 7.3.8
+        version: 7.3.8(@types/node@26.5.0)(less@4.9.1)(terser@5.51.2)
+
+  cup-analyzer/faCup/teamAgent/Norwich_City:
+    dependencies:
+      '@fa-cup/team-app-shared':
+        specifier: workspace:*
+        version: link:../../team-app-shared
+      vue:
+        specifier: 3.5.46
+        version: 3.5.46
+    devDependencies:
+      vite:
+        specifier: 7.3.8
+        version: 7.3.8(@types/node@26.5.0)(less@4.9.1)(terser@5.51.2)
+
+  cup-analyzer/faCup/teamAgent/Nottingham_Forest:
+    dependencies:
+      '@fa-cup/team-app-shared':
+        specifier: workspace:*
+        version: link:../../team-app-shared
+      vue:
+        specifier: 3.5.46
+        version: 3.5.46
+    devDependencies:
+      vite:
+        specifier: 7.3.8
+        version: 7.3.8(@types/node@26.5.0)(less@4.9.1)(terser@5.51.2)
+
+  cup-analyzer/faCup/teamAgent/Notts_County:
+    dependencies:
+      '@fa-cup/team-app-shared':
+        specifier: workspace:*
+        version: link:../../team-app-shared
+      vue:
+        specifier: 3.5.46
+        version: 3.5.46
+    devDependencies:
+      vite:
+        specifier: 7.3.8
+        version: 7.3.8(@types/node@26.5.0)(less@4.9.1)(terser@5.51.2)
+
+  cup-analyzer/faCup/teamAgent/Portsmouth:
+    dependencies:
+      '@fa-cup/team-app-shared':
+        specifier: workspace:*
+        version: link:../../team-app-shared
+      vue:
+        specifier: 3.5.46
+        version: 3.5.46
+    devDependencies:
+      vite:
+        specifier: 7.3.8
+        version: 7.3.8(@types/node@26.5.0)(less@4.9.1)(terser@5.51.2)
+
+  cup-analyzer/faCup/teamAgent/Preston_North_End:
+    dependencies:
+      '@fa-cup/team-app-shared':
+        specifier: workspace:*
+        version: link:../../team-app-shared
+      vue:
+        specifier: 3.5.46
+        version: 3.5.46
+    devDependencies:
+      vite:
+        specifier: 7.3.8
+        version: 7.3.8(@types/node@26.5.0)(less@4.9.1)(terser@5.51.2)
+
+  cup-analyzer/faCup/teamAgent/Queens_Park_Rangers_(QPR):
+    dependencies:
+      '@fa-cup/team-app-shared':
+        specifier: workspace:*
+        version: link:../../team-app-shared
+      vue:
+        specifier: 3.5.46
+        version: 3.5.46
+    devDependencies:
+      vite:
+        specifier: 7.3.8
+        version: 7.3.8(@types/node@26.5.0)(less@4.9.1)(terser@5.51.2)
+
+  cup-analyzer/faCup/teamAgent/Reading:
+    dependencies:
+      '@fa-cup/team-app-shared':
+        specifier: workspace:*
+        version: link:../../team-app-shared
+      vue:
+        specifier: 3.5.46
+        version: 3.5.46
+    devDependencies:
+      vite:
+        specifier: 7.3.8
+        version: 7.3.8(@types/node@26.5.0)(less@4.9.1)(terser@5.51.2)
+
+  cup-analyzer/faCup/teamAgent/Rotherham_United:
+    dependencies:
+      '@fa-cup/team-app-shared':
+        specifier: workspace:*
+        version: link:../../team-app-shared
+      vue:
+        specifier: 3.5.46
+        version: 3.5.46
+    devDependencies:
+      vite:
+        specifier: 7.3.8
+        version: 7.3.8(@types/node@26.5.0)(less@4.9.1)(terser@5.51.2)
+
+  cup-analyzer/faCup/teamAgent/Sheffield_United:
+    dependencies:
+      '@fa-cup/team-app-shared':
+        specifier: workspace:*
+        version: link:../../team-app-shared
+      vue:
+        specifier: 3.5.46
+        version: 3.5.46
+    devDependencies:
+      vite:
+        specifier: 7.3.8
+        version: 7.3.8(@types/node@26.5.0)(less@4.9.1)(terser@5.51.2)
+
+  cup-analyzer/faCup/teamAgent/Shrewsbury_Town:
+    dependencies:
+      '@fa-cup/team-app-shared':
+        specifier: workspace:*
+        version: link:../../team-app-shared
+      vue:
+        specifier: 3.5.46
+        version: 3.5.46
+    devDependencies:
+      vite:
+        specifier: 7.3.8
+        version: 7.3.8(@types/node@26.5.0)(less@4.9.1)(terser@5.51.2)
+
+  cup-analyzer/faCup/teamAgent/Southampton:
+    dependencies:
+      '@fa-cup/team-app-shared':
+        specifier: workspace:*
+        version: link:../../team-app-shared
+      vue:
+        specifier: 3.5.46
+        version: 3.5.46
+    devDependencies:
+      vite:
+        specifier: 7.3.8
+        version: 7.3.8(@types/node@26.5.0)(less@4.9.1)(terser@5.51.2)
+
+  cup-analyzer/faCup/teamAgent/Stoke_City:
+    dependencies:
+      '@fa-cup/team-app-shared':
+        specifier: workspace:*
+        version: link:../../team-app-shared
+      vue:
+        specifier: 3.5.46
+        version: 3.5.46
+    devDependencies:
+      vite:
+        specifier: 7.3.8
+        version: 7.3.8(@types/node@26.5.0)(less@4.9.1)(terser@5.51.2)
+
+  cup-analyzer/faCup/teamAgent/Sunderland_A.F.C:
+    dependencies:
+      '@fa-cup/team-app-shared':
+        specifier: workspace:*
+        version: link:../../team-app-shared
+      vue:
+        specifier: 3.5.46
+        version: 3.5.46
+    devDependencies:
+      vite:
+        specifier: 7.3.8
+        version: 7.3.8(@types/node@26.5.0)(less@4.9.1)(terser@5.51.2)
+
+  cup-analyzer/faCup/teamAgent/Swansea_City:
+    dependencies:
+      '@fa-cup/team-app-shared':
+        specifier: workspace:*
+        version: link:../../team-app-shared
+      vue:
+        specifier: 3.5.46
+        version: 3.5.46
+    devDependencies:
+      vite:
+        specifier: 7.3.8
+        version: 7.3.8(@types/node@26.5.0)(less@4.9.1)(terser@5.51.2)
+
+  cup-analyzer/faCup/teamAgent/Tottenham_Hotspur:
+    dependencies:
+      '@fa-cup/team-app-shared':
+        specifier: workspace:*
+        version: link:../../team-app-shared
+      vue:
+        specifier: 3.5.46
+        version: 3.5.46
+    devDependencies:
+      vite:
+        specifier: 7.3.8
+        version: 7.3.8(@types/node@26.5.0)(less@4.9.1)(terser@5.51.2)
+
+  cup-analyzer/faCup/teamAgent/Watford:
+    dependencies:
+      '@fa-cup/team-app-shared':
+        specifier: workspace:*
+        version: link:../../team-app-shared
+      vue:
+        specifier: 3.5.46
+        version: 3.5.46
+    devDependencies:
+      vite:
+        specifier: 7.3.8
+        version: 7.3.8(@types/node@26.5.0)(less@4.9.1)(terser@5.51.2)
+
+  cup-analyzer/faCup/teamAgent/West_Bromwich(WBA):
+    dependencies:
+      '@fa-cup/team-app-shared':
+        specifier: workspace:*
+        version: link:../../team-app-shared
+      vue:
+        specifier: 3.5.46
+        version: 3.5.46
+    devDependencies:
+      vite:
+        specifier: 7.3.8
+        version: 7.3.8(@types/node@26.5.0)(less@4.9.1)(terser@5.51.2)
+
+  cup-analyzer/faCup/teamAgent/West_Ham_United:
+    dependencies:
+      '@fa-cup/team-app-shared':
+        specifier: workspace:*
+        version: link:../../team-app-shared
+      vue:
+        specifier: 3.5.46
+        version: 3.5.46
+    devDependencies:
+      vite:
+        specifier: 7.3.8
+        version: 7.3.8(@types/node@26.5.0)(less@4.9.1)(terser@5.51.2)
+
+  cup-analyzer/faCup/teamAgent/Wigan_Athletic:
+    dependencies:
+      '@fa-cup/team-app-shared':
+        specifier: workspace:*
+        version: link:../../team-app-shared
+      vue:
+        specifier: 3.5.46
+        version: 3.5.46
+    devDependencies:
+      vite:
+        specifier: 7.3.8
+        version: 7.3.8(@types/node@26.5.0)(less@4.9.1)(terser@5.51.2)
+
+  cup-analyzer/faCup/teamAgent/Wolves:
+    dependencies:
+      '@fa-cup/team-app-shared':
+        specifier: workspace:*
+        version: link:../../team-app-shared
+      vue:
+        specifier: 3.5.46
+        version: 3.5.46
+    devDependencies:
+      vite:
+        specifier: 7.3.8
+        version: 7.3.8(@types/node@26.5.0)(less@4.9.1)(terser@5.51.2)
+
+  cup-analyzer/faCup/teamAgent/Wrexham:
+    dependencies:
+      '@fa-cup/team-app-shared':
+        specifier: workspace:*
+        version: link:../../team-app-shared
+      vue:
+        specifier: 3.5.46
+        version: 3.5.46
+    devDependencies:
+      vite:
+        specifier: 7.3.8
+        version: 7.3.8(@types/node@26.5.0)(less@4.9.1)(terser@5.51.2)
+
+  cup-analyzer/faCup/teamAgent/York_City:
+    dependencies:
+      '@fa-cup/team-app-shared':
         specifier: workspace:*
         version: link:../../team-app-shared
       vue:

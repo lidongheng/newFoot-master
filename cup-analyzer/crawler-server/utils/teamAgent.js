@@ -55,7 +55,7 @@ function readSchedule(league) {
     ids.add(team[0]);
   }
   const schedule = { season, arrTeam: context.arrTeam, rounds: context.jh, stageKinds: context.arrCupKind };
-  if (league.type === 'cup' && league.mainStageOnly) return mainStageSchedule(schedule);
+  if (league.type === 'cup' && league.mainStageOnly) return mainStageSchedule(schedule, league.knockoutStart);
   return schedule;
 }
 
@@ -104,7 +104,7 @@ function loadTeamTarget(configFile, leagues) {
   if (path.dirname(path.dirname(file)) !== root || path.basename(file) !== 'config.js') {
     throw new Error('请指定该赛事 teamAgent/{球队}/config.js。');
   }
-  const schedule = readSchedule(league);
+  const schedule = readSchedule(league.knockoutStart ? { ...league, mainStageOnly: false } : league);
   if (target.season !== schedule.season) {
     throw new Error(`球队配置赛季 ${target.season} 与赛程赛季 ${schedule.season} 不一致。`);
   }

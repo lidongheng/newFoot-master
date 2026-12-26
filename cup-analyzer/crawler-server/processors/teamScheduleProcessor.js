@@ -243,3 +243,4 @@ if (require.main === module) {
 }
 
 module.exports = TeamScheduleProcessor;
+module.exports.scheduleTools = { parseMatch, isPlayed, isUpcoming, fmtTime, makeSection };

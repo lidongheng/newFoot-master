@@ -74,7 +74,7 @@ function loadLeague(slug) {
   }
   if (league.type === 'cup' && league.mainStageOnly) {
     // 正赛映射不包含资格赛球队，先筛选阶段及球队，再执行完整性校验。
-    const main = mainStageSchedule({ arrTeam: data.arrTeam, rounds: data.jh, stageKinds: data.arrCupKind });
+    const main = mainStageSchedule({ arrTeam: data.arrTeam, rounds: data.jh, stageKinds: data.arrCupKind }, league.knockoutStart);
     data = { ...data, arrTeam: main.arrTeam, jh: main.rounds };
   }
   const teamConfig = JSON.parse(fs.readFileSync(path.join(path.dirname(file), 'config.json'), 'utf8'));

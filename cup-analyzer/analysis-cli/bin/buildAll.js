@@ -10,7 +10,7 @@ const metrics = 'standings,firstHalfStandings,secondHalfStandings,homeStandings,
 function buildAll() {
   const results = [];
   for (const [league, definition] of Object.entries(cups)) {
-    if (definition.type !== 'league') continue;
+    if (definition.type !== 'league' && !definition.knockoutStart) continue;
     try {
       const season = scheduleSeason(definition.paths.cupScheduleData);
       const result = main(['build', '--league', league, '--season', season, '--metrics', metrics]);

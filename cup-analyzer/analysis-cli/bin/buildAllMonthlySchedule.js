@@ -10,7 +10,7 @@ const { main } = require('./monthlySchedule');
 function buildAll() {
   const results = [];
   for (const [league, definition] of Object.entries(cups)) {
-    if (definition.type !== 'league') continue;
+    if (definition.type !== 'league' && !definition.knockoutStart) continue;
     try {
       const season = scheduleSeason(definition.paths.cupScheduleData);
       results.push(main(['--league', league, '--season', season]));

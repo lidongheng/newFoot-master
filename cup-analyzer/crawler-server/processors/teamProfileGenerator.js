@@ -14,6 +14,7 @@ function useLeagueStyleAnalysis() {
   const k = config.activeCupKey || '';
   return (
     config.type === 'league' ||
+    k === 'faCup' || k === 'eflCup' ||
     k === 'championsLeague' ||
     k === 'afcChampionsLeague' ||
     k === 'afcChampionsLeagueTwo' ||

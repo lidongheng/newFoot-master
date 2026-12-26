@@ -68,8 +68,8 @@ function readStartingXI(context, match, teamId) {
       return { issue: `${file}：JSON无法解析` };
     }
     if (String(data.matchId) !== match.id) return { issue: `${file}：比赛ID不符` };
-    const homeTeam = context.teams.find((team) => team.id === match.homeId);
-    const awayTeam = context.teams.find((team) => team.id === match.awayId);
+    const homeTeam = (context.teams.find((team) => team.id === match.homeId) ?? context.opponents?.get(match.homeId));
+    const awayTeam = (context.teams.find((team) => team.id === match.awayId) ?? context.opponents?.get(match.awayId));
     if (data.homeName !== homeTeam.name || data.awayName !== awayTeam.name) return { issue: `${file}：主客队与赛程不符` };
     const rows = data[field];
     if (!Array.isArray(rows) || rows.length !== 11 || rows.some((row) => !row || !/^[1-9]\d*$/.test(String(row.id)))) return { issue: `${file}：${field}缺少有效的11人首发` };

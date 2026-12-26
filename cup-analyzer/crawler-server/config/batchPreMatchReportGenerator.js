@@ -2,7 +2,7 @@ const path = require('path');
 const { spawnSync } = require('child_process');
 const { cups } = require('./index');
 const { targets } = require('./batchTeamProfileUpdater');
-const { resolveMatchInLeague } = require('../utils/reportMatchResolver');
+const { resolveMatchInLeague, resolveMatchInCompetition } = require('../utils/reportMatchResolver');
 
 const memoryErrors = new Set();
 const crawlerRoot = path.resolve(__dirname, '..');
@@ -12,11 +12,14 @@ function resolveMatch(target, schedules) {
   if (!Object.hasOwn(cups, leagueSlug) || cups[leagueSlug].cupSerial !== leagueSerial) {
     throw new Error('赛事目录与联赛序号不匹配');
   }
-  if (typeof roundSerial !== 'string' || !/^[1-9]\d*$/.test(roundSerial)) {
-    throw new Error('roundSerial 须为正整数字符串');
+  const knockout = cups[leagueSlug].knockoutStart;
+  const pattern = knockout ? /^G\d+$/ : /^[1-9]\d*$/;
+  if (typeof roundSerial !== 'string' || !pattern.test(roundSerial)) {
+    throw new Error(knockout ? '杯赛需要 G 阶段键' : 'roundSerial 须为正整数字符串');
   }
 
-  const match = resolveMatchInLeague(leagueSlug, teamSerial, matchTime, schedules);
+  const resolve = knockout ? resolveMatchInCompetition : resolveMatchInLeague;
+  const match = resolve(leagueSlug, teamSerial, matchTime, schedules);
   if (match.scheduleSeason !== season) throw new Error(`配置赛季 ${season} 与本地赛程 ${match.scheduleSeason} 不一致`);
   if (match.roundSerial !== roundSerial) throw new Error(`配置轮次 ${roundSerial} 与本地赛程 ${match.roundSerial} 不一致`);
   return match;

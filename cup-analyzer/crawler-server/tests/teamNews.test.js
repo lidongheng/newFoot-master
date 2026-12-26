@@ -109,3 +109,28 @@ test('按轮次和主客队名定位，单队覆盖、失败隔离、无新闻 J
   assert.equal(read(match.markdownPath), 'md');
   assert.equal(fs.readdirSync(match.directory).length, 4);
 });
+
+test('未传 --league 时读取 CUP_ANALYZER_CUP，processors 入口复用同一命令', () => {
+  const processor = require('../processors/teamNewsCrawler');
+  const previous = process.env.CUP_ANALYZER_CUP;
+  const base = ['--round', '17', '--team', '阿森纳', '--match-time', '2026-12-28 03:00:00', '--side', 'both'];
+  try {
+    process.env.CUP_ANALYZER_CUP = 'epl';
+    const options = parseOptions(base, now);
+    assert.equal(options.league, 'epl');
+    assert.equal(options.team, '阿森纳');
+    assert.equal(options.side, 'both');
+    assert.equal(options.start, end - 172800);
+    assert.equal(options.end, end);
+    assert.equal(processor.parseOptions, parseOptions);
+    assert.equal(typeof processor.main, 'function');
+
+    process.env.CUP_ANALYZER_CUP = 'serieA';
+    assert.equal(parseOptions(['--league', 'epl', ...base], now).league, 'epl');
+    delete process.env.CUP_ANALYZER_CUP;
+    assert.throws(() => parseOptions(base, now), /--league/);
+  } finally {
+    if (previous === undefined) delete process.env.CUP_ANALYZER_CUP;
+    else process.env.CUP_ANALYZER_CUP = previous;
+  }
+});

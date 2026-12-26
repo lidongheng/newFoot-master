@@ -49,16 +49,22 @@ function sync(db, pilot = false) {
   const teams = [];
   const matches = new Map();
   const gaps = [];
+  const gapsBySlug = new Map();
+  const addGap = (slug, text) => {
+    gaps.push(text);
+    if (!gapsBySlug.has(slug)) gapsBySlug.set(slug, []);
+    gapsBySlug.get(slug).push(text);
+  };
   const schedules = new Map();
   for (const [slug, cup] of Object.entries(cups)) {
     if (!isClubCompetition(slug)) continue;
     try {
       schedules.set(slug, readSchedule({ ...cup, mainStageOnly: false }));
     } catch (error) {
-      gaps.push(slug + ' 赛程不可得 ' + error.message);
+      addGap(slug, slug + ' 赛程不可得 ' + error.message);
     }
   }
-  for (const league of leagues) {
+  for (const league of [...leagues, 'faCup', 'eflCup']) {
     const dir = path.join(root, league, 'teamAgent');
     for (const folder of fs.readdirSync(dir)) {
       const config = path.join(dir, folder, 'config.js');
@@ -70,6 +76,8 @@ function sync(db, pilot = false) {
       if (!s) continue;
       check(t.leagueSlug === league && t.leagueSerial === String(cups[league].cupSerial) &&
         t.season === s.season && s.arrTeam.some(row => row[0] === id && row[1] === t.teamChineseName && row[3] === t.teamEnglishName), config);
+      // 同一球队优先沿用联赛身份，杯赛只补充尚未登记的球队。
+      if (cups[league].knockoutStart && teams.some(team => team.id === id)) continue;
       teams.push({ id, name: t.teamChineseName, league, folder, season: t.season });
     }
   }
@@ -89,7 +97,7 @@ function sync(db, pilot = false) {
         const kick = Date.parse(String(time).replace(' ', 'T') + '+08:00');
         if (!Number.isInteger(id) || id <= 0 || !names.has(home) || !names.has(away) ||
           !Number.isFinite(kick) || String(cup) !== String(cups[slug].cupSerial)) {
-          gaps.push(slug + ' 编号或时间待核对 ' + id);
+          addGap(slug, slug + ' 编号或时间待核对 ' + id);
           continue;
         }
         const score = state === -1 && /^\d+-\d+$/.test(result) ? result : null;
@@ -106,7 +114,7 @@ function sync(db, pilot = false) {
     const match = db.prepare('INSERT INTO matches VALUES(@id,@cup,@slug,@season,@kick,@home,@away,@score,@homeName,@awayName) ON CONFLICT(id) DO UPDATE SET kick=@kick,score=@score WHERE home=@home AND away=@away AND cup=@cup AND season=@season');
     for (const m of matches.values()) check(match.run(m).changes, '比赛归属冲突 ' + m.id);
   }).immediate();
-  return { teams: teams.length, matches: matches.size, gaps, matchesById: matches };
+  return { teams: teams.length, matches: matches.size, gaps, gapsBySlug, matchesById: matches };
 }
 
 function history(db, team, until = Date.now()) {

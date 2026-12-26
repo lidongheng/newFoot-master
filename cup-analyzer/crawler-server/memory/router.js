@@ -15,7 +15,21 @@ function router(connect = open) {
     ctx.set('Cache-Control','no-store');
     const db = connect();
     try {
-      const team = db.prepare('SELECT * FROM teams WHERE league=? AND folder=?').get(ctx.params.league,ctx.params.folder);
+      let team;
+      const { league, folder } = ctx.params;
+      if (league === 'faCup' || league === 'eflCup') {
+        const fs = require('node:fs');
+        const path = require('node:path');
+        const root = path.join(__dirname, '../..', league, 'teamAgent');
+        const entry = fs.readdirSync(root, { withFileTypes: true }).find(item => item.isDirectory() && item.name === folder);
+        if (!entry || !fs.existsSync(path.join(root, folder, 'config.js'))) ctx.throw(404, '球队未登记');
+        const config = require(path.join(root, folder, 'config.js'));
+        if (config.leagueSlug !== league) ctx.throw(404, '球队赛事不匹配');
+        // 复用已有主表身份，避免跨杯重复维护个人记录。
+        team = db.prepare('SELECT * FROM teams WHERE id=?').get(Number(config.teamSerial));
+      } else {
+        team = db.prepare('SELECT * FROM teams WHERE league=? AND folder=?').get(league, folder);
+      }
       if (!team) ctx.throw(404,'球队未登记');
       if (ctx.method === 'POST') {
         if (!ctx.is('application/json')) ctx.throw(415);

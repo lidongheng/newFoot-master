@@ -4,7 +4,7 @@
 const fs = require('fs');
 const path = require('path');
 const config = require('../config');
-const { resolveMatchInLeague } = require('../utils/reportMatchResolver');
+const { resolveMatchInCompetition } = require('../utils/reportMatchResolver');
 const { renderMarkdown } = require('./preMatchReportGenerator');
 
 const BLACK_HORSE_COLUMNS = ['黑马指数排名', '球队', '已赛', '实际积分', '全季预期积分', '当前预期积分', '黑马指数'];
@@ -166,7 +166,14 @@ function updateReport(context, update) {
 
 function main(args) {
   const options = parseArgs(args);
-  const match = resolveMatchInLeague(config.activeCupKey, options.team, options['match-time']);
+  const match = resolveMatchInCompetition(config.activeCupKey, options.team, options['match-time']);
+  if (match.league.knockoutStart) {
+    const { updateCupDomesticSection } = require('../utils/cupDomesticLeagueReport');
+    return updateCupDomesticSection(match, 'blackHorse', domestic => {
+      const { row } = createBlackHorseIndex({ ...match, ...domestic }, domestic.teamRow[1]);
+      return Object.entries(row).map(([key, value]) => key + '：' + value).join('，');
+    });
+  }
   const context = getReportContext(match);
   const teamRow = String(context.homeTeam[0]) === options.team ? context.homeTeam : context.awayTeam;
   const reportTeam = resolveReportTeam(context, options.team);

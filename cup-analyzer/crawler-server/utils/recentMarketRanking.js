@@ -168,6 +168,7 @@ function buildRanking(data, { market, venue, round }) {
   const ranking = [];
   const excludedTeams = [];
   for (const team of teams.values()) {
+    if (data.selectedIds && !data.selectedIds.has(team.teamId)) continue;
     // 轮次仅用于收集赛程；补赛以实际开赛时间排序。时间相同保留原数据顺序。
     const selected = team.matches.sort((a, b) => b.time - a.time).slice(0, round).reverse();
     if (selected.length === 0) {
@@ -325,11 +326,11 @@ function renderTable(ranking, market, showTrend = false) {
 
 function printRanking(leagueSlug, options) {
   const league = config.cups[leagueSlug];
-  if (!league || league.type !== 'league') {
+  if (!league || (league.type !== 'league' && !league.knockoutStart)) {
     throw new Error('请通过 CUP_ANALYZER_CUP 指定已配置的联赛，不支持杯赛');
   }
   const dataPath = league.paths.cupScheduleData;
-  if (!/^s\d+(?:_\d+)?\.js$/.test(path.basename(dataPath))) {
+  if (!league.knockoutStart && !/^s\d+(?:_\d+)?\.js$/.test(path.basename(dataPath))) {
     throw new Error('仅支持 s 开头的联赛赛程文件');
   }
   if (!fs.existsSync(dataPath)) {
@@ -337,6 +338,13 @@ function printRanking(leagueSlug, options) {
   }
   const context = { jh: {} };
   vm.runInNewContext(fs.readFileSync(dataPath, 'utf8'), context, { filename: dataPath, timeout: 1000 });
+  if (league.knockoutStart) {
+    const { scheduleRows } = require('../../analysis-cli/src/scheduleRows');
+    const { readSchedule } = require('./teamAgent');
+    context.selectedIds = new Set(readSchedule(league).arrTeam.map(row => row[0]));
+    const games = [...scheduleRows(context, 'cup').values()].map(item => item.row);
+    context.jh = { R_1: games.filter(row => context.selectedIds.has(row[4]) || context.selectedIds.has(row[5])) };
+  }
   const result = buildRanking(context, options);
   const venueNames = { all: '总', home: '主场', away: '客场' };
   let marketName = '亚盘盘路榜';

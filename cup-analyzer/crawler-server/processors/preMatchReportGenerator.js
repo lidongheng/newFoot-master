@@ -166,10 +166,13 @@ function renderMarkdown(report) {
     lines.push(
       '## 比赛基本信息', '',
       `- ${isCup ? '赛事' : '联赛'}：${report.leagueName}`,
+      `- leagueSlug：${report.leagueSlug}`,
       `- ${isCup ? '阶段' : '轮次'}：${report.round}`,
       `- 开球时间（北京时间）：${report.time}`,
       `- 主队：${report.homeTeam.name}`,
+      ...(report.homeTeam.serial === undefined ? [] : [`- 主队 serial：${report.homeTeam.serial}`]),
       `- 客队：${report.awayTeam.name}`,
+      ...(report.awayTeam.serial === undefined ? [] : [`- 客队 serial：${report.awayTeam.serial}`]),
       `- 体育场：${report.stadium === undefined ? '未获取' : report.stadium}`,
       `- 天气：${report.weather === undefined ? '未获取' : report.weather}`, '',
     );
@@ -216,6 +219,8 @@ function renderMarkdown(report) {
 
 function renderCupDomesticLeague(lines, homeTeam, awayTeam) {
   const sections = [
+    ['points', '国内联赛积分排名'],
+    ['blackHorse', '国内联赛黑马指数'],
     ['sameTierOpponents', '国内联赛同档次对手'],
     ['broadStrength', '国内联赛广实'],
     ['teamOverview', '国内联赛球队概览'],
@@ -659,6 +664,9 @@ function writeReport(options) {
       report.dongqiudiMatchId = dongqiudiMatchId;
       report.homeTeam.id = homeId;
       report.awayTeam.id = awayId;
+      // 赛程中的主客队 ID 即球队 serial，保留 id 供已有脚本使用。
+      report.homeTeam.serial = homeId;
+      report.awayTeam.serial = awayId;
       report.homeTeam.injuries = homeInjuries;
       report.awayTeam.injuries = awayInjuries;
     }

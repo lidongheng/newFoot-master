@@ -3,7 +3,7 @@ const path = require('node:path');
 const { cups } = require('../config');
 const { initializeTeamDatabase } = require('../utils/teamDatabase');
 
-const supportedLeagues = ['epl', 'serieA', 'laLiga', 'bundesliga', 'eredivisie'];
+const supportedLeagues = ['epl', 'serieA', 'laLiga', 'bundesliga', 'eredivisie', 'faCup', 'eflCup'];
 
 function initializeLeagueDatabases(leagueSlug) {
   const league = cups[leagueSlug];

@@ -84,6 +84,12 @@ function getTeamContext(ctx, teamRoot, league) {
   }
   const teams = readConfiguredTeams(teamRoot, schedule.teamRows, league, schedule.season);
   const team = teams.get(String(teamConfig.teamSerial));
+  // 早轮对手保留赛程身份，不为它们注册球队应用。
+  if (league.knockoutStart) {
+    for (const [teamId, row] of teamRows) {
+      if (!teams.has(teamId)) teams.set(teamId, { teamId, teamName: row[1], aliases: [row[1]] });
+    }
+  }
   const teamIdentity = {
     directory: entry.name,
     name: teamConfig.teamChineseName,
@@ -91,7 +97,7 @@ function getTeamContext(ctx, teamRoot, league) {
     teamSerial: String(teamConfig.teamSerial),
   };
   const matches = new Map();
-  for (const { row, stage } of scheduleRows(schedule.data, 'league').values()) {
+  for (const { row, stage } of scheduleRows(schedule.data, league.knockoutStart ? 'cup' : 'league').values()) {
     const home = teams.get(String(row[4]));
     const away = teams.get(String(row[5]));
     const completedScoreInvalid = row[2] === -1 && (typeof row[6] !== 'string' || !/^\d+-\d+$/.test(row[6]));
@@ -102,7 +108,7 @@ function getTeamContext(ctx, teamRoot, league) {
       matchId: String(row[0]),
       status: row[2],
       date: row[3],
-      round: Number(stage.slice(2)),
+      round: league.knockoutStart ? stage : Number(stage.slice(2)),
       home: { teamId: home.teamId, teamName: home.teamName },
       away: { teamId: away.teamId, teamName: away.teamName },
       score: row[6],
@@ -121,6 +127,12 @@ function readSchedule(schedulePath, league) {
     vm.runInNewContext(source, data, { filename: schedulePath, timeout: 5000 });
   } catch (error) {
     throw createError(500, `读取本地${league.chineseName}赛程失败：${error.message}`);
+  }
+  if (league.knockoutStart) {
+    if (String(data.arrCup?.[0]) !== league.cupSerial || data.arrCup[7] !== league.season) {
+      throw createError(500, '杯赛编号或赛季不匹配');
+    }
+    return { data, teamRows: data.arrTeam, season: data.arrCup[7] };
   }
   if (
     !Array.isArray(data.arrLeague) ||

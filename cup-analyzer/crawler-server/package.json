@@ -60,9 +60,20 @@
     "db:players:sync:serieA": "node processors/teamPlayersSync.js --league serieA",
     "db:players:sync:laLiga": "node processors/teamPlayersSync.js --league laLiga",
     "db:players:sync:bundesliga": "node processors/teamPlayersSync.js --league bundesliga",
-    "db:players:sync:eredivisie": "node processors/teamPlayersSync.js --league eredivisie"
+    "db:players:sync:eredivisie": "node processors/teamPlayersSync.js --league eredivisie",
+    "crawl:schedule:faCup": "cross-env CUP_ANALYZER_CUP=faCup node crawlers/scheduleCrawler.js",
+    "crawl:schedule:eflCup": "cross-env CUP_ANALYZER_CUP=eflCup node crawlers/scheduleCrawler.js",
+    "db:init:faCup": "node processors/teamDatabaseInitializer.js --league faCup",
+    "db:init:eflCup": "node processors/teamDatabaseInitializer.js --league eflCup",
+    "db:players:sync:faCup": "node processors/teamPlayersSync.js --league faCup",
+    "db:players:sync:eflCup": "node processors/teamPlayersSync.js --league eflCup"
   },
-  "keywords": ["world-cup", "champions-league", "crawler", "football"],
+  "keywords": [
+    "world-cup",
+    "champions-league",
+    "crawler",
+    "football"
+  ],
   "author": "donghengli",
   "license": "ISC",
   "dependencies": {

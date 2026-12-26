@@ -33,8 +33,16 @@ function loadContext(options, registry = cups) {
   if (/^\s*</.test(source)) throw new Error(`赛程文件实际为HTML：${scheduleFile}`);
   const data = { jh: {} };
   vm.runInNewContext(source, data, { filename: scheduleFile, timeout: 5000 });
-  if (league.type === 'cup' && league.mainStageOnly) {
-    const main = mainStageSchedule({ arrTeam: data.arrTeam, rounds: data.jh, stageKinds: data.arrCupKind });
+  // 历史对手只参与身份校验，不能扩充杯赛正式球队或排行榜。
+  const opponents = new Map();
+  if (league.knockoutStart) {
+    for (const [id, name] of data.arrTeam) opponents.set(String(id), { id: String(id), name });
+    const configured = JSON.parse(fs.readFileSync(path.join(league.paths.cupAnalyzer, 'data/config.json'), 'utf8'));
+    const ids = new Set(Object.values(configured.team).map(team => team.qiutanSerial));
+    data.arrTeam = data.arrTeam.filter(row => ids.has(String(row[0])));
+    if (ids.size !== data.arrTeam.length) throw new Error('杯赛名单与赛程不一致');
+  } else if (league.type === 'cup' && league.mainStageOnly) {
+    const main = mainStageSchedule({ arrTeam: data.arrTeam, rounds: data.jh, stageKinds: data.arrCupKind }, league.knockoutStart);
     data.arrTeam = main.arrTeam;
     data.jh = main.rounds;
   }
@@ -50,6 +58,7 @@ function loadContext(options, registry = cups) {
   if (options.team && !teams.some((team) => team.id === options.team)) throw new Error('指定球队不在该赛季赛程中。');
   const matches = new Map();
   for (const { row, stage } of scheduleRows(data, league.type).values()) {
+    if (league.knockoutStart && !teams.some(team => team.id === String(row[4]) || team.id === String(row[5]))) continue;
     const match = { id: String(row[0]), status: row[2], time: row[3], timestamp: timeValue(row[3]), homeId: String(row[4]), awayId: String(row[5]), score: row[6], halfScore: row[7] };
     if (league.type === 'league') match.round = Number(stage.slice(2));
     else { match.stage = stage; match.round = stage; }
@@ -74,7 +83,7 @@ function loadContext(options, registry = cups) {
     if (directories.has(team.id)) throw new Error(`球队配置重复：${team.id}`);
     directories.set(team.id, path.dirname(file));
   }
-  return { league: options.league, type: league.type, season: options.season, shortSeason: shortSeason(options.season), directory: league.paths.cupAnalyzer, teams, matches, directories, scheduleFile, scheduleHash: hash(source) };
+  return { opponents, league: options.league, type: league.type, season: options.season, shortSeason: shortSeason(options.season), directory: league.paths.cupAnalyzer, teams, matches, directories, scheduleFile, scheduleHash: hash(source) };
 }
 
 function repairRecords(historyRoot) {
@@ -102,6 +111,7 @@ function readMatches(context, historyRoot) {
     let conflict = false;
     for (const teamId of [match.homeId, match.awayId]) {
       const teamDirectory = context.directories.get(teamId);
+      if (!teamDirectory && context.opponents?.has(teamId)) continue;
       if (!teamDirectory) {
         quality.push({ code: 'missingTeamDirectory', matchId: match.id, teamId });
         continue;
@@ -123,8 +133,8 @@ function readMatches(context, historyRoot) {
             conflict = true;
             continue;
           }
-          const home = context.teams.find((team) => team.id === match.homeId);
-          const away = context.teams.find((team) => team.id === match.awayId);
+          const home = context.teams.find((team) => team.id === match.homeId) ?? context.opponents?.get(match.homeId);
+          const away = context.teams.find((team) => team.id === match.awayId) ?? context.opponents?.get(match.awayId);
           if (!home || !away || !nameMatches(value.homeName, home) || !nameMatches(value.awayName, away)) {
             quality.push({ code: 'identityConflict', matchId: match.id, file, note: '文件主客队与本地赛程不符，需核验名称或身份。' });
             conflict = true;

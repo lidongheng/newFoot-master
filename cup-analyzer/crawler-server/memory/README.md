@@ -58,7 +58,7 @@ flowchart TD
     C -->|"否 · 自动跳过"| X["原状态不变"]
     C -->|"是 · 自动核对时间和比赛归属"| D{"记录后开球，或原记录关联的比赛？"}
     D -->|"否 · 自动排除"| X
-    D -->|"是 · 系统自动调用 Codex"| E["AI 提出复核结论与逐场证据"]
+    D -->|"是 · 系统自动调用推理后端"| E["AI 提出复核结论与逐场证据"]
     E -->|"自动 · 校验证据、时间和版本"| F{"该观点有更新且校验通过吗？"}
     F -->|"否 · 无更新、失败或冲突均不写入"| X
     F -->|"是 · 自动追加版本、保留原话"| G{"新旧状态是否不同？"}
@@ -79,7 +79,7 @@ flowchart TD
 
 ### 图中命令怎么执行
 
-在 **cup-analyzer 根目录** 打开 PowerShell。示例使用阿森纳（19）与水晶宫的本地赛程。换比赛时替换球队编号、赛事和北京时间。对话与命令任选一种，不必重复执行。标有「自动」的连线无需再操作。生成主报告和主动复核可能将个人原话交给 Codex。
+在 **cup-analyzer 根目录** 打开 PowerShell。示例使用阿森纳（19）与水晶宫的本地赛程。换比赛时替换球队编号、赛事和北京时间。对话与命令任选一种，不必重复执行。标有「自动」的连线无需再操作。生成主报告和主动复核可能将个人原话交给所选推理后端（默认 Codex，也可配置外部 API）。
 
 **① 跨设备同步**　按[跨设备同步](#跨设备同步)运行 `snapshot`、提交并推送；另一台设备执行 `git pull --ff-only`。仅生成快照不会上传。
 
@@ -115,7 +115,21 @@ node crawler-server/processors/updateActualLineups.js --team 19 --match-time '20
 
 ## 运行环境
 
-从 cup-analyzer 根目录运行。球员库和球员只读接口保持独立。Node 需要项目现有的 better-sqlite3、Koa 和已登录的 Codex CLI。模型默认指定本机验证过的 gpt-6-sol，可设置 FOOTBALL_MODEL。只读推理会把输入发给所选模型，首次回看按 8 场一批计费。普通分析输入包括本队球探赛后资料、复盘和 AI 观察。个人验证与筛选单独提供个人原话、条件和变更依据，不传独立盘口快照、金额字段和其他对话。请只在允许这些输入的环境运行。个人原话本身可能包含敏感信息。
+从 cup-analyzer 根目录运行。球员库和球员只读接口保持独立。Node 需要项目现有的 better-sqlite3、Koa。默认推理仍走已登录的 Codex CLI，模型默认指定本机验证过的 gpt-6-sol，可设置 FOOTBALL_MODEL。也可以改用 OpenAI 兼容的外部 API，配置见下。只读推理会把输入发给所选模型，首次回看按 8 场一批计费。普通分析输入包括本队球探赛后资料、复盘和 AI 观察。个人验证与筛选单独提供个人原话、条件和变更依据，不传独立盘口快照、金额字段和其他对话。请只在允许这些输入的环境运行。个人原话本身可能包含敏感信息。
+
+### 使用外部 API（可选）
+
+不设置下面这些变量时，行为与原来完全一样，仍走 Codex CLI。要让记忆复核和赛前筛选改走 OpenAI 兼容的 `/chat/completions` 服务，在运行命令的同一个 PowerShell 里设置：
+
+```powershell
+$env:FOOTBALL_BACKEND = 'api'
+$env:FOOTBALL_API_URL = 'https://api.deepseek.com'   # 也可直接填 .../chat/completions 完整地址
+$env:FOOTBALL_API_KEY = '你的 API 密钥'               # 只放环境变量，不要写进仓库
+$env:FOOTBALL_MODEL = 'deepseek-chat'               # 换成该服务商实际支持的模型名
+node crawler-server/memory/cli.js review 19
+```
+
+设了 `FOOTBALL_BACKEND=api` 后，`FOOTBALL_MODEL` 必填，不再使用 Codex 的默认值。请求会 `POST` 到 `<FOOTBALL_API_URL 补全后的地址>`，带 `Authorization: Bearer <FOOTBALL_API_KEY>`。外部地址必须使用 HTTPS；本机 `http://localhost`、`http://127.0.0.1` 可用于测试。可选的 `FOOTBALL_API_TIMEOUT_MS`（默认 240000，允许 1000 至 240000）控制等待时间。`FOOTBALL_API_MAX_TOKENS` 不设时使用服务商默认上限，设置时允许 1 至 393216；`FOOTBALL_API_THINKING` 可填 `enabled` 或 `disabled`，不设时按服务商默认。注意 DeepSeek 的 `deepseek-flash` 默认会开启思考模式，思考内容也占输出 token；为了更快、更省，可以在运行命令的同一窗口加 `$env:FOOTBALL_API_THINKING = 'disabled'` 和 `$env:FOOTBALL_API_MAX_TOKENS = '32768'`，再运行上面的命令。切回 Codex 时删除 `FOOTBALL_BACKEND` 或设为 `codex`。API 模式与 Codex 模式、不同地址、模型、输出上限或思考模式的推理缓存互相隔离，不会混用。
 
 ## 跨设备同步
 

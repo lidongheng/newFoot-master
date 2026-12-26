@@ -68,6 +68,7 @@ npx cross-env CUP_ANALYZER_CUP=epl node processors/leaguePlayerComparison.js --t
 npx cross-env CUP_ANALYZER_CUP=epl node processors/leagueLineupMatchups.js --team <球队序号> --match-time "<北京时间 YYYY-MM-DD HH:mm:ss>" # 双方预测首发对位（必选，每场一次，写入 JSON 后重刷 Markdown，置于报告末尾）
 npx cross-env CUP_ANALYZER_CUP=epl node processors/updateForecastLineups.js --team <球队序号> --match-time "<北京时间 YYYY-MM-DD HH:mm:ss>" # 手动修改 Markdown 后，在重刷前先回写指定球队的预测首发和替补，仅更新 JSON
 npx cross-env CUP_ANALYZER_CUP=epl node processors/updateActualLineups.js --team <球队序号> --match-time "<北京时间 YYYY-MM-DD HH:mm:ss>" # 首发公布后手动执行，每场一次，比对双方实际与预测首发和替补，写入 JSON 后重刷 Markdown
+npx cross-env CUP_ANALYZER_CUP=epl node processors/teamNewsCrawler.js --round <轮次> --team "<中文队名>" --match-time "<北京时间 YYYY-MM-DD HH:mm:ss>" --side both # 省略 --league 时取 CUP_ANALYZER_CUP；--side 必填，both 同时抓主客队；--start/--end 可省略：--end 默认当前时间（截到分钟），--start 默认 --end 前 48 小时（最近两天）；主客队分别写入 -home-news.md 和 -away-news.md
 npx cross-env CUP_ANALYZER_CUP=epl node processors/lateGoalRanking.js
 # 默认不显示趋势图；需要时在命令末尾追加 --trend。
 npx cross-env CUP_ANALYZER_CUP=epl node processors/asianHandicapRanking.js --round 6

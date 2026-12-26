@@ -15,10 +15,13 @@ function timestamp(value) {
 }
 
 function parseOptions(args, now = Date.now()) {
-  const required = ['league', 'round', 'team', 'match-time', 'side'];
-  const options = Object.fromEntries([...required, 'start', 'end'].map(key => [key, { type: 'string' }]));
+  const required = ['round', 'team', 'match-time', 'side'];
+  const options = Object.fromEntries([...required, 'league', 'start', 'end'].map(key => [key, { type: 'string' }]));
   const { values, tokens } = parseArgs({ args, options, tokens: true });
   if (new Set(tokens.map(token => token.name)).size !== tokens.length) throw new Error('参数重复');
+  if (values.league === undefined) values.league = process.env.CUP_ANALYZER_CUP;
+  if (!values.league?.trim()) throw new Error('缺少参数 --league，或通过 CUP_ANALYZER_CUP 指定赛事');
+  values.league = values.league.trim();
   for (const key of required) {
     if (!values[key]?.trim()) throw new Error('缺少参数 --' + key);
   }
@@ -96,4 +99,4 @@ if (require.main === module) {
   });
 }
 
-module.exports = { parseOptions, resolveMatch, run };
+module.exports = { parseOptions, resolveMatch, run, main };
