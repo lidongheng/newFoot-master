@@ -1,0 +1,1749 @@
+
+[1/16] 更新 epl 球队 31
+[球探] 已存在 C:\www\newFoot-master\cup-analyzer\crawler-server\output\player_center\31.json，跳过抓取
+[执行] npm run crawl:player-list:club -- -w dqd
+
+> cup-analyzer-crawler-server@1.0.0 crawl:player-list:club
+> node crawlers/playerListCrawler.js --with-club -w dqd
+
+[playerListCrawler] 数据源: 懂球帝
+[playerListCrawler] 分析赛季: 2026-2027；名单与联赛统计赛季: 2026/2027（ID 27502）
+[playerListCrawler] 已写入懂球帝赛程 C:\www\newFoot-master\cup-analyzer\crawler-server\output\31-schedule.json
+[playerListCrawler] 懂球帝 1/23: 莫耶斯
+[playerListCrawler] 懂球帝 2/23: 皮克福德
+[playerListCrawler] 懂球帝 3/23: 汤姆-金
+[playerListCrawler] 汤姆-金没有赛事赛季 27502 的统计记录，保留统计字段为空
+[playerListCrawler] 懂球帝 4/23: 特拉弗斯
+[playerListCrawler] 特拉弗斯没有赛事赛季 27502 的统计记录，保留统计字段为空
+[playerListCrawler] 懂球帝 5/23: 塔尔科夫斯基
+[playerListCrawler] 懂球帝 6/23: 梅特兰-奈尔斯
+[playerListCrawler] 懂球帝 7/23: 杰克-奥布赖恩
+[playerListCrawler] 懂球帝 8/23: 米科连科
+[playerListCrawler] 懂球帝 9/23: 布兰斯韦特
+[playerListCrawler] 懂球帝 10/23: 迈克尔-基恩
+[playerListCrawler] 懂球帝 11/23: 迪尤斯伯里-霍尔
+[playerListCrawler] 懂球帝 12/23: 詹姆斯-加纳
+[playerListCrawler] 懂球帝 13/23: 哈克尼
+[playerListCrawler] 懂球帝 14/23: 哈里森-阿姆斯特朗
+[playerListCrawler] 懂球帝 15/23: 卡洛斯-阿尔卡拉斯
+[playerListCrawler] 懂球帝 16/23: 勒尔
+[playerListCrawler] 懂球帝 17/23: 内尔高
+[playerListCrawler] 懂球帝 18/23: 蒂尔诺-巴里
+[playerListCrawler] 懂球帝 19/23: 泰里克-乔治
+[playerListCrawler] 懂球帝 20/23: 布伦南-约翰逊
+[playerListCrawler] 懂球帝 21/23: 迪布林
+[playerListCrawler] 懂球帝 22/23: 格拉利什
+[playerListCrawler] 懂球帝 23/23: 格雷厄姆
+[playerListCrawler] 格雷厄姆没有赛事赛季 27502 的统计记录，保留统计字段为空
+主教练: 莫耶斯
+
+所有上场球员信息:
+1-皮克福德 16场16首发 0球0助 GK 英格兰 32 185cm 1200万欧元
+8-迪尤斯伯里-霍尔 16场16首发 4球1助 CM 英格兰 28 178cm 4000万欧元
+11-蒂尔诺-巴里 16场16首发 7球2助 ST 法国 24 195cm 4000万欧元
+37-詹姆斯-加纳 16场15首发 0球1助 CDM 英格兰 25 182cm 5000万欧元
+16-米科连科 15场15首发 0球1助 LB 乌克兰 27 180cm 2700万欧元
+4-布兰斯韦特 15场15首发 0球0助 CB 英格兰 24 195cm 5500万欧元
+6-塔尔科夫斯基 13场13首发 1球1助 CB 英格兰 34 188cm 400万欧元
+34-勒尔 13场12首发 0球1助 CM 德国 24 192cm 2200万欧元
+45-哈里森-阿姆斯特朗 16场11首发 1球1助 CDM 英格兰 19 185cm 4000万欧元
+19-泰里克-乔治 16场9首发 1球0助 LW 英格兰 20 185cm 2800万欧元
+10-格拉利什 12场7首发 0球0助 LW 英格兰 31 180cm 1300万欧元
+30-哈克尼 15场6首发 0球1助 CDM 英格兰 24 178cm 3000万欧元
+22-布伦南-约翰逊 15场5首发 0球0助 LM 威尔士 25 186cm 2000万欧元
+15-杰克-奥布赖恩 10场5首发 1球0助 CB 爱尔兰 25 197cm 2000万欧元
+20-迪布林 8场5首发 1球0助 RW 英格兰 20 186cm 1700万欧元
+2-梅特兰-奈尔斯 6场5首发 1球1助 RM 英格兰 29 180cm 700万欧元
+5-迈克尔-基恩 7场3首发 0球0助 CB 英格兰 33 191cm 250万欧元
+24-卡洛斯-阿尔卡拉斯 8场0首发 0球0助 CM 阿根廷 24 176cm 1300万欧元
+23-内尔高 2场0首发 0球0助 CDM 丹麦 32 187cm 400万欧元
+
+[playerListCrawler] 已写入 C:\www\newFoot-master\cup-analyzer\crawler-server\output\player_center\31.json（共 23 人）
+[缓冲] 等待 0.5 秒后执行下一条命令
+[执行] npm run analyze:club-domestic
+
+> cup-analyzer-crawler-server@1.0.0 analyze:club-domestic
+> node analyzers/clubMatchAnalyzer.js
+
+开始分析联赛格式(s/R_*)比赛数据（球员匹配：球衣号）...
+开始分析球队数据...
+分析模式: 联赛赛程(s/R_*) | 球员匹配: 球衣号
+球队序号: 31
+联赛/赛事ID: 36
+开始分析联赛格式(s/R_*)比赛数据（球员匹配：球衣号）...
+球队序号: 31
+读取联赛数据文件: C:\www\newFoot-master\cup-analyzer\epl\data\s36.js
+成功读取联赛数据文件，共有 38 个分组/轮次
+成功读取球队数据，共有 0 支球队
+成功读取联赛赛程数据
+成功读取球队数据，共有 23 名球员
+成功读取球队数据，共有 23 名球员
+共找到 16 场需要分析的比赛
+找到 16 场比赛需要分析
+分析比赛 1/16: 3003851
+找不到匹配的球员: 贝托 (#9), 接下来找名字包含的
+找不到匹配的球员: 贝托 (#9)
+分析比赛 2/16: 3003859
+找不到匹配的球员: 贝托 (#9), 接下来找名字包含的
+找不到匹配的球员: 贝托 (#9)
+找不到匹配的球员: 蒂姆·伊罗格布纳 (#42), 接下来找名字包含的
+找不到匹配的球员: 蒂姆·伊罗格布纳 (#42)
+分析比赛 3/16: 3003872
+分析比赛 4/16: 3003888
+分析比赛 5/16: 3003892
+分析比赛 6/16: 3003904
+分析比赛 7/16: 3003912
+分析比赛 8/16: 3003919
+分析比赛 9/16: 3003937
+分析比赛 10/16: 3003942
+分析比赛 11/16: 3003951
+分析比赛 12/16: 3003962
+分析比赛 13/16: 3003970
+找不到匹配的球员: 皮克福德 (#50), 接下来找名字包含的
+分析比赛 14/16: 3003983
+找不到匹配的球员: 皮克福德 (#1), 接下来找名字包含的
+分析比赛 15/16: 3003990
+分析比赛 16/16: 3004007
+成功从JSON文件获取球员信息
+分析结果已保存至 C:\www\newFoot-master\cup-analyzer\crawler-server\output\player_center\31-new.json
+分析完成!
+球队: 埃弗顿 (序号:31)
+最常用阵型: 4231
+分析球员数量: 23
+
+所有上场球员信息:
+1-皮克福德 16场16首发 0球0助 {"GK":16} 英格兰 32 185cm 1200万欧元
+8-迪尤斯伯里-霍尔(K·霍尔) 16场16首发 4球1助 {"CAM":16} 英格兰 28 178cm 4000万欧元
+11-蒂尔诺-巴里(T·巴里) 16场16首发 7球2助 {"ST":16} 法国 24 195cm 4000万欧元
+37-詹姆斯-加纳(詹姆斯·加尔纳) 16场15首发 0球1助 {"CDM":15} 英格兰 25 182cm 5000万欧元
+4-布兰斯韦特(布兰斯维特) 15场15首发 0球0助 {"CB":14,"LB":1} 英格兰 24 195cm 5500万欧元
+16-米科连科 15场15首发 0球1助 {"LB":15} 乌克兰 27 180cm 2700万欧元
+6-塔尔科夫斯基(塔科夫斯基) 13场13首发 1球1助 {"CB":13} 英格兰 34 188cm 400万欧元
+34-勒尔(M.罗尔) 13场12首发 0球1助 {"RB":8,"RM":4} 德国 24 192cm 2200万欧元
+45-哈里森-阿姆斯特朗(阿姆斯特朗) 16场11首发 1球1助 {"CDM":10,"CAM":1} 英格兰 19 185cm 4000万欧元
+19-泰里克-乔治(乔治) 16场9首发 1球0助 {"LM":9} 英格兰 20 185cm 2800万欧元
+10-格拉利什(恩迪亚耶) 13场9首发 0球1助 {"LM":7,"RM":2} 英格兰 31 180cm 1300万欧元
+30-哈克尼 15场6首发 0球1助 {"CDM":6} 英格兰 24 178cm 3000万欧元
+22-布伦南-约翰逊(约翰逊) 15场5首发 0球0助 {"RM":5} 威尔士 25 186cm 2000万欧元
+15-杰克-奥布赖恩(奥布里恩) 10场5首发 1球0助 {"RB":3,"CB":2} 爱尔兰 25 197cm 2000万欧元
+20-迪布林 8场5首发 1球0助 {"RM":5} 英格兰 20 186cm 1700万欧元
+2-梅特兰-奈尔斯(内森·帕特森、奈尔斯) 6场5首发 1球1助 {"RB":5} 英格兰 29 180cm 700万欧元
+5-迈克尔-基恩(基恩) 7场3首发 0球0助 {"CB":3} 英格兰 33 191cm 250万欧元
+24-卡洛斯-阿尔卡拉斯(阿尔卡拉斯) 8场0首发 0球0助 {} 阿根廷 24 176cm 1300万欧元
+23-内尔高 2场0首发 0球0助 {} 丹麦 32 187cm 400万欧元
+
+推荐首发阵容: 1-皮克福德/16-米科连科，4-布兰斯韦特(布兰斯维特)，6-塔尔科夫斯基(塔科夫斯基)，34-勒尔(M.罗尔)/37-詹姆斯-加纳(詹姆斯·加尔纳)，45-哈里森-阿姆斯特朗(阿姆斯特朗)，19-泰里克-乔治(乔治)，8-迪尤斯伯里-霍尔(K·霍尔)，10-格拉利什(恩迪亚耶)/11-蒂尔诺-巴里(T·巴里)
+[缓冲] 等待 0.5 秒后执行下一条命令
+[执行] npx cross-env CUP_ANALYZER_CUP=epl node processors/leagueSquadProcessor.js
+  [写入] C:\www\newFoot-master\cup-analyzer\epl\squad\埃弗顿.md
+[LeagueSquadProcessor] 已写入: C:\www\newFoot-master\cup-analyzer\epl\squad\埃弗顿.md
+[缓冲] 等待 0.5 秒后执行下一条命令
+[执行] npx cross-env CUP_ANALYZER_CUP=epl node processors/teamScheduleProcessor.js
+[TeamScheduleProcessor] 正在请求懂球帝最新球队赛程...
+[playerListCrawler] 已写入懂球帝赛程 C:\www\newFoot-master\cup-analyzer\crawler-server\output\31-schedule.json
+  [写入] C:\www\newFoot-master\cup-analyzer\epl\squad\埃弗顿.md
+[TeamScheduleProcessor] 已写入赛程区块: C:\www\newFoot-master\cup-analyzer\epl\squad\埃弗顿.md
+  [写入] C:\www\newFoot-master\cup-analyzer\epl\squad-final\埃弗顿.md
+[TeamScheduleProcessor] 已同步赛程区块至最终名单: C:\www\newFoot-master\cup-analyzer\epl\squad-final\埃弗顿.md
+  [写入] C:\www\newFoot-master\cup-analyzer\epl\teamProfile\Everton\埃弗顿.md
+[TeamScheduleProcessor] 已同步赛程区块至球队画像: C:\www\newFoot-master\cup-analyzer\epl\teamProfile\Everton\埃弗顿.md
+[TeamScheduleProcessor] 已同步未来赛程至球队画像JSON: C:\www\newFoot-master\cup-analyzer\epl\teamProfile\Everton\Everton.json
+[缓冲] 等待 0.5 秒后执行下一条命令
+[执行] npx cross-env CUP_ANALYZER_CUP=epl node processors/squadFinalInitializer.js --team 31
+  [写入] C:\www\newFoot-master\cup-analyzer\epl\squad-final\埃弗顿.md
+[SquadFinalInitializer] 单队初始化完成: 埃弗顿 → C:\www\newFoot-master\cup-analyzer\epl\squad-final\埃弗顿.md
+
+[2/16] 更新 epl 球队 65
+[球探] 已存在 C:\www\newFoot-master\cup-analyzer\crawler-server\output\player_center\65.json，跳过抓取
+[缓冲] 等待 0.5 秒后执行下一条命令
+[执行] npm run crawl:player-list:club -- -w dqd
+
+> cup-analyzer-crawler-server@1.0.0 crawl:player-list:club
+> node crawlers/playerListCrawler.js --with-club -w dqd
+
+[playerListCrawler] 数据源: 懂球帝
+[playerListCrawler] 分析赛季: 2026-2027；名单与联赛统计赛季: 2026/2027（ID 27502）
+[playerListCrawler] 已写入懂球帝赛程 C:\www\newFoot-master\cup-analyzer\crawler-server\output\65-schedule.json
+[playerListCrawler] 懂球帝 1/30: 雷吉斯-勒布里斯
+[playerListCrawler] 懂球帝 2/30: 罗埃夫斯
+[playerListCrawler] 懂球帝 3/30: 埃尔堡
+[playerListCrawler] 埃尔堡没有赛事赛季 27502 的统计记录，保留统计字段为空
+[playerListCrawler] 懂球帝 4/30: 西蒙-穆尔
+[playerListCrawler] 西蒙-穆尔没有赛事赛季 27502 的统计记录，保留统计字段为空
+[playerListCrawler] 懂球帝 5/30: 休姆
+[playerListCrawler] 懂球帝 6/30: 穆杰莱
+[playerListCrawler] 懂球帝 7/30: 奥尼安
+[playerListCrawler] 懂球帝 8/30: 丹索
+[playerListCrawler] 懂球帝 9/30: 默尼耶
+[playerListCrawler] 懂球帝 10/30: 雷尼尔多
+[playerListCrawler] 懂球帝 11/30: 梅塔利
+[playerListCrawler] 懂球帝 12/30: 阿尔德雷特
+[playerListCrawler] 懂球帝 13/30: 巴拉德
+[playerListCrawler] 懂球帝 14/30: 亚莱塞
+[playerListCrawler] 亚莱塞没有赛事赛季 27502 的统计记录，保留统计字段为空
+[playerListCrawler] 懂球帝 15/30: 勒费埃
+[playerListCrawler] 懂球帝 16/30: 萨迪基
+[playerListCrawler] 懂球帝 17/30: 朱尔斯-阿霍卡
+[playerListCrawler] 懂球帝 18/30: 扎卡
+[playerListCrawler] 懂球帝 19/30: 哈比卜-迪亚拉
+[playerListCrawler] 懂球帝 20/30: 克里斯-里格
+[playerListCrawler] 懂球帝 21/30: 阿兰-布朗
+[playerListCrawler] 阿兰-布朗没有赛事赛季 27502 的统计记录，保留统计字段为空
+[playerListCrawler] 懂球帝 22/30: 伊西多尔
+[playerListCrawler] 懂球帝 23/30: 布罗比
+[playerListCrawler] 懂球帝 24/30: 图特罗夫
+[playerListCrawler] 懂球帝 25/30: 塔勒比
+[playerListCrawler] 懂球帝 26/30: 尼尔松-安古洛
+[playerListCrawler] 懂球帝 27/30: 马利克-福法纳
+[playerListCrawler] 懂球帝 28/30: 塔比
+[playerListCrawler] 懂球帝 29/30: 蒙德尔
+[playerListCrawler] 懂球帝 30/30: 阿卜杜拉-巴
+[playerListCrawler] 阿卜杜拉-巴没有赛事赛季 27502 的统计记录，保留统计字段为空
+主教练: 雷吉斯-勒布里斯
+
+所有上场球员信息:
+22-罗埃夫斯 16场16首发 0球0助 GK 荷兰 23 193cm 3000万欧元
+17-雷尼尔多 15场15首发 0球0助 LB 莫桑比克 32 180cm 400万欧元
+27-萨迪基 15场14首发 0球0助 CDM 刚果民主共和国 22 173cm 4000万欧元
+20-穆杰莱 14场14首发 1球1助 CB 法国 29 187cm 1800万欧元
+32-休姆 15场13首发 1球4助 LB 北爱尔兰 24 180cm 2800万欧元
+28-勒费埃 12场12首发 3球1助 CM 法国 26 173cm 3200万欧元
+10-尼尔松-安古洛 15场10首发 1球1助 LW 厄瓜多尔 23 184cm 2000万欧元
+13-奥尼安 11场10首发 1球0助 CB 英格兰 32 179cm 100万欧元
+12-默尼耶 11场10首发 0球1助 RB 比利时 35 191cm 120万欧元
+34-扎卡 10场10首发 0球0助 CDM 瑞士 34 186cm 700万欧元
+4-丹索 9场9首发 1球0助 CB 奥地利 28 190cm 1800万欧元
+9-布罗比 9场8首发 3球0助 ST 荷兰 24 180cm 5000万欧元
+18-伊西多尔 13场6首发 3球0助 ST 海地 26 186cm 1800万欧元
+11-克里斯-里格 10场6首发 0球0助 CAM 英格兰 19 177cm 2500万欧元
+7-塔勒比 9场6首发 0球0助 RW 摩洛哥 21 175cm 2500万欧元
+29-朱尔斯-阿霍卡 8场6首发 0球0助 CDM 刚果民主共和国 20 190cm 1500万欧元
+5-巴拉德 5场5首发 0球0助 CB 北爱尔兰 27 187cm 2500万欧元
+15-阿尔德雷特 4场2首发 0球0助 CB 巴拉圭 30 188cm 900万欧元
+57-图特罗夫 4场2首发 0球0助 ST 乌克兰 21 183cm 400万欧元
+19-哈比卜-迪亚拉 6场1首发 0球1助 CAM 塞内加尔 22 178cm 3200万欧元
+6-梅塔利 3场1首发 0球0助 LB 法国 20 188cm 2500万欧元
+39-马利克-福法纳 7场0首发 0球0助 LW 比利时 21 170cm 2700万欧元
+37-塔比 3场0首发 0球0助 RW 科特迪瓦 21 175cm 300万欧元
+14-蒙德尔 1场0首发 0球0助 LW 英格兰 23 172cm 400万欧元
+
+[playerListCrawler] 已写入 C:\www\newFoot-master\cup-analyzer\crawler-server\output\player_center\65.json（共 30 人）
+[缓冲] 等待 0.5 秒后执行下一条命令
+[执行] npm run analyze:club-domestic
+
+> cup-analyzer-crawler-server@1.0.0 analyze:club-domestic
+> node analyzers/clubMatchAnalyzer.js
+
+开始分析联赛格式(s/R_*)比赛数据（球员匹配：球衣号）...
+开始分析球队数据...
+分析模式: 联赛赛程(s/R_*) | 球员匹配: 球衣号
+球队序号: 65
+联赛/赛事ID: 36
+开始分析联赛格式(s/R_*)比赛数据（球员匹配：球衣号）...
+球队序号: 65
+读取联赛数据文件: C:\www\newFoot-master\cup-analyzer\epl\data\s36.js
+成功读取联赛数据文件，共有 38 个分组/轮次
+成功读取球队数据，共有 0 支球队
+成功读取联赛赛程数据
+成功读取球队数据，共有 30 名球员
+成功读取球队数据，共有 30 名球员
+共找到 16 场需要分析的比赛
+找到 16 场比赛需要分析
+分析比赛 1/16: 3003852
+分析比赛 2/16: 3003867
+分析比赛 3/16: 3003870
+分析比赛 4/16: 3003887
+分析比赛 5/16: 3003895
+分析比赛 6/16: 3003908
+找不到匹配的球员: 安古洛 (#50), 接下来找名字包含的
+分析比赛 7/16: 3003909
+找不到匹配的球员: 安古洛 (#10), 接下来找名字包含的
+分析比赛 8/16: 3003928
+找不到匹配的球员: 安古洛 (#50), 接下来找名字包含的
+分析比赛 9/16: 3003933
+找不到匹配的球员: 安古洛 (#10), 接下来找名字包含的
+分析比赛 10/16: 3003948
+分析比赛 11/16: 3003950
+分析比赛 12/16: 3003968
+找不到匹配的球员: 安古洛 (#50), 接下来找名字包含的
+找不到匹配的球员: 普罗克特 (#77), 接下来找名字包含的
+找不到匹配的球员: 普罗克特 (#77)
+分析比赛 13/16: 3003975
+找不到匹配的球员: 安古洛 (#10), 接下来找名字包含的
+找不到匹配的球员: 琼斯 (#48), 接下来找名字包含的
+找不到匹配的球员: 琼斯 (#48)
+找不到匹配的球员: 安古洛 (#50), 接下来找名字包含的
+找不到匹配的球员: 普罗克特 (#77), 接下来找名字包含的
+找不到匹配的球员: 普罗克特 (#77)
+分析比赛 14/16: 3003986
+找不到匹配的球员: 安古洛 (#10), 接下来找名字包含的
+找不到匹配的球员: 琼斯 (#48), 接下来找名字包含的
+找不到匹配的球员: 琼斯 (#48)
+找不到匹配的球员: 安古洛 (#50), 接下来找名字包含的
+找不到匹配的球员: 普罗克特 (#77), 接下来找名字包含的
+找不到匹配的球员: 普罗克特 (#77)
+分析比赛 15/16: 3003998
+找不到匹配的球员: 安古洛 (#10), 接下来找名字包含的
+找不到匹配的球员: 安古洛 (#50), 接下来找名字包含的
+找不到匹配的球员: 普罗克特 (#77), 接下来找名字包含的
+找不到匹配的球员: 普罗克特 (#77)
+分析比赛 16/16: 3004008
+找不到匹配的球员: 安古洛 (#10), 接下来找名字包含的
+找不到匹配的球员: 杰克.惠特克 (#40), 接下来找名字包含的
+找不到匹配的球员: 杰克.惠特克 (#40)
+找不到匹配的球员: 琼斯 (#48), 接下来找名字包含的
+找不到匹配的球员: 琼斯 (#48)
+找不到匹配的球员: 安古洛 (#50), 接下来找名字包含的
+找不到匹配的球员: 普罗克特 (#77), 接下来找名字包含的
+找不到匹配的球员: 普罗克特 (#77)
+成功从JSON文件获取球员信息
+分析结果已保存至 C:\www\newFoot-master\cup-analyzer\crawler-server\output\player_center\65-new.json
+分析完成!
+球队: 桑德兰 (序号:65)
+最常用阵型: 4231
+分析球员数量: 27
+
+所有上场球员信息:
+22-罗埃夫斯(R·鲁夫斯) 16场16首发 0球0助 {"GK":16} 荷兰 23 193cm 3000万欧元
+17-雷尼尔多(曼达瓦) 15场15首发 0球0助 {"LB":14,"LM":1} 莫桑比克 32 180cm 400万欧元
+27-萨迪基(N.萨迪基) 15场14首发 0球0助 {"CDM":14} 刚果民主共和国 22 173cm 4000万欧元
+20-穆杰莱 14场14首发 1球1助 {"CB":6,"RB":6,"RCB":1,"LCB":1} 法国 29 187cm 1800万欧元
+32-休姆(特雷休姆) 15场13首发 1球4助 {"RM":8,"RB":4,"CAM":1} 北爱尔兰 24 180cm 2800万欧元
+28-勒费埃 12场12首发 3球1助 {"CAM":11,"LM":1} 法国 26 173cm 3200万欧元
+10-安古洛 15场10首发 1球1助 {"LM":8,"RM":1,"ST":1} 厄瓜多尔 23 184cm 2000万欧元
+12-默尼耶(穆尼耶) 11场10首发 0球1助 {"RB":5,"RM":5} 比利时 35 191cm 120万欧元
+13-奥尼安(奥尼恩) 11场10首发 1球0助 {"CB":9,"LCB":1} 英格兰 32 179cm 100万欧元
+34-扎卡 10场10首发 0球0助 {"CDM":10} 瑞士 34 186cm 700万欧元
+4-丹索(K·丹索) 9场9首发 1球0助 {"CB":8,"RCB":1} 奥地利 28 190cm 1800万欧元
+9-布罗比 9场8首发 3球0助 {"ST":8} 荷兰 24 180cm 5000万欧元
+18-伊西多尔(威尔逊伊西多) 13场6首发 3球0助 {"ST":6} 海地 26 186cm 1800万欧元
+11-克里斯-里格(里格) 10场6首发 0球0助 {"CAM":3,"RM":2,"CDM":1} 英格兰 19 177cm 2500万欧元
+7-塔勒比 9场6首发 0球0助 {"LM":6} 摩洛哥 21 175cm 2500万欧元
+29-朱尔斯-阿霍卡(阿霍卡) 8场6首发 0球0助 {"CDM":6} 刚果民主共和国 20 190cm 1500万欧元
+5-巴拉德 5场5首发 0球0助 {"CB":5} 北爱尔兰 27 187cm 2500万欧元
+15-阿尔德雷特 4场2首发 0球0助 {"CB":2} 巴拉圭 30 188cm 900万欧元
+57-图特罗夫(图捷罗夫) 4场2首发 0球0助 {"ST":2} 乌克兰 21 183cm 400万欧元
+19-哈比卜-迪亚拉(迪亚拉) 6场1首发 0球1助 {"CAM":1} 塞内加尔 22 178cm 3200万欧元
+6-梅塔利 3场1首发 0球0助 {"LB":1} 法国 20 188cm 2500万欧元
+39-马利克-福法纳(福法纳) 7场0首发 0球0助 {} 比利时 21 170cm 2700万欧元
+37-塔比(塔碧) 3场0首发 0球0助 {} 科特迪瓦 21 175cm 300万欧元
+50-尼尔松-安古洛(安古洛) 2场0首发 0球0助 {} -- -- -- --
+14-蒙德尔(罗曼·蒙德尔) 1场0首发 0球0助 {} 英格兰 23 172cm 400万欧元
+
+推荐首发阵容: 22-罗埃夫斯(R·鲁夫斯)/17-雷尼尔多(曼达瓦)，13-奥尼安(奥尼恩)，20-穆杰莱，12-默尼耶(穆尼耶)/27-萨迪基(N.萨迪基)，34-扎卡，10-安古洛，28-勒费埃，32-休姆(特雷休姆)/9-布罗比
+[缓冲] 等待 0.5 秒后执行下一条命令
+[执行] npx cross-env CUP_ANALYZER_CUP=epl node processors/leagueSquadProcessor.js
+  [写入] C:\www\newFoot-master\cup-analyzer\epl\squad\桑德兰.md
+[LeagueSquadProcessor] 已写入: C:\www\newFoot-master\cup-analyzer\epl\squad\桑德兰.md
+[缓冲] 等待 0.5 秒后执行下一条命令
+[执行] npx cross-env CUP_ANALYZER_CUP=epl node processors/teamScheduleProcessor.js
+[TeamScheduleProcessor] 正在请求懂球帝最新球队赛程...
+[playerListCrawler] 已写入懂球帝赛程 C:\www\newFoot-master\cup-analyzer\crawler-server\output\65-schedule.json
+  [写入] C:\www\newFoot-master\cup-analyzer\epl\squad\桑德兰.md
+[TeamScheduleProcessor] 已写入赛程区块: C:\www\newFoot-master\cup-analyzer\epl\squad\桑德兰.md
+  [写入] C:\www\newFoot-master\cup-analyzer\epl\squad-final\桑德兰.md
+[TeamScheduleProcessor] 已同步赛程区块至最终名单: C:\www\newFoot-master\cup-analyzer\epl\squad-final\桑德兰.md
+  [写入] C:\www\newFoot-master\cup-analyzer\epl\teamProfile\Sunderland_A.F.C\桑德兰.md
+[TeamScheduleProcessor] 已同步赛程区块至球队画像: C:\www\newFoot-master\cup-analyzer\epl\teamProfile\Sunderland_A.F.C\桑德兰.md
+[TeamScheduleProcessor] 已同步未来赛程至球队画像JSON: C:\www\newFoot-master\cup-analyzer\epl\teamProfile\Sunderland_A.F.C\Sunderland_A.F.C.json
+[缓冲] 等待 0.5 秒后执行下一条命令
+[执行] npx cross-env CUP_ANALYZER_CUP=epl node processors/squadFinalInitializer.js --team 65
+  [写入] C:\www\newFoot-master\cup-analyzer\epl\squad-final\桑德兰.md
+[SquadFinalInitializer] 单队初始化完成: 桑德兰 → C:\www\newFoot-master\cup-analyzer\epl\squad-final\桑德兰.md
+
+[3/16] 更新 epl 球队 33
+[球探] 已存在 C:\www\newFoot-master\cup-analyzer\crawler-server\output\player_center\33.json，跳过抓取
+[缓冲] 等待 0.5 秒后执行下一条命令
+[执行] npm run crawl:player-list:club -- -w dqd
+
+> cup-analyzer-crawler-server@1.0.0 crawl:player-list:club
+> node crawlers/playerListCrawler.js --with-club -w dqd
+
+[playerListCrawler] 数据源: 懂球帝
+[playerListCrawler] 分析赛季: 2026-2027；名单与联赛统计赛季: 2026/2027（ID 27502）
+[playerListCrawler] 已写入懂球帝赛程 C:\www\newFoot-master\cup-analyzer\crawler-server\output\33-schedule.json
+[playerListCrawler] 懂球帝 1/32: 德泽尔比
+[playerListCrawler] 懂球帝 2/32: 金斯基
+[playerListCrawler] 懂球帝 3/32: 杜布拉夫卡
+[playerListCrawler] 杜布拉夫卡没有赛事赛季 27502 的统计记录，保留统计字段为空
+[playerListCrawler] 懂球帝 4/32: 马克斯-西维
+[playerListCrawler] 马克斯-西维没有ability_url，跳过能力值请求并继续处理名单
+[playerListCrawler] 马克斯-西维没有赛事赛季 27502 的统计记录，保留统计字段为空
+[playerListCrawler] 懂球帝 5/32: 甘特
+[playerListCrawler] 甘特没有ability_url，跳过能力值请求并继续处理名单
+[playerListCrawler] 甘特没有赛事赛季 27502 的统计记录，保留统计字段为空
+[playerListCrawler] 懂球帝 6/32: 布兰登-奥斯汀
+[playerListCrawler] 布兰登-奥斯汀没有赛事赛季 27502 的统计记录，保留统计字段为空
+[playerListCrawler] 懂球帝 7/32: 范赫克
+[playerListCrawler] 懂球帝 8/32: 本-戴维斯
+[playerListCrawler] 懂球帝 9/32: 阿奇-格雷
+[playerListCrawler] 懂球帝 10/32: 罗伯逊
+[playerListCrawler] 懂球帝 11/32: 波罗
+[playerListCrawler] 懂球帝 12/32: 范德芬
+[playerListCrawler] 懂球帝 13/32: 乌多基
+[playerListCrawler] 懂球帝 14/32: 塞内西
+[playerListCrawler] 懂球帝 15/32: 阿达拉比奥尤
+[playerListCrawler] 懂球帝 16/32: 麦迪逊
+[playerListCrawler] 懂球帝 17/32: 加拉格尔
+[playerListCrawler] 懂球帝 18/32: 威廉斯-巴尼特
+[playerListCrawler] 懂球帝 19/32: 卢卡斯-贝里瓦尔
+[playerListCrawler] 懂球帝 20/32: 马特乌斯-费尔南德斯
+[playerListCrawler] 懂球帝 21/32: 托纳利
+[playerListCrawler] 懂球帝 22/32: 本坦库尔
+[playerListCrawler] 懂球帝 23/32: 库卢塞夫斯基
+[playerListCrawler] 懂球帝 24/32: 哈维-西蒙斯
+[playerListCrawler] 哈维-西蒙斯没有赛事赛季 27502 的统计记录，保留统计字段为空
+[playerListCrawler] 懂球帝 25/32: 索兰克
+[playerListCrawler] 懂球帝 26/32: 库杜斯
+[playerListCrawler] 懂球帝 27/32: 马尔穆什
+[playerListCrawler] 懂球帝 28/32: 萨维奥
+[playerListCrawler] 懂球帝 29/32: 马蒂斯-特尔
+[playerListCrawler] 懂球帝 30/32: 穆德里克
+[playerListCrawler] 懂球帝 31/32: 里沙利松
+[playerListCrawler] 懂球帝 32/32: 奥多贝尔
+[playerListCrawler] 奥多贝尔没有赛事赛季 27502 的统计记录，保留统计字段为空
+主教练: 德泽尔比
+
+所有上场球员信息:
+31-金斯基 16场16首发 0球0助 GK 捷克 23 190cm 2700万欧元
+6-范赫克 15场15首发 2球0助 CB 荷兰 26 189cm 6000万欧元
+16-托纳利 14场14首发 0球1助 CDM 意大利 26 181cm 9000万欧元
+37-范德芬 14场13首发 0球0助 CB 荷兰 25 193cm 5500万欧元
+3-罗伯逊 15场12首发 0球4助 LB 苏格兰 32 178cm 600万欧元
+14-阿奇-格雷 14场11首发 1球0助 CDM 英格兰 20 187cm 4000万欧元
+19-索兰克 15场10首发 2球1助 ST 英格兰 29 187cm 2200万欧元
+20-库杜斯 15场10首发 1球4助 RW 加纳 26 177cm 4500万欧元
+22-马尔穆什 15场10首发 1球1助 CAM 埃及 27 183cm 4500万欧元
+18-马特乌斯-费尔南德斯 14场9首发 0球0助 CDM 葡萄牙 22 178cm 7000万欧元
+23-波罗 11场9首发 0球1助 RB 西班牙 27 176cm 5000万欧元
+10-麦迪逊 11场7首发 4球0助 CM 英格兰 30 175cm 1700万欧元
+30-本坦库尔 10场7首发 0球0助 CDM 乌拉圭 29 187cm 1500万欧元
+11-马蒂斯-特尔 10场7首发 1球0助 ST 法国 21 183cm 2000万欧元
+8-加拉格尔 11场5首发 1球0助 CDM 英格兰 26 182cm 3000万欧元
+13-乌多基 10场4首发 0球0助 LB 意大利 24 190cm 2300万欧元
+68-威廉斯-巴尼特 7场4首发 1球1助 LM 英格兰 18 179cm 2500万欧元
+17-萨维奥 5场4首发 0球0助 RW 巴西 22 176cm 4000万欧元
+5-塞内西 5场3首发 0球0助 CB 阿根廷 29 185cm 1800万欧元
+15-卢卡斯-贝里瓦尔 8场2首发 1球0助 CAM 瑞典 20 187cm 4000万欧元
+4-阿达拉比奥尤 3场2首发 0球0助 CB 英格兰 29 197cm 1000万欧元
+9-里沙利松 1场1首发 0球0助 ST 巴西 29 184cm 1000万欧元
+21-库卢塞夫斯基 9场0首发 0球0助 CAM 瑞典 26 186cm 1300万欧元
+33-本-戴维斯 2场0首发 1球0助 CB 威尔士 33 181cm 250万欧元
+27-穆德里克 1场0首发 0球0助 LW 乌克兰 25 175cm 1000万欧元
+
+[playerListCrawler] 已写入 C:\www\newFoot-master\cup-analyzer\crawler-server\output\player_center\33.json（共 32 人）
+[缓冲] 等待 0.5 秒后执行下一条命令
+[执行] npm run analyze:club-domestic
+
+> cup-analyzer-crawler-server@1.0.0 analyze:club-domestic
+> node analyzers/clubMatchAnalyzer.js
+
+开始分析联赛格式(s/R_*)比赛数据（球员匹配：球衣号）...
+开始分析球队数据...
+分析模式: 联赛赛程(s/R_*) | 球员匹配: 球衣号
+球队序号: 33
+联赛/赛事ID: 36
+开始分析联赛格式(s/R_*)比赛数据（球员匹配：球衣号）...
+球队序号: 33
+读取联赛数据文件: C:\www\newFoot-master\cup-analyzer\epl\data\s36.js
+成功读取联赛数据文件，共有 38 个分组/轮次
+成功读取球队数据，共有 0 支球队
+成功读取联赛赛程数据
+成功读取球队数据，共有 32 名球员
+成功读取球队数据，共有 32 名球员
+共找到 16 场需要分析的比赛
+找到 16 场比赛需要分析
+分析比赛 1/16: 3003854
+找不到匹配的球员: M.摩尔 (#47), 接下来找名字包含的
+找不到匹配的球员: M.摩尔 (#47)
+分析比赛 2/16: 3003868
+找不到匹配的球员: M.摩尔 (#47), 接下来找名字包含的
+找不到匹配的球员: M.摩尔 (#47)
+分析比赛 3/16: 3003878
+分析比赛 4/16: 3003888
+分析比赛 5/16: 3003898
+分析比赛 6/16: 3003907
+分析比赛 7/16: 3003918
+爬取比赛数据失败 (尝试 1/4): Request failed with status code 403
+爬取比赛数据失败 (尝试 2/4): Request failed with status code 403
+爬取比赛数据失败 (尝试 3/4): Request failed with status code 403
+爬取比赛数据失败 (尝试 4/4): Request failed with status code 403
+分析比赛 3003918 失败: Request failed with status code 403
+分析比赛 8/16: 3003921
+爬取比赛数据失败 (尝试 1/4): Request failed with status code 403
+爬取比赛数据失败 (尝试 2/4): Request failed with status code 403
+爬取比赛数据失败 (尝试 3/4): Request failed with status code 403
+爬取比赛数据失败 (尝试 4/4): Request failed with status code 403
+分析比赛 3003921 失败: Request failed with status code 403
+分析比赛 9/16: 3003938
+爬取比赛数据失败 (尝试 1/4): Request failed with status code 403
+爬取比赛数据失败 (尝试 2/4): Request failed with status code 403
+爬取比赛数据失败 (尝试 3/4): Request failed with status code 403
+爬取比赛数据失败 (尝试 4/4): Request failed with status code 403
+分析比赛 3003938 失败: Request failed with status code 403
+分析比赛 10/16: 3003945
+爬取比赛数据失败 (尝试 1/4): Request failed with status code 403
+爬取比赛数据失败 (尝试 2/4): Request failed with status code 403
+爬取比赛数据失败 (尝试 3/4): Request failed with status code 403
+爬取比赛数据失败 (尝试 4/4): Request failed with status code 403
+分析比赛 3003945 失败: Request failed with status code 403
+分析比赛 11/16: 3003958
+爬取比赛数据失败 (尝试 1/4): Request failed with status code 403
+爬取比赛数据失败 (尝试 2/4): Request failed with status code 403
+爬取比赛数据失败 (尝试 3/4): Request failed with status code 403
+爬取比赛数据失败 (尝试 4/4): Request failed with status code 403
+分析比赛 3003958 失败: Request failed with status code 403
+分析比赛 12/16: 3003968
+爬取比赛数据失败 (尝试 1/4): Request failed with status code 403
+爬取比赛数据失败 (尝试 2/4): Request failed with status code 403
+爬取比赛数据失败 (尝试 3/4): Request failed with status code 403
+爬取比赛数据失败 (尝试 4/4): Request failed with status code 403
+分析比赛 3003968 失败: Request failed with status code 403
+分析比赛 13/16: 3003978
+爬取比赛数据失败 (尝试 1/4): Request failed with status code 403
+爬取比赛数据失败 (尝试 2/4): Request failed with status code 403
+爬取比赛数据失败 (尝试 3/4): Request failed with status code 403
+爬取比赛数据失败 (尝试 4/4): Request failed with status code 403
+分析比赛 3003978 失败: Request failed with status code 403
+分析比赛 14/16: 3003988
+爬取比赛数据失败 (尝试 1/4): Request failed with status code 403
+爬取比赛数据失败 (尝试 2/4): Request failed with status code 403
+爬取比赛数据失败 (尝试 3/4): Request failed with status code 403
+爬取比赛数据失败 (尝试 4/4): Request failed with status code 403
+分析比赛 3003988 失败: Request failed with status code 403
+分析比赛 15/16: 3003994
+爬取比赛数据失败 (尝试 1/4): Request failed with status code 403
+爬取比赛数据失败 (尝试 2/4): Request failed with status code 403
+爬取比赛数据失败 (尝试 3/4): Request failed with status code 403
+爬取比赛数据失败 (尝试 4/4): Request failed with status code 403
+分析比赛 3003994 失败: Request failed with status code 403
+分析比赛 16/16: 3004005
+爬取比赛数据失败 (尝试 1/4): Request failed with status code 403
+爬取比赛数据失败 (尝试 2/4): Request failed with status code 403
+爬取比赛数据失败 (尝试 3/4): Request failed with status code 403
+爬取比赛数据失败 (尝试 4/4): Request failed with status code 403
+分析比赛 3004005 失败: Request failed with status code 403
+成功从JSON文件获取球员信息
+分析结果已保存至 C:\www\newFoot-master\cup-analyzer\crawler-server\output\player_center\33-new.json
+分析完成!
+球队: 托特纳姆热刺 (序号:33)
+最常用阵型: 4231
+分析球员数量: 25
+
+所有上场球员信息:
+6-范赫克 6场6首发 1球0助 {"CB":6} 荷兰 26 189cm 6000万欧元
+16-托纳利 6场6首发 0球1助 {"CDM":6} 意大利 26 181cm 9000万欧元
+31-金斯基(A.金斯基) 6场6首发 0球0助 {"GK":6} 捷克 23 190cm 2700万欧元
+30-本坦库尔 6场4首发 0球0助 {"CDM":4} 乌拉圭 29 187cm 1500万欧元
+3-罗伯逊 5场4首发 0球1助 {"LB":4} 苏格兰 32 178cm 600万欧元
+14-阿奇-格雷(阿尔奇·格雷) 5场4首发 0球0助 {"RB":4} 英格兰 20 187cm 4000万欧元
+22-马尔穆什 5场4首发 0球0助 {"ST":2,"LM":2} 埃及 27 183cm 4500万欧元
+37-范德芬 5场4首发 0球0助 {"CB":4} 荷兰 25 193cm 5500万欧元
+17-萨维奥(萨维尼奥) 4场4首发 0球0助 {"RM":3,"LM":1} 巴西 22 176cm 4000万欧元
+18-马特乌斯-费尔南德斯(M.费尔南德斯) 6场3首发 0球0助 {"CAM":3} 葡萄牙 22 178cm 7000万欧元
+19-索兰克 6场3首发 1球0助 {"ST":3} 英格兰 29 187cm 2200万欧元
+8-加拉格尔 4场3首发 1球0助 {"CAM":3} 英格兰 26 182cm 3000万欧元
+11-马蒂斯-特尔(M.特尔) 4场3首发 0球0助 {"LM":3} 法国 21 183cm 2000万欧元
+23-波罗 3场3首发 0球0助 {"RB":2,"RM":1} 西班牙 27 176cm 5000万欧元
+13-乌多基(乌多吉) 4场2首发 0球0助 {"LB":2} 意大利 24 190cm 2300万欧元
+15-卢卡斯-贝里瓦尔(贝里瓦尔) 4场2首发 0球0助 {"CDM":2} 瑞典 20 187cm 4000万欧元
+5-塞内西 2场2首发 0球0助 {"CB":2} 阿根廷 29 185cm 1800万欧元
+20-库杜斯 5场1首发 0球1助 {"RM":1} 加纳 26 177cm 4500万欧元
+9-里沙利松(理查利森) 1场1首发 0球0助 {"ST":1} 巴西 29 184cm 1000万欧元
+10-麦迪逊 3场0首发 0球0助 {} 英格兰 30 175cm 1700万欧元
+4-阿达拉比奥尤(K·丹索、阿达拉比奥约) 1场0首发 0球0助 {} 英格兰 29 197cm 1000万欧元
+27-穆德里克 1场0首发 0球0助 {} 乌克兰 25 175cm 1000万欧元
+
+推荐首发阵容: 31-金斯基(A.金斯基)/3-罗伯逊，6-范赫克，37-范德芬，14-阿奇-格雷(阿尔奇·格雷)/16-托纳利，30-本坦库尔，11-马蒂斯-特尔(M.特尔)，8-加拉格尔，17-萨维奥(萨维尼奥)/22-马尔穆什
+[缓冲] 等待 0.5 秒后执行下一条命令
+[执行] npx cross-env CUP_ANALYZER_CUP=epl node processors/leagueSquadProcessor.js
+  [写入] C:\www\newFoot-master\cup-analyzer\epl\squad\托特纳姆热刺.md
+[LeagueSquadProcessor] 已写入: C:\www\newFoot-master\cup-analyzer\epl\squad\托特纳姆热刺.md
+[缓冲] 等待 0.5 秒后执行下一条命令
+[执行] npx cross-env CUP_ANALYZER_CUP=epl node processors/teamScheduleProcessor.js
+[TeamScheduleProcessor] 正在请求懂球帝最新球队赛程...
+[playerListCrawler] 已写入懂球帝赛程 C:\www\newFoot-master\cup-analyzer\crawler-server\output\33-schedule.json
+  [写入] C:\www\newFoot-master\cup-analyzer\epl\squad\托特纳姆热刺.md
+[TeamScheduleProcessor] 已写入赛程区块: C:\www\newFoot-master\cup-analyzer\epl\squad\托特纳姆热刺.md
+  [写入] C:\www\newFoot-master\cup-analyzer\epl\squad-final\托特纳姆热刺.md
+[TeamScheduleProcessor] 已同步赛程区块至最终名单: C:\www\newFoot-master\cup-analyzer\epl\squad-final\托特纳姆热刺.md
+  [写入] C:\www\newFoot-master\cup-analyzer\epl\teamProfile\Tottenham_Hotspur\托特纳姆热刺.md
+[TeamScheduleProcessor] 已同步赛程区块至球队画像: C:\www\newFoot-master\cup-analyzer\epl\teamProfile\Tottenham_Hotspur\托特纳姆热刺.md
+[TeamScheduleProcessor] 已同步未来赛程至球队画像JSON: C:\www\newFoot-master\cup-analyzer\epl\teamProfile\Tottenham_Hotspur\Tottenham_Hotspur.json
+[缓冲] 等待 0.5 秒后执行下一条命令
+[执行] npx cross-env CUP_ANALYZER_CUP=epl node processors/squadFinalInitializer.js --team 33
+  [写入] C:\www\newFoot-master\cup-analyzer\epl\squad-final\托特纳姆热刺.md
+[SquadFinalInitializer] 单队初始化完成: 托特纳姆热刺 → C:\www\newFoot-master\cup-analyzer\epl\squad-final\托特纳姆热刺.md
+
+[4/16] 更新 epl 球队 348
+[球探] 已存在 C:\www\newFoot-master\cup-analyzer\crawler-server\output\player_center\348.json，跳过抓取
+[缓冲] 等待 0.5 秒后执行下一条命令
+[执行] npm run crawl:player-list:club -- -w dqd
+
+> cup-analyzer-crawler-server@1.0.0 crawl:player-list:club
+> node crawlers/playerListCrawler.js --with-club -w dqd
+
+[playerListCrawler] 数据源: 懂球帝
+[playerListCrawler] 分析赛季: 2026-2027；名单与联赛统计赛季: 2026/2027（ID 27502）
+[playerListCrawler] 已写入懂球帝赛程 C:\www\newFoot-master\cup-analyzer\crawler-server\output\348-schedule.json
+[playerListCrawler] 懂球帝 1/29: 马尔科-罗泽
+[playerListCrawler] 懂球帝 2/29: 彼得罗维奇
+[playerListCrawler] 懂球帝 3/29: 迪格雷戈里奥
+[playerListCrawler] 迪格雷戈里奥没有赛事赛季 27502 的统计记录，保留统计字段为空
+[playerListCrawler] 懂球帝 4/29: 弗雷泽-福斯特
+[playerListCrawler] 弗雷泽-福斯特没有赛事赛季 27502 的统计记录，保留统计字段为空
+[playerListCrawler] 懂球帝 5/29: 詹姆斯-希尔
+[playerListCrawler] 懂球帝 6/29: 迪亚基特
+[playerListCrawler] 懂球帝 7/29: 安东尼奥-席尔瓦
+[playerListCrawler] 懂球帝 8/29: 特吕费尔
+[playerListCrawler] 懂球帝 9/29: 亚当-史密斯
+[playerListCrawler] 懂球帝 10/29: 胡利奥-索莱尔
+[playerListCrawler] 懂球帝 11/29: 胡安卢-桑切斯
+[playerListCrawler] 懂球帝 12/29: 米洛萨夫列维奇
+[playerListCrawler] 米洛萨夫列维奇没有赛事赛季 27502 的统计记录，保留统计字段为空
+[playerListCrawler] 懂球帝 13/29: 阿伦斯
+[playerListCrawler] 阿伦斯没有赛事赛季 27502 的统计记录，保留统计字段为空
+[playerListCrawler] 懂球帝 14/29: 胡利安-阿劳霍
+[playerListCrawler] 胡利安-阿劳霍没有赛事赛季 27502 的统计记录，保留统计字段为空
+[playerListCrawler] 懂球帝 15/29: 尤斯廷-克鲁伊维特
+[playerListCrawler] 懂球帝 16/29: 克里斯蒂
+[playerListCrawler] 懂球帝 17/29: 亚历克斯-斯科特
+[playerListCrawler] 懂球帝 18/29: 泰勒-亚当斯
+[playerListCrawler] 懂球帝 19/29: 刘易斯-库克
+[playerListCrawler] 懂球帝 20/29: 亚历克斯-托特
+[playerListCrawler] 懂球帝 21/29: 埃万尼尔松
+[playerListCrawler] 懂球帝 22/29: 塔韦尼耶
+[playerListCrawler] 懂球帝 23/29: 拉扬
+[playerListCrawler] 懂球帝 24/29: 阿德利
+[playerListCrawler] 懂球帝 25/29: 阿尔瓦罗-罗德里格斯
+[playerListCrawler] 懂球帝 26/29: 克鲁皮
+[playerListCrawler] 懂球帝 27/29: 本-多克
+[playerListCrawler] 懂球帝 28/29: 戴维-布鲁克斯
+[playerListCrawler] 懂球帝 29/29: 杰比森
+主教练: 马尔科-罗泽
+
+所有上场球员信息:
+1-彼得罗维奇 16场16首发 0球0助 GK 塞尔维亚 27 194cm 2800万欧元
+5-詹姆斯-希尔 16场16首发 1球2助 CB 英格兰 24 184cm 4000万欧元
+14-安东尼奥-席尔瓦 16场16首发 1球0助 CB 葡萄牙 23 187cm 4000万欧元
+3-特吕费尔 16场16首发 0球1助 LB 法国 25 176cm 4000万欧元
+15-亚当-史密斯 16场16首发 0球0助 RB 英格兰 35 180cm 30万欧元
+9-埃万尼尔松 16场16首发 6球5助 ST 巴西 27 180cm 4500万欧元
+16-塔韦尼耶 16场15首发 6球1助 RW 英格兰 27 178cm 4000万欧元
+37-拉扬 16场15首发 1球0助 RW 巴西 20 185cm 7500万欧元
+12-泰勒-亚当斯 16场14首发 0球0助 CDM 美国 27 175cm 3500万欧元
+19-尤斯廷-克鲁伊维特 13场11首发 3球3助 LW 荷兰 27 172cm 3000万欧元
+8-亚历克斯-斯科特 11场9首发 1球1助 CDM 英格兰 23 178cm 8000万欧元
+10-克里斯蒂 14场7首发 0球0助 CDM 苏格兰 31 178cm 700万欧元
+4-刘易斯-库克 13场4首发 0球1助 CDM 英格兰 29 175cm 1000万欧元
+22-克鲁皮 9场2首发 0球1助 ST 法国 20 179cm 8000万欧元
+21-阿德利 8场2首发 1球0助 LW 摩洛哥 26 174cm 2000万欧元
+7-戴维-布鲁克斯 10场1首发 0球0助 RW 威尔士 29 173cm 1000万欧元
+11-本-多克 10场0首发 0球0助 RW 苏格兰 21 175cm 1500万欧元
+30-阿尔瓦罗-罗德里格斯 8场0首发 0球0助 ST 乌拉圭 22 192cm 2000万欧元
+18-迪亚基特 7场0首发 0球0助 CB 法国 25 184cm 2000万欧元
+29-杰比森 3场0首发 0球0助 ST 加拿大 23 190cm 800万欧元
+27-亚历克斯-托特 2场0首发 0球0助 CM 匈牙利 21 181cm 1200万欧元
+6-胡利奥-索莱尔 1场0首发 0球0助 LB 阿根廷 21 175cm 600万欧元
+24-胡安卢-桑切斯 1场0首发 0球0助 RM 西班牙 23 186cm 1000万欧元
+
+[playerListCrawler] 已写入 C:\www\newFoot-master\cup-analyzer\crawler-server\output\player_center\348.json（共 29 人）
+[缓冲] 等待 0.5 秒后执行下一条命令
+[执行] npm run analyze:club-domestic
+
+> cup-analyzer-crawler-server@1.0.0 analyze:club-domestic
+> node analyzers/clubMatchAnalyzer.js
+
+开始分析联赛格式(s/R_*)比赛数据（球员匹配：球衣号）...
+开始分析球队数据...
+分析模式: 联赛赛程(s/R_*) | 球员匹配: 球衣号
+球队序号: 348
+联赛/赛事ID: 36
+开始分析联赛格式(s/R_*)比赛数据（球员匹配：球衣号）...
+球队序号: 348
+读取联赛数据文件: C:\www\newFoot-master\cup-analyzer\epl\data\s36.js
+成功读取联赛数据文件，共有 38 个分组/轮次
+成功读取球队数据，共有 0 支球队
+成功读取联赛赛程数据
+成功读取球队数据，共有 29 名球员
+成功读取球队数据，共有 29 名球员
+共找到 16 场需要分析的比赛
+找到 16 场比赛需要分析
+分析比赛 1/16: 3003856
+爬取比赛数据失败 (尝试 1/4): Request failed with status code 403
+爬取比赛数据失败 (尝试 2/4): Request failed with status code 403
+爬取比赛数据失败 (尝试 3/4): Request failed with status code 403
+爬取比赛数据失败 (尝试 4/4): Request failed with status code 403
+分析比赛 3003856 失败: Request failed with status code 403
+分析比赛 2/16: 3003859
+爬取比赛数据失败 (尝试 1/4): Request failed with status code 403
+爬取比赛数据失败 (尝试 2/4): Request failed with status code 403
+爬取比赛数据失败 (尝试 3/4): Request failed with status code 403
+爬取比赛数据失败 (尝试 4/4): Request failed with status code 403
+分析比赛 3003859 失败: Request failed with status code 403
+分析比赛 3/16: 3003877
+爬取比赛数据失败 (尝试 1/4): Request failed with status code 403
+爬取比赛数据失败 (尝试 2/4): Request failed with status code 403
+爬取比赛数据失败 (尝试 3/4): Request failed with status code 403
+爬取比赛数据失败 (尝试 4/4): Request failed with status code 403
+分析比赛 3003877 失败: Request failed with status code 403
+分析比赛 4/16: 3003879
+爬取比赛数据失败 (尝试 1/4): Request failed with status code 403
+爬取比赛数据失败 (尝试 2/4): Request failed with status code 403
+爬取比赛数据失败 (尝试 3/4): Request failed with status code 403
+爬取比赛数据失败 (尝试 4/4): Request failed with status code 403
+分析比赛 3003879 失败: Request failed with status code 403
+分析比赛 5/16: 3003889
+爬取比赛数据失败 (尝试 1/4): Request failed with status code 403
+爬取比赛数据失败 (尝试 2/4): Request failed with status code 403
+爬取比赛数据失败 (尝试 3/4): Request failed with status code 403
+爬取比赛数据失败 (尝试 4/4): Request failed with status code 403
+分析比赛 3003889 失败: Request failed with status code 403
+分析比赛 6/16: 3003901
+爬取比赛数据失败 (尝试 1/4): Request failed with status code 403
+爬取比赛数据失败 (尝试 2/4): Request failed with status code 403
+爬取比赛数据失败 (尝试 3/4): Request failed with status code 403
+爬取比赛数据失败 (尝试 4/4): Request failed with status code 403
+分析比赛 3003901 失败: Request failed with status code 403
+分析比赛 7/16: 3003909
+爬取比赛数据失败 (尝试 1/4): Request failed with status code 403
+爬取比赛数据失败 (尝试 2/4): Request failed with status code 403
+爬取比赛数据失败 (尝试 3/4): Request failed with status code 403
+爬取比赛数据失败 (尝试 4/4): Request failed with status code 403
+分析比赛 3003909 失败: Request failed with status code 403
+分析比赛 8/16: 3003927
+爬取比赛数据失败 (尝试 1/4): Request failed with status code 403
+爬取比赛数据失败 (尝试 2/4): Request failed with status code 403
+爬取比赛数据失败 (尝试 3/4): Request failed with status code 403
+爬取比赛数据失败 (尝试 4/4): Request failed with status code 403
+分析比赛 3003927 失败: Request failed with status code 403
+分析比赛 9/16: 3003929
+爬取比赛数据失败 (尝试 1/4): Request failed with status code 403
+爬取比赛数据失败 (尝试 2/4): Request failed with status code 403
+爬取比赛数据失败 (尝试 3/4): Request failed with status code 403
+爬取比赛数据失败 (尝试 4/4): Request failed with status code 403
+分析比赛 3003929 失败: Request failed with status code 403
+分析比赛 10/16: 3003944
+爬取比赛数据失败 (尝试 1/4): Request failed with status code 403
+爬取比赛数据失败 (尝试 2/4): Request failed with status code 403
+爬取比赛数据失败 (尝试 3/4): Request failed with status code 403
+爬取比赛数据失败 (尝试 4/4): Request failed with status code 403
+分析比赛 3003944 失败: Request failed with status code 403
+分析比赛 11/16: 3003949
+爬取比赛数据失败 (尝试 1/4): Request failed with status code 403
+爬取比赛数据失败 (尝试 2/4): Request failed with status code 403
+爬取比赛数据失败 (尝试 3/4): Request failed with status code 403
+爬取比赛数据失败 (尝试 4/4): Request failed with status code 403
+分析比赛 3003949 失败: Request failed with status code 403
+分析比赛 12/16: 3003963
+爬取比赛数据失败 (尝试 1/4): Request failed with status code 403
+爬取比赛数据失败 (尝试 2/4): Request failed with status code 403
+爬取比赛数据失败 (尝试 3/4): Request failed with status code 403
+爬取比赛数据失败 (尝试 4/4): Request failed with status code 403
+分析比赛 3003963 失败: Request failed with status code 403
+分析比赛 13/16: 3003969
+爬取比赛数据失败 (尝试 1/4): Request failed with status code 403
+爬取比赛数据失败 (尝试 2/4): Request failed with status code 403
+爬取比赛数据失败 (尝试 3/4): Request failed with status code 403
+爬取比赛数据失败 (尝试 4/4): Request failed with status code 403
+分析比赛 3003969 失败: Request failed with status code 403
+分析比赛 14/16: 3003979
+爬取比赛数据失败 (尝试 1/4): Request failed with status code 403
+爬取比赛数据失败 (尝试 2/4): Request failed with status code 403
+爬取比赛数据失败 (尝试 3/4): Request failed with status code 403
+爬取比赛数据失败 (尝试 4/4): Request failed with status code 403
+分析比赛 3003979 失败: Request failed with status code 403
+分析比赛 15/16: 3003989
+爬取比赛数据失败 (尝试 1/4): Request failed with status code 403
+爬取比赛数据失败 (尝试 2/4): Request failed with status code 403
+爬取比赛数据失败 (尝试 3/4): Request failed with status code 403
+爬取比赛数据失败 (尝试 4/4): Request failed with status code 403
+分析比赛 3003989 失败: Request failed with status code 403
+分析比赛 16/16: 3003999
+爬取比赛数据失败 (尝试 1/4): Request failed with status code 403
+爬取比赛数据失败 (尝试 2/4): Request failed with status code 403
+爬取比赛数据失败 (尝试 3/4): Request failed with status code 403
+爬取比赛数据失败 (尝试 4/4): Request failed with status code 403
+分析比赛 3003999 失败: Request failed with status code 403
+成功从JSON文件获取球员信息
+未指定阵型，无法确定首发阵容
+分析结果已保存至 C:\www\newFoot-master\cup-analyzer\crawler-server\output\player_center\348-new.json
+分析完成!
+球队: 伯恩茅斯 (序号:348)
+最常用阵型: 
+分析球员数量: 0
+
+所有上场球员信息:
+
+无法生成推荐首发阵容，数据不足
+[缓冲] 等待 0.5 秒后执行下一条命令
+[执行] npx cross-env CUP_ANALYZER_CUP=epl node processors/leagueSquadProcessor.js
+  [写入] C:\www\newFoot-master\cup-analyzer\epl\squad\伯恩茅斯.md
+[LeagueSquadProcessor] 已写入: C:\www\newFoot-master\cup-analyzer\epl\squad\伯恩茅斯.md
+[缓冲] 等待 0.5 秒后执行下一条命令
+[执行] npx cross-env CUP_ANALYZER_CUP=epl node processors/teamScheduleProcessor.js
+[TeamScheduleProcessor] 正在请求懂球帝最新球队赛程...
+[playerListCrawler] 已写入懂球帝赛程 C:\www\newFoot-master\cup-analyzer\crawler-server\output\348-schedule.json
+  [写入] C:\www\newFoot-master\cup-analyzer\epl\squad\伯恩茅斯.md
+[TeamScheduleProcessor] 已写入赛程区块: C:\www\newFoot-master\cup-analyzer\epl\squad\伯恩茅斯.md
+  [写入] C:\www\newFoot-master\cup-analyzer\epl\squad-final\伯恩茅斯.md
+[TeamScheduleProcessor] 已同步赛程区块至最终名单: C:\www\newFoot-master\cup-analyzer\epl\squad-final\伯恩茅斯.md
+  [写入] C:\www\newFoot-master\cup-analyzer\epl\teamProfile\AFC_Bournemouth\伯恩茅斯.md
+[TeamScheduleProcessor] 已同步赛程区块至球队画像: C:\www\newFoot-master\cup-analyzer\epl\teamProfile\AFC_Bournemouth\伯恩茅斯.md
+[TeamScheduleProcessor] 已同步未来赛程至球队画像JSON: C:\www\newFoot-master\cup-analyzer\epl\teamProfile\AFC_Bournemouth\AFC_Bournemouth.json
+[缓冲] 等待 0.5 秒后执行下一条命令
+[执行] npx cross-env CUP_ANALYZER_CUP=epl node processors/squadFinalInitializer.js --team 348
+  [写入] C:\www\newFoot-master\cup-analyzer\epl\squad-final\伯恩茅斯.md
+[SquadFinalInitializer] 单队初始化完成: 伯恩茅斯 → C:\www\newFoot-master\cup-analyzer\epl\squad-final\伯恩茅斯.md
+
+[5/16] 更新 epl 球队 68
+[球探] 已存在 C:\www\newFoot-master\cup-analyzer\crawler-server\output\player_center\68.json，跳过抓取
+[缓冲] 等待 0.5 秒后执行下一条命令
+[执行] npm run crawl:player-list:club -- -w dqd
+
+> cup-analyzer-crawler-server@1.0.0 crawl:player-list:club
+> node crawlers/playerListCrawler.js --with-club -w dqd
+
+[playerListCrawler] 数据源: 懂球帝
+[playerListCrawler] 分析赛季: 2026-2027；名单与联赛统计赛季: 2026/2027（ID 27502）
+[playerListCrawler] 已写入懂球帝赛程 C:\www\newFoot-master\cup-analyzer\crawler-server\output\68-schedule.json
+[playerListCrawler] 懂球帝当前名单没有主教练
+[playerListCrawler] 懂球帝 1/29: 
+[playerListCrawler] 懂球帝 2/29: 沃尔顿
+[playerListCrawler] 懂球帝 3/29: 舍尔彭
+[playerListCrawler] 懂球帝 4/29: 戴维-巴顿
+[playerListCrawler] 戴维-巴顿没有赛事赛季 27502 的统计记录，保留统计字段为空
+[playerListCrawler] 懂球帝 5/29: 亚历克斯-帕尔默
+[playerListCrawler] 亚历克斯-帕尔默没有赛事赛季 27502 的统计记录，保留统计字段为空
+[playerListCrawler] 懂球帝 6/29: 利夫-戴维斯
+[playerListCrawler] 懂球帝 7/29: 达拉-奥谢
+[playerListCrawler] 懂球帝 8/29: 伊萨-迪奥普
+[playerListCrawler] 懂球帝 9/29: 格里夫斯
+[playerListCrawler] 懂球帝 10/29: 基普雷
+[playerListCrawler] 懂球帝 11/29: 弗朗
+[playerListCrawler] 懂球帝 12/29: 恩西索
+[playerListCrawler] 懂球帝 13/29: 弗洛伦蒂诺-路易斯
+[playerListCrawler] 懂球帝 14/29: 马塞利诺-努涅斯
+[playerListCrawler] 懂球帝 15/29: 穆罕默蒂
+[playerListCrawler] 懂球帝 16/29: 萨萨-卢基奇
+[playerListCrawler] 懂球帝 17/29: 马图西瓦
+[playerListCrawler] 懂球帝 18/29: 帕拉西奥斯
+[playerListCrawler] 懂球帝 19/29: 杰克-泰勒
+[playerListCrawler] 杰克-泰勒没有赛事赛季 27502 的统计记录，保留统计字段为空
+[playerListCrawler] 懂球帝 20/29: 埃默松
+[playerListCrawler] 懂球帝 21/29: 杰克-克拉克
+[playerListCrawler] 懂球帝 22/29: 阿克蓬
+[playerListCrawler] 懂球帝 23/29: 弗莱明
+[playerListCrawler] 懂球帝 24/29: 瓦塔拉
+[playerListCrawler] 懂球帝 25/29: 前田大然
+[playerListCrawler] 懂球帝 26/29: 埃格利
+[playerListCrawler] 懂球帝 27/29: 法塔武
+[playerListCrawler] 懂球帝 28/29: 菲洛吉恩
+[playerListCrawler] 懂球帝 29/29: 麦卡蒂尔
+主教练: 
+
+所有上场球员信息:
+3-利夫-戴维斯 16场16首发 3球1助 LB 英格兰 26 182cm 2500万欧元
+26-达拉-奥谢 16场16首发 1球0助 CB 爱尔兰 27 188cm 2000万欧元
+6-伊萨-迪奥普 16场16首发 0球0助 CB 摩洛哥 29 194cm 1000万欧元
+10-恩西索 16场16首发 2球3助 CAM 巴拉圭 22 173cm 3500万欧元
+19-埃默松 15场14首发 3球1助 ST 巴西 22 186cm 2500万欧元
+42-瓦塔拉 16场12首发 1球2助 RB 科特迪瓦 21 180cm 2300万欧元
+28-沃尔顿 12场12首发 0球0助 GK 英格兰 31 195cm 300万欧元
+7-法塔武 15场11首发 0球1助 RW 加纳 22 177cm 2000万欧元
+23-萨萨-卢基奇 11场11首发 0球1助 CDM 塞尔维亚 30 182cm 900万欧元
+25-帕拉西奥斯 12场10首发 0球0助 CDM 阿根廷 28 178cm 2500万欧元
+12-弗洛伦蒂诺-路易斯 13场8首发 2球0助 CDM 葡萄牙 27 184cm 1600万欧元
+38-前田大然 13场8首发 1球0助 LW 日本 29 173cm 900万欧元
+24-格里夫斯 9场8首发 0球0助 CB 英格兰 26 194cm 1500万欧元
+11-菲洛吉恩 8场5首发 0球0助 LW 英格兰 24 179cm 1800万欧元
+37-舍尔彭 4场4首发 0球0助 GK 荷兰 26 204cm 1000万欧元
+47-杰克-克拉克 15场3首发 2球2助 LW 英格兰 26 181cm 2000万欧元
+9-弗莱明 14场2首发 2球0助 ST 荷兰 28 185cm 1600万欧元
+32-马塞利诺-努涅斯 4场2首发 0球0助 CAM 智利 26 181cm 1200万欧元
+5-马图西瓦 7场1首发 0球1助 CDM 荷兰 28 173cm 900万欧元
+2-弗朗 2场1首发 0球0助 RB 英格兰 31 183cm 200万欧元
+29-阿克蓬 10场0首发 1球0助 ST 英格兰 31 186cm 300万欧元
+20-麦卡蒂尔 3场0首发 0球0助 RM 爱尔兰 25 177cm 800万欧元
+4-基普雷 2场0首发 0球0助 CB 科特迪瓦 30 193cm 250万欧元
+8-埃格利 2场0首发 0球0助 RW 挪威 20 182cm 1300万欧元
+33-穆罕默蒂 1场0首发 0球0助 LW 阿尔巴尼亚 25 180cm 1000万欧元
+
+[playerListCrawler] 已写入 C:\www\newFoot-master\cup-analyzer\crawler-server\output\player_center\68.json（共 29 人）
+[缓冲] 等待 0.5 秒后执行下一条命令
+[执行] npm run analyze:club-domestic
+
+> cup-analyzer-crawler-server@1.0.0 analyze:club-domestic
+> node analyzers/clubMatchAnalyzer.js
+
+开始分析联赛格式(s/R_*)比赛数据（球员匹配：球衣号）...
+开始分析球队数据...
+分析模式: 联赛赛程(s/R_*) | 球员匹配: 球衣号
+球队序号: 68
+联赛/赛事ID: 36
+开始分析联赛格式(s/R_*)比赛数据（球员匹配：球衣号）...
+球队序号: 68
+读取联赛数据文件: C:\www\newFoot-master\cup-analyzer\epl\data\s36.js
+成功读取联赛数据文件，共有 38 个分组/轮次
+成功读取球队数据，共有 0 支球队
+成功读取联赛赛程数据
+成功读取球队数据，共有 29 名球员
+成功读取球队数据，共有 29 名球员
+共找到 16 场需要分析的比赛
+找到 16 场比赛需要分析
+分析比赛 1/16: 3003852
+爬取比赛数据失败 (尝试 1/4): Request failed with status code 403
+爬取比赛数据失败 (尝试 2/4): Request failed with status code 403
+爬取比赛数据失败 (尝试 3/4): Request failed with status code 403
+爬取比赛数据失败 (尝试 4/4): Request failed with status code 403
+分析比赛 3003852 失败: Request failed with status code 403
+分析比赛 2/16: 3003866
+爬取比赛数据失败 (尝试 1/4): Request failed with status code 403
+爬取比赛数据失败 (尝试 2/4): Request failed with status code 403
+爬取比赛数据失败 (尝试 3/4): Request failed with status code 403
+爬取比赛数据失败 (尝试 4/4): Request failed with status code 403
+分析比赛 3003866 失败: Request failed with status code 403
+分析比赛 3/16: 3003875
+爬取比赛数据失败 (尝试 1/4): Request failed with status code 403
+爬取比赛数据失败 (尝试 2/4): Request failed with status code 403
+爬取比赛数据失败 (尝试 3/4): Request failed with status code 403
+爬取比赛数据失败 (尝试 4/4): Request failed with status code 403
+分析比赛 3003875 失败: Request failed with status code 403
+分析比赛 4/16: 3003883
+爬取比赛数据失败 (尝试 1/4): Request failed with status code 403
+爬取比赛数据失败 (尝试 2/4): Request failed with status code 403
+爬取比赛数据失败 (尝试 3/4): Request failed with status code 403
+爬取比赛数据失败 (尝试 4/4): Request failed with status code 403
+分析比赛 3003883 失败: Request failed with status code 403
+分析比赛 5/16: 3003892
+爬取比赛数据失败 (尝试 1/4): Request failed with status code 403
+爬取比赛数据失败 (尝试 2/4): Request failed with status code 403
+爬取比赛数据失败 (尝试 3/4): Request failed with status code 403
+爬取比赛数据失败 (尝试 4/4): Request failed with status code 403
+分析比赛 3003892 失败: Request failed with status code 403
+分析比赛 6/16: 3003905
+爬取比赛数据失败 (尝试 1/4): Request failed with status code 403
+爬取比赛数据失败 (尝试 2/4): Request failed with status code 403
+爬取比赛数据失败 (尝试 3/4): Request failed with status code 403
+爬取比赛数据失败 (尝试 4/4): Request failed with status code 403
+分析比赛 3003905 失败: Request failed with status code 403
+分析比赛 7/16: 3003915
+爬取比赛数据失败 (尝试 1/4): Request failed with status code 403
+爬取比赛数据失败 (尝试 2/4): Request failed with status code 403
+爬取比赛数据失败 (尝试 3/4): Request failed with status code 403
+爬取比赛数据失败 (尝试 4/4): Request failed with status code 403
+分析比赛 3003915 失败: Request failed with status code 403
+分析比赛 8/16: 3003925
+爬取比赛数据失败 (尝试 1/4): Request failed with status code 403
+爬取比赛数据失败 (尝试 2/4): Request failed with status code 403
+爬取比赛数据失败 (尝试 3/4): Request failed with status code 403
+爬取比赛数据失败 (尝试 4/4): Request failed with status code 403
+分析比赛 3003925 失败: Request failed with status code 403
+分析比赛 9/16: 3003934
+爬取比赛数据失败 (尝试 1/4): Request failed with status code 403
+爬取比赛数据失败 (尝试 2/4): Request failed with status code 403
+爬取比赛数据失败 (尝试 3/4): Request failed with status code 403
+爬取比赛数据失败 (尝试 4/4): Request failed with status code 403
+分析比赛 3003934 失败: Request failed with status code 403
+分析比赛 10/16: 3003944
+爬取比赛数据失败 (尝试 1/4): Request failed with status code 403
+爬取比赛数据失败 (尝试 2/4): Request failed with status code 403
+爬取比赛数据失败 (尝试 3/4): Request failed with status code 403
+爬取比赛数据失败 (尝试 4/4): Request failed with status code 403
+分析比赛 3003944 失败: Request failed with status code 403
+分析比赛 11/16: 3003958
+爬取比赛数据失败 (尝试 1/4): Request failed with status code 403
+爬取比赛数据失败 (尝试 2/4): Request failed with status code 403
+爬取比赛数据失败 (尝试 3/4): Request failed with status code 403
+爬取比赛数据失败 (尝试 4/4): Request failed with status code 403
+分析比赛 3003958 失败: Request failed with status code 403
+分析比赛 12/16: 3003964
+爬取比赛数据失败 (尝试 1/4): Request failed with status code 403
+爬取比赛数据失败 (尝试 2/4): Request failed with status code 403
+爬取比赛数据失败 (尝试 3/4): Request failed with status code 403
+爬取比赛数据失败 (尝试 4/4): Request failed with status code 403
+分析比赛 3003964 失败: Request failed with status code 403
+分析比赛 13/16: 3003973
+爬取比赛数据失败 (尝试 1/4): Request failed with status code 403
+爬取比赛数据失败 (尝试 2/4): Request failed with status code 403
+爬取比赛数据失败 (尝试 3/4): Request failed with status code 403
+爬取比赛数据失败 (尝试 4/4): Request failed with status code 403
+分析比赛 3003973 失败: Request failed with status code 403
+分析比赛 14/16: 3003984
+爬取比赛数据失败 (尝试 1/4): Request failed with status code 403
+爬取比赛数据失败 (尝试 2/4): Request failed with status code 403
+爬取比赛数据失败 (尝试 3/4): Request failed with status code 403
+爬取比赛数据失败 (尝试 4/4): Request failed with status code 403
+分析比赛 3003984 失败: Request failed with status code 403
+分析比赛 15/16: 3003995
+爬取比赛数据失败 (尝试 1/4): Request failed with status code 403
+爬取比赛数据失败 (尝试 2/4): Request failed with status code 403
+爬取比赛数据失败 (尝试 3/4): Request failed with status code 403
+爬取比赛数据失败 (尝试 4/4): Request failed with status code 403
+分析比赛 3003995 失败: Request failed with status code 403
+分析比赛 16/16: 3004002
+爬取比赛数据失败 (尝试 1/4): Request failed with status code 403
+爬取比赛数据失败 (尝试 2/4): Request failed with status code 403
+爬取比赛数据失败 (尝试 3/4): Request failed with status code 403
+爬取比赛数据失败 (尝试 4/4): Request failed with status code 403
+分析比赛 3004002 失败: Request failed with status code 403
+成功从JSON文件获取球员信息
+未指定阵型，无法确定首发阵容
+分析结果已保存至 C:\www\newFoot-master\cup-analyzer\crawler-server\output\player_center\68-new.json
+分析完成!
+球队: 伊普斯维奇 (序号:68)
+最常用阵型: 
+分析球员数量: 0
+
+所有上场球员信息:
+
+无法生成推荐首发阵容，数据不足
+[缓冲] 等待 0.5 秒后执行下一条命令
+[执行] npx cross-env CUP_ANALYZER_CUP=epl node processors/leagueSquadProcessor.js
+  [写入] C:\www\newFoot-master\cup-analyzer\epl\squad\伊普斯维奇.md
+[LeagueSquadProcessor] 已写入: C:\www\newFoot-master\cup-analyzer\epl\squad\伊普斯维奇.md
+[缓冲] 等待 0.5 秒后执行下一条命令
+[执行] npx cross-env CUP_ANALYZER_CUP=epl node processors/teamScheduleProcessor.js
+[TeamScheduleProcessor] 正在请求懂球帝最新球队赛程...
+[playerListCrawler] 已写入懂球帝赛程 C:\www\newFoot-master\cup-analyzer\crawler-server\output\68-schedule.json
+  [写入] C:\www\newFoot-master\cup-analyzer\epl\squad\伊普斯维奇.md
+[TeamScheduleProcessor] 已写入赛程区块: C:\www\newFoot-master\cup-analyzer\epl\squad\伊普斯维奇.md
+  [写入] C:\www\newFoot-master\cup-analyzer\epl\squad-final\伊普斯维奇.md
+[TeamScheduleProcessor] 已同步赛程区块至最终名单: C:\www\newFoot-master\cup-analyzer\epl\squad-final\伊普斯维奇.md
+  [写入] C:\www\newFoot-master\cup-analyzer\epl\teamProfile\Ipswich_Town\伊普斯维奇.md
+[TeamScheduleProcessor] 已同步赛程区块至球队画像: C:\www\newFoot-master\cup-analyzer\epl\teamProfile\Ipswich_Town\伊普斯维奇.md
+[TeamScheduleProcessor] 已同步未来赛程至球队画像JSON: C:\www\newFoot-master\cup-analyzer\epl\teamProfile\Ipswich_Town\Ipswich_Town.json
+[缓冲] 等待 0.5 秒后执行下一条命令
+[执行] npx cross-env CUP_ANALYZER_CUP=epl node processors/squadFinalInitializer.js --team 68
+  [写入] C:\www\newFoot-master\cup-analyzer\epl\squad-final\伊普斯维奇.md
+[SquadFinalInitializer] 单队初始化完成: 伊普斯维奇 → C:\www\newFoot-master\cup-analyzer\epl\squad-final\伊普斯维奇.md
+
+[6/16] 更新 epl 球队 365
+[球探] 已存在 C:\www\newFoot-master\cup-analyzer\crawler-server\output\player_center\365.json，跳过抓取
+[缓冲] 等待 0.5 秒后执行下一条命令
+[执行] npm run crawl:player-list:club -- -w dqd
+
+> cup-analyzer-crawler-server@1.0.0 crawl:player-list:club
+> node crawlers/playerListCrawler.js --with-club -w dqd
+
+[playerListCrawler] 数据源: 懂球帝
+[playerListCrawler] 分析赛季: 2026-2027；名单与联赛统计赛季: 2026/2027（ID 27502）
+[playerListCrawler] 已写入懂球帝赛程 C:\www\newFoot-master\cup-analyzer\crawler-server\output\365-schedule.json
+[playerListCrawler] 懂球帝 1/30: 基思-安德鲁斯
+[playerListCrawler] 懂球帝 2/30: 凯莱赫
+[playerListCrawler] 懂球帝 3/30: 瓦尔迪马尔松
+[playerListCrawler] 懂球帝 4/30: 巴尔科姆
+[playerListCrawler] 巴尔科姆没有赛事赛季 27502 的统计记录，保留统计字段为空
+[playerListCrawler] 懂球帝 5/30: 刘易斯-波特
+[playerListCrawler] 懂球帝 6/30: 阿耶
+[playerListCrawler] 懂球帝 7/30: 内森-科林斯
+[playerListCrawler] 懂球帝 8/30: 卡约德
+[playerListCrawler] 懂球帝 9/30: 阿伦-希基
+[playerListCrawler] 懂球帝 10/30: 扬尼克-舒斯特
+[playerListCrawler] 懂球帝 11/30: 哈吉-迪乌夫
+[playerListCrawler] 懂球帝 12/30: 范登贝尔赫
+[playerListCrawler] 懂球帝 13/30: 里科-亨利
+[playerListCrawler] 懂球帝 14/30: 本杰明-弗雷德里克
+[playerListCrawler] 本杰明-弗雷德里克没有赛事赛季 27502 的统计记录，保留统计字段为空
+[playerListCrawler] 懂球帝 15/30: 金志树
+[playerListCrawler] 金志树没有赛事赛季 27502 的统计记录，保留统计字段为空
+[playerListCrawler] 懂球帝 16/30: 雅内尔特
+[playerListCrawler] 懂球帝 17/30: 法比奥-卡瓦略
+[playerListCrawler] 懂球帝 18/30: 亚尔莫柳克
+[playerListCrawler] 懂球帝 19/30: 达姆斯高
+[playerListCrawler] 懂球帝 20/30: 马马杜-桑加雷
+[playerListCrawler] 懂球帝 21/30: 马蒂亚斯-延森
+[playerListCrawler] 懂球帝 22/30: 米兰博
+[playerListCrawler] 米兰博没有赛事赛季 27502 的统计记录，保留统计字段为空
+[playerListCrawler] 懂球帝 23/30: 达席尔瓦
+[playerListCrawler] 达席尔瓦没有赛事赛季 27502 的统计记录，保留统计字段为空
+[playerListCrawler] 懂球帝 24/30: 伊戈尔-蒂亚戈
+[playerListCrawler] 懂球帝 25/30: 威尔逊
+[playerListCrawler] 懂球帝 26/30: 沙德
+[playerListCrawler] 懂球帝 27/30: 丹戈-瓦塔拉
+[playerListCrawler] 懂球帝 28/30: 杰登-安东尼
+[playerListCrawler] 懂球帝 29/30: 古斯塔沃-努内斯
+[playerListCrawler] 古斯塔沃-努内斯没有赛事赛季 27502 的统计记录，保留统计字段为空
+[playerListCrawler] 懂球帝 30/30: 富罗
+[playerListCrawler] 富罗没有赛事赛季 27502 的统计记录，保留统计字段为空
+主教练: 基思-安德鲁斯
+
+所有上场球员信息:
+1-凯莱赫 16场16首发 0球0助 GK 爱尔兰 28 188cm 3200万欧元
+23-刘易斯-波特 16场16首发 5球1助 RM 英格兰 25 170cm 4000万欧元
+33-卡约德 16场15首发 1球1助 RB 意大利 22 179cm 5000万欧元
+20-阿耶 15场15首发 2球0助 CB 挪威 28 196cm 2500万欧元
+27-雅内尔特 15场15首发 3球0助 CDM 德国 28 184cm 2500万欧元
+9-伊戈尔-蒂亚戈 13场13首发 3球3助 ST 巴西 25 191cm 6000万欧元
+18-马马杜-桑加雷 16场12首发 0球1助 CDM 马里 24 181cm 5000万欧元
+11-丹戈-瓦塔拉 16场12首发 3球3助 RW 布基纳法索 24 177cm 3500万欧元
+19-杰登-安东尼 15场11首发 2球4助 RW 英格兰 27 183cm 2200万欧元
+7-沙德 16场10首发 4球0助 ST 德国 25 183cm 5500万欧元
+4-范登贝尔赫 10场10首发 0球0助 CB 荷兰 25 189cm 3000万欧元
+24-达姆斯高 14场9首发 0球0助 CAM 丹麦 26 180cm 3000万欧元
+6-亚尔莫柳克 13场6首发 1球1助 CDM 乌克兰 22 180cm 3500万欧元
+8-马蒂亚斯-延森 12场4首发 0球1助 CM 丹麦 30 180cm 650万欧元
+2-阿伦-希基 10场3首发 0球0助 RB 苏格兰 24 185cm 2000万欧元
+22-内森-科林斯 4场3首发 0球0助 CB 爱尔兰 25 193cm 3000万欧元
+44-扬尼克-舒斯特 4场3首发 0球1助 CB 奥地利 20 191cm 2200万欧元
+13-威尔逊 9场2首发 2球0助 ST 英格兰 34 180cm 350万欧元
+25-哈吉-迪乌夫 12场1首发 0球0助 LB 塞内加尔 21 183cm 3500万欧元
+14-法比奥-卡瓦略 6场0首发 2球1助 CM 葡萄牙 24 170cm 800万欧元
+12-瓦尔迪马尔松 1场0首发 0球0助 GK 冰岛 25 195cm 250万欧元
+3-里科-亨利 1场0首发 0球0助 LB 牙买加 29 170cm 800万欧元
+
+[playerListCrawler] 已写入 C:\www\newFoot-master\cup-analyzer\crawler-server\output\player_center\365.json（共 30 人）
+[缓冲] 等待 0.5 秒后执行下一条命令
+[执行] npm run analyze:club-domestic
+
+> cup-analyzer-crawler-server@1.0.0 analyze:club-domestic
+> node analyzers/clubMatchAnalyzer.js
+
+开始分析联赛格式(s/R_*)比赛数据（球员匹配：球衣号）...
+开始分析球队数据...
+分析模式: 联赛赛程(s/R_*) | 球员匹配: 球衣号
+球队序号: 365
+联赛/赛事ID: 36
+开始分析联赛格式(s/R_*)比赛数据（球员匹配：球衣号）...
+球队序号: 365
+读取联赛数据文件: C:\www\newFoot-master\cup-analyzer\epl\data\s36.js
+成功读取联赛数据文件，共有 38 个分组/轮次
+成功读取球队数据，共有 0 支球队
+成功读取联赛赛程数据
+成功读取球队数据，共有 30 名球员
+成功读取球队数据，共有 30 名球员
+共找到 16 场需要分析的比赛
+找到 16 场比赛需要分析
+分析比赛 1/16: 3003854
+找不到匹配的球员: 皮诺克 (#5), 接下来找名字包含的
+找不到匹配的球员: 皮诺克 (#5)
+分析比赛 2/16: 3003864
+分析比赛 3/16: 3003870
+分析比赛 4/16: 3003879
+分析比赛 5/16: 3003890
+分析比赛 6/16: 3003900
+分析比赛 7/16: 3003910
+分析比赛 8/16: 3003924
+分析比赛 9/16: 3003931
+分析比赛 10/16: 3003940
+分析比赛 11/16: 3003951
+分析比赛 12/16: 3003966
+分析比赛 13/16: 3003971
+分析比赛 14/16: 3003981
+分析比赛 15/16: 3003993
+分析比赛 16/16: 3004001
+成功从JSON文件获取球员信息
+分析结果已保存至 C:\www\newFoot-master\cup-analyzer\crawler-server\output\player_center\365-new.json
+分析完成!
+球队: 布伦特福德 (序号:365)
+最常用阵型: 4231
+分析球员数量: 28
+
+所有上场球员信息:
+1-凯莱赫 16场16首发 0球0助 {"GK":16} 爱尔兰 28 188cm 3200万欧元
+23-刘易斯-波特(波特) 16场16首发 5球1助 {"LB":14,"CAM":1,"LM":1} 英格兰 25 170cm 4000万欧元
+33-卡约德 16场15首发 1球1助 {"RB":15} 意大利 22 179cm 5000万欧元
+20-阿耶(K.阿耶) 15场15首发 2球0助 {"CB":15} 挪威 28 196cm 2500万欧元
+27-雅内尔特 15场15首发 3球0助 {"CDM":14,"CB":1} 德国 28 184cm 2500万欧元
+9-伊戈尔-蒂亚戈(蒂亚戈) 13场13首发 3球3助 {"ST":13} 巴西 25 191cm 6000万欧元
+11-丹戈-瓦塔拉(瓦塔拉) 16场12首发 3球3助 {"RM":9,"RW":1,"ST":1,"LM":1} 布基纳法索 24 177cm 3500万欧元
+18-马马杜-桑加雷(桑加雷) 16场12首发 0球1助 {"CDM":11,"RDM":1} 马里 24 181cm 5000万欧元
+19-杰登-安东尼(杰顿·安东尼) 15场11首发 2球4助 {"RM":6,"LM":5} 英格兰 27 183cm 2200万欧元
+7-沙德(凯文·沙德) 16场10首发 4球1助 {"LM":7,"ST":2,"LW":1} 德国 25 183cm 5500万欧元
+4-范登贝尔赫(范登伯格) 10场10首发 0球0助 {"CB":10} 荷兰 25 189cm 3000万欧元
+24-达姆斯高(达姆斯加德) 14场9首发 0球0助 {"CAM":8,"LM":1} 丹麦 26 180cm 3000万欧元
+6-亚尔莫柳克(叶戈尔·亚尔莫柳克) 13场6首发 1球1助 {"CDM":5,"CAM":1} 乌克兰 22 180cm 3500万欧元
+8-马蒂亚斯-延森(延森) 12场4首发 0球1助 {"CAM":3,"LDM":1} 丹麦 30 180cm 650万欧元
+2-阿伦-希基(A.希基) 10场3首发 0球0助 {"RB":1,"CDM":1,"LB":1} 苏格兰 24 185cm 2000万欧元
+22-内森-科林斯(柯林斯) 4场3首发 0球0助 {"CB":3} 爱尔兰 25 193cm 3000万欧元
+44-扬尼克-舒斯特(舒斯特) 4场3首发 0球1助 {"CB":3} 奥地利 20 191cm 2200万欧元
+13-威尔逊 9场2首发 2球0助 {"ST":2} 英格兰 34 180cm 350万欧元
+25-哈吉-迪乌夫(迪乌夫) 12场1首发 0球0助 {"LB":1} 塞内加尔 21 183cm 3500万欧元
+14-法比奥-卡瓦略(F.卡瓦略) 6场0首发 2球1助 {} 葡萄牙 24 170cm 800万欧元
+3-里科-亨利(亨利) 1场0首发 0球0助 {} 牙买加 29 170cm 800万欧元
+12-瓦尔迪马尔松(瓦迪马森) 1场0首发 0球0助 {} 冰岛 25 195cm 250万欧元
+
+推荐首发阵容: 1-凯莱赫/23-刘易斯-波特(波特)，20-阿耶(K.阿耶)，4-范登贝尔赫(范登伯格)，33-卡约德/27-雅内尔特，18-马马杜-桑加雷(桑加雷)，7-沙德(凯文·沙德)，11-丹戈-瓦塔拉(瓦塔拉)，19-杰登-安东尼(杰顿·安东尼)/9-伊戈尔-蒂亚戈(蒂亚戈)
+[缓冲] 等待 0.5 秒后执行下一条命令
+[执行] npx cross-env CUP_ANALYZER_CUP=epl node processors/leagueSquadProcessor.js
+  [写入] C:\www\newFoot-master\cup-analyzer\epl\squad\布伦特福德.md
+[LeagueSquadProcessor] 已写入: C:\www\newFoot-master\cup-analyzer\epl\squad\布伦特福德.md
+[缓冲] 等待 0.5 秒后执行下一条命令
+[执行] npx cross-env CUP_ANALYZER_CUP=epl node processors/teamScheduleProcessor.js
+[TeamScheduleProcessor] 正在请求懂球帝最新球队赛程...
+[playerListCrawler] 已写入懂球帝赛程 C:\www\newFoot-master\cup-analyzer\crawler-server\output\365-schedule.json
+  [写入] C:\www\newFoot-master\cup-analyzer\epl\squad\布伦特福德.md
+[TeamScheduleProcessor] 已写入赛程区块: C:\www\newFoot-master\cup-analyzer\epl\squad\布伦特福德.md
+  [写入] C:\www\newFoot-master\cup-analyzer\epl\squad-final\布伦特福德.md
+[TeamScheduleProcessor] 已同步赛程区块至最终名单: C:\www\newFoot-master\cup-analyzer\epl\squad-final\布伦特福德.md
+  [写入] C:\www\newFoot-master\cup-analyzer\epl\teamProfile\Brentford\布伦特福德.md
+[TeamScheduleProcessor] 已同步赛程区块至球队画像: C:\www\newFoot-master\cup-analyzer\epl\teamProfile\Brentford\布伦特福德.md
+[TeamScheduleProcessor] 已同步未来赛程至球队画像JSON: C:\www\newFoot-master\cup-analyzer\epl\teamProfile\Brentford\Brentford.json
+[缓冲] 等待 0.5 秒后执行下一条命令
+[执行] npx cross-env CUP_ANALYZER_CUP=epl node processors/squadFinalInitializer.js --team 365
+  [写入] C:\www\newFoot-master\cup-analyzer\epl\squad-final\布伦特福德.md
+[SquadFinalInitializer] 单队初始化完成: 布伦特福德 → C:\www\newFoot-master\cup-analyzer\epl\squad-final\布伦特福德.md
+
+[7/16] 更新 epl 球队 384
+[球探] 已存在 C:\www\newFoot-master\cup-analyzer\crawler-server\output\player_center\384.json，跳过抓取
+[缓冲] 等待 0.5 秒后执行下一条命令
+[执行] npm run crawl:player-list:club -- -w dqd
+
+> cup-analyzer-crawler-server@1.0.0 crawl:player-list:club
+> node crawlers/playerListCrawler.js --with-club -w dqd
+
+[playerListCrawler] 数据源: 懂球帝
+[playerListCrawler] 分析赛季: 2026-2027；名单与联赛统计赛季: 2026/2027（ID 27502）
+[playerListCrawler] 已写入懂球帝赛程 C:\www\newFoot-master\cup-analyzer\crawler-server\output\384-schedule.json
+[playerListCrawler] 懂球帝 1/34: 亚基罗维奇
+[playerListCrawler] 懂球帝 2/34: 措拉基斯
+[playerListCrawler] 懂球帝 3/34: 狄龙-菲利普斯
+[playerListCrawler] 狄龙-菲利普斯没有赛事赛季 27502 的统计记录，保留统计字段为空
+[playerListCrawler] 懂球帝 4/34: 巴特兰
+[playerListCrawler] 巴特兰没有赛事赛季 27502 的统计记录，保留统计字段为空
+[playerListCrawler] 懂球帝 5/34: 阿贾伊
+[playerListCrawler] 懂球帝 6/34: 诺贝尔-门迪
+[playerListCrawler] 懂球帝 7/34: 贾尔斯
+[playerListCrawler] 懂球帝 8/34: 刘易-科伊尔
+[playerListCrawler] 懂球帝 9/34: 伊根
+[playerListCrawler] 懂球帝 10/34: 卢卡斯-赫林顿
+[playerListCrawler] 懂球帝 11/34: 诺顿-库菲
+[playerListCrawler] 懂球帝 12/34: 麦克奈尔
+[playerListCrawler] 懂球帝 13/34: 塔加特
+[playerListCrawler] 懂球帝 14/34: 查利-休斯
+[playerListCrawler] 查利-休斯没有赛事赛季 27502 的统计记录，保留统计字段为空
+[playerListCrawler] 懂球帝 15/34: 斯莱特
+[playerListCrawler] 懂球帝 16/34: 古尔纳-杜瓦特
+[playerListCrawler] 懂球帝 17/34: 伊罗格布南
+[playerListCrawler] 懂球帝 18/34: 道尔
+[playerListCrawler] 道尔没有赛事赛季 27502 的统计记录，保留统计字段为空
+[playerListCrawler] 懂球帝 19/34: 克鲁克斯
+[playerListCrawler] 懂球帝 20/34: 守田英正
+[playerListCrawler] 懂球帝 21/34: 耶特-达尔
+[playerListCrawler] 懂球帝 22/34: 穆扎基蒂斯
+[playerListCrawler] 懂球帝 23/34: 马塔佐
+[playerListCrawler] 马塔佐没有赛事赛季 27502 的统计记录，保留统计字段为空
+[playerListCrawler] 懂球帝 24/34: 奥斯卡-桑布拉诺
+[playerListCrawler] 奥斯卡-桑布拉诺没有赛事赛季 27502 的统计记录，保留统计字段为空
+[playerListCrawler] 懂球帝 25/34: 格亚比
+[playerListCrawler] 格亚比没有赛事赛季 27502 的统计记录，保留统计字段为空
+[playerListCrawler] 懂球帝 26/34: 麦克布涅
+[playerListCrawler] 懂球帝 27/34: 贝卢米
+[playerListCrawler] 懂球帝 28/34: 索尔巴-托马斯
+[playerListCrawler] 懂球帝 29/34: 穆罕默德-阿里-肖
+[playerListCrawler] 懂球帝 30/34: 格尔哈特
+[playerListCrawler] 懂球帝 31/34: 安萨
+[playerListCrawler] 懂球帝 32/34: 埃利奥特-斯特劳德
+[playerListCrawler] 懂球帝 33/34: 罗比尼奥-瓦斯
+[playerListCrawler] 懂球帝 34/34: 厄米尔
+[playerListCrawler] 厄米尔没有赛事赛季 27502 的统计记录，保留统计字段为空
+主教练: 亚基罗维奇
+
+所有上场球员信息:
+19-措拉基斯 16场16首发 0球0助 GK 希腊 24 193cm 3000万欧元
+6-阿贾伊 16场16首发 1球0助 CB 尼日利亚 33 193cm 150万欧元
+27-斯莱特 16场16首发 1球2助 CDM 英格兰 27 173cm 1300万欧元
+2-刘易-科伊尔 15场14首发 0球0助 RB 英格兰 31 177cm 250万欧元
+15-伊根 14场14首发 0球0助 CB 爱尔兰 34 185cm 150万欧元
+9-麦克布涅 14场14首发 7球3助 ST 苏格兰 30 188cm 1000万欧元
+32-诺贝尔-门迪 13场13首发 1球0助 CB 塞内加尔 22 187cm 2500万欧元
+10-贝卢米 15场12首发 4球3助 RM 阿尔及利亚 24 177cm 2500万欧元
+3-贾尔斯 15场10首发 0球1助 LM 英格兰 26 184cm 1800万欧元
+25-克鲁克斯 12场10首发 0球0助 CDM 英格兰 32 192cm 100万欧元
+21-埃利奥特-斯特劳德 11场10首发 0球1助 LM 瑞典 24 185cm 1000万欧元
+7-索尔巴-托马斯 11场8首发 1球1助 LW 威尔士 27 185cm 1200万欧元
+29-古尔纳-杜瓦特 10场6首发 1球1助 CDM 法国 23 185cm 1000万欧元
+18-诺顿-库菲 12场4首发 0球0助 RB 英格兰 22 181cm 1500万欧元
+22-卢卡斯-赫林顿 11场4首发 0球0助 CB 澳大利亚 19 193cm 1800万欧元
+42-伊罗格布南 9场4首发 1球0助 CDM 英格兰 23 183cm 1500万欧元
+50-穆罕默德-阿里-肖 12场3首发 1球0助 RW 法国 22 181cm 1500万欧元
+11-格尔哈特 7场1首发 1球0助 RW 英格兰 24 175cm 1000万欧元
+5-守田英正 5场1首发 0球0助 CDM 日本 31 177cm 400万欧元
+47-罗比尼奥-瓦斯 5场0首发 0球0助 ST 法国 19 185cm 1500万欧元
+14-耶特-达尔 4场0首发 0球0助 CM 挪威 21 193cm 1000万欧元
+28-安萨 4场0首发 1球0助 ST 德国 22 197cm 1500万欧元
+17-麦克奈尔 3场0首发 0球0助 CB 北爱尔兰 31 187cm 100万欧元
+36-穆扎基蒂斯 2场0首发 0球0助 CM 希腊 20 175cm 1800万欧元
+23-塔加特 1场0首发 0球0助 CB 英格兰 31 183cm 200万欧元
+
+[playerListCrawler] 已写入 C:\www\newFoot-master\cup-analyzer\crawler-server\output\player_center\384.json（共 34 人）
+[缓冲] 等待 0.5 秒后执行下一条命令
+[执行] npm run analyze:club-domestic
+
+> cup-analyzer-crawler-server@1.0.0 analyze:club-domestic
+> node analyzers/clubMatchAnalyzer.js
+
+开始分析联赛格式(s/R_*)比赛数据（球员匹配：球衣号）...
+开始分析球队数据...
+分析模式: 联赛赛程(s/R_*) | 球员匹配: 球衣号
+球队序号: 384
+联赛/赛事ID: 36
+开始分析联赛格式(s/R_*)比赛数据（球员匹配：球衣号）...
+球队序号: 384
+读取联赛数据文件: C:\www\newFoot-master\cup-analyzer\epl\data\s36.js
+成功读取联赛数据文件，共有 38 个分组/轮次
+成功读取球队数据，共有 0 支球队
+成功读取联赛赛程数据
+成功读取球队数据，共有 34 名球员
+成功读取球队数据，共有 34 名球员
+共找到 16 场需要分析的比赛
+找到 16 场比赛需要分析
+分析比赛 1/16: 3003850
+爬取比赛数据失败 (尝试 1/4): Request failed with status code 403
+爬取比赛数据失败 (尝试 2/4): Request failed with status code 403
+爬取比赛数据失败 (尝试 3/4): Request failed with status code 403
+爬取比赛数据失败 (尝试 4/4): Request failed with status code 403
+分析比赛 3003850 失败: Request failed with status code 403
+分析比赛 2/16: 3003862
+爬取比赛数据失败 (尝试 1/4): Request failed with status code 403
+爬取比赛数据失败 (尝试 2/4): Request failed with status code 403
+爬取比赛数据失败 (尝试 3/4): Request failed with status code 403
+爬取比赛数据失败 (尝试 4/4): Request failed with status code 403
+分析比赛 3003862 失败: Request failed with status code 403
+分析比赛 3/16: 3003874
+爬取比赛数据失败 (尝试 1/4): Request failed with status code 403
+爬取比赛数据失败 (尝试 2/4): Request failed with status code 403
+爬取比赛数据失败 (尝试 3/4): Request failed with status code 403
+爬取比赛数据失败 (尝试 4/4): Request failed with status code 403
+分析比赛 3003874 失败: Request failed with status code 403
+分析比赛 4/16: 3003881
+爬取比赛数据失败 (尝试 1/4): Request failed with status code 403
+爬取比赛数据失败 (尝试 2/4): Request failed with status code 403
+爬取比赛数据失败 (尝试 3/4): Request failed with status code 403
+爬取比赛数据失败 (尝试 4/4): Request failed with status code 403
+分析比赛 3003881 失败: Request failed with status code 403
+分析比赛 5/16: 3003896
+爬取比赛数据失败 (尝试 1/4): Request failed with status code 403
+爬取比赛数据失败 (尝试 2/4): Request failed with status code 403
+爬取比赛数据失败 (尝试 3/4): Request failed with status code 403
+爬取比赛数据失败 (尝试 4/4): Request failed with status code 403
+分析比赛 3003896 失败: Request failed with status code 403
+分析比赛 6/16: 3003904
+爬取比赛数据失败 (尝试 1/4): Request failed with status code 403
+爬取比赛数据失败 (尝试 2/4): Request failed with status code 403
+爬取比赛数据失败 (尝试 3/4): Request failed with status code 403
+爬取比赛数据失败 (尝试 4/4): Request failed with status code 403
+分析比赛 3003904 失败: Request failed with status code 403
+分析比赛 7/16: 3003913
+爬取比赛数据失败 (尝试 1/4): Request failed with status code 403
+爬取比赛数据失败 (尝试 2/4): Request failed with status code 403
+爬取比赛数据失败 (尝试 3/4): Request failed with status code 403
+爬取比赛数据失败 (尝试 4/4): Request failed with status code 403
+分析比赛 3003913 失败: Request failed with status code 403
+分析比赛 8/16: 3003924
+爬取比赛数据失败 (尝试 1/4): Request failed with status code 403
+爬取比赛数据失败 (尝试 2/4): Request failed with status code 403
+爬取比赛数据失败 (尝试 3/4): Request failed with status code 403
+爬取比赛数据失败 (尝试 4/4): Request failed with status code 403
+分析比赛 3003924 失败: Request failed with status code 403
+分析比赛 9/16: 3003934
+爬取比赛数据失败 (尝试 1/4): Request failed with status code 403
+爬取比赛数据失败 (尝试 2/4): Request failed with status code 403
+爬取比赛数据失败 (尝试 3/4): Request failed with status code 403
+爬取比赛数据失败 (尝试 4/4): Request failed with status code 403
+分析比赛 3003934 失败: Request failed with status code 403
+分析比赛 10/16: 3003939
+爬取比赛数据失败 (尝试 1/4): Request failed with status code 403
+爬取比赛数据失败 (尝试 2/4): Request failed with status code 403
+爬取比赛数据失败 (尝试 3/4): Request failed with status code 403
+爬取比赛数据失败 (尝试 4/4): Request failed with status code 403
+分析比赛 3003939 失败: Request failed with status code 403
+分析比赛 11/16: 3003954
+爬取比赛数据失败 (尝试 1/4): Request failed with status code 403
+爬取比赛数据失败 (尝试 2/4): Request failed with status code 403
+爬取比赛数据失败 (尝试 3/4): Request failed with status code 403
+爬取比赛数据失败 (尝试 4/4): Request failed with status code 403
+分析比赛 3003954 失败: Request failed with status code 403
+分析比赛 12/16: 3003961
+爬取比赛数据失败 (尝试 1/4): Request failed with status code 403
+爬取比赛数据失败 (尝试 2/4): Request failed with status code 403
+爬取比赛数据失败 (尝试 3/4): Request failed with status code 403
+爬取比赛数据失败 (尝试 4/4): Request failed with status code 403
+分析比赛 3003961 失败: Request failed with status code 403
+分析比赛 13/16: 3003974
+爬取比赛数据失败 (尝试 1/4): Request failed with status code 403
+爬取比赛数据失败 (尝试 2/4): Request failed with status code 403
+爬取比赛数据失败 (尝试 3/4): Request failed with status code 403
+爬取比赛数据失败 (尝试 4/4): Request failed with status code 403
+分析比赛 3003974 失败: Request failed with status code 403
+分析比赛 14/16: 3003979
+爬取比赛数据失败 (尝试 1/4): Request failed with status code 403
+爬取比赛数据失败 (尝试 2/4): Request failed with status code 403
+爬取比赛数据失败 (尝试 3/4): Request failed with status code 403
+爬取比赛数据失败 (尝试 4/4): Request failed with status code 403
+分析比赛 3003979 失败: Request failed with status code 403
+分析比赛 15/16: 3003994
+爬取比赛数据失败 (尝试 1/4): Request failed with status code 403
+爬取比赛数据失败 (尝试 2/4): Request failed with status code 403
+爬取比赛数据失败 (尝试 3/4): Request failed with status code 403
+爬取比赛数据失败 (尝试 4/4): Request failed with status code 403
+分析比赛 3003994 失败: Request failed with status code 403
+分析比赛 16/16: 3004006
+爬取比赛数据失败 (尝试 1/4): Request failed with status code 403
+爬取比赛数据失败 (尝试 2/4): Request failed with status code 403
+爬取比赛数据失败 (尝试 3/4): Request failed with status code 403
+爬取比赛数据失败 (尝试 4/4): Request failed with status code 403
+分析比赛 3004006 失败: Request failed with status code 403
+成功从JSON文件获取球员信息
+未指定阵型，无法确定首发阵容
+分析结果已保存至 C:\www\newFoot-master\cup-analyzer\crawler-server\output\player_center\384-new.json
+分析完成!
+球队: 赫尔城 (序号:384)
+最常用阵型: 
+分析球员数量: 0
+
+所有上场球员信息:
+
+无法生成推荐首发阵容，数据不足
+[缓冲] 等待 0.5 秒后执行下一条命令
+[执行] npx cross-env CUP_ANALYZER_CUP=epl node processors/leagueSquadProcessor.js
+  [写入] C:\www\newFoot-master\cup-analyzer\epl\squad\赫尔城.md
+[LeagueSquadProcessor] 已写入: C:\www\newFoot-master\cup-analyzer\epl\squad\赫尔城.md
+[缓冲] 等待 0.5 秒后执行下一条命令
+[执行] npx cross-env CUP_ANALYZER_CUP=epl node processors/teamScheduleProcessor.js
+[TeamScheduleProcessor] 正在请求懂球帝最新球队赛程...
+[playerListCrawler] 已写入懂球帝赛程 C:\www\newFoot-master\cup-analyzer\crawler-server\output\384-schedule.json
+  [写入] C:\www\newFoot-master\cup-analyzer\epl\squad\赫尔城.md
+[TeamScheduleProcessor] 已写入赛程区块: C:\www\newFoot-master\cup-analyzer\epl\squad\赫尔城.md
+  [写入] C:\www\newFoot-master\cup-analyzer\epl\squad-final\赫尔城.md
+[TeamScheduleProcessor] 已同步赛程区块至最终名单: C:\www\newFoot-master\cup-analyzer\epl\squad-final\赫尔城.md
+  [写入] C:\www\newFoot-master\cup-analyzer\epl\teamProfile\Hull_City\赫尔城.md
+[TeamScheduleProcessor] 已同步赛程区块至球队画像: C:\www\newFoot-master\cup-analyzer\epl\teamProfile\Hull_City\赫尔城.md
+[TeamScheduleProcessor] 已同步未来赛程至球队画像JSON: C:\www\newFoot-master\cup-analyzer\epl\teamProfile\Hull_City\Hull_City.json
+[缓冲] 等待 0.5 秒后执行下一条命令
+[执行] npx cross-env CUP_ANALYZER_CUP=epl node processors/squadFinalInitializer.js --team 384
+  [写入] C:\www\newFoot-master\cup-analyzer\epl\squad-final\赫尔城.md
+[SquadFinalInitializer] 单队初始化完成: 赫尔城 → C:\www\newFoot-master\cup-analyzer\epl\squad-final\赫尔城.md
+
+[8/16] 更新 epl 球队 25
+[球探] 已存在 C:\www\newFoot-master\cup-analyzer\crawler-server\output\player_center\25.json，跳过抓取
+[缓冲] 等待 0.5 秒后执行下一条命令
+[执行] npm run crawl:player-list:club -- -w dqd
+
+> cup-analyzer-crawler-server@1.0.0 crawl:player-list:club
+> node crawlers/playerListCrawler.js --with-club -w dqd
+
+[playerListCrawler] 数据源: 懂球帝
+[playerListCrawler] 分析赛季: 2026-2027；名单与联赛统计赛季: 2026/2027（ID 27502）
+[playerListCrawler] 已写入懂球帝赛程 C:\www\newFoot-master\cup-analyzer\crawler-server\output\25-schedule.json
+[playerListCrawler] 懂球帝 1/32: 伊劳拉
+[playerListCrawler] 懂球帝 2/32: 阿利松
+[playerListCrawler] 懂球帝 3/32: 马马尔达什维利
+[playerListCrawler] 马马尔达什维利没有赛事赛季 27502 的统计记录，保留统计字段为空
+[playerListCrawler] 懂球帝 4/32: 哈维-戴维斯
+[playerListCrawler] 哈维-戴维斯没有赛事赛季 27502 的统计记录，保留统计字段为空
+[playerListCrawler] 懂球帝 5/32: 亚罗什
+[playerListCrawler] 亚罗什没有赛事赛季 27502 的统计记录，保留统计字段为空
+[playerListCrawler] 懂球帝 6/32: 伍德曼
+[playerListCrawler] 伍德曼没有赛事赛季 27502 的统计记录，保留统计字段为空
+[playerListCrawler] 懂球帝 7/32: 阿劳霍
+[playerListCrawler] 懂球帝 8/32: 弗林蓬
+[playerListCrawler] 懂球帝 9/32: 齐米卡斯
+[playerListCrawler] 懂球帝 10/32: 雅凯
+[playerListCrawler] 懂球帝 11/32: 凯尔凯兹
+[playerListCrawler] 懂球帝 12/32: 范戴克
+[playerListCrawler] 懂球帝 13/32: 乔-戈麦斯
+[playerListCrawler] 懂球帝 14/32: 卢克-钱伯斯
+[playerListCrawler] 卢克-钱伯斯没有赛事赛季 27502 的统计记录，保留统计字段为空
+[playerListCrawler] 懂球帝 15/32: 莱昂尼
+[playerListCrawler] 莱昂尼没有赛事赛季 27502 的统计记录，保留统计字段为空
+[playerListCrawler] 懂球帝 16/32: 康纳-布拉德利
+[playerListCrawler] 康纳-布拉德利没有赛事赛季 27502 的统计记录，保留统计字段为空
+[playerListCrawler] 懂球帝 17/32: 维尔茨
+[playerListCrawler] 懂球帝 18/32: 麦卡利斯特
+[playerListCrawler] 懂球帝 19/32: 索博斯洛伊
+[playerListCrawler] 懂球帝 20/32: 尼奥尼
+[playerListCrawler] 懂球帝 21/32: 詹姆斯-麦康奈尔
+[playerListCrawler] 懂球帝 22/32: 赫拉芬贝赫
+[playerListCrawler] 懂球帝 23/32: 远藤航
+[playerListCrawler] 远藤航没有赛事赛季 27502 的统计记录，保留统计字段为空
+[playerListCrawler] 懂球帝 24/32: 伊萨克
+[playerListCrawler] 懂球帝 25/32: 加克波
+[playerListCrawler] 懂球帝 26/32: 穆尼奥斯
+[playerListCrawler] 懂球帝 27/32: 巴尔科拉
+[playerListCrawler] 懂球帝 28/32: 恩古莫哈
+[playerListCrawler] 懂球帝 29/32: 刘易斯-库马斯
+[playerListCrawler] 懂球帝 30/32: 费代里科-基耶萨
+[playerListCrawler] 懂球帝 31/32: 杰登-丹斯
+[playerListCrawler] 杰登-丹斯没有赛事赛季 27502 的统计记录，保留统计字段为空
+[playerListCrawler] 懂球帝 32/32: 埃基蒂克
+[playerListCrawler] 埃基蒂克没有赛事赛季 27502 的统计记录，保留统计字段为空
+主教练: 伊劳拉
+
+所有上场球员信息:
+1-阿利松 16场16首发 0球0助 GK 巴西 34 191cm 1200万欧元
+5-雅凯 16场16首发 0球0助 CB 法国 21 190cm 7500万欧元
+7-维尔茨 16场16首发 3球6助 CM 德国 23 177cm 10000万欧元
+9-伊萨克 15场15首发 7球0助 ST 瑞典 27 192cm 10000万欧元
+6-凯尔凯兹 16场14首发 0球0助 LB 匈牙利 23 180cm 4000万欧元
+4-范戴克 14场14首发 0球0助 CB 荷兰 35 195cm 1200万欧元
+33-阿劳霍 16场13首发 0球0助 CB 乌拉圭 27 192cm 3500万欧元
+8-索博斯洛伊 14场13首发 3球1助 CAM 匈牙利 26 186cm 10000万欧元
+10-麦卡利斯特 15场12首发 1球0助 CDM 阿根廷 28 176cm 7000万欧元
+29-巴尔科拉 13场11首发 1球5助 RW 法国 24 188cm 10000万欧元
+18-加克波 10场9首发 3球3助 ST 荷兰 27 193cm 7500万欧元
+23-穆尼奥斯 15场8首发 3球1助 LM 西班牙 23 173cm 4500万欧元
+42-尼奥尼 14场4首发 0球0助 CDM 英格兰 19 185cm 3500万欧元
+73-恩古莫哈 14场4首发 1球1助 RW 英格兰 18 170cm 7500万欧元
+38-赫拉芬贝赫 7场4首发 0球1助 CDM 荷兰 24 190cm 6500万欧元
+30-弗林蓬 10场3首发 0球0助 RW 荷兰 26 172cm 2500万欧元
+21-齐米卡斯 5场2首发 0球0助 LB 希腊 30 179cm 350万欧元
+67-刘易斯-库马斯 13场1首发 0球0助 LW 威尔士 21 182cm 1500万欧元
+2-乔-戈麦斯 7场1首发 0球0助 CB 英格兰 29 188cm 1000万欧元
+53-詹姆斯-麦康奈尔 2场0首发 0球0助 CM 英格兰 22 180cm 150万欧元
+14-费代里科-基耶萨 1场0首发 0球0助 RW 意大利 29 175cm 800万欧元
+
+[playerListCrawler] 已写入 C:\www\newFoot-master\cup-analyzer\crawler-server\output\player_center\25.json（共 32 人）
+[缓冲] 等待 0.5 秒后执行下一条命令
+[执行] npm run analyze:club-domestic
+
+> cup-analyzer-crawler-server@1.0.0 analyze:club-domestic
+> node analyzers/clubMatchAnalyzer.js
+
+开始分析联赛格式(s/R_*)比赛数据（球员匹配：球衣号）...
+开始分析球队数据...
+分析模式: 联赛赛程(s/R_*) | 球员匹配: 球衣号
+球队序号: 25
+联赛/赛事ID: 36
+开始分析联赛格式(s/R_*)比赛数据（球员匹配：球衣号）...
+球队序号: 25
+读取联赛数据文件: C:\www\newFoot-master\cup-analyzer\epl\data\s36.js
+成功读取联赛数据文件，共有 38 个分组/轮次
+成功读取球队数据，共有 0 支球队
+成功读取联赛赛程数据
+成功读取球队数据，共有 32 名球员
+成功读取球队数据，共有 32 名球员
+共找到 16 场需要分析的比赛
+找到 16 场比赛需要分析
+分析比赛 1/16: 3003857
+分析比赛 2/16: 3003865
+分析比赛 3/16: 3003875
+分析比赛 4/16: 3003885
+分析比赛 5/16: 3003889
+分析比赛 6/16: 3003906
+分析比赛 7/16: 3003910
+分析比赛 8/16: 3003926
+分析比赛 9/16: 3003935
+分析比赛 10/16: 3003941
+分析比赛 11/16: 3003955
+分析比赛 12/16: 3003962
+分析比赛 13/16: 3003975
+分析比赛 14/16: 3003982
+分析比赛 15/16: 3003996
+找不到匹配的球员: 恩迪亚耶 (#75), 接下来找名字包含的
+找不到匹配的球员: 恩迪亚耶 (#75)
+分析比赛 16/16: 3004005
+成功从JSON文件获取球员信息
+分析结果已保存至 C:\www\newFoot-master\cup-analyzer\crawler-server\output\player_center\25-new.json
+分析完成!
+球队: 利物浦 (序号:25)
+最常用阵型: 4231
+分析球员数量: 24
+
+所有上场球员信息:
+1-阿利松 16场16首发 0球0助 {"GK":16} 巴西 34 191cm 1200万欧元
+5-雅凯 16场16首发 0球0助 {"CB":16} 法国 21 190cm 7500万欧元
+7-维尔茨 16场16首发 3球6助 {"CAM":16} 德国 23 177cm 10000万欧元
+9-伊萨克 15场15首发 7球0助 {"ST":15} 瑞典 27 192cm 10000万欧元
+6-凯尔凯兹(M.科克斯) 16场14首发 0球0助 {"LB":14} 匈牙利 23 180cm 4000万欧元
+4-范戴克 14场14首发 0球0助 {"CB":14} 荷兰 35 195cm 1200万欧元
+33-阿劳霍 16场13首发 0球0助 {"RB":11,"CB":2} 乌拉圭 27 192cm 3500万欧元
+8-索博斯洛伊 14场13首发 3球1助 {"CDM":12,"RB":1} 匈牙利 26 186cm 10000万欧元
+10-麦卡利斯特 15场12首发 1球0助 {"CDM":12} 阿根廷 28 176cm 7000万欧元
+29-巴尔科拉 13场11首发 1球5助 {"LM":8,"RM":3} 法国 24 188cm 10000万欧元
+18-加克波 10场9首发 3球3助 {"LM":5,"RM":4} 荷兰 27 193cm 7500万欧元
+23-穆尼奥斯 15场8首发 3球1助 {"RM":7,"LM":1} 西班牙 23 173cm 4500万欧元
+42-尼奥尼(特雷·尼奥尼) 14场4首发 0球0助 {"CDM":4} 英格兰 19 185cm 3500万欧元
+73-恩古莫哈 14场4首发 1球1助 {"RM":2,"LM":2} 英格兰 18 170cm 7500万欧元
+38-赫拉芬贝赫 7场4首发 0球1助 {"CDM":4} 荷兰 24 190cm 6500万欧元
+30-弗林蓬 10场3首发 1球0助 {"RB":3} 荷兰 26 172cm 2500万欧元
+21-齐米卡斯(蒂米卡斯) 5场2首发 0球0助 {"LB":2} 希腊 30 179cm 350万欧元
+67-刘易斯-库马斯(库马斯) 13场1首发 0球0助 {"ST":1} 威尔士 21 182cm 1500万欧元
+2-乔-戈麦斯(戈麦斯) 7场1首发 0球0助 {"RB":1} 英格兰 29 188cm 1000万欧元
+53-詹姆斯-麦康奈尔(J·麦克康奈尔) 2场0首发 0球0助 {} 英格兰 22 180cm 150万欧元
+14-费代里科-基耶萨(基耶萨) 1场0首发 0球0助 {} 意大利 29 175cm 800万欧元
+
+推荐首发阵容: 1-阿利松/6-凯尔凯兹(M.科克斯)，5-雅凯，4-范戴克，33-阿劳霍/8-索博斯洛伊，10-麦卡利斯特，29-巴尔科拉，7-维尔茨，18-加克波/9-伊萨克
+[缓冲] 等待 0.5 秒后执行下一条命令
+[执行] npx cross-env CUP_ANALYZER_CUP=epl node processors/leagueSquadProcessor.js
+  [写入] C:\www\newFoot-master\cup-analyzer\epl\squad\利物浦.md
+[LeagueSquadProcessor] 已写入: C:\www\newFoot-master\cup-analyzer\epl\squad\利物浦.md
+[缓冲] 等待 0.5 秒后执行下一条命令
+[执行] npx cross-env CUP_ANALYZER_CUP=epl node processors/teamScheduleProcessor.js
+[TeamScheduleProcessor] 正在请求懂球帝最新球队赛程...
+[playerListCrawler] 已写入懂球帝赛程 C:\www\newFoot-master\cup-analyzer\crawler-server\output\25-schedule.json
+  [写入] C:\www\newFoot-master\cup-analyzer\epl\squad\利物浦.md
+[TeamScheduleProcessor] 已写入赛程区块: C:\www\newFoot-master\cup-analyzer\epl\squad\利物浦.md
+  [写入] C:\www\newFoot-master\cup-analyzer\epl\squad-final\利物浦.md
+[TeamScheduleProcessor] 已同步赛程区块至最终名单: C:\www\newFoot-master\cup-analyzer\epl\squad-final\利物浦.md
+  [写入] C:\www\newFoot-master\cup-analyzer\epl\teamProfile\Liverpool\利物浦.md
+[TeamScheduleProcessor] 已同步赛程区块至球队画像: C:\www\newFoot-master\cup-analyzer\epl\teamProfile\Liverpool\利物浦.md
+[TeamScheduleProcessor] 已同步未来赛程至球队画像JSON: C:\www\newFoot-master\cup-analyzer\epl\teamProfile\Liverpool\Liverpool.json
+[缓冲] 等待 0.5 秒后执行下一条命令
+[执行] npx cross-env CUP_ANALYZER_CUP=epl node processors/squadFinalInitializer.js --team 25
+  [写入] C:\www\newFoot-master\cup-analyzer\epl\squad-final\利物浦.md
+[SquadFinalInitializer] 单队初始化完成: 利物浦 → C:\www\newFoot-master\cup-analyzer\epl\squad-final\利物浦.md
+
+[9/16] 更新 epl 球队 28
+[球探] 已存在 C:\www\newFoot-master\cup-analyzer\crawler-server\output\player_center\28.json，跳过抓取
+[缓冲] 等待 0.5 秒后执行下一条命令
+[执行] npm run crawl:player-list:club -- -w dqd
+
+> cup-analyzer-crawler-server@1.0.0 crawl:player-list:club
+> node crawlers/playerListCrawler.js --with-club -w dqd
+
+[playerListCrawler] 数据源: 懂球帝
+[playerListCrawler] 分析赛季: 2026-2027；名单与联赛统计赛季: 2026/2027（ID 27502）
+[playerListCrawler] 已写入懂球帝赛程 C:\www\newFoot-master\cup-analyzer\crawler-server\output\28-schedule.json
+[playerListCrawler] 懂球帝 1/26: 雅伊斯勒
+[playerListCrawler] 懂球帝 2/26: 霍尔尼切克
+[playerListCrawler] 懂球帝 3/26: 伊文-贾万
+[playerListCrawler] 伊文-贾万没有赛事赛季 27502 的统计记录，保留统计字段为空
+[playerListCrawler] 懂球帝 4/26: 吉莱斯皮
+[playerListCrawler] 吉莱斯皮没有赛事赛季 27502 的统计记录，保留统计字段为空
+[playerListCrawler] 懂球帝 5/26: 波普
+[playerListCrawler] 波普没有赛事赛季 27502 的统计记录，保留统计字段为空
+[playerListCrawler] 懂球帝 6/26: 刘易斯-霍尔
+[playerListCrawler] 懂球帝 7/26: 马利克-佳夫
+[playerListCrawler] 懂球帝 8/26: 博特曼
+[playerListCrawler] 懂球帝 9/26: 丹-伯恩
+[playerListCrawler] 懂球帝 10/26: 德迪奇
+[playerListCrawler] 懂球帝 11/26: 法比安-舍尔
+[playerListCrawler] 懂球帝 12/26: 利夫拉门托
+[playerListCrawler] 懂球帝 13/26: 约瑟夫-威洛克
+[playerListCrawler] 懂球帝 14/26: 雅各布-拉姆齐
+[playerListCrawler] 懂球帝 15/26: 乔林顿
+[playerListCrawler] 懂球帝 16/26: 尼科-冈萨雷斯
+[playerListCrawler] 懂球帝 17/26: 刘易斯-米利
+[playerListCrawler] 懂球帝 18/26: 施托伊尔
+[playerListCrawler] 懂球帝 19/26: 阿拉吉-班巴
+[playerListCrawler] 懂球帝 20/26: 哈维-巴恩斯
+[playerListCrawler] 懂球帝 21/26: 费尔南德斯-帕尔多
+[playerListCrawler] 懂球帝 22/26: 埃兰加
+[playerListCrawler] 懂球帝 23/26: 巴祖马纳-杜尔
+[playerListCrawler] 懂球帝 24/26: 雅各布-墨菲
+[playerListCrawler] 懂球帝 25/26: 奥苏拉
+[playerListCrawler] 懂球帝 26/26: 维萨
+主教练: 雅伊斯勒
+
+所有上场球员信息:
+21-霍尔尼切克 16场16首发 0球0助 GK 捷克 24 194cm 2500万欧元
+3-刘易斯-霍尔 16场16首发 1球2助 LB 英格兰 22 179cm 6500万欧元
+11-哈维-巴恩斯 16场16首发 8球3助 LW 英格兰 29 182cm 3500万欧元
+12-马利克-佳夫 15场14首发 1球1助 CB 德国 25 194cm 5000万欧元
+67-刘易斯-米利 14场13首发 0球0助 CDM 英格兰 20 193cm 3500万欧元
+28-约瑟夫-威洛克 15场11首发 2球1助 CM 英格兰 27 186cm 2000万欧元
+6-尼科-冈萨雷斯 12场10首发 0球1助 CDM 西班牙 24 188cm 4500万欧元
+37-德迪奇 12场9首发 0球2助 RB 波黑 24 180cm 3200万欧元
+33-丹-伯恩 11场9首发 0球0助 CB 英格兰 34 201cm 350万欧元
+23-雅各布-墨菲 15场8首发 1球4助 RM 英格兰 31 179cm 800万欧元
+9-维萨 15场8首发 1球1助 ST 刚果民主共和国 30 176cm 1800万欧元
+10-奥苏拉 11场8首发 1球2助 ST 丹麦 23 192cm 3500万欧元
+19-埃兰加 11场7首发 2球1助 RW 瑞典 24 178cm 3000万欧元
+4-博特曼 10场7首发 1球0助 CB 荷兰 26 193cm 3000万欧元
+20-费尔南德斯-帕尔多 9场6首发 3球0助 LW 比利时 21 183cm 4500万欧元
+41-雅各布-拉姆齐 11场5首发 1球1助 CM 英格兰 25 180cm 3000万欧元
+7-乔林顿 7场5首发 1球0助 CDM 巴西 30 186cm 1700万欧元
+14-施托伊尔 9场4首发 0球0助 CM 荷兰 18 183cm 2500万欧元
+2-利夫拉门托 6场2首发 0球0助 RB 英格兰 24 182cm 4000万欧元
+5-法比安-舍尔 5场2首发 0球0助 CB 瑞士 35 188cm 250万欧元
+8-阿拉吉-班巴 7场0首发 0球0助 CDM 法国 20 194cm 2200万欧元
+17-巴祖马纳-杜尔 7场0首发 1球0助 LM 科特迪瓦 20 175cm 4000万欧元
+
+[playerListCrawler] 已写入 C:\www\newFoot-master\cup-analyzer\crawler-server\output\player_center\28.json（共 26 人）
+[缓冲] 等待 0.5 秒后执行下一条命令
+[执行] npm run analyze:club-domestic
+
+> cup-analyzer-crawler-server@1.0.0 analyze:club-domestic
+> node analyzers/clubMatchAnalyzer.js
+
+开始分析联赛格式(s/R_*)比赛数据（球员匹配：球衣号）...
+开始分析球队数据...
+分析模式: 联赛赛程(s/R_*) | 球员匹配: 球衣号
+球队序号: 28
+联赛/赛事ID: 36
+开始分析联赛格式(s/R_*)比赛数据（球员匹配：球衣号）...
+球队序号: 28
+读取联赛数据文件: C:\www\newFoot-master\cup-analyzer\epl\data\s36.js
+成功读取联赛数据文件，共有 38 个分组/轮次
+成功读取球队数据，共有 0 支球队
+成功读取联赛赛程数据
+成功读取球队数据，共有 26 名球员
+成功读取球队数据，共有 26 名球员
+共找到 16 场需要分析的比赛
+找到 16 场比赛需要分析
+分析比赛 1/16: 3003857
+找不到匹配的球员: 沙哈尔 (#51), 接下来找名字包含的
+找不到匹配的球员: 沙哈尔 (#51)
+找不到匹配的球员: 沃尔特马德 (#27), 接下来找名字包含的
+找不到匹配的球员: 沃尔特马德 (#27)
+分析比赛 2/16: 3003868
+找不到匹配的球员: 沃尔特马德 (#27), 接下来找名字包含的
+找不到匹配的球员: 沃尔特马德 (#27)
+找不到匹配的球员: 沙哈尔 (#51), 接下来找名字包含的
+找不到匹配的球员: 沙哈尔 (#51)
+分析比赛 3/16: 3003877
+分析比赛 4/16: 3003884
+找不到匹配的球员: 迈利 (#76), 接下来找名字包含的
+找不到匹配的球员: 迈利 (#76)
+分析比赛 5/16: 3003896
+找不到匹配的球员: 迈利 (#76), 接下来找名字包含的
+找不到匹配的球员: 迈利 (#76)
+找不到匹配的球员: 米尔斯 (#77), 接下来找名字包含的
+找不到匹配的球员: 米尔斯 (#77)
+找不到匹配的球员: 皮瓦斯 (#48), 接下来找名字包含的
+找不到匹配的球员: 皮瓦斯 (#48)
+找不到匹配的球员: 萨利亚 (#49), 接下来找名字包含的
+找不到匹配的球员: 萨利亚 (#49)
+找不到匹配的球员: 汤普森 (#44), 接下来找名字包含的
+找不到匹配的球员: 汤普森 (#44)
+分析比赛 6/16: 3003902
+分析比赛 7/16: 3003916
+分析比赛 8/16: 3003923
+分析比赛 9/16: 3003937
+分析比赛 10/16: 3003943
+分析比赛 11/16: 3003957
+分析比赛 12/16: 3003960
+分析比赛 13/16: 3003977
+分析比赛 14/16: 3003986
+分析比赛 15/16: 3003995
+找不到匹配的球员: 卡 (#54), 接下来找名字包含的
+找不到匹配的球员: 卡 (#54)
+分析比赛 16/16: 3004001
+成功从JSON文件获取球员信息
+分析结果已保存至 C:\www\newFoot-master\cup-analyzer\crawler-server\output\player_center\28-new.json
+分析完成!
+球队: 纽卡斯尔联 (序号:28)
+最常用阵型: 4231
+分析球员数量: 24
+
+所有上场球员信息:
+3-刘易斯-霍尔(霍尔) 16场16首发 1球2助 {"LB":16} 英格兰 22 179cm 6500万欧元
+11-哈维-巴恩斯(巴恩斯) 16场16首发 8球3助 {"LM":16} 英格兰 29 182cm 3500万欧元
+21-霍尔尼切克 16场16首发 0球0助 {"GK":16} 捷克 24 194cm 2500万欧元
+12-马利克-佳夫(M·佳夫) 15场14首发 2球1助 {"CB":14} 德国 25 194cm 5000万欧元
+67-刘易斯-米利(米利) 14场13首发 1球0助 {"CDM":8,"RB":5} 英格兰 20 193cm 3500万欧元
+28-约瑟夫-威洛克(威洛克) 15场11首发 2球1助 {"CAM":9,"CDM":2} 英格兰 27 186cm 2000万欧元
+6-尼科-冈萨雷斯(尼科.冈萨雷斯) 12场10首发 0球1助 {"CDM":10} 西班牙 24 188cm 4500万欧元
+37-德迪奇 12场9首发 0球2助 {"RB":9} 波黑 24 180cm 3200万欧元
+33-丹-伯恩(布恩) 11场9首发 0球0助 {"CB":9} 英格兰 34 201cm 350万欧元
+9-维萨 15场8首发 1球1助 {"CAM":4,"ST":4} 刚果民主共和国 30 176cm 1800万欧元
+23-雅各布-墨菲(墨菲) 15场8首发 1球4助 {"RM":8} 英格兰 31 179cm 800万欧元
+10-奥苏拉(威廉·奥苏拉) 11场8首发 1球2助 {"ST":8} 丹麦 23 192cm 3500万欧元
+19-埃兰加(伊兰加) 11场7首发 2球1助 {"RM":7} 瑞典 24 178cm 3000万欧元
+4-博特曼(波特曼) 10场7首发 1球0助 {"CB":7} 荷兰 26 193cm 3000万欧元
+20-费尔南德斯-帕尔多(M·费尔南德斯、帕尔多) 9场6首发 3球0助 {"ST":4,"CAM":1,"RM":1} 比利时 21 183cm 4500万欧元
+41-雅各布-拉姆齐(拉姆塞) 11场5首发 1球1助 {"CDM":5} 英格兰 25 180cm 3000万欧元
+7-乔林顿(若埃林顿) 7场5首发 1球0助 {"CDM":3,"CAM":2} 巴西 30 186cm 1700万欧元
+14-施托伊尔(斯图尔) 9场4首发 0球0助 {"CDM":4} 荷兰 18 183cm 2500万欧元
+2-利夫拉门托(V.利夫拉门托) 6场2首发 0球0助 {"RB":2} 英格兰 24 182cm 4000万欧元
+5-法比安-舍尔(舍尔) 5场2首发 0球0助 {"CB":2} 瑞士 35 188cm 250万欧元
+8-阿拉吉-班巴(班巴) 7场0首发 0球0助 {} 法国 20 194cm 2200万欧元
+17-巴祖马纳-杜尔(图雷) 7场0首发 1球0助 {} 科特迪瓦 20 175cm 4000万欧元
+
+推荐首发阵容: 21-霍尔尼切克/3-刘易斯-霍尔(霍尔)，12-马利克-佳夫(M·佳夫)，33-丹-伯恩(布恩)，37-德迪奇/6-尼科-冈萨雷斯(尼科.冈萨雷斯)，67-刘易斯-米利(米利)，11-哈维-巴恩斯(巴恩斯)，28-约瑟夫-威洛克(威洛克)，9-维萨/10-奥苏拉(威廉·奥苏拉)
+[缓冲] 等待 0.5 秒后执行下一条命令
+[执行] npx cross-env CUP_ANALYZER_CUP=epl node processors/leagueSquadProcessor.js
+  [写入] C:\www\newFoot-master\cup-analyzer\epl\squad\纽卡斯尔联.md
+[LeagueSquadProcessor] 已写入: C:\www\newFoot-master\cup-analyzer\epl\squad\纽卡斯尔联.md
+[缓冲] 等待 0.5 秒后执行下一条命令

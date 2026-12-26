@@ -7,52 +7,8 @@ const { spawn } = require('child_process');
 const commandDelayMs = 500;
 
 // 按数组顺序逐队更新，未填写的其他属性沿用 squadTarget.js。
-// 指定复跑：英超第17轮全部 10 场（20 队，赛程 2026-12-26~28；联赛格式 isNation:false + matchByName:false）。
+// 指定复跑：英超第17轮 16 队（水晶宫、赫尔城、布伦特福德、切尔西、桑德兰、托特纳姆热刺、曼彻斯特联、诺丁汉森林、考文垂、纽卡斯尔联、利物浦、伯恩茅斯、伊普斯维奇、埃弗顿、曼彻斯特城、阿森纳；补齐球员出场/首发/进球/助攻；赛程 2026-12-26~28；联赛格式 isNation:false + matchByName:false）。
 const targets = [
-  {
-    leagueSerial: '36',
-    leagueSlug: 'epl',
-    season: '2026-2027',
-    teamSerial: '20', // 阿斯顿维拉（主队）vs 利兹联｜英超第17轮
-    matchTime: '2026-12-26 20:30:00',
-    roundSerial: '17',
-    isNation: false,
-    matchByName: false,
-    teamChineseName: '阿斯顿维拉',
-  },
-  {
-    leagueSerial: '36',
-    leagueSlug: 'epl',
-    season: '2026-2027',
-    teamSerial: '56', // 利兹联（客队）vs 阿斯顿维拉｜英超第17轮
-    matchTime: '2026-12-26 20:30:00',
-    roundSerial: '17',
-    isNation: false,
-    matchByName: false,
-    teamChineseName: '利兹联',
-  },
-  {
-    leagueSerial: '36',
-    leagueSlug: 'epl',
-    season: '2026-2027',
-    teamSerial: '29', // 富勒姆（主队）vs 布莱顿｜英超第17轮
-    matchTime: '2026-12-26 23:00:00',
-    roundSerial: '17',
-    isNation: false,
-    matchByName: false,
-    teamChineseName: '富勒姆',
-  },
-  {
-    leagueSerial: '36',
-    leagueSlug: 'epl',
-    season: '2026-2027',
-    teamSerial: '60', // 布莱顿（客队）vs 富勒姆｜英超第17轮
-    matchTime: '2026-12-26 23:00:00',
-    roundSerial: '17',
-    isNation: false,
-    matchByName: false,
-    teamChineseName: '布莱顿',
-  },
   {
     leagueSerial: '36',
     leagueSlug: 'epl',

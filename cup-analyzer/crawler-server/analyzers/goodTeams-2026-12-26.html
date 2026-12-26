@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>球队指标对比</title>
+  <link rel="stylesheet" href="../../../shared-assets/element-plus/index.css">
+  <style>
+    body { margin: 0; color: #203449; background: #f4f7fa; font: 14px/1.7 system-ui, sans-serif; }
+    main { max-width: 1600px; margin: auto; padding: 2vw; }
+    h1 { margin: 0 0 12px; font-size: 24px; }
+    p { color: #506479; }
+    .el-tag { margin: 0 8px 4px 0; }
+    .el-table { --el-table-header-bg-color: #e3edf6; --el-table-header-text-color: #203449; font-variant-numeric: tabular-nums; }
+    details { margin-top: 16px; } summary { cursor: pointer; }
+    [v-cloak] { display: none; }
+  </style>
+</head>
+<body>
+<main id="app" v-cloak>
+  <h1>球队指标对比</h1>
+  <el-tag v-for="label in coverage" :key="label" size="large">{{ label }}</el-tag>
+  <p>默认按黑马指数降序。— 表示数据缺失，按该列排序时始终置底。 点击数值列表头可切换排序。</p>
+  <el-table :data="rows" :default-sort="{ prop: 'blackHorse', order: 'descending' }" @sort-change="onSort" stripe max-height="72vh" empty-text="暂无可排名的球队">
+    <el-table-column type="index" label="排名" width="64" fixed></el-table-column>
+    <el-table-column prop="team" label="球队" min-width="150" fixed></el-table-column>
+    <el-table-column prop="leagueName" label="赛事" min-width="100"></el-table-column>
+    <el-table-column prop="selection" label="轮次或阶段" min-width="110"></el-table-column>
+    <el-table-column v-for="(label, key) in metrics" :key="key" :prop="key" :label="label"
+      sortable="custom" :sort-orders="['descending', 'ascending']" align="right" :min-width="key === 'marketValue' || key === 'goalDiff' ? 170 : 150">
+      <template #default="{ row }">{{ row.display[key] }}</template>
+    </el-table-column>
+  </el-table>
+  <details v-if="issues.length"><summary>缺失项（{{ issues.length }}）</summary>
+    <ul><li v-for="issue in issues">{{ issue }}</li></ul>
+  </details>
+  <p v-else>无缺失项。</p>
+</main>
+<script src="../../../shared-assets/vue/vue.global.prod.js"></script>
+<script src="../../../shared-assets/element-plus/index.full.min.js"></script>
+<script src="../../../shared-assets/element-plus/zh-cn.min.js"></script>
+<script>
+  const report = {"rows":[{"leagueSlug":"epl","leagueName":"英超","season":"26-27","round":17,"matchId":"3004014","home":"赫尔城","away":"利物浦","teamId":384,"team":"赫尔城","blackHorse":1.2799999999999998,"winRate":87.5,"overRate":25,"goalDiff":4.8,"selection":"第 17 轮","display":{"blackHorse":"+128.0%","winRate":"87.5%","overRate":"25%","goalDiff":"+4.80"}},{"leagueSlug":"epl","leagueName":"英超","season":"26-27","round":17,"matchId":"3004009","home":"阿斯顿维拉","away":"利兹联","teamId":56,"team":"利兹联","blackHorse":0.3940217391304348,"winRate":62.5,"overRate":37.5,"goalDiff":-2.74,"selection":"第 17 轮","display":{"blackHorse":"+39.4%","winRate":"62.5%","overRate":"37.5%","goalDiff":"-2.74"}},{"leagueSlug":"epl","leagueName":"英超","season":"26-27","round":17,"matchId":"3004013","home":"富勒姆","away":"布莱顿","teamId":60,"team":"布莱顿","blackHorse":0.3317757009345794,"winRate":50,"overRate":43.8,"goalDiff":1.5,"selection":"第 17 轮","display":{"blackHorse":"+33.2%","winRate":"50%","overRate":"43.8%","goalDiff":"+1.50"}},{"leagueSlug":"epl","leagueName":"英超","season":"26-27","round":17,"matchId":"3004015","home":"伊普斯维奇","away":"布伦特福德","teamId":365,"team":"布伦特福德","blackHorse":0.211734693877551,"winRate":50,"overRate":31.2,"goalDiff":2.52,"selection":"第 17 轮","display":{"blackHorse":"+21.2%","winRate":"50%","overRate":"31.2%","goalDiff":"+2.52"}},{"leagueSlug":"epl","leagueName":"英超","season":"26-27","round":17,"matchId":"3004017","home":"纽卡斯尔联","away":"曼彻斯特城","teamId":28,"team":"纽卡斯尔联","blackHorse":0.14182692307692304,"winRate":56.2,"overRate":37.5,"goalDiff":5.41,"selection":"第 17 轮","display":{"blackHorse":"+14.2%","winRate":"56.2%","overRate":"37.5%","goalDiff":"+5.41"}},{"leagueSlug":"epl","leagueName":"英超","season":"26-27","round":17,"matchId":"3004011","home":"水晶宫","away":"阿森纳","teamId":19,"team":"阿森纳","blackHorse":0.126602564102564,"winRate":43.8,"overRate":43.8,"goalDiff":-0.31,"selection":"第 17 轮","display":{"blackHorse":"+12.7%","winRate":"43.8%","overRate":"43.8%","goalDiff":"-0.31"}},{"leagueSlug":"epl","leagueName":"英超","season":"26-27","round":17,"matchId":"3004010","home":"考文垂","away":"切尔西","teamId":57,"team":"考文垂","blackHorse":0.11764705882352941,"winRate":43.8,"overRate":56.2,"goalDiff":-0.39,"selection":"第 17 轮","display":{"blackHorse":"+11.8%","winRate":"43.8%","overRate":"56.2%","goalDiff":"-0.39"}},{"leagueSlug":"epl","leagueName":"英超","season":"26-27","round":17,"matchId":"3004018","home":"托特纳姆热刺","away":"伯恩茅斯","teamId":348,"team":"伯恩茅斯","blackHorse":0.11479591836734693,"winRate":50,"overRate":37.5,"goalDiff":-7.02,"selection":"第 17 轮","display":{"blackHorse":"+11.5%","winRate":"50%","overRate":"37.5%","goalDiff":"-7.02"}},{"leagueSlug":"epl","leagueName":"英超","season":"26-27","round":17,"matchId":"3004009","home":"阿斯顿维拉","away":"利兹联","teamId":20,"team":"阿斯顿维拉","blackHorse":0.023706896551724085,"winRate":43.8,"overRate":56.2,"goalDiff":4.43,"selection":"第 17 轮","display":{"blackHorse":"+2.4%","winRate":"43.8%","overRate":"56.2%","goalDiff":"+4.43"}},{"leagueSlug":"epl","leagueName":"英超","season":"26-27","round":17,"matchId":"3004014","home":"赫尔城","away":"利物浦","teamId":25,"team":"利物浦","blackHorse":-0.023049645390070976,"winRate":43.8,"overRate":25,"goalDiff":-5.05,"selection":"第 17 轮","display":{"blackHorse":"-2.3%","winRate":"43.8%","overRate":"25%","goalDiff":"-5.05"}},{"leagueSlug":"epl","leagueName":"英超","season":"26-27","round":17,"matchId":"3004017","home":"纽卡斯尔联","away":"曼彻斯特城","teamId":26,"team":"曼彻斯特城","blackHorse":-0.02483443708609275,"winRate":37.5,"overRate":37.5,"goalDiff":0.87,"selection":"第 17 轮","display":{"blackHorse":"-2.5%","winRate":"37.5%","overRate":"37.5%","goalDiff":"+0.87"}},{"leagueSlug":"epl","leagueName":"英超","season":"26-27","round":17,"matchId":"3004016","home":"曼彻斯特联","away":"诺丁汉森林","teamId":49,"team":"诺丁汉森林","blackHorse":-0.10937499999999994,"winRate":31.2,"overRate":43.8,"goalDiff":-7.53,"selection":"第 17 轮","display":{"blackHorse":"-10.9%","winRate":"31.2%","overRate":"43.8%","goalDiff":"-7.53"}},{"leagueSlug":"epl","leagueName":"英超","season":"26-27","round":17,"matchId":"3004012","home":"埃弗顿","away":"桑德兰","teamId":31,"team":"埃弗顿","blackHorse":-0.13636363636363633,"winRate":50,"overRate":50,"goalDiff":-3.8,"selection":"第 17 轮","display":{"blackHorse":"-13.6%","winRate":"50%","overRate":"50%","goalDiff":"-3.80"}},{"leagueSlug":"epl","leagueName":"英超","season":"26-27","round":17,"matchId":"3004015","home":"伊普斯维奇","away":"布伦特福德","teamId":68,"team":"伊普斯维奇","blackHorse":-0.14925373134328354,"winRate":31.2,"overRate":62.5,"goalDiff":0.25,"selection":"第 17 轮","display":{"blackHorse":"-14.9%","winRate":"31.2%","overRate":"62.5%","goalDiff":"+0.25"}},{"leagueSlug":"epl","leagueName":"英超","season":"26-27","round":17,"matchId":"3004010","home":"考文垂","away":"切尔西","teamId":24,"team":"切尔西","blackHorse":-0.19669117647058823,"winRate":43.8,"overRate":50,"goalDiff":8.18,"selection":"第 17 轮","display":{"blackHorse":"-19.7%","winRate":"43.8%","overRate":"50%","goalDiff":"+8.18"}},{"leagueSlug":"epl","leagueName":"英超","season":"26-27","round":17,"matchId":"3004012","home":"埃弗顿","away":"桑德兰","teamId":65,"team":"桑德兰","blackHorse":-0.21764705882352944,"winRate":31.2,"overRate":31.2,"goalDiff":-7.97,"selection":"第 17 轮","display":{"blackHorse":"-21.8%","winRate":"31.2%","overRate":"31.2%","goalDiff":"-7.97"}},{"leagueSlug":"epl","leagueName":"英超","season":"26-27","round":17,"matchId":"3004018","home":"托特纳姆热刺","away":"伯恩茅斯","teamId":33,"team":"托特纳姆热刺","blackHorse":-0.22131147540983612,"winRate":43.8,"overRate":12.5,"goalDiff":-4.78,"selection":"第 17 轮","display":{"blackHorse":"-22.1%","winRate":"43.8%","overRate":"12.5%","goalDiff":"-4.78"}},{"leagueSlug":"epl","leagueName":"英超","season":"26-27","round":17,"matchId":"3004013","home":"富勒姆","away":"布莱顿","teamId":29,"team":"富勒姆","blackHorse":-0.30617977528089885,"winRate":50,"overRate":37.5,"goalDiff":-6.36,"selection":"第 17 轮","display":{"blackHorse":"-30.6%","winRate":"50%","overRate":"37.5%","goalDiff":"-6.36"}},{"leagueSlug":"epl","leagueName":"英超","season":"26-27","round":17,"matchId":"3004011","home":"水晶宫","away":"阿森纳","teamId":35,"team":"水晶宫","blackHorse":-0.37362637362637363,"winRate":37.5,"overRate":62.5,"goalDiff":1.59,"selection":"第 17 轮","display":{"blackHorse":"-37.4%","winRate":"37.5%","overRate":"62.5%","goalDiff":"+1.59"}},{"leagueSlug":"epl","leagueName":"英超","season":"26-27","round":17,"matchId":"3004016","home":"曼彻斯特联","away":"诺丁汉森林","teamId":27,"team":"曼彻斯特联","blackHorse":-0.6213768115942029,"winRate":18.8,"overRate":43.8,"goalDiff":-8.13,"selection":"第 17 轮","display":{"blackHorse":"-62.1%","winRate":"18.8%","overRate":"43.8%","goalDiff":"-8.13"}}],"metrics":{"blackHorse":"黑马指数","winRate":"全场亚盘赢率","overRate":"全场大球率","goalDiff":"实际进球 − xG"},"coverage":["英超 26-27 第 17 轮 · 已读取 10/10 场"],"issues":[]};
+  const state = Vue.reactive(report);
+  function sortTeams(rows, prop, order) {
+  const direction = order === 'ascending' ? 1 : -1;
+  return [...rows].sort((a, b) => {
+    if (a[prop] === null || b[prop] === null) {
+      return Number(a[prop] === null) - Number(b[prop] === null);
+    }
+    return direction * (a[prop] - b[prop]);
+  });
+}
+  const original = report.rows;
+  function onSort({ prop, order }) {
+    state.rows = sortTeams(original, prop, order);
+  }
+  Vue.createApp({ setup: () => ({ ...Vue.toRefs(state), onSort }) })
+    .use(ElementPlus, { locale: ElementPlusLocaleZhCn }).mount('#app');
+</script>
+</body>
+</html>
